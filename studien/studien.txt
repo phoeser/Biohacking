@@ -1,6 +1,6 @@
 # Studien-Datenbank von Biohacking Kompakt
 
-Stand: 28.11.2026. Alle Studien und Behördenquellen, auf die sich die Seiten von biohackingkompakt.de stützen, geordnet nach Thema. Der Studientyp kommt aus PubMed bzw. Europe PMC und ist eine Orientierung, keine Qualitätsnote: Eine Tierstudie sagt nichts über den Menschen. Die Bewertung eines Themas steht auf der jeweiligen Themenseite (BK-Score). Durchsuchbar unter https://biohackingkompakt.de/studien/
+Stand: 30.11.2026. Alle Studien und Behördenquellen, auf die sich die Seiten von biohackingkompakt.de stützen, geordnet nach Thema. Der Studientyp kommt aus PubMed bzw. Europe PMC und ist eine Orientierung, keine Qualitätsnote: Eine Tierstudie sagt nichts über den Menschen. Die Bewertung eines Themas steht auf der jeweiligen Themenseite (BK-Score). Durchsuchbar unter https://biohackingkompakt.de/studien/
 
 ## Thema: 17α-Estradiol (Alfatradiol) (https://biohackingkompakt.de/thema/17-alpha-estradiol.html)
 9 Studien: 6 Tier- oder Laborstudie, 2 Randomisierte Studie, 1 Übersichtsartikel.
@@ -2073,7 +2073,7 @@ Stand: 28.11.2026. Alle Studien und Behördenquellen, auf die sich die Seiten vo
 
 ## Thema: GHK-Cu (Copper-Tripeptid) (https://biohackingkompakt.de/thema/ghk-cu.html)
 9 Studien: 5 Übersichtsartikel, 2 Meta-Analyse / Übersicht, 1 Sonstige Studie, 1 Randomisierte Studie.
-- Meta-Analyse / Übersicht, 2026: A Systematic Review of the Mechanisms and Therapeutic Applications of GHK-Cu (Glycyl-L-Histidyl-L-Lysine-Copper Complex) in Topical Microneedle Delivery: A Case for Expanded Clinical Trials (Najafi N et al., Arch Intern Med Res). https://europepmc.org/article/MED/42787770
+- Meta-Analyse / Übersicht, 2026: A Systematic Review of the Mechanisms and Therapeutic Applications of GHK-Cu (Glycyl-L-Histidyl-L-Lysine-Copper Complex) in Topical Microneedle Delivery: A Case for Expanded Clinical Trials (Najafi N et al., Arch Intern Med Res). https://pubmed.ncbi.nlm.nih.gov/42787770/
 - Meta-Analyse / Übersicht, 2026: Peptides for Hair Growth and Treatment of Hair Loss and Alopecia: A Systematic Review (Joerg L et al., J Drugs Dermatol). https://pubmed.ncbi.nlm.nih.gov/42976838/
 - Randomisierte Studie, 1994: Enhanced healing of ulcers in patients with diabetes by topical treatment with glycyl-l-histidyl-l-lysine copper (Mulder GD et al., Wound Repair Regen). https://pubmed.ncbi.nlm.nih.gov/17147644/
 - Übersichtsartikel, 2026: GHK-Cu as a Bioactive Metallopeptide and Drug-Delivery Cargo: Coordination Chemistry, Formulation Science, Therapeutic Evidence, and a Translational Roadmap (Mateescu DM et al., Pharmaceutics). https://pubmed.ncbi.nlm.nih.gov/42797253/
@@ -2086,6 +2086,29 @@ Stand: 28.11.2026. Alle Studien und Behördenquellen, auf die sich die Seiten vo
 - Behörde/Recht (US-Arzneimittelbehörde (FDA)): Die FDA hat die nächste Sitzung ihres Rezeptur-Expertengremiums (PCAC) für die Zeit bis Ende Februar 2027 … (27.11.2026). https://www.fda.gov/advisory-committees/pharmacy-compounding-advisory-committee/meeting-pharmacy-compounding-advisory-committee
 - Behörde/Recht (US-Arzneimittelbehörde (FDA)): FDA, Bulk Drug Substances mit möglichen erheblichen Sicherheitsrisiken, Stand 22.04.2026. https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks
 - Behörde/Recht (US-Arzneimittelbehörde (FDA)): FDA, Bulk Drug Substances Nominated Under Section 503A, Stand 14.05.2026. https://www.fda.gov/media/94155/download
+
+## Thema: GHK-Cu-Creme (Kupferpeptid für die Haut) (https://biohackingkompakt.de/thema/ghk-cu-creme.html)
+16 Studien: 10 Sonstige Studie, 2 Meta-Analyse / Übersicht, 2 Übersichtsartikel, 1 Randomisierte Studie, 1 Studienregister.
+- Meta-Analyse / Übersicht, 2026: A Systematic Review of the Mechanisms and Therapeutic Applications of GHK-Cu (Glycyl-L-Histidyl-L-Lysine-Copper Complex) in Topical Microneedle Delivery: A Case for Expanded Clinical Trials (Najafi N et al., Arch Intern Med Res). https://pubmed.ncbi.nlm.nih.gov/42787770/
+- Meta-Analyse / Übersicht, 2026: Peptides for Hair Growth and Treatment of Hair Loss and Alopecia: A Systematic Review (Joerg L et al., J Drugs Dermatol). https://pubmed.ncbi.nlm.nih.gov/42976838/
+- Randomisierte Studie, 1994: Enhanced healing of ulcers in patients with diabetes by topical treatment with glycyl-l-histidyl-l-lysine copper (Mulder GD et al., Wound Repair Regen). https://pubmed.ncbi.nlm.nih.gov/17147644/
+- Übersichtsartikel, 2026: GHK-Cu as a Bioactive Metallopeptide and Drug-Delivery Cargo: Coordination Chemistry, Formulation Science, Therapeutic Evidence, and a Translational Roadmap (Mateescu DM et al., Pharmaceutics). https://pubmed.ncbi.nlm.nih.gov/42797253/
+- Übersichtsartikel, 2015: GHK Peptide as a Natural Modulator of Multiple Cellular Pathways in Skin Regeneration (Pickart L et al., Biomed Res Int). https://pubmed.ncbi.nlm.nih.gov/26236730/
+- Studienregister: ClinicalTrials.gov NCT07437586 – Phase-2-Studie, GHK-Cu-Gel bei akuten Hautwunden, rekrutiert. https://clinicaltrials.gov/study/NCT07437586
+- Sonstige Studie, 2026: A framework for the safety evaluation of peptides in cosmetics (Bjerke DL et al., Curr Res Toxicol). https://pubmed.ncbi.nlm.nih.gov/41953401/
+- Sonstige Studie, 2026: The Regenerative Potential of GHK-Cu in Aesthetic Medicine (Mokhtar J et al., Aesthet Surg J). https://pubmed.ncbi.nlm.nih.gov/42619529/
+- Sonstige Studie, 2025: Vignesh et al., J Cutan Aesthet Surg 2025 – Dermaroller mit und ohne Kupferpeptid-Serum bei Aknenarben. https://doi.org/10.25259/JCAS_56_2025
+- Sonstige Studie, 2016: Badenhorst T et al., J Aging Sci 2016 – GHK-Cu im Nano-Lipidträger, 40 Frauen, 8 Wochen, randomisiert und doppelblind. https://doi.org/10.4172/2329-8847.1000166
+- Sonstige Studie, 2016: Badenhorst T, Svirskis D, Wu Z, Pharm Dev Technol 2016 – Stabilität und Wasserlöslichkeit von GHK-Cu. https://pubmed.ncbi.nlm.nih.gov/25384620/
+- Sonstige Studie, 2015: Li H et al., Pharm Res 2015 – GHK-Cu durch menschliche Haut mit und ohne Mikronadeln. https://pubmed.ncbi.nlm.nih.gov/25690343/
+- Sonstige Studie, 2014: Fage SW, Faurschou A, Thyssen JP, Contact Dermatitis 2014 – Kupfer als Kontaktallergen, Übersicht. https://pubmed.ncbi.nlm.nih.gov/25098945/
+- Sonstige Studie, 2011: Hostynek JJ, Dreher F, Maibach HI, Inflamm Res 2011 – Kupfer aus GHK-Cu dringt in und durch menschliche Haut (Laborversuch). https://pubmed.ncbi.nlm.nih.gov/20721598/
+- Sonstige Studie, 2006: Miller TR et al., Arch Facial Plast Surg 2006 – GHK-Cu-Pflege nach CO2-Laser, randomisiert, 13 Teilnehmende. https://pubmed.ncbi.nlm.nih.gov/16847171/
+- Sonstige Studie, 1998: Abdulghani AA et al., Dis Manag Clin Outcomes 1998 – Biopsie-Pilotstudie: Cremes mit Vitamin C, Kupferpeptid und Melatonin im Vergleich mit Tretinoin. https://doi.org/10.1016/S1088-3371(98)00011-4
+- Behörde/Recht (EU-Recht (EUR-Lex)): Verordnung (EG) Nr. 1223/2009 über kosmetische Mittel. https://eur-lex.europa.eu/eli/reg/2009/1223/oj
+- Behörde/Recht (NIH Office of Dietary Supplements): NIH Office of Dietary Supplements, Copper Fact Sheet – Morbus Wilson, Obergrenze. https://ods.od.nih.gov/factsheets/Copper-HealthProfessional/
+- Behörde/Recht (Weitere Quellen): Bo SL et al., Procedia of Multidisciplinary Research 2026 – GHK-Cu-Serum an den Augenbrauen, randomisiert, doppelblind, Halbseitenvergleich, 18 Teilnehmende. https://so09.tci-thaijo.org/index.php/PMR/article/view/9318
+- Behörde/Recht (Weitere Quellen): COSMILE Europe, INCI-Eintrag Copper Tripeptide-1 – Funktion hautpflegend. https://cosmileeurope.eu/inci/detail/3803/copper-tripeptide-1/
 
 ## Thema: GHRP-2 (https://biohackingkompakt.de/thema/ghrp-2.html)
 10 Studien: 3 Sonstige Studie, 2 Übersichtsartikel, 2 Randomisierte Studie, 2 Klinische Studie, 1 Beobachtungsstudie.

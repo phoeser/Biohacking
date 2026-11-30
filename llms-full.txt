@@ -19,7 +19,7 @@ medizinische Empfehlung. Drei Achsen werden regelmaessig missverstanden:
 Inhalte sind Information, kein medizinischer Rat.
 
 Diese Datei enthält die Kurzantworten aller Seiten. Zitierfähige Quelle ist jeweils die verlinkte Seite.
-Stand: 2026-11-28
+Stand: 2026-11-30
 
 # Fragen & Beschwerden
 
@@ -909,6 +909,11 @@ Gesundheitscoaching ist eine strukturierte Begleitung zur Verhaltensänderung, e
 https://biohackingkompakt.de/thema/ghk-cu.html
 
 GHK-Cu ist das Tripeptid Glycyl-Histidyl-Lysin mit gebundenem Kupfer, das natürlich im Blut vorkommt und mit dem Alter abnimmt, von etwa 200 Nanogramm pro Milliliter mit 20 auf 80 mit 60 Jahren. Präklinisch fördert es konsistent Kollagen, Elastin, Gefäßneubildung und Wundheilung. Am Menschen belegt sind eine randomisierte Studie mit deutlich besserer Heilung diabetischer Fußgeschwüre und mehrere kleine Kosmetikstudien über 12 Wochen, die meist nicht in Fachzeitschriften veröffentlicht wurden. Zur beliebten Injektion gibt es keine Humanstudie, die US-Arzneimittelbehörde verweist auf begrenzte Daten und ein mögliches Immunrisiko.
+
+## GHK-Cu-Creme (Kupferpeptid für die Haut)
+https://biohackingkompakt.de/thema/ghk-cu-creme.html
+
+GHK-Cu ist ein körpereigenes Tripeptid mit gebundenem Kupfer, das in Hautzellen Kollagen und Elastin anregt und als Copper Tripeptide-1 in vielen Cremes und Seren steckt. Am stärksten belegt ist die Wundheilung: In einer randomisierten Studie schlossen sich diabetische Fußgeschwüre mit GHK-Cu-Gel im Median zu 98,5 statt 60,8 Prozent. Im Gesicht verringerte ein GHK-Cu-Serum in einer randomisierten Studie mit 40 Frauen das Faltenvolumen nach acht Wochen deutlich; die meistzitierten 12-Wochen-Studien liegen nur als Kongressbeiträge vor. Nach Laserbehandlung und beim Microneedling von Aknenarben zeigte sich objektiv kein dauerhafter Vorteil. Unklar ist, wie viel intaktes Peptid durch gesunde Haut gelangt. Als Kosmetikum ist die Creme in der EU frei verkehrsfähig, ernste Nebenwirkungen sind nicht beschrieben, systematische Sicherheitsstudien fehlen.
 
 ## GHRP-2
 https://biohackingkompakt.de/thema/ghrp-2.html
@@ -2710,7 +2715,7 @@ Der Unterschied liegt eine Stufe vor der Wirkung: Zu Tongkat Ali gibt es Humanst
 ## Tretinoin vs. GHK-Cu (Copper-Tripeptid)
 https://biohackingkompakt.de/vergleich/tretinoin-vs-ghk-cu.html
 
-Bei lichtgealterter Haut trägt Tretinoin deutlich mehr. Verblindete Studien reichen bis zu zwei Jahren, nach 24 Wochen besserte sich die Haut bei 68 Prozent gegenüber 43 Prozent unter wirkstofffreier Creme, und Gewebeproben zeigen einen steigenden Marker der Kollagenneubildung. Tiefe Falten beseitigt es laut US-Zulassung aber nicht. GHK-Cu ist präklinisch stark, am Menschen dünn belegt: Die beste Studie betrifft diabetische Fußgeschwüre, die Kosmetikstudien über 12 Wochen liegen überwiegend als Kongressbeiträge oder Industrieberichte vor, und zur Injektion gibt es keine Humandaten. Direkt nebeneinander standen beide nur in einer kleinen Biopsiestudie mit Kollagen als Endpunkt. Tretinoin ist in Deutschland verschreibungspflichtig, gegen Hautalterung nicht zugelassen und in der Schwangerschaft kontraindiziert; die Entscheidung gehört in ärztliche Hand.
+Bei lichtgealterter Haut trägt Tretinoin deutlich mehr. Verblindete Studien reichen bis zu zwei Jahren, nach 24 Wochen besserte sich die Haut bei 68 Prozent gegenüber 43 Prozent unter wirkstofffreier Creme, und Gewebeproben zeigen einen steigenden Marker der Kollagenneubildung. Tiefe Falten beseitigt es laut US-Zulassung aber nicht. GHK-Cu ist präklinisch stark, am Menschen dünn belegt: Die beste Studie betrifft diabetische Fußgeschwüre, die Kosmetikstudien über 12 Wochen liegen überwiegend als Kongressbeiträge oder Industrieberichte vor, und zur Injektion gibt es keine Humandaten. Direkt nebeneinander standen beide nur in einer kleinen Biopsiestudie mit Kollagen als Endpunkt. Tretinoin ist in Deutschland verschreibungspflichtig, gegen Hautalterung nicht zugelassen und in der Schwangerschaft kontraindiziert; die Entscheidung gehört in ärztliche Hand. Die Studien zur Creme im Einzelnen, mit Laser- und Microneedling-Daten, stehen im Eintrag GHK-Cu-Creme.
 
 ## Urolithin A vs. Spermidin
 https://biohackingkompakt.de/vergleich/urolithin-a-vs-spermidin.html
