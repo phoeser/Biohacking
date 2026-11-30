@@ -8612,6 +8612,48 @@ const EXPERIMENTAL = [
     community: [],
     podcasts: [],
     filterCat: 'Exercise'
+  },
+  {
+    id: 'ghk-cu-creme',
+    name: 'GHK-Cu-Creme (Kupferpeptid für die Haut)',
+    altNames: 'Copper Tripeptide-1, Kupfer-Tripeptid-1, Kupferpeptid-Serum, Kupferpeptid-Creme, GHK-Cu topisch, Glycyl-L-Histidyl-L-Lysin-Kupfer',
+    class: 'Kosmetikinhaltsstoff zum Auftragen auf die Haut (Creme, Serum, Gel); kein Arzneimittel',
+    emoji: '🧴',
+    short: 'Cremes, Seren und Gele mit dem Kupferpeptid GHK-Cu gehören zu den bekanntesten Peptid-Kosmetika. Die Idee stammt aus der Wundheilung: Ein GHK-Cu-Gel ließ diabetische Fußgeschwüre in einer randomisierten Studie deutlich besser abheilen. Für das Gesicht gibt es eine kleine randomisierte Studie mit 40 Frauen, die nach acht Wochen weniger Faltenvolumen zeigte, und mehrere 12-Wochen-Studien, die nur als Kongressbeiträge vorliegen. Nach Laserbehandlung und beim Microneedling von Aknenarben brachte GHK-Cu objektiv keinen dauerhaften Vorteil, und wie viel intaktes Peptid durch gesunde Haut gelangt, ist ungeklärt.',
+    moa: 'GHK-Cu (Glycyl-L-Histidyl-L-Lysin mit gebundenem Kupfer(II), INCI-Name Copper Tripeptide-1) ist ein körpereigenes Matrikryptin, das bei Gewebeschäden aus Kollagen freigesetzt wird. In Hautzellen regt es die Bildung von Kollagen, Elastin und Glykosaminoglykanen an und steuert die abbauenden Metalloproteinasen; Kupfer ist Cofaktor der Lysyloxidase, die Kollagen und Elastin vernetzt. Entscheidend für die Creme ist die Hautbarriere: GHK-Cu ist sehr wasserlöslich (log D um minus 2,4, Badenhorst 2016). An menschlicher Haut im Labor drang Kupfer aus einer GHK-Cu-Lösung über 48 Stunden in und durch die Haut (Hostynek 2011), in einem anderen Versuch gelangte durch intakte Haut in 9 Stunden fast kein Peptid, nach Vorbehandlung mit Mikronadeln dagegen messbare Mengen (Li 2015). Ob in der Lederhaut genug intaktes GHK-Cu ankommt, um dort zu wirken, ist am Menschen nicht gemessen (Mateescu 2026).',
+    benefits: [
+      'Gesichtshaut: In einer randomisierten, doppelblinden Studie mit 40 Frauen zwischen 40 und 65 Jahren verringerte ein GHK-Cu-Serum in einem Nano-Lipidträger nach acht Wochen das Faltenvolumen um 55,8 Prozent und die Faltentiefe um 32,8 Prozent gegenüber dem wirkstofffreien Serum und das Faltenvolumen um 31,6 Prozent gegenüber einem Vergleichsprodukt mit einem anderen GHK-Abkömmling (Badenhorst 2016, kleine Zeitschrift)',
+      'Kosmetikstudien um 2002 über 12 Wochen an Frauen um die 50: Gesichtscreme bei 71 Frauen, Augencreme bei 41 Frauen (besser als Placebo und eine Vitamin-K-Creme), weitere Creme bei 67 Frauen; berichtet werden dichtere Haut und weniger Fältchen – veröffentlicht nur als Kongressbeiträge und Buchkapitel (zusammengefasst in Pickart 2015)',
+      'Kleine Biopsie-Pilotstudie: Nach einem Monat Creme am Oberschenkel stieg das Kollagen bei 70 Prozent der Frauen mit GHK-Cu, bei 50 Prozent mit Vitamin C und bei 40 Prozent mit Retinsäure (Abdulghani 1998)',
+      'Wundheilung als Herkunft: GHK-Cu-Gel plus Standardversorgung schloss diabetische Fußgeschwüre im Median zu 98,5 gegenüber 60,8 Prozent, Infektionen 7 statt 34 Prozent (Mulder 1994, randomisiert, verblindete Auswertung)',
+      'Augenbrauen: In einer randomisierten, doppelblinden Halbseitenstudie mit 18 Teilnehmenden nahmen Haarzahl und Haardicke auf der mit einem 2-prozentigen GHK-Cu-Serum behandelten Seite nach 12 Wochen stärker zu als auf der Placeboseite (Bo 2026)',
+      'Seit Jahrzehnten breit als Kosmetikinhaltsstoff verwendet, ohne dass in der Fachliteratur eine Häufung ernster Nebenwirkungen beschrieben wäre'
+    ],
+    risks: [
+      'Die Humandaten sind klein: Zwei aktuelle systematische Übersichten nennen die klinische Evidenz dünn und bruchstückhaft (Mateescu 2026, Najafi 2026); die meistzitierten Gesichtsstudien sind Kongressbeiträge.',
+      'Nach CO2-Laserbehandlung brachte eine GHK-Cu-Pflege in einer randomisierten Studie mit 13 Teilnehmenden objektiv keinen Vorteil bei Rötung, Falten und Hautbild, nur die Zufriedenheit war höher (Miller 2006).',
+      'Beim Microneedling von Aknenarben unterschieden sich die Gruppen mit und ohne Kupferpeptid-Serum ab Woche 6 nicht mehr; Hyperpigmentierungen traten mit Kupferpeptid häufiger auf (Vignesh 2025).',
+      'Kupfer ist ein sehr schwaches Kontaktallergen; in ausgewählten Patientengruppen reagierten im Mittel 3,8 Prozent im Epikutantest auf Kupfer (Fage 2014). Fallberichte zu Allergien auf GHK-Cu-Kosmetik fanden sich nicht.',
+      'Bei Morbus Wilson (gestörte Kupferausscheidung) zusätzliche Kupferquellen nur nach ärztlicher Rücksprache; zu Schwangerschaft und Stillzeit gibt es keine Daten.',
+      'Wechselwirkungen in der Formulierung mit Vitamin C, Säuren oder Retinoiden sind nicht klinisch untersucht.'
+    ],
+    status: 'Kosmetikinhaltsstoff (INCI: Copper Tripeptide-1), in der EU nach der Kosmetikverordnung (EG) Nr. 1223/2009 verkehrsfähig, mit Sicherheitsbewertung des fertigen Produkts durch den Hersteller; Funktion laut INCI-Verzeichnis „hautpflegend“. Eine eigene Bewertung durch den wissenschaftlichen Ausschuss SCCS ließ sich nicht finden. Als Arzneimittel nirgends zugelassen, auch nicht als Wundgel; Heilversprechen sind für Kosmetik nicht erlaubt. Eine Phase-2-Studie zu einem GHK-Cu-Gel bei akuten Hautwunden rekrutiert seit Februar 2026 (NCT07437586). Die Injektion ist ein eigener Eintrag (GHK-Cu).',
+    link: 'https://pubmed.ncbi.nlm.nih.gov/42797253/',
+    sources: [
+      { title: 'Mulder GD et al., Wound Repair Regen 1994 – GHK-Cu-Gel bei diabetischen Fußgeschwüren (randomisiert, verblindete Auswertung)', url: 'https://pubmed.ncbi.nlm.nih.gov/17147644/' },
+      { title: 'Badenhorst T et al., J Aging Sci 2016 – GHK-Cu im Nano-Lipidträger, 40 Frauen, 8 Wochen, randomisiert und doppelblind', url: 'https://doi.org/10.4172/2329-8847.1000166' },
+      { title: 'Pickart L et al., Biomed Res Int 2015 – Übersicht der Kosmetikstudien (Leyden, Finkley, Appa: Kongressbeiträge und Buchkapitel)', url: 'https://pubmed.ncbi.nlm.nih.gov/26236730/' },
+      { title: 'Abdulghani AA et al., Dis Manag Clin Outcomes 1998 – Biopsie-Pilotstudie GHK-Cu gegen Vitamin C und Retinsäure', url: 'https://doi.org/10.1016/S1088-3371(98)00011-4' },
+      { title: 'Miller TR et al., Arch Facial Plast Surg 2006 – GHK-Cu-Pflege nach CO2-Laser, randomisiert, 13 Teilnehmende', url: 'https://pubmed.ncbi.nlm.nih.gov/16847171/' },
+      { title: 'Bo SL et al., Procedia of Multidisciplinary Research 2026 – 2-%-GHK-Cu-Serum an den Augenbrauen, randomisiert, doppelblind, 18 Teilnehmende', url: 'https://so09.tci-thaijo.org/index.php/PMR/article/view/9318' },
+      { title: 'Vignesh et al., J Cutan Aesthet Surg 2025 – Dermaroller mit und ohne Kupferpeptid-Serum bei Aknenarben', url: 'https://doi.org/10.25259/JCAS_56_2025' },
+      { title: 'Mateescu DM et al., Pharmaceutics 2026 – systematische Evidenzkarte: präklinisch konsistent, klinisch spärlich', url: 'https://pubmed.ncbi.nlm.nih.gov/42797253/' },
+      { title: 'Li H et al., Pharm Res 2015 – GHK-Cu durch menschliche Haut mit und ohne Mikronadeln', url: 'https://pubmed.ncbi.nlm.nih.gov/25690343/' },
+      { title: 'Fage SW et al., Contact Dermatitis 2014 – Kupfer als Kontaktallergen, Übersicht', url: 'https://pubmed.ncbi.nlm.nih.gov/25098945/' }
+    ],
+    community: [],
+    podcasts: [],
+    filterCat: 'Sonstige'
   }
 
 ];
