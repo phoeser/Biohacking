@@ -4052,7 +4052,7 @@ Stand: 01.12.2026. Alle Studien und Behördenquellen, auf die sich die Seiten vo
 15 Studien: 10 Randomisierte Studie, 4 Meta-Analyse / Übersicht, 1 Klinische Studie.
 - Meta-Analyse / Übersicht, 2026: The efficacy of N-acetylcysteine in the management of chronic obstructive pulmonary disease: a systematic review and meta-analysis (Cai X et al., PeerJ). https://pubmed.ncbi.nlm.nih.gov/42473447/
 - Meta-Analyse / Übersicht, 2024: Efficacy of N-acetylcysteine for patients with depression: An updated systematic review and meta-analysis (Peng TR et al., Gen Hosp Psychiatry). https://pubmed.ncbi.nlm.nih.gov/39504621/
-- Meta-Analyse / Übersicht, 2022: Antioxidants for male subfertility (de Ligny W et al., Cochrane Database Syst Rev). https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD007411.pub5/full
+- Meta-Analyse / Übersicht, 2022: Antioxidants for male subfertility (de Ligny W et al., Cochrane Database Syst Rev). https://pubmed.ncbi.nlm.nih.gov/35506389/
 - Meta-Analyse / Übersicht, 2019: Mucolytic agents versus placebo for chronic bronchitis or chronic obstructive pulmonary disease (Poole P et al., Cochrane Database Syst Rev). https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD001287.pub6/full
 - Randomisierte Studie, 2026: A Randomized Controlled Trial of N-acetylcysteine for Adolescent and Young Adult Alcohol Use Disorder (Squeglia LM et al., J Am Acad Child Adolesc Psychiatry). https://pubmed.ncbi.nlm.nih.gov/41016625/
 - Randomisierte Studie, 2026: Effect of high dose N-acetyl cysteine supplementation on markers of oxidative stress and insulin resistance in non-diabetic patients with metabolic dysfunction associated steatotic liver disease: a randomized controlled trial (Ramadan AM et al., BMC Gastroenterol). https://pubmed.ncbi.nlm.nih.gov/42587287/
@@ -6382,7 +6382,7 @@ Stand: 01.12.2026. Alle Studien und Behördenquellen, auf die sich die Seiten vo
 - Randomisierte Studie, 2025: The effect of vitamin D supplementation on cancer incidence in the randomised controlled D-Health Trial: Implications for policy and practice (Neale RE et al., J Steroid Biochem Mol Biol). https://europepmc.org/article/MED/40096917
 - Randomisierte Studie, 2025: Vitamin D3 and marine ω-3 fatty acids supplementation and leukocyte telomere length: 4-year findings from the VITamin D and OmegA-3 TriaL (VITAL) randomized controlled trial (Zhu H et al., Am J Clin Nutr). https://europepmc.org/article/MED/40409468
 - Randomisierte Studie, 2024: Vitamin D and Marine n-3 Fatty Acids for Autoimmune Disease Prevention: Outcomes Two Years After Completion of a Double-Blind, Placebo-Controlled Trial (Costenbader KH et al., Arthritis Rheumatol). https://europepmc.org/article/MED/38272846
-- Randomisierte Studie, 2022: Supplemental Vitamin D and Incident Fractures in Midlife and Older Adults (LeBoff MS et al., N Engl J Med). https://europepmc.org/article/MED/35939577
+- Randomisierte Studie, 2022: Supplemental Vitamin D and Incident Fractures in Midlife and Older Adults (LeBoff MS et al., N Engl J Med). https://pubmed.ncbi.nlm.nih.gov/35939577/
 - Randomisierte Studie, 2022: The D-Health Trial: a randomised controlled trial of the effect of vitamin D on mortality (Neale RE et al., Lancet Diabetes Endocrinol). https://europepmc.org/article/MED/35026158
 - Randomisierte Studie, 2022: Vitamin D and marine omega 3 fatty acid supplementation and incident autoimmune disease: VITAL randomized controlled trial (Hahn J et al., BMJ). https://pubmed.ncbi.nlm.nih.gov/35082139/
 - Randomisierte Studie, 2019: Vitamin D Supplements and Prevention of Cancer and Cardiovascular Disease (Manson JE et al., N Engl J Med). https://europepmc.org/article/MED/30415629
@@ -6669,7 +6669,7 @@ Stand: 01.12.2026. Alle Studien und Behördenquellen, auf die sich die Seiten vo
 ## Tipp: Blaulicht-Filter ab Sonnenuntergang (https://biohackingkompakt.de/tipp/schlaf-blaulicht.html)
 10 Studien: 4 Meta-Analyse / Übersicht, 3 Randomisierte Studie, 2 Klinische Studie, 1 Sonstige Studie.
 - Meta-Analyse / Übersicht, 2025: Efficacy of blue-light blocking glasses on actigraphic sleep outcomes: a systematic review and meta-analysis of randomized controlled crossover trials (Luna-Rangel FA et al., Front Neurol). https://doi.org/10.3389/fneur.2025.1699303
-- Meta-Analyse / Übersicht, 2023: Blue-light filtering spectacle lenses for visual performance, sleep, and macular health in adults (Singh S et al., Cochrane Database Syst Rev). https://doi.org/10.1002/14651858.CD013244.pub2
+- Meta-Analyse / Übersicht, 2023: Blue-light filtering spectacle lenses for visual performance, sleep, and macular health in adults (Singh S et al., Cochrane Database Syst Rev). https://pubmed.ncbi.nlm.nih.gov/37593770/
 - Meta-Analyse / Übersicht, 2021: Evening wear of blue-blocking glasses for sleep and mood disorders: a systematic review (Hester L et al., Chronobiol Int). https://doi.org/10.1080/07420528.2021.1930029
 - Meta-Analyse / Übersicht, 2020: Interventions to reduce short-wavelength ("blue") light exposure at night and their effects on sleep: A systematic review and meta-analysis (Shechter A et al., Sleep Adv). https://doi.org/10.1093/sleepadvances/zpaa002
 - Randomisierte Studie, 2027: Clocks In Sync: A mixed methods pilot feasibility trial of blue-light blocking therapy and time-restricted eating, alone or in combination for mania in bipolar disorder (Fiedorowicz JG et al., J Affect Disord). https://pubmed.ncbi.nlm.nih.gov/43000070/
@@ -6901,7 +6901,7 @@ Stand: 01.12.2026. Alle Studien und Behördenquellen, auf die sich die Seiten vo
 ## Tipp: Evening Wind-Down (https://biohackingkompakt.de/tipp/evening-routine.html)
 9 Studien: 4 Meta-Analyse / Übersicht, 2 Sonstige Studie, 2 Übersichtsartikel, 1 Randomisierte Studie.
 - Meta-Analyse / Übersicht, 2025: Effects of sleep hygiene education for insomnia: A systematic review and meta-analysis (Ruan JY et al., Sleep Med Rev). https://pubmed.ncbi.nlm.nih.gov/40449065/
-- Meta-Analyse / Übersicht, 2023: Blue-light filtering spectacle lenses for visual performance, sleep, and macular health in adults (Singh S et al., Cochrane Database Syst Rev). https://doi.org/10.1002/14651858.CD013244.pub2
+- Meta-Analyse / Übersicht, 2023: Blue-light filtering spectacle lenses for visual performance, sleep, and macular health in adults (Singh S et al., Cochrane Database Syst Rev). https://pubmed.ncbi.nlm.nih.gov/37593770/
 - Meta-Analyse / Übersicht, 2019: Before-bedtime passive body heating by warm shower or bath to improve sleep: A systematic review and meta-analysis (Haghayegh S et al., Sleep Med Rev). https://doi.org/10.1016/j.smrv.2019.04.008
 - Meta-Analyse / Übersicht, 2019: Cognitive behavioral therapy for insomnia: A meta-analysis of long-term effects in controlled studies (van der Zweerde T et al., Sleep Med Rev). https://pubmed.ncbi.nlm.nih.gov/31491656/
 - Randomisierte Studie, 2026: A randomized controlled trial comparing sleep hygiene advice with a self-help book focusing on cognitive behavioral therapy for insomnia: a study among patients with prescribed hypnotics from the GP (Bjorvatn B et al., Scand J Prim Health Care). https://pubmed.ncbi.nlm.nih.gov/40577556/
@@ -7061,6 +7061,21 @@ Stand: 01.12.2026. Alle Studien und Behördenquellen, auf die sich die Seiten vo
 - Beobachtungsstudie, 2006: Association of nocturnal arrhythmias with sleep-disordered breathing: The Sleep Heart Health Study (Mehra R et al., Am J Respir Crit Care Med). https://pubmed.ncbi.nlm.nih.gov/16424443/
 - Leitlinie / Konsens, 2024: 2024 ESC Guidelines for the management of atrial fibrillation developed in collaboration with the European Association for Cardio-Thoracic Surgery (EACTS) (Van Gelder IC et al., Eur Heart J). https://pubmed.ncbi.nlm.nih.gov/39210723/
 - Sonstige Studie, 2022: 2022 ESC Guidelines for the management of patients with ventricular arrhythmias and the prevention of sudden cardiac death (Zeppenfeld K et al., Eur Heart J). https://pubmed.ncbi.nlm.nih.gov/36017572/
+
+## Frage: Heuschnupfen (https://biohackingkompakt.de/problem/heuschnupfen.html)
+12 Studien: 6 Meta-Analyse / Übersicht, 2 Beobachtungsstudie, 2 Randomisierte Studie, 1 Leitlinie / Konsens, 1 Sonstige Studie.
+- Meta-Analyse / Übersicht, 2026: Evidence Synthesis of Probiotic Supplementation for Allergic Rhinitis in Adults: A Systematic Review and Network Meta-Analysis (Tran TTH et al., Am J Rhinol Allergy). https://pubmed.ncbi.nlm.nih.gov/42658561/
+- Meta-Analyse / Übersicht, 2025: Clinical Effects of Polyphenolic Compounds on Allergic Rhinitis: A Systematic Review and Meta-Analysis (Lai YR et al., J Allergy Clin Immunol Pract). https://pubmed.ncbi.nlm.nih.gov/40618891/
+- Meta-Analyse / Übersicht, 2025: Vitamin D Supplementation and Allergic Rhinitis: A Systematic Review and Meta-Analysis (Kawada K et al., Medicina (Kaunas)). https://pubmed.ncbi.nlm.nih.gov/40005471/
+- Meta-Analyse / Übersicht, 2024: Meta-analysis of randomized controlled trials assessing the efficacy of nigella sativa supplementation for allergic rhinitis treatment (He Y et al., Front Pharmacol). https://pubmed.ncbi.nlm.nih.gov/39372205/
+- Meta-Analyse / Übersicht, 2018: Saline irrigation for allergic rhinitis (Head K et al., Cochrane Database Syst Rev). https://pubmed.ncbi.nlm.nih.gov/29932206/
+- Meta-Analyse / Übersicht, 2010: Sublingual immunotherapy for allergic rhinitis (Radulovic S et al., Cochrane Database Syst Rev). https://pubmed.ncbi.nlm.nih.gov/21154351/
+- Randomisierte Studie, 2020: Clinical comparison of the efficacy of spirulina platensis and cetirizine for treatment of allergic rhinitis (Nourollahian M et al., Acta Otorhinolaryngol Ital). https://pubmed.ncbi.nlm.nih.gov/32773785/
+- Randomisierte Studie, 2005: Treating intermittent allergic rhinitis: a prospective, randomized, placebo and antihistamine-controlled study of Butterbur extract Ze 339 (Schapowal A et al., Phytother Res). https://pubmed.ncbi.nlm.nih.gov/16114089/
+- Beobachtungsstudie, 2022: Guideline on allergen immunotherapy in IgE-mediated allergic diseases: S2K Guideline of the German Society of Allergology and Clinical Immunology (DGAKI), Society of Pediatric Allergology and Environmental Medicine (GPA), Medical Association of German Allergologists (AeDA), Austrian Society of Allergology and Immunology (ÖGAI), Swiss Society for Allergology and Immunology (SSAI), German Dermatological Society (DDG), German Society of Oto-Rhino-Laryngology, Head and Neck Surgery (DGHNO-KHC), German Society of Pediatrics and Adolescent Medicine (DGKJ), Society of Pediatric Pulmonology (GPP), German Respiratory Society (DGP), German Professional Association of Otolaryngologists (BVHNO), German Association of Paediatric and Adolescent Care Specialists (BVKJ), Federal Association of Pneumologists, Sleep and Respiratory Physicians (BdP), Professional Association of German Dermatologists (BVDD) (Pfaar O et al., Allergol Select). https://pubmed.ncbi.nlm.nih.gov/36178453/
+- Beobachtungsstudie, 2008: Rhinitis and onset of asthma: a longitudinal population-based study (Shaaban R et al., Lancet). https://pubmed.ncbi.nlm.nih.gov/18805333/
+- Leitlinie / Konsens, 2026: Allergic Rhinitis and Its Impact on Asthma (ARIA)-EAACI Guidelines-2024-2025 Revision: Part II-Guidelines on Oral and Ocular Treatments (Vieira RJ et al., Allergy). https://pubmed.ncbi.nlm.nih.gov/41877472/
+- Sonstige Studie, 2019: Hepatobiliary Events in Migraine Therapy with Herbs-The Case of Petadolex, A Petasites Hybridus Extract (Anderson N et al., J Clin Med). https://pubmed.ncbi.nlm.nih.gov/31083451/
 
 ## Tipp: HIIT 1–2× pro Woche (https://biohackingkompakt.de/tipp/hiit.html)
 11 Studien: 5 Randomisierte Studie, 3 Meta-Analyse / Übersicht, 2 Sonstige Studie, 1 Beobachtungsstudie.
@@ -7330,6 +7345,21 @@ Stand: 01.12.2026. Alle Studien und Behördenquellen, auf die sich die Seiten vo
 - Sonstige Studie, 2026: Longitudinal Data from the KETO-CTA Study: Plaque Predicts Plaque, ApoB Does Not: JACC Adv. 2025;4(7):101686 (Soto-Mota A et al., JACC Adv). https://pubmed.ncbi.nlm.nih.gov/42206798/
 - Sonstige Studie, 2022: Elevated LDL Cholesterol with a Carbohydrate-Restricted Diet: Evidence for a "Lean Mass Hyper-Responder" Phenotype (Norwitz NG et al., Curr Dev Nutr). https://pubmed.ncbi.nlm.nih.gov/35106434/
 
+## Frage: Kinderwunsch beim Mann (https://biohackingkompakt.de/problem/kinderwunsch-mann.html)
+11 Studien: 6 Meta-Analyse / Übersicht, 2 Beobachtungsstudie, 2 Randomisierte Studie, 1 Klinische Studie.
+- Meta-Analyse / Übersicht, 2026: Efficacy and Safety of Coenzyme Q10 in Idiopathic Male Infertility: A Systematic Review and Meta-Analysis of Randomized Trials (Bakri S et al., World J Mens Health). https://pubmed.ncbi.nlm.nih.gov/40878114/
+- Meta-Analyse / Übersicht, 2026: Efficacy of dietary supplements in improving sperm parameters in men with infertility: a network meta-analysis (Shen XY et al., Asian J Androl). https://pubmed.ncbi.nlm.nih.gov/43042579/
+- Meta-Analyse / Übersicht, 2022: Antioxidants for male subfertility (de Ligny W et al., Cochrane Database Syst Rev). https://pubmed.ncbi.nlm.nih.gov/35506389/
+- Meta-Analyse / Übersicht, 2017: Semen quality and alcohol intake: a systematic review and meta-analysis (Ricci E et al., Reprod Biomed Online). https://pubmed.ncbi.nlm.nih.gov/28029592/
+- Meta-Analyse / Übersicht, 2016: Cigarette Smoking and Semen Quality: A New Meta-analysis Examining the Effect of the 2010 World Health Organization Laboratory Methods for the Examination of Human Semen (Sharma R et al., Eur Urol). https://pubmed.ncbi.nlm.nih.gov/27113031/
+- Meta-Analyse / Übersicht, 2013: BMI in relation to sperm count: an updated systematic review and collaborative meta-analysis (Sermondade N et al., Hum Reprod Update). https://pubmed.ncbi.nlm.nih.gov/23242914/
+- Randomisierte Studie, 2020: Effect of Folic Acid and Zinc Supplementation in Men on Semen Quality and Live Birth Among Couples Undergoing Infertility Treatment: A Randomized Clinical Trial (Schisterman EF et al., JAMA). https://pubmed.ncbi.nlm.nih.gov/31910279/
+- Randomisierte Studie, 2020: The effect of antioxidants on male factor infertility: the Males, Antioxidants, and Infertility (MOXI) randomized clinical trial (Steiner AZ et al., Fertil Steril). https://pubmed.ncbi.nlm.nih.gov/32111479/
+- Klinische Studie, 1990: Contraceptive efficacy of testosterone-induced azoospermia in normal men. World Health Organization Task Force on methods for the regulation of male fertility (Lancet). https://pubmed.ncbi.nlm.nih.gov/1977002/
+- Beobachtungsstudie, 2026: A North American preconception study of sleep health and semen quality (Coleman CM et al., Hum Reprod). https://pubmed.ncbi.nlm.nih.gov/41330355/
+- Beobachtungsstudie, 2013: Seminal and molecular evidence that sauna exposure affects human spermatogenesis (Garolla A et al., Hum Reprod). https://pubmed.ncbi.nlm.nih.gov/23411620/
+- Behörde/Recht (Weitere Quellen): EAU Guidelines on Sexual and Reproductive Health, Kapitel Male Infertility (Online-Fassung, abgerufen 12/2026). https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/male-infertility
+
 ## Frage: Knieschmerzen und Kniearthrose (https://biohackingkompakt.de/problem/knieschmerzen.html)
 10 Studien: 4 Meta-Analyse / Übersicht, 4 Randomisierte Studie, 1 Leitlinie / Konsens, 1 Beobachtungsstudie.
 - Meta-Analyse / Übersicht, 2026: Curcuma longa (turmeric) or its active ingredients for osteoarthritis (Shirinsky I et al., Cochrane Database Syst Rev). https://pubmed.ncbi.nlm.nih.gov/43051256/
@@ -7344,6 +7374,21 @@ Stand: 01.12.2026. Alle Studien und Behördenquellen, auf die sich die Seiten vo
 - Leitlinie / Konsens, 2017: Arthroscopic surgery for degenerative knee arthritis and meniscal tears: a clinical practice guideline (Siemieniuk RAC et al., BMJ). https://pubmed.ncbi.nlm.nih.gov/28490431/
 - Behörde/Recht (AWMF-Leitlinien): AWMF/DGOU: S3-Leitlinie Prävention und Therapie der Gonarthrose (187-050), 2024. https://register.awmf.org/assets/guidelines/187-050l_KF_S3_Gonarthrose_2024-07.pdf
 - Behörde/Recht (Weitere Quellen): NICE: Osteoarthritis in over 16s (NG226), 2022. https://www.nice.org.uk/guidance/ng226/chapter/Recommendations
+
+## Frage: Knochen stark halten (https://biohackingkompakt.de/problem/knochen-osteoporose.html)
+10 Studien: 7 Meta-Analyse / Übersicht, 2 Randomisierte Studie, 1 Leitlinie / Konsens.
+- Meta-Analyse / Übersicht, 2026: A meta-analysis of smoking and fracture risk to update the FRAX® tool (Schini M et al., Osteoporos Int). https://pubmed.ncbi.nlm.nih.gov/41779026/
+- Meta-Analyse / Übersicht, 2026: Calcium, vitamin D, or combined supplementation to prevent fractures and falls: systematic review and meta-analysis (Massé O et al., BMJ). https://pubmed.ncbi.nlm.nih.gov/42161415/
+- Meta-Analyse / Übersicht, 2022: Exercise Reduces the Number of Overall and Major Osteoporotic Fractures in Adults. Does Supervision Make a Difference? Systematic Review and Meta-Analysis (Hoffmann I et al., J Bone Miner Res). https://pubmed.ncbi.nlm.nih.gov/36082625/
+- Meta-Analyse / Übersicht, 2019: Exercise for preventing falls in older people living in the community (Sherrington C et al., Cochrane Database Syst Rev). https://pubmed.ncbi.nlm.nih.gov/30703272/
+- Meta-Analyse / Übersicht, 2019: High Versus low Dietary Protein Intake and Bone Health in Older Adults: a Systematic Review and Meta-Analysis (Groenendijk I et al., Comput Struct Biotechnol J). https://pubmed.ncbi.nlm.nih.gov/31462966/
+- Meta-Analyse / Übersicht, 2014: Vitamin D and vitamin D analogues for preventing fractures in post-menopausal women and older men (Avenell A et al., Cochrane Database Syst Rev). https://pubmed.ncbi.nlm.nih.gov/24729336/
+- Meta-Analyse / Übersicht, 2011: Exercise for preventing and treating osteoporosis in postmenopausal women (Howe TE et al., Cochrane Database Syst Rev). https://pubmed.ncbi.nlm.nih.gov/21735380/
+- Randomisierte Studie, 2022: Supplemental Vitamin D and Incident Fractures in Midlife and Older Adults (LeBoff MS et al., N Engl J Med). https://pubmed.ncbi.nlm.nih.gov/35939577/
+- Randomisierte Studie, 2018: High-Intensity Resistance and Impact Training Improves Bone Mineral Density and Physical Function in Postmenopausal Women With Osteopenia and Osteoporosis: The LIFTMOR Randomized Controlled Trial (Watson SL et al., J Bone Miner Res). https://pubmed.ncbi.nlm.nih.gov/28975661/
+- Leitlinie / Konsens, 2018: Vitamin D, Calcium, or Combined Supplementation for the Primary Prevention of Fractures in Community-Dwelling Adults: US Preventive Services Task Force Recommendation Statement (US Preventive Services Task Force et al., JAMA). https://pubmed.ncbi.nlm.nih.gov/29677309/
+- Behörde/Recht (Weitere Quellen): DVO: S3-Leitlinie Körperliches Training zur Frakturprophylaxe, AWMF 183-002, 2025 (Version 1.1). https://leitlinien.dv-osteologie.org/wp-content/uploads/2025/04/AWMF_183-002l_S3_Training.pdf
+- Behörde/Recht (Weitere Quellen): DVO: S3-Leitlinie Prophylaxe, Diagnostik und Therapie der Osteoporose, AWMF 183-001, 2023 (Version 2.2). https://leitlinien.dv-osteologie.org/wp-content/uploads/2025/05/05-2025_DVO-Leitlinie-zur-Diagnostik-und-Therapie-der-Osteoporose-Version-2.2.-2023-25.pdf
 
 ## Tipp: Kohlenhydrate abends reduzieren (https://biohackingkompakt.de/tipp/low-carb-abend.html)
 8 Studien: 3 Randomisierte Studie, 2 Meta-Analyse / Übersicht, 2 Klinische Studie, 1 Sonstige Studie.
@@ -7673,6 +7718,21 @@ Stand: 01.12.2026. Alle Studien und Behördenquellen, auf die sich die Seiten vo
 - Sonstige Studie, 2017: Sigh rate during emotional transitions: More evidence for a sigh of relief (Vlemincx E et al., Biol Psychol). https://pubmed.ncbi.nlm.nih.gov/28315375/
 - Sonstige Studie, 2016: A sigh of relief or a sigh to relieve: The psychological and physiological relief effect of deep breaths (Vlemincx E et al., Physiol Behav). https://pubmed.ncbi.nlm.nih.gov/27404329/
 
+## Frage: PMS und Zyklusbeschwerden (https://biohackingkompakt.de/problem/pms.html)
+12 Studien: 8 Meta-Analyse / Übersicht, 3 Randomisierte Studie, 1 Sonstige Studie.
+- Meta-Analyse / Übersicht, 2025: Heat therapy for primary dysmenorrhea: a systematic review and meta-analysis (Yuan D et al., Front Med (Lausanne)). https://pubmed.ncbi.nlm.nih.gov/41657584/
+- Meta-Analyse / Übersicht, 2024: Selective serotonin reuptake inhibitors for premenstrual syndrome and premenstrual dysphoric disorder (Jespersen C et al., Cochrane Database Syst Rev). https://pubmed.ncbi.nlm.nih.gov/39140320/
+- Meta-Analyse / Übersicht, 2024: The prevalence of premenstrual dysphoric disorder: Systematic review and meta-analysis (Reilly TJ et al., J Affect Disord). https://pubmed.ncbi.nlm.nih.gov/38199397/
+- Meta-Analyse / Übersicht, 2020: Exercise for premenstrual syndrome: a systematic review and meta-analysis of randomised controlled trials (Pearce E et al., BJGP Open). https://pubmed.ncbi.nlm.nih.gov/32522750/
+- Meta-Analyse / Übersicht, 2019: Exercise for dysmenorrhoea (Armour M et al., Cochrane Database Syst Rev). https://pubmed.ncbi.nlm.nih.gov/31538328/
+- Meta-Analyse / Übersicht, 2019: Vitex agnus-castus in premenstrual syndrome: A meta-analysis of double-blind randomised controlled trials (Csupor D et al., Complement Ther Med). https://pubmed.ncbi.nlm.nih.gov/31780016/
+- Meta-Analyse / Übersicht, 1999: Efficacy of vitamin B-6 in the treatment of premenstrual syndrome: systematic review (Wyatt KM et al., BMJ). https://pubmed.ncbi.nlm.nih.gov/10334745/
+- Meta-Analyse / Übersicht, 1996: Is evening primrose oil of value in the treatment of premenstrual syndrome? (Budeiri D et al., Control Clin Trials). https://pubmed.ncbi.nlm.nih.gov/8721802/
+- Randomisierte Studie, 2001: Treatment for the premenstrual syndrome with agnus castus fruit extract: prospective, randomised, placebo controlled study (Schellenberg R, BMJ). https://pubmed.ncbi.nlm.nih.gov/11159568/
+- Randomisierte Studie, 1998: Calcium carbonate and the premenstrual syndrome: effects on premenstrual and menstrual symptoms. Premenstrual Syndrome Study Group (Thys-Jacobs S et al., Am J Obstet Gynecol). https://pubmed.ncbi.nlm.nih.gov/9731851/
+- Randomisierte Studie, 1991: Oral magnesium successfully relieves premenstrual mood changes (Facchinetti F et al., Obstet Gynecol). https://pubmed.ncbi.nlm.nih.gov/2067759/
+- Sonstige Studie, 2017: Management of Premenstrual Syndrome: Green-top Guideline No. 48 (BJOG). https://pubmed.ncbi.nlm.nih.gov/27900828/
+
 ## Tipp: Protein nach Alter anpassen (https://biohackingkompakt.de/tipp/protein-longevity.html)
 9 Studien: 3 Beobachtungsstudie, 2 Sonstige Studie, 2 Meta-Analyse / Übersicht, 1 Leitlinie / Konsens, 1 Randomisierte Studie.
 - Meta-Analyse / Übersicht, 2018: A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults (Morton RW et al., Br J Sports Med). https://pubmed.ncbi.nlm.nih.gov/28698222/
@@ -7789,6 +7849,24 @@ Stand: 01.12.2026. Alle Studien und Behördenquellen, auf die sich die Seiten vo
 - Leitlinie / Konsens, 2023: 2023 International Olympic Committee's (IOC) consensus statement on Relative Energy Deficiency in Sport (REDs) (Mountjoy M et al., Br J Sports Med). https://pubmed.ncbi.nlm.nih.gov/37752011/
 - Sonstige Studie, 2011: The effects of sleep extension on the athletic performance of collegiate basketball players (Mah CD et al., Sleep). https://pubmed.ncbi.nlm.nih.gov/21731144/
 
+## Frage: Schulterschmerzen (https://biohackingkompakt.de/problem/schulterschmerzen.html)
+15 Studien: 7 Randomisierte Studie, 6 Meta-Analyse / Übersicht, 1 Sonstige Studie, 1 Beobachtungsstudie.
+- Meta-Analyse / Übersicht, 2020: Comparison of Treatments for Frozen Shoulder: A Systematic Review and Meta-analysis (Challoumas D et al., JAMA Netw Open). https://pubmed.ncbi.nlm.nih.gov/33326025/
+- Meta-Analyse / Übersicht, 2020: Shock wave therapy for rotator cuff disease with or without calcification (Surace SJ et al., Cochrane Database Syst Rev). https://pubmed.ncbi.nlm.nih.gov/32128761/
+- Meta-Analyse / Übersicht, 2019: Subacromial decompression surgery for rotator cuff disease (Karjalainen TV et al., Cochrane Database Syst Rev). https://pubmed.ncbi.nlm.nih.gov/30707445/
+- Meta-Analyse / Übersicht, 2017: Natural history of frozen shoulder: fact or fiction? A systematic review (Wong CK et al., Physiotherapy). https://pubmed.ncbi.nlm.nih.gov/27641499/
+- Meta-Analyse / Übersicht, 2016: Manual therapy and exercise for rotator cuff disease (Page MJ et al., Cochrane Database Syst Rev). https://pubmed.ncbi.nlm.nih.gov/27283590/
+- Meta-Analyse / Übersicht, 2010: Associations between work-related factors and specific disorders of the shoulder--a systematic review of the literature (van Rijn RM et al., Scand J Work Environ Health). https://pubmed.ncbi.nlm.nih.gov/20094690/
+- Randomisierte Studie, 2021: Progressive exercise compared with best practice advice, with or without corticosteroid injection, for the treatment of patients with rotator cuff disorders (GRASP): a multicentre, pragmatic, 2 × 2 factorial, randomised controlled trial (Hopewell S et al., Lancet). https://pubmed.ncbi.nlm.nih.gov/34265255/
+- Randomisierte Studie, 2020: Management of adults with primary frozen shoulder in secondary care (UK FROST): a multicentre, pragmatic, three-arm, superiority randomised clinical trial (Rangan A et al., Lancet). https://pubmed.ncbi.nlm.nih.gov/33010843/
+- Randomisierte Studie, 2018: Arthroscopic subacromial decompression for subacromial shoulder pain (CSAW): a multicentre, pragmatic, parallel group, placebo-controlled, three-group, randomised surgical trial (Beard DJ et al., Lancet). https://pubmed.ncbi.nlm.nih.gov/29169668/
+- Randomisierte Studie, 2018: Subacromial decompression versus diagnostic arthroscopy for shoulder impingement: randomised, placebo surgery controlled clinical trial (Paavola M et al., BMJ). https://pubmed.ncbi.nlm.nih.gov/30026230/
+- Randomisierte Studie, 2013: Platelet-rich plasma injections in the treatment of chronic rotator cuff tendinopathy: a randomized controlled trial with 1-year follow-up (Kesikburun S et al., Am J Sports Med). https://pubmed.ncbi.nlm.nih.gov/23893418/
+- Randomisierte Studie, 2012: Effect of specific exercise strategy on need for surgery in patients with subacromial impingement syndrome: randomised controlled study (Holmgren T et al., BMJ). https://pubmed.ncbi.nlm.nih.gov/22349588/
+- Randomisierte Studie, 2003: Extracorporeal shock wave therapy for the treatment of chronic calcifying tendonitis of the rotator cuff: a randomized controlled trial (Gerdesmeyer L et al., JAMA). https://pubmed.ncbi.nlm.nih.gov/14625334/
+- Beobachtungsstudie, 2018: Is sleep position associated with glenohumeral shoulder pain and rotator cuff tendinopathy: a cross-sectional study (Holdaway LA et al., BMC Musculoskelet Disord). https://pubmed.ncbi.nlm.nih.gov/30470225/
+- Sonstige Studie, 2019: Subacromial decompression surgery for adults with shoulder pain: a clinical practice guideline (Vandvik PO et al., BMJ). https://pubmed.ncbi.nlm.nih.gov/30728120/
+
 ## Frage: Sodbrennen und Reflux (https://biohackingkompakt.de/problem/sodbrennen.html)
 11 Studien: 5 Beobachtungsstudie, 2 Leitlinie / Konsens, 2 Meta-Analyse / Übersicht, 1 Klinische Studie, 1 Randomisierte Studie.
 - Meta-Analyse / Übersicht, 2021: Head of bed elevation to relieve gastroesophageal reflux symptoms: a systematic review (Albarqouni L et al., BMC Fam Pract). https://pubmed.ncbi.nlm.nih.gov/33468060/
@@ -7869,6 +7947,21 @@ Stand: 01.12.2026. Alle Studien und Behördenquellen, auf die sich die Seiten vo
 - Sonstige Studie, 2025: Oura Ring as a Tool for Ovulation Detection: Validation Analysis (Thigpen N et al., J Med Internet Res). https://doi.org/10.2196/60667
 - Sonstige Studie, 2019: Real-world menstrual cycle characteristics of more than 600,000 menstrual cycles (Bull JR et al., NPJ Digit Med). https://doi.org/10.1038/s41746-019-0152-7
 - Sonstige Studie, 2018: Plausibility of Menstrual Cycle Apps Claiming to Support Conception (Freis A et al., Front Public Health). https://doi.org/10.3389/fpubh.2018.00098
+
+## Frage: Trockene Augen und Bildschirmarbeit (https://biohackingkompakt.de/problem/trockene-augen.html)
+10 Studien: 6 Meta-Analyse / Übersicht, 2 Randomisierte Studie, 1 Sonstige Studie, 1 Beobachtungsstudie.
+- Meta-Analyse / Übersicht, 2025: Efficacy of eyelid warming devices as first-step treatment in meibomian gland dysfunction: A systematic review with meta-analysis (Ballesteros-Sánchez A et al., Ocul Surf). https://pubmed.ncbi.nlm.nih.gov/39986438/
+- Meta-Analyse / Übersicht, 2023: Blue-light filtering spectacle lenses for visual performance, sleep, and macular health in adults (Singh S et al., Cochrane Database Syst Rev). https://pubmed.ncbi.nlm.nih.gov/37593770/
+- Meta-Analyse / Übersicht, 2023: TFOS Lifestyle: Impact of the digital environment on the ocular surface (Wolffsohn JS et al., Ocul Surf). https://pubmed.ncbi.nlm.nih.gov/37062428/
+- Meta-Analyse / Übersicht, 2022: Interventions for the Management of Computer Vision Syndrome: A Systematic Review and Meta-analysis (Singh S et al., Ophthalmology). https://pubmed.ncbi.nlm.nih.gov/35597519/
+- Meta-Analyse / Übersicht, 2019: Omega-3 and omega-6 polyunsaturated fatty acids for dry eye disease (Downie LE et al., Cochrane Database Syst Rev). https://pubmed.ncbi.nlm.nih.gov/31847055/
+- Meta-Analyse / Übersicht, 2016: Over the counter (OTC) artificial tear drops for dry eye syndrome (Pucker AD et al., Cochrane Database Syst Rev). https://pubmed.ncbi.nlm.nih.gov/26905373/
+- Randomisierte Studie, 2025: Optimisation of blinking exercises for dry eye disease (Wolffsohn JS et al., Cont Lens Anterior Eye). https://pubmed.ncbi.nlm.nih.gov/40467388/
+- Randomisierte Studie, 2018: n-3 Fatty Acid Supplementation for the Treatment of Dry Eye Disease (Dry Eye Assessment and Management Study Research Group et al., N Engl J Med). https://pubmed.ncbi.nlm.nih.gov/29652551/
+- Beobachtungsstudie, 2013: Blink rate, incomplete blinks and computer vision syndrome (Portello JK et al., Optom Vis Sci). https://pubmed.ncbi.nlm.nih.gov/23538437/
+- Sonstige Studie, 2023: The effects of breaks on digital eye strain, dry eye and binocular vision: Testing the 20-20-20 rule (Talens-Estarelles C et al., Cont Lens Anterior Eye). https://pubmed.ncbi.nlm.nih.gov/35963776/
+- Behörde/Recht (Weitere Quellen): BVA/DOG: Patienteninformation „Das trockene Auge“, 2015. https://dog.org/wp-content/uploads/sites/11/2009/12/Trockenes-Auge-Internet-Stand-2015.pdf
+- Behörde/Recht (Weitere Quellen): NHS: Dry eyes, 2025. https://www.nhs.uk/conditions/dry-eyes/
 
 ## Frage: Unruhige Beine am Abend (Restless Legs) (https://biohackingkompakt.de/problem/restless-legs.html)
 12 Studien: 4 Meta-Analyse / Übersicht, 3 Randomisierte Studie, 2 Leitlinie / Konsens, 2 Sonstige Studie, 1 Beobachtungsstudie.

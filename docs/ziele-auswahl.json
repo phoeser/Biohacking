@@ -561,5 +561,78 @@
   "schlaf-zeit",
   "magnesium",
   "evening-routine"
+ ],
+ "pms": [
+  "zyklus-biohacking",
+  "zyklus-tracking",
+  "safran",
+  "ingwer",
+  "eisen",
+  "eisen-ferritin",
+  "omega-3",
+  "vitamin-d3",
+  "meditation",
+  "alkohol-reduktion",
+  "schlaf-zeit",
+  "nef-training"
+ ],
+ "kinderwunsch-mann": [
+  "acetyl-l-carnitin",
+  "vitamin-d3",
+  "selen",
+  "vitamin-e",
+  "vitamin-c",
+  "nac",
+  "inositol",
+  "maca",
+  "mediterrane-ernaehrung",
+  "bewegung-alltag",
+  "sauna"
+ ],
+ "knochen-osteoporose": [
+  "alkohol-reduktion",
+  "whey",
+  "proteine-morgen",
+  "bewegung-alltag",
+  "bfr-training",
+  "vibrationstraining",
+  "muskel-als-organ",
+  "magnesium",
+  "bor"
+ ],
+ "trockene-augen": [
+  "nachtkerzenoel",
+  "safran",
+  "taurin",
+  "vitamin-d3",
+  "schlaf",
+  "schlaf-zeit",
+  "stehschreibtisch",
+  "digital-detox",
+  "bewegung-alltag",
+  "natur"
+ ],
+ "heuschnupfen": [
+  "vitamin-c",
+  "omega-3",
+  "zink",
+  "beta-glucan",
+  "kurkuma",
+  "schlaf",
+  "schlaf-dunkel",
+  "sauna-kaelte",
+  "bewegung-alltag"
+ ],
+ "schulterschmerzen": [
+  "muskel-als-organ",
+  "bewegung-alltag",
+  "stehschreibtisch",
+  "sauna-kaelte",
+  "kryotherapie",
+  "sauna",
+  "schlaf-zeit",
+  "meditation",
+  "magnesium",
+  "vitamin-d3"
  ]
 }

@@ -12508,6 +12508,31 @@
 "Journal Article"
 ]
 },
+"pmid:10334745": {
+"autoren": "Wyatt KM, Dimmock PW, Jones PW, Shaughn O'Brien PM.",
+"doi": "10.1136/bmj.318.7195.1375",
+"iso": "BMJ",
+"jahr": "1999",
+"journal": "BMJ (Clinical research ed.)",
+"korr": [],
+"mesh": [
+"Humans",
+"Premenstrual Syndrome",
+"Pyridoxine",
+"Treatment Outcome",
+"Female",
+"Randomized Controlled Trials as Topic"
+],
+"pmcid": "PMC27878",
+"pmid": "10334745",
+"quelle": "MED",
+"titel": "Efficacy of vitamin B-6 in the treatment of premenstrual syndrome: systematic review.",
+"typen": [
+"research-article",
+"Systematic Review",
+"Journal Article"
+]
+},
 "pmid:10341859": {
 "autoren": "Rahim A, O'Neill PA, Shalet SM.",
 "doi": "10.1046/j.1365-2265.1999.00609.x",
@@ -18036,6 +18061,38 @@
 "Journal Article"
 ]
 },
+"pmid:14625334": {
+"autoren": "Gerdesmeyer L, Wagenpfeil S, Haake M, Maier M, Loew M, Wörtler K, Lampe R, Seil R, Handle G, Gassel S, Rompe JD.",
+"doi": "10.1001/jama.290.19.2573",
+"iso": "JAMA",
+"jahr": "2003",
+"journal": "JAMA",
+"korr": [],
+"mesh": [
+"Rotator Cuff",
+"Humans",
+"Calcinosis",
+"Chronic Disease",
+"Fluoroscopy",
+"Double-Blind Method",
+"High-Energy Shock Waves",
+"Middle Aged",
+"Female",
+"Male",
+"Tendinopathy"
+],
+"pmcid": "",
+"pmid": "14625334",
+"quelle": "MED",
+"titel": "Extracorporeal shock wave therapy for the treatment of chronic calcifying tendonitis of the rotator cuff: a randomized controlled trial.",
+"typen": [
+"Clinical Trial",
+"Research Support, Non-U.S. Gov't",
+"Multicenter Study",
+"Randomized Controlled Trial",
+"Journal Article"
+]
+},
 "pmid:14634492": {
 "autoren": "Lieber CS, Weiss DG, Groszmann R, Paronetto F, Schenker S, Veterans Affairs Cooperative Study 391 Group.",
 "doi": "10.1097/01.alc.0000093743.03049.80",
@@ -21155,6 +21212,44 @@
 "titel": "Botulinum toxin type A injections: adverse events reported to the US Food and Drug Administration in therapeutic and cosmetic cases.",
 "typen": [
 "Research Support, U.S. Gov't, Non-P.H.S.",
+"Journal Article"
+]
+},
+"pmid:16114089": {
+"autoren": "Schapowal A, Study Group.",
+"doi": "10.1002/ptr.1705",
+"iso": "Phytother Res",
+"jahr": "2005",
+"journal": "Phytotherapy research : PTR",
+"korr": [],
+"mesh": [
+"Liver",
+"Humans",
+"Petasites",
+"Histamine H1 Antagonists",
+"Plant Extracts",
+"Treatment Outcome",
+"Phytotherapy",
+"Prospective Studies",
+"Double-Blind Method",
+"Adolescent",
+"Adult",
+"Aged",
+"Aged, 80 and over",
+"Middle Aged",
+"Female",
+"Rhinitis, Allergic, Seasonal",
+"Male"
+],
+"pmcid": "",
+"pmid": "16114089",
+"quelle": "MED",
+"titel": "Treating intermittent allergic rhinitis: a prospective, randomized, placebo and antihistamine-controlled study of Butterbur extract Ze 339.",
+"typen": [
+"Clinical Trial",
+"Research Support, Non-U.S. Gov't",
+"Multicenter Study",
+"Randomized Controlled Trial",
 "Journal Article"
 ]
 },
@@ -27830,6 +27925,37 @@
 "Journal Article"
 ]
 },
+"pmid:18805333": {
+"autoren": "Shaaban R, Zureik M, Soussan D, Neukirch C, Heinrich J, Sunyer J, Wjst M, Cerveri I, Pin I, Bousquet J, Jarvis D, Burney PG, Neukirch F, Leynaert B.",
+"doi": "10.1016/s0140-6736(08)61446-4",
+"iso": "Lancet",
+"jahr": "2008",
+"journal": "Lancet (London, England)",
+"korr": [],
+"mesh": [
+"Humans",
+"Asthma",
+"Rhinitis, Allergic, Perennial",
+"Hypersensitivity",
+"Skin Tests",
+"Population Surveillance",
+"Analysis of Variance",
+"Longitudinal Studies",
+"Adult",
+"Europe",
+"Female",
+"Male",
+"Multicenter Studies as Topic"
+],
+"pmcid": "",
+"pmid": "18805333",
+"quelle": "MED",
+"titel": "Rhinitis and onset of asthma: a longitudinal population-based study.",
+"typen": [
+"Research Support, Non-U.S. Gov't",
+"Journal Article"
+]
+},
 "pmid:18806122": {
 "autoren": "Gleeson M.",
 "doi": "10.1093/jn/138.10.2045s",
@@ -30176,6 +30302,43 @@
 "Case Reports"
 ]
 },
+"pmid:1977002": {
+"autoren": "",
+"doi": "",
+"iso": "Lancet",
+"jahr": "1990",
+"journal": "Lancet (London, England)",
+"korr": [],
+"mesh": [
+"Humans",
+"Oligospermia",
+"Testosterone",
+"Contraceptive Agents, Male",
+"Monitoring, Physiologic",
+"Sperm Count",
+"Injections, Intramuscular",
+"Drug Administration Schedule",
+"Analysis of Variance",
+"Follow-Up Studies",
+"Patient Compliance",
+"Research Design",
+"Time Factors",
+"Adult",
+"World Health Organization",
+"Female",
+"Male"
+],
+"pmcid": "",
+"pmid": "1977002",
+"quelle": "MED",
+"titel": "Contraceptive efficacy of testosterone-induced azoospermia in normal men. World Health Organization Task Force on methods for the regulation of male fertility.",
+"typen": [
+"Clinical Trial",
+"Multicenter Study",
+"Research Support, U.S. Gov't, Non-P.H.S.",
+"Journal Article"
+]
+},
 "pmid:19773400": {
 "autoren": "Alkatib AA, Cosma M, Elamin MB, Erickson D, Swiglo BA, Erwin PJ, Montori VM.",
 "doi": "10.1210/jc.2009-0672",
@@ -31175,6 +31338,35 @@
 "Multicenter Study",
 "Journal Article",
 "Research Support, N.I.H., Extramural"
+]
+},
+"pmid:20094690": {
+"autoren": "van Rijn RM, Huisstede BM, Koes BW, Burdorf A.",
+"doi": "10.5271/sjweh.2895",
+"iso": "Scand J Work Environ Health",
+"jahr": "2010",
+"journal": "Scandinavian journal of work, environment & health",
+"korr": [],
+"mesh": [
+"Shoulder",
+"Shoulder Joint",
+"Humans",
+"Occupational Diseases",
+"Cumulative Trauma Disorders",
+"Stress, Psychological",
+"Accidents, Occupational",
+"Occupational Exposure",
+"Weight-Bearing",
+"Shoulder Injuries"
+],
+"pmcid": "",
+"pmid": "20094690",
+"quelle": "MED",
+"titel": "Associations between work-related factors and specific disorders of the shoulder--a systematic review of the literature.",
+"typen": [
+"Research Support, Non-U.S. Gov't",
+"Systematic Review",
+"Journal Article"
 ]
 },
 "pmid:20101189": {
@@ -33028,6 +33220,34 @@
 "Journal Article"
 ]
 },
+"pmid:2067759": {
+"autoren": "Facchinetti F, Borella P, Sances G, Fioroni L, Nappi RE, Genazzani AR.",
+"doi": "",
+"iso": "Obstet Gynecol",
+"jahr": "1991",
+"journal": "Obstetrics and gynecology",
+"korr": [],
+"mesh": [
+"Blood Cells",
+"Humans",
+"Premenstrual Syndrome",
+"Magnesium",
+"Remission Induction",
+"Administration, Oral",
+"Double-Blind Method",
+"Adult",
+"Female"
+],
+"pmcid": "",
+"pmid": "2067759",
+"quelle": "MED",
+"titel": "Oral magnesium successfully relieves premenstrual mood changes.",
+"typen": [
+"Clinical Trial",
+"Randomized Controlled Trial",
+"Journal Article"
+]
+},
 "pmid:20691074": {
 "autoren": "Shin BC, Lee MS, Yang EJ, Lim HS, Ernst E.",
 "doi": "10.1186/1472-6882-10-44",
@@ -34013,6 +34233,35 @@
 "titel": "Increased running speed and previous cramps rather than dehydration or serum sodium changes predict exercise-associated muscle cramping: a prospective cohort study in 210 Ironman triathletes.",
 "typen": [
 "Research Support, Non-U.S. Gov't",
+"Journal Article"
+]
+},
+"pmid:21154351": {
+"autoren": "Radulovic S, Calderon MA, Wilson D, Durham S.",
+"doi": "10.1002/14651858.cd002893.pub2",
+"iso": "Cochrane Database Syst Rev",
+"jahr": "2010",
+"journal": "The Cochrane database of systematic reviews",
+"korr": [],
+"mesh": [
+"Humans",
+"Rhinitis, Allergic, Perennial",
+"Allergens",
+"Desensitization, Immunologic",
+"Administration, Sublingual",
+"Adult",
+"Child",
+"Rhinitis, Allergic, Seasonal",
+"Randomized Controlled Trials as Topic"
+],
+"pmcid": "PMC7001038",
+"pmid": "21154351",
+"quelle": "MED",
+"titel": "Sublingual immunotherapy for allergic rhinitis.",
+"typen": [
+"Meta-Analysis",
+"Systematic Review",
+"systematic-review",
 "Journal Article"
 ]
 },
@@ -35579,6 +35828,33 @@
 "research-article",
 "Journal Article",
 "Research Support, N.I.H., Extramural"
+]
+},
+"pmid:21735380": {
+"autoren": "Howe TE, Shea B, Dawson LJ, Downie F, Murray A, Ross C, Harbour RT, Caldwell LM, Creed G.",
+"doi": "10.1002/14651858.cd000333.pub2",
+"iso": "Cochrane Database Syst Rev",
+"jahr": "2011",
+"journal": "The Cochrane database of systematic reviews",
+"korr": [],
+"mesh": [
+"Humans",
+"Osteoporosis, Postmenopausal",
+"Exercise",
+"Bone Density",
+"Female",
+"Fractures, Bone",
+"Randomized Controlled Trials as Topic"
+],
+"pmcid": "PMC12744941",
+"pmid": "21735380",
+"quelle": "MED",
+"titel": "Exercise for preventing and treating osteoporosis in postmenopausal women.",
+"typen": [
+"Meta-Analysis",
+"Systematic Review",
+"systematic-review",
+"Journal Article"
 ]
 },
 "pmid:21735398": {
@@ -37333,6 +37609,33 @@
 "quelle": "MED",
 "titel": "Stretching before sleep reduces the frequency and severity of nocturnal leg cramps in older adults: a randomised trial.",
 "typen": [
+"Randomized Controlled Trial",
+"Journal Article"
+]
+},
+"pmid:22349588": {
+"autoren": "Holmgren T, Björnsson Hallgren H, Öberg B, Adolfsson L, Johansson K.",
+"doi": "10.1136/bmj.e787",
+"iso": "BMJ",
+"jahr": "2012",
+"journal": "BMJ (Clinical research ed.)",
+"korr": [],
+"mesh": [
+"Humans",
+"Shoulder Impingement Syndrome",
+"Exercise Therapy",
+"Single-Blind Method",
+"Middle Aged",
+"Female",
+"Male"
+],
+"pmcid": "PMC3282676",
+"pmid": "22349588",
+"quelle": "MED",
+"titel": "Effect of specific exercise strategy on need for surgery in patients with subacromial impingement syndrome: randomised controlled study.",
+"typen": [
+"Research Support, Non-U.S. Gov't",
+"research-article",
 "Randomized Controlled Trial",
 "Journal Article"
 ]
@@ -40267,6 +40570,41 @@
 "Journal Article"
 ]
 },
+"pmid:23242914": {
+"autoren": "Sermondade N, Faure C, Fezeu L, Shayeb AG, Bonde JP, Jensen TK, Van Wely M, Cao J, Martini AC, Eskandar M, Chavarro JE, Koloszar S, Twigt JM, Ramlau-Hansen CH, Borges E, Lotti F, Steegers-Theunissen RP, Zorn B, Polotsky AJ, La Vignera S, Eskenazi B, Tremellen K, Magnusdottir EV, Fejes I, Hercberg S, Lévy R, Czernichow S.",
+"doi": "10.1093/humupd/dms050",
+"iso": "Hum Reprod Update",
+"jahr": "2013",
+"journal": "Human reproduction update",
+"korr": [],
+"mesh": [
+"Spermatozoa",
+"Humans",
+"Oligospermia",
+"Obesity",
+"Body Weight",
+"Body Mass Index",
+"Sperm Count",
+"Odds Ratio",
+"Fertility",
+"France",
+"Male",
+"Overweight",
+"Azoospermia",
+"Semen Analysis"
+],
+"pmcid": "PMC3621293",
+"pmid": "23242914",
+"quelle": "MED",
+"titel": "BMI in relation to sperm count: an updated systematic review and collaborative meta-analysis.",
+"typen": [
+"Meta-Analysis",
+"Systematic Review",
+"review-article",
+"Journal Article",
+"Research Support, N.I.H., Extramural"
+]
+},
 "pmid:23249728": {
 "autoren": "Whelan AM, Jurgens TM, Trinacty M.",
 "doi": "10.1345/aph.1r362",
@@ -40879,6 +41217,40 @@
 "Research Support, N.I.H., Extramural"
 ]
 },
+"pmid:23411620": {
+"autoren": "Garolla A, Torino M, Sartini B, Cosci I, Patassini C, Carraro U, Foresta C.",
+"doi": "10.1093/humrep/det020",
+"iso": "Hum Reprod",
+"jahr": "2013",
+"journal": "Human reproduction (Oxford, England)",
+"korr": [],
+"mesh": [
+"Scrotum",
+"Humans",
+"Testosterone",
+"Inhibins",
+"Follicle Stimulating Hormone",
+"Luteinizing Hormone",
+"Sperm Count",
+"Steam Bath",
+"Longitudinal Studies",
+"Apoptosis",
+"Spermatogenesis",
+"Sperm Motility",
+"Cell Hypoxia",
+"Gene Expression Regulation",
+"Heat-Shock Response",
+"Male",
+"Hot Temperature"
+],
+"pmcid": "",
+"pmid": "23411620",
+"quelle": "MED",
+"titel": "Seminal and molecular evidence that sauna exposure affects human spermatogenesis.",
+"typen": [
+"Journal Article"
+]
+},
 "pmid:23417317": {
 "autoren": "Wang Y, Wang M, Xiao S, Pan P, Li P, Huo J.",
 "doi": "10.1007/s40257-013-0009-9",
@@ -41341,6 +41713,36 @@
 "titel": "A Systematic Review of the Efficacy of Centella asiatica for Improvement of the Signs and Symptoms of Chronic Venous Insufficiency.",
 "typen": [
 "research-article",
+"Journal Article"
+]
+},
+"pmid:23538437": {
+"autoren": "Portello JK, Rosenfield M, Chu CA.",
+"doi": "10.1097/opx.0b013e31828f09a7",
+"iso": "Optom Vis Sci",
+"jahr": "2013",
+"journal": "Optometry and vision science : official publication of the American Academy of Optometry",
+"korr": [],
+"mesh": [
+"Cornea",
+"Humans",
+"Dry Eye Syndromes",
+"Follow-Up Studies",
+"Blinking",
+"Reading",
+"Computers",
+"Adult",
+"Female",
+"Male",
+"Young Adult",
+"Surveys and Questionnaires"
+],
+"pmcid": "",
+"pmid": "23538437",
+"quelle": "MED",
+"titel": "Blink rate, incomplete blinks and computer vision syndrome.",
+"typen": [
+"Comparative Study",
 "Journal Article"
 ]
 },
@@ -42574,6 +42976,37 @@
 "titel": "Resveratrol blunts the positive effects of exercise training on cardiovascular health in aged men.",
 "typen": [
 "Research Support, Non-U.S. Gov't",
+"Randomized Controlled Trial",
+"Journal Article"
+]
+},
+"pmid:23893418": {
+"autoren": "Kesikburun S, Tan AK, Yilmaz B, Yaşar E, Yazicioğlu K.",
+"doi": "10.1177/0363546513496542",
+"iso": "Am J Sports Med",
+"jahr": "2013",
+"journal": "The American journal of sports medicine",
+"korr": [],
+"mesh": [
+"Rotator Cuff",
+"Humans",
+"Shoulder Pain",
+"Exercise Therapy",
+"Injections, Intra-Articular",
+"Follow-Up Studies",
+"Double-Blind Method",
+"Adult",
+"Middle Aged",
+"Female",
+"Male",
+"Tendinopathy",
+"Platelet-Rich Plasma"
+],
+"pmcid": "",
+"pmid": "23893418",
+"quelle": "MED",
+"titel": "Platelet-rich plasma injections in the treatment of chronic rotator cuff tendinopathy: a randomized controlled trial with 1-year follow-up.",
+"typen": [
 "Randomized Controlled Trial",
 "Journal Article"
 ]
@@ -53189,6 +53622,35 @@
 "Journal Article"
 ]
 },
+"pmid:26905373": {
+"autoren": "Pucker AD, Ng SM, Nichols JJ, Nichols JJ.",
+"doi": "10.1002/14651858.cd009729.pub2",
+"iso": "Cochrane Database Syst Rev",
+"jahr": "2016",
+"journal": "The Cochrane database of systematic reviews",
+"korr": [],
+"mesh": [
+"Humans",
+"Dry Eye Syndromes",
+"Polyvinyl Alcohol",
+"Acrylic Resins",
+"Randomized Controlled Trials as Topic",
+"Nonprescription Drugs",
+"Lubricant Eye Drops"
+],
+"pmcid": "PMC5045033",
+"pmid": "26905373",
+"quelle": "MED",
+"titel": "Over the counter (OTC) artificial tear drops for dry eye syndrome.",
+"typen": [
+"Meta-Analysis",
+"Research Support, Non-U.S. Gov't",
+"Systematic Review",
+"systematic-review",
+"Journal Article",
+"Research Support, N.I.H., Extramural"
+]
+},
 "pmid:26924987": {
 "autoren": "Volkova A, Shadrina M, Kolomin T, Andreeva L, Limborska S, Myasoedov N, Slominsky P.",
 "doi": "10.3389/fphar.2016.00031",
@@ -53644,6 +54106,33 @@
 "Journal Article"
 ]
 },
+"pmid:27113031": {
+"autoren": "Sharma R, Harlev A, Agarwal A, Esteves SC.",
+"doi": "10.1016/j.eururo.2016.04.010",
+"iso": "Eur Urol",
+"jahr": "2016",
+"journal": "European urology",
+"korr": [],
+"mesh": [
+"Spermatozoa",
+"Humans",
+"Sperm Count",
+"Sperm Motility",
+"World Health Organization",
+"Male",
+"Semen Analysis",
+"Cigarette Smoking"
+],
+"pmcid": "",
+"pmid": "27113031",
+"quelle": "MED",
+"titel": "Cigarette Smoking and Semen Quality: A New Meta-analysis Examining the Effect of the 2010 World Health Organization Laboratory Methods for the Examination of Human Semen.",
+"typen": [
+"Meta-Analysis",
+"Systematic Review",
+"Journal Article"
+]
+},
 "pmid:2711706": {
 "autoren": "von Ardenne M, Klemm W.",
 "doi": "",
@@ -53902,6 +54391,37 @@
 "typen": [
 "Meta-Analysis",
 "Systematic Review",
+"Journal Article"
+]
+},
+"pmid:27283590": {
+"autoren": "Page MJ, Green S, McBain B, Surace SJ, Deitch J, Lyttle N, Mrocki MA, Buchbinder R.",
+"doi": "10.1002/14651858.cd012224",
+"iso": "Cochrane Database Syst Rev",
+"jahr": "2016",
+"journal": "The Cochrane database of systematic reviews",
+"korr": [],
+"mesh": [
+"Rotator Cuff",
+"Humans",
+"Shoulder Pain",
+"Muscular Diseases",
+"Musculoskeletal Manipulations",
+"Exercise Therapy",
+"Adult",
+"Middle Aged",
+"Male",
+"Randomized Controlled Trials as Topic"
+],
+"pmcid": "PMC8570640",
+"pmid": "27283590",
+"quelle": "MED",
+"titel": "Manual therapy and exercise for rotator cuff disease.",
+"typen": [
+"Meta-Analysis",
+"Research Support, Non-U.S. Gov't",
+"Systematic Review",
+"systematic-review",
 "Journal Article"
 ]
 },
@@ -55156,6 +55676,31 @@
 "Journal Article"
 ]
 },
+"pmid:27641499": {
+"autoren": "Wong CK, Levine WN, Deo K, Kesting RS, Mercer EA, Schram GA, Strang BL.",
+"doi": "10.1016/j.physio.2016.05.009",
+"iso": "Physiotherapy",
+"jahr": "2017",
+"journal": "Physiotherapy",
+"korr": [],
+"mesh": [
+"Humans",
+"Shoulder Pain",
+"Bursitis",
+"Range of Motion, Articular",
+"Recovery of Function",
+"Time Factors",
+"Physical Therapy Modalities"
+],
+"pmcid": "",
+"pmid": "27641499",
+"quelle": "MED",
+"titel": "Natural history of frozen shoulder: fact or fiction? A systematic review.",
+"typen": [
+"Systematic Review",
+"Journal Article"
+]
+},
 "pmid:27656583": {
 "autoren": "Rajaram P, Bhattacharjee A, Ticku S.",
 "doi": "10.7860/jcdr/2016/21388.8302",
@@ -55745,6 +56290,22 @@
 "Journal Article"
 ]
 },
+"pmid:27900828": {
+"autoren": "",
+"doi": "10.1111/1471-0528.14260",
+"iso": "BJOG",
+"jahr": "2017",
+"journal": "BJOG : an international journal of obstetrics and gynaecology",
+"korr": [],
+"mesh": [],
+"pmcid": "",
+"pmid": "27900828",
+"quelle": "MED",
+"titel": "Management of Premenstrual Syndrome: Green-top Guideline No. 48.",
+"typen": [
+"Journal Article"
+]
+},
 "pmid:27909961": {
 "autoren": "Khavinson VK, Lin'kova NS, Tarnovskaya SI.",
 "doi": "10.1007/s10517-016-3596-7",
@@ -56043,6 +56604,40 @@
 "Randomized Controlled Trial",
 "Journal Article",
 "Research Support, N.I.H., Extramural"
+]
+},
+"pmid:28029592": {
+"autoren": "Ricci E, Al Beitawi S, Cipriani S, Candiani M, Chiaffarino F, Viganò P, Noli S, Parazzini F.",
+"doi": "10.1016/j.rbmo.2016.09.012",
+"iso": "Reprod Biomed Online",
+"jahr": "2017",
+"journal": "Reproductive biomedicine online",
+"korr": [],
+"mesh": [
+"Spermatozoa",
+"Semen",
+"Humans",
+"Infertility, Male",
+"Sperm Count",
+"Pregnancy Outcome",
+"Risk Factors",
+"Cross-Sectional Studies",
+"Alcohol Drinking",
+"Life Style",
+"Sperm Motility",
+"Pregnancy",
+"Female",
+"Male",
+"Semen Analysis"
+],
+"pmcid": "",
+"pmid": "28029592",
+"quelle": "MED",
+"titel": "Semen quality and alcohol intake: a systematic review and meta-analysis.",
+"typen": [
+"Meta-Analysis",
+"Systematic Review",
+"Journal Article"
 ]
 },
 "pmid:28030740": {
@@ -59542,6 +60137,41 @@
 "Journal Article"
 ]
 },
+"pmid:29169668": {
+"autoren": "Beard DJ, Rees JL, Cook JA, Rombach I, Cooper C, Merritt N, Shirkey BA, Donovan JL, Gwilym S, Savulescu J, Moser J, Gray A, Jepson M, Tracey I, Judge A, Wartolowska K, Carr AJ, CSAW Study Group.",
+"doi": "10.1016/s0140-6736(17)32457-1",
+"iso": "Lancet",
+"jahr": "2018",
+"journal": "Lancet (London, England)",
+"korr": [],
+"mesh": [
+"Acromion",
+"Humans",
+"Shoulder Pain",
+"Arthroscopy",
+"Treatment Outcome",
+"Exercise Therapy",
+"Decompression, Surgical",
+"Adult",
+"Middle Aged",
+"England",
+"Female",
+"Male",
+"Osteophyte"
+],
+"pmcid": "PMC5803129",
+"pmid": "29169668",
+"quelle": "MED",
+"titel": "Arthroscopic subacromial decompression for subacromial shoulder pain (CSAW): a multicentre, pragmatic, parallel group, placebo-controlled, three-group, randomised surgical trial.",
+"typen": [
+"Research Support, Non-U.S. Gov't",
+"research-article",
+"Multicenter Study",
+"Randomized Controlled Trial",
+"Pragmatic Clinical Trial",
+"Journal Article"
+]
+},
 "pmid:29169861": {
 "autoren": "Chen SJ, Shi L, Bao YP, Sun YK, Lin X, Que JY, Vitiello MV, Zhou YX, Wang YQ, Lu L.",
 "doi": "10.1016/j.smrv.2017.10.003",
@@ -60794,6 +61424,42 @@
 "Journal Article"
 ]
 },
+"pmid:29652551": {
+"autoren": "Dry Eye Assessment and Management Study Research Group, Asbell PA, Maguire MG, Pistilli M, Ying GS, Szczotka-Flynn LB, Hardten DR, Lin MC, Shtein RM.",
+"doi": "10.1056/nejmoa1709691",
+"iso": "N Engl J Med",
+"jahr": "2018",
+"journal": "The New England journal of medicine",
+"korr": [],
+"mesh": [
+"Humans",
+"Keratoconjunctivitis Sicca",
+"Docosahexaenoic Acids",
+"Eicosapentaenoic Acid",
+"Treatment Failure",
+"Administration, Oral",
+"Severity of Illness Index",
+"Double-Blind Method",
+"Dietary Supplements",
+"Adult",
+"Aged",
+"Middle Aged",
+"Female",
+"Male",
+"Olive Oil"
+],
+"pmcid": "PMC5952353",
+"pmid": "29652551",
+"quelle": "MED",
+"titel": "n-3 Fatty Acid Supplementation for the Treatment of Dry Eye Disease.",
+"typen": [
+"research-article",
+"Multicenter Study",
+"Randomized Controlled Trial",
+"Journal Article",
+"Research Support, N.I.H., Extramural"
+]
+},
 "pmid:29665030": {
 "autoren": "Dolkar T, Trinidad CM, Nelson KC, Amaria RN, Nagarajan P, Torres-Cabala CA, Ivan D, Prieto VG, Tetzlaff MT, Curry JL, Aung PP.",
 "doi": "10.1111/cup.13262",
@@ -60852,6 +61518,39 @@
 "typen": [
 "research-article",
 "Randomized Controlled Trial",
+"Journal Article"
+]
+},
+"pmid:29677309": {
+"autoren": "US Preventive Services Task Force, Grossman DC, Curry SJ, Owens DK, Barry MJ, Caughey AB, Davidson KW, Doubeni CA, Epling JW, Kemper AR, Krist AH, Kubik M, Landefeld S, Mangione CM, Silverstein M, Simon MA, Tseng CW.",
+"doi": "10.1001/jama.2018.3185",
+"iso": "JAMA",
+"jahr": "2018",
+"journal": "JAMA",
+"korr": [],
+"mesh": [
+"Humans",
+"Calcium",
+"Vitamins",
+"Vitamin D",
+"Drug Therapy, Combination",
+"Primary Prevention",
+"Postmenopause",
+"Dietary Supplements",
+"Adult",
+"Female",
+"Male",
+"Fractures, Bone",
+"Independent Living",
+"Osteoporotic Fractures"
+],
+"pmcid": "",
+"pmid": "29677309",
+"quelle": "MED",
+"titel": "Vitamin D, Calcium, or Combined Supplementation for the Primary Prevention of Fractures in Community-Dwelling Adults: US Preventive Services Task Force Recommendation Statement.",
+"typen": [
+"Research Support, U.S. Gov't, P.H.S.",
+"Practice Guideline",
 "Journal Article"
 ]
 },
@@ -61582,6 +62281,38 @@
 "case-report"
 ]
 },
+"pmid:29932206": {
+"autoren": "Head K, Snidvongs K, Glew S, Scadding G, Schilder AG, Philpott C, Hopkins C.",
+"doi": "10.1002/14651858.cd012597.pub2",
+"iso": "Cochrane Database Syst Rev",
+"jahr": "2018",
+"journal": "The Cochrane database of systematic reviews",
+"korr": [],
+"mesh": [
+"Humans",
+"Sodium Chloride",
+"Adrenal Cortex Hormones",
+"Histamine Antagonists",
+"Administration, Intranasal",
+"Adult",
+"Child",
+"Randomized Controlled Trials as Topic",
+"Therapeutic Irrigation",
+"Nasal Sprays",
+"Rhinitis, Allergic"
+],
+"pmcid": "PMC6513421",
+"pmid": "29932206",
+"quelle": "MED",
+"titel": "Saline irrigation for allergic rhinitis.",
+"typen": [
+"Meta-Analysis",
+"Research Support, Non-U.S. Gov't",
+"Systematic Review",
+"systematic-review",
+"Journal Article"
+]
+},
 "pmid:29935544": {
 "autoren": "Hang Y, Qin X, Ren T, Cao J.",
 "doi": "10.1186/s12944-018-0797-2",
@@ -61968,6 +62699,45 @@
 "typen": [
 "Clinical Trial, Phase III",
 "Research Support, Non-U.S. Gov't",
+"Multicenter Study",
+"Randomized Controlled Trial",
+"Journal Article"
+]
+},
+"pmid:30026230": {
+"autoren": "Paavola M, Malmivaara A, Taimela S, Kanto K, Inkinen J, Kalske J, Sinisaari I, Savolainen V, Ranstam J, Järvinen TLN, Finnish Subacromial Impingement Arthroscopy Controlled Trial (FIMPACT) Investigators.",
+"doi": "10.1136/bmj.k2860",
+"iso": "BMJ",
+"jahr": "2018",
+"journal": "BMJ (Clinical research ed.)",
+"korr": [],
+"mesh": [
+"Humans",
+"Shoulder Pain",
+"Shoulder Impingement Syndrome",
+"Postoperative Complications",
+"Arthroscopy",
+"Treatment Outcome",
+"Exercise Therapy",
+"Decompression, Surgical",
+"Double-Blind Method",
+"Movement",
+"Adult",
+"Aged",
+"Middle Aged",
+"Female",
+"Male",
+"Intention to Treat Analysis",
+"Minimal Clinically Important Difference"
+],
+"pmcid": "PMC6052435",
+"pmid": "30026230",
+"quelle": "MED",
+"titel": "Subacromial decompression versus diagnostic arthroscopy for shoulder impingement: randomised, placebo surgery controlled clinical trial.",
+"typen": [
+"Video-Audio Media",
+"Comparative Study",
+"research-article",
 "Multicenter Study",
 "Randomized Controlled Trial",
 "Journal Article"
@@ -63615,6 +64385,41 @@
 "Journal Article"
 ]
 },
+"pmid:30470225": {
+"autoren": "Holdaway LA, Hegmann KT, Thiese MS, Kapellusch J.",
+"doi": "10.1186/s12891-018-2319-9",
+"iso": "BMC Musculoskelet Disord",
+"jahr": "2018",
+"journal": "BMC musculoskeletal disorders",
+"korr": [],
+"mesh": [
+"Rotator Cuff",
+"Shoulder Joint",
+"Humans",
+"Shoulder Pain",
+"Pain Measurement",
+"Cohort Studies",
+"Prospective Studies",
+"Cross-Sectional Studies",
+"Sleep",
+"Occupational Exposure",
+"Posture",
+"Adult",
+"Middle Aged",
+"Female",
+"Male",
+"Tendinopathy"
+],
+"pmcid": "PMC6260856",
+"pmid": "30470225",
+"quelle": "MED",
+"titel": "Is sleep position associated with glenohumeral shoulder pain and rotator cuff tendinopathy: a cross-sectional study.",
+"typen": [
+"research-article",
+"Multicenter Study",
+"Journal Article"
+]
+},
 "pmid:30480763": {
 "autoren": "Pattanaik S, Mavuduru RS, Panda A, Mathew JL, Agarwal MM, Hwang EC, Lyon JA, Singh SK, Mandal AK.",
 "doi": "10.1002/14651858.cd010060.pub2",
@@ -64633,6 +65438,79 @@
 "Journal Article"
 ]
 },
+"pmid:30703272": {
+"autoren": "Sherrington C, Fairhall NJ, Wallbank GK, Tiedemann A, Michaleff ZA, Howard K, Clemson L, Hopewell S, Lamb SE.",
+"doi": "10.1002/14651858.cd012424.pub2",
+"iso": "Cochrane Database Syst Rev",
+"jahr": "2019",
+"journal": "The Cochrane database of systematic reviews",
+"korr": [],
+"mesh": [
+"Humans",
+"Gait",
+"Tai Ji",
+"Dance Therapy",
+"Exercise",
+"Exercise Therapy",
+"Accidental Falls",
+"Quality of Life",
+"Aged",
+"Middle Aged",
+"Female",
+"Male",
+"Fractures, Bone",
+"Randomized Controlled Trials as Topic",
+"Postural Balance",
+"Resistance Training",
+"Independent Living"
+],
+"pmcid": "PMC6360922",
+"pmid": "30703272",
+"quelle": "MED",
+"titel": "Exercise for preventing falls in older people living in the community.",
+"typen": [
+"Meta-Analysis",
+"Systematic Review",
+"systematic-review",
+"Journal Article"
+]
+},
+"pmid:30707445": {
+"autoren": "Karjalainen TV, Jain NB, Jain NB, Page CM, Lähdeoja TA, Johnston RV, Salamh P, Kavaja L, Ardern CL, Agarwal A, Vandvik PO, Buchbinder R.",
+"doi": "10.1002/14651858.cd005619.pub3",
+"iso": "Cochrane Database Syst Rev",
+"jahr": "2019",
+"journal": "The Cochrane database of systematic reviews",
+"korr": [],
+"mesh": [
+"Rotator Cuff",
+"Acromion",
+"Humans",
+"Shoulder Pain",
+"Shoulder Impingement Syndrome",
+"Postoperative Complications",
+"Arthroscopy",
+"Exercise Therapy",
+"Decompression, Surgical",
+"Quality of Life",
+"Adult",
+"Aged",
+"Middle Aged",
+"Randomized Controlled Trials as Topic"
+],
+"pmcid": "PMC6357907",
+"pmid": "30707445",
+"quelle": "MED",
+"titel": "Subacromial decompression surgery for rotator cuff disease.",
+"typen": [
+"Meta-Analysis",
+"Research Support, Non-U.S. Gov't",
+"Systematic Review",
+"systematic-review",
+"Journal Article",
+"Research Support, N.I.H., Extramural"
+]
+},
 "pmid:30728074": {
 "autoren": "Keller JL, Housh TJ, Hill EC, Smith CM, Schmidt RJ, Johnson GO.",
 "doi": "10.1186/s12970-019-0270-2",
@@ -64661,6 +65539,33 @@
 "typen": [
 "research-article",
 "Randomized Controlled Trial",
+"Journal Article"
+]
+},
+"pmid:30728120": {
+"autoren": "Vandvik PO, Lähdeoja T, Ardern C, Buchbinder R, Moro J, Brox JI, Burgers J, Hao Q, Karjalainen T, van den Bekerom M, Noorduyn J, Lytvyn L, Siemieniuk RAC, Albin A, Shunjie SC, Fisch F, Proulx L, Guyatt G, Agoritsas T, Poolman RW.",
+"doi": "10.1136/bmj.l294",
+"iso": "BMJ",
+"jahr": "2019",
+"journal": "BMJ (Clinical research ed.)",
+"korr": [],
+"mesh": [
+"Shoulder",
+"Rotator Cuff",
+"Humans",
+"Shoulder Pain",
+"Shoulder Impingement Syndrome",
+"Decompression, Surgical",
+"Adult",
+"Female",
+"Male",
+"Practice Guidelines as Topic"
+],
+"pmcid": "",
+"pmid": "30728120",
+"quelle": "MED",
+"titel": "Subacromial decompression surgery for adults with shoulder pain: a clinical practice guideline.",
+"typen": [
 "Journal Article"
 ]
 },
@@ -65950,6 +66855,23 @@
 "typen": [
 "Meta-Analysis",
 "Systematic Review",
+"Journal Article"
+]
+},
+"pmid:31083451": {
+"autoren": "Anderson N, Borlak J.",
+"doi": "10.3390/jcm8050652",
+"iso": "J Clin Med",
+"jahr": "2019",
+"journal": "Journal of clinical medicine",
+"korr": [],
+"mesh": [],
+"pmcid": "PMC6572430",
+"pmid": "31083451",
+"quelle": "MED",
+"titel": "Hepatobiliary Events in Migraine Therapy with Herbs-The Case of Petadolex, A Petasites Hybridus Extract.",
+"typen": [
+"research-article",
 "Journal Article"
 ]
 },
@@ -67290,6 +68212,24 @@
 "Journal Article"
 ]
 },
+"pmid:31462966": {
+"autoren": "Groenendijk I, den Boeft L, van Loon LJC, de Groot LCPGM.",
+"doi": "10.1016/j.csbj.2019.07.005",
+"iso": "Comput Struct Biotechnol J",
+"jahr": "2019",
+"journal": "Computational and structural biotechnology journal",
+"korr": [],
+"mesh": [],
+"pmcid": "PMC6704341",
+"pmid": "31462966",
+"quelle": "MED",
+"titel": "High Versus low Dietary Protein Intake and Bone Health in Older Adults: a Systematic Review and Meta-Analysis.",
+"typen": [
+"review-article",
+"Review",
+"Journal Article"
+]
+},
 "pmid:31464546": {
 "autoren": "Ooi SL, Watts S, McClean R, Pak SC.",
 "doi": "10.1089/jwh.2019.7770",
@@ -67754,6 +68694,33 @@
 "Research Support, Non-U.S. Gov't",
 "Multicenter Study",
 "Randomized Controlled Trial",
+"Journal Article"
+]
+},
+"pmid:31538328": {
+"autoren": "Armour M, Ee CC, Naidoo D, Ayati Z, Chalmers KJ, Steel KA, de Manincor MJ, Delshad E.",
+"doi": "10.1002/14651858.cd004142.pub4",
+"iso": "Cochrane Database Syst Rev",
+"jahr": "2019",
+"journal": "The Cochrane database of systematic reviews",
+"korr": [],
+"mesh": [
+"Humans",
+"Dysmenorrhea",
+"Fatigue",
+"Exercise",
+"Menstruation",
+"Quality of Life",
+"Female",
+"Randomized Controlled Trials as Topic"
+],
+"pmcid": "PMC6753056",
+"pmid": "31538328",
+"quelle": "MED",
+"titel": "Exercise for dysmenorrhoea.",
+"typen": [
+"Systematic Review",
+"systematic-review",
 "Journal Article"
 ]
 },
@@ -69163,6 +70130,35 @@
 "Journal Article"
 ]
 },
+"pmid:31847055": {
+"autoren": "Downie LE, Ng SM, Lindsley KB, Akpek EK.",
+"doi": "10.1002/14651858.cd011016.pub2",
+"iso": "Cochrane Database Syst Rev",
+"jahr": "2019",
+"journal": "The Cochrane database of systematic reviews",
+"korr": [],
+"mesh": [
+"Humans",
+"Dry Eye Syndromes",
+"Fatty Acids, Omega-3",
+"Fatty Acids, Omega-6",
+"Ophthalmic Solutions",
+"Randomized Controlled Trials as Topic",
+"Lubricant Eye Drops"
+],
+"pmcid": "PMC6917524",
+"pmid": "31847055",
+"quelle": "MED",
+"titel": "Omega-3 and omega-6 polyunsaturated fatty acids for dry eye disease.",
+"typen": [
+"Meta-Analysis",
+"Research Support, Non-U.S. Gov't",
+"Systematic Review",
+"systematic-review",
+"Journal Article",
+"Research Support, N.I.H., Extramural"
+]
+},
 "pmid:31858672": {
 "autoren": "Fields JR, Vonu PM, Monir RL, Schoch JJ.",
 "doi": "10.1111/dth.13202",
@@ -69404,6 +70400,45 @@
 "Multicenter Study",
 "Randomized Controlled Trial",
 "Journal Article"
+]
+},
+"pmid:31910279": {
+"autoren": "Schisterman EF, Sjaarda LA, Clemons T, Carrell DT, Perkins NJ, Johnstone E, Lamb D, Chaney K, Van Voorhis BJ, Ryan G, Summers K, Hotaling J, Robins J, Mills JL, Mendola P, Chen Z, DeVilbiss EA, Peterson CM, Mumford SL.",
+"doi": "10.1001/jama.2019.18714",
+"iso": "JAMA",
+"jahr": "2020",
+"journal": "JAMA",
+"korr": [],
+"mesh": [
+"Semen",
+"Humans",
+"Infertility, Male",
+"Zinc",
+"Folic Acid",
+"Sperm Count",
+"Treatment Failure",
+"Fertilization in Vitro",
+"DNA Fragmentation",
+"Dietary Supplements",
+"Adolescent",
+"Adult",
+"Middle Aged",
+"Female",
+"Male",
+"Live Birth",
+"Semen Analysis",
+"Young Adult"
+],
+"pmcid": "PMC6990807",
+"pmid": "31910279",
+"quelle": "MED",
+"titel": "Effect of Folic Acid and Zinc Supplementation in Men on Semen Quality and Live Birth Among Couples Undergoing Infertility Treatment: A Randomized Clinical Trial.",
+"typen": [
+"research-article",
+"Multicenter Study",
+"Randomized Controlled Trial",
+"Journal Article",
+"Research Support, N.I.H., Extramural"
 ]
 },
 "pmid:31912887": {
@@ -69804,6 +70839,41 @@
 "Journal Article"
 ]
 },
+"pmid:32111479": {
+"autoren": "Steiner AZ, Hansen KR, Barnhart KT, Cedars MI, Legro RS, Diamond MP, Krawetz SA, Usadi R, Baker VL, Coward RM, Huang H, Wild R, Masson P, Smith JF, Santoro N, Eisenberg E, Zhang H, Reproductive Medicine Network.",
+"doi": "10.1016/j.fertnstert.2019.11.008",
+"iso": "Fertil Steril",
+"jahr": "2020",
+"journal": "Fertility and sterility",
+"korr": [],
+"mesh": [
+"Humans",
+"Infertility, Male",
+"Antioxidants",
+"Insemination, Artificial, Homologous",
+"Ovulation Induction",
+"Pregnancy Rate",
+"Pilot Projects",
+"Double-Blind Method",
+"Pregnancy",
+"Adult",
+"Infant, Newborn",
+"United States",
+"Female",
+"Male"
+],
+"pmcid": "PMC7219515",
+"pmid": "32111479",
+"quelle": "MED",
+"titel": "The effect of antioxidants on male factor infertility: the Males, Antioxidants, and Infertility (MOXI) randomized clinical trial.",
+"typen": [
+"research-article",
+"Multicenter Study",
+"Randomized Controlled Trial",
+"Journal Article",
+"Research Support, N.I.H., Extramural"
+]
+},
 "pmid:32118725": {
 "autoren": "Zhang Y, Wang R, Dong Y, Huang G, Ji B, Wang Q.",
 "doi": "10.1097/md.0000000000019232",
@@ -69870,6 +70940,41 @@
 "research-article",
 "Randomized Controlled Trial",
 "Research Support, U.S. Gov't, Non-P.H.S.",
+"Journal Article"
+]
+},
+"pmid:32128761": {
+"autoren": "Surace SJ, Deitch J, Johnston RV, Buchbinder R.",
+"doi": "10.1002/14651858.cd008962.pub2",
+"iso": "Cochrane Database Syst Rev",
+"jahr": "2020",
+"journal": "The Cochrane database of systematic reviews",
+"korr": [],
+"mesh": [
+"Rotator Cuff",
+"Humans",
+"Shoulder Pain",
+"Muscular Diseases",
+"Calcinosis",
+"Hyaluronic Acid",
+"Glucocorticoids",
+"Exercise Therapy",
+"Transcutaneous Electric Nerve Stimulation",
+"Middle Aged",
+"Patient Dropouts",
+"Randomized Controlled Trials as Topic",
+"Viscosupplements",
+"Extracorporeal Shockwave Therapy"
+],
+"pmcid": "PMC7059880",
+"pmid": "32128761",
+"quelle": "MED",
+"titel": "Shock wave therapy for rotator cuff disease with or without calcification.",
+"typen": [
+"Meta-Analysis",
+"Research Support, Non-U.S. Gov't",
+"Systematic Review",
+"systematic-review",
 "Journal Article"
 ]
 },
@@ -71395,6 +72500,23 @@
 "Journal Article"
 ]
 },
+"pmid:32522750": {
+"autoren": "Pearce E, Jolly K, Jones LL, Matthewman G, Zanganeh M, Daley A.",
+"doi": "10.3399/bjgpopen20x101032",
+"iso": "BJGP Open",
+"jahr": "2020",
+"journal": "BJGP open",
+"korr": [],
+"mesh": [],
+"pmcid": "PMC7465566",
+"pmid": "32522750",
+"quelle": "MED",
+"titel": "Exercise for premenstrual syndrome: a systematic review and meta-analysis of randomised controlled trials.",
+"typen": [
+"research-article",
+"Journal Article"
+]
+},
 "pmid:32528151": {
 "autoren": "Berry SE, Valdes AM, Drew DA, Asnicar F, Mazidi M, Wolf J, Capdevila J, Hadjigeorgiou G, Davies R, Al Khatib H, Bonnett C, Ganesh S, Bakker E, Hart D, Mangino M, Merino J, Linenberg I, Wyatt P, Ordovas JM, Gardner CD, Delahanty LM, Chan AT, Segata N, Franks PW, Spector TD.",
 "doi": "10.1038/s41591-020-0934-0",
@@ -72401,6 +73523,35 @@
 "Journal Article"
 ]
 },
+"pmid:32773785": {
+"autoren": "Nourollahian M, Rasoulian B, Gafari A, Anoushiravani M, Jabari F, Bakhshaee M.",
+"doi": "10.14639/0392-100x-n0139",
+"iso": "Acta Otorhinolaryngol Ital",
+"jahr": "2020",
+"journal": "Acta otorhinolaryngologica Italica : organo ufficiale della Societa italiana di otorinolaringologia e chirurgia cervico-facciale",
+"korr": [],
+"mesh": [
+"Humans",
+"Cetirizine",
+"Single-Blind Method",
+"Adolescent",
+"Adult",
+"Middle Aged",
+"Child",
+"Spirulina",
+"Young Adult",
+"Rhinitis, Allergic"
+],
+"pmcid": "PMC7416373",
+"pmid": "32773785",
+"quelle": "MED",
+"titel": "Clinical comparison of the efficacy of spirulina platensis and cetirizine for treatment of allergic rhinitis.",
+"typen": [
+"research-article",
+"Randomized Controlled Trial",
+"Journal Article"
+]
+},
 "pmid:32777865": {
 "autoren": "Wei C, Long G, Zhang Y, Wang T, Wang S, Liu J, Ma D, Liu X.",
 "doi": "10.5534/wjmh.200043",
@@ -73218,6 +74369,43 @@
 "typen": [
 "Research Support, Non-U.S. Gov't",
 "research-article",
+"Journal Article"
+]
+},
+"pmid:33010843": {
+"autoren": "Rangan A, Brealey SD, Keding A, Corbacho B, Northgraves M, Kottam L, Goodchild L, Srikesavan C, Rex S, Charalambous CP, Hanchard N, Armstrong A, Brooksbank A, Carr A, Cooper C, Dias JJ, Donnelly I, Hewitt C, Lamb SE, McDaid C, Richardson G, Rodgers S, Sharp E, Spencer S, Torgerson D, Toye F, UK FROST Study Group.",
+"doi": "10.1016/s0140-6736(20)31965-6",
+"iso": "Lancet",
+"jahr": "2020",
+"journal": "Lancet (London, England)",
+"korr": [],
+"mesh": [
+"Humans",
+"Bursitis",
+"Glucocorticoids",
+"Range of Motion, Articular",
+"Treatment Outcome",
+"Manipulation, Orthopedic",
+"Injections, Intra-Articular",
+"Adult",
+"Middle Aged",
+"Female",
+"Male",
+"Physical Therapy Modalities",
+"Joint Capsule Release",
+"United Kingdom",
+"Secondary Health Care"
+],
+"pmcid": "",
+"pmid": "33010843",
+"quelle": "MED",
+"titel": "Management of adults with primary frozen shoulder in secondary care (UK FROST): a multicentre, pragmatic, three-arm, superiority randomised clinical trial.",
+"typen": [
+"Equivalence Trial",
+"Research Support, Non-U.S. Gov't",
+"Multicenter Study",
+"Randomized Controlled Trial",
+"Pragmatic Clinical Trial",
 "Journal Article"
 ]
 },
@@ -74254,6 +75442,34 @@
 "Research Support, Non-U.S. Gov't",
 "Systematic Review",
 "systematic-review",
+"Journal Article"
+]
+},
+"pmid:33326025": {
+"autoren": "Challoumas D, Biddle M, McLean M, Millar NL.",
+"doi": "10.1001/jamanetworkopen.2020.29581",
+"iso": "JAMA Netw Open",
+"jahr": "2020",
+"journal": "JAMA network open",
+"korr": [],
+"mesh": [
+"Humans",
+"Bursitis",
+"Glucocorticoids",
+"Exercise Therapy",
+"Injections, Intra-Articular",
+"Recovery of Function",
+"Physical Therapy Modalities"
+],
+"pmcid": "PMC7745103",
+"pmid": "33326025",
+"quelle": "MED",
+"titel": "Comparison of Treatments for Frozen Shoulder: A Systematic Review and Meta-analysis.",
+"typen": [
+"Research Support, Non-U.S. Gov't",
+"research-article",
+"Systematic Review",
+"Network Meta-Analysis",
 "Journal Article"
 ]
 },
@@ -76901,6 +78117,41 @@
 "titel": "Qualitative Impressions of a Yoga Nidra Practice for Insomnia: An Exploratory Mixed-Methods Design.",
 "typen": [
 "research-article",
+"Journal Article"
+]
+},
+"pmid:34265255": {
+"autoren": "Hopewell S, Keene DJ, Marian IR, Dritsaki M, Heine P, Cureton L, Dutton SJ, Dakin H, Carr A, Hamilton W, Hansen Z, Jaggi A, Littlewood C, Barker KL, Gray A, Lamb SE, GRASP Trial Group.",
+"doi": "10.1016/s0140-6736(21)00846-1",
+"iso": "Lancet",
+"jahr": "2021",
+"journal": "Lancet (London, England)",
+"korr": [],
+"mesh": [
+"Humans",
+"Shoulder Impingement Syndrome",
+"Adrenal Cortex Hormones",
+"Treatment Outcome",
+"Exercise Therapy",
+"Injections, Intra-Articular",
+"Adult",
+"Aged",
+"Middle Aged",
+"Female",
+"Male",
+"Practice Guidelines as Topic",
+"Rotator Cuff Injuries"
+],
+"pmcid": "PMC8343092",
+"pmid": "34265255",
+"quelle": "MED",
+"titel": "Progressive exercise compared with best practice advice, with or without corticosteroid injection, for the treatment of patients with rotator cuff disorders (GRASP): a multicentre, pragmatic, 2 × 2 factorial, randomised controlled trial.",
+"typen": [
+"Equivalence Trial",
+"Research Support, Non-U.S. Gov't",
+"research-article",
+"Multicenter Study",
+"Pragmatic Clinical Trial",
 "Journal Article"
 ]
 },
@@ -80357,6 +81608,41 @@
 "Journal Article"
 ]
 },
+"pmid:35506389": {
+"autoren": "de Ligny W, Smits RM, Mackenzie-Proctor R, Jordan V, Fleischer K, de Bruin JP, Showell MG.",
+"doi": "10.1002/14651858.cd007411.pub5",
+"iso": "Cochrane Database Syst Rev",
+"jahr": "2022",
+"journal": "The Cochrane database of systematic reviews",
+"korr": [],
+"mesh": [
+"Humans",
+"Infertility, Male",
+"Infertility, Female",
+"Abortion, Spontaneous",
+"Antioxidants",
+"Pregnancy Rate",
+"Pregnancy",
+"Adolescent",
+"Adult",
+"Aged",
+"Middle Aged",
+"Child",
+"Female",
+"Male",
+"Live Birth",
+"Young Adult"
+],
+"pmcid": "PMC9066298",
+"pmid": "35506389",
+"quelle": "MED",
+"titel": "Antioxidants for male subfertility.",
+"typen": [
+"Systematic Review",
+"systematic-review",
+"Journal Article"
+]
+},
 "pmid:35510614": {
 "autoren": "Han X, Yuan T, Zhang J, Shi Y, Li D, Dong Y, Fan S.",
 "doi": "10.1111/jcmm.17333",
@@ -80467,6 +81753,31 @@
 "Research Support, Non-U.S. Gov't",
 "research-article",
 "Randomized Controlled Trial",
+"Journal Article"
+]
+},
+"pmid:35597519": {
+"autoren": "Singh S, McGuinness MB, Anderson AJ, Downie LE.",
+"doi": "10.1016/j.ophtha.2022.05.009",
+"iso": "Ophthalmology",
+"jahr": "2022",
+"journal": "Ophthalmology",
+"korr": [],
+"mesh": [
+"Humans",
+"Asthenopia",
+"Dry Eye Syndromes",
+"Carotenoids",
+"Eyeglasses",
+"Computers"
+],
+"pmcid": "",
+"pmid": "35597519",
+"quelle": "MED",
+"titel": "Interventions for the Management of Computer Vision Syndrome: A Systematic Review and Meta-analysis.",
+"typen": [
+"Meta-Analysis",
+"Systematic Review",
 "Journal Article"
 ]
 },
@@ -81539,6 +82850,29 @@
 "Journal Article"
 ]
 },
+"pmid:35963776": {
+"autoren": "Talens-Estarelles C, Cerviño A, García-Lázaro S, Fogelton A, Sheppard A, Wolffsohn JS.",
+"doi": "10.1016/j.clae.2022.101744",
+"iso": "Cont Lens Anterior Eye",
+"jahr": "2023",
+"journal": "Contact lens & anterior eye : the journal of the British Contact Lens Association",
+"korr": [],
+"mesh": [
+"Cornea",
+"Conjunctiva",
+"Tears",
+"Humans",
+"Dry Eye Syndromes",
+"Vision, Binocular"
+],
+"pmcid": "",
+"pmid": "35963776",
+"quelle": "MED",
+"titel": "The effects of breaks on digital eye strain, dry eye and binocular vision: Testing the 20-20-20 rule.",
+"typen": [
+"Journal Article"
+]
+},
 "pmid:35975308": {
 "autoren": "Kumar P, Liu C, Suliburk J, Hsu JW, Muthupillai R, Jahoor F, Minard CG, Taffet GE, Sekhar RV.",
 "doi": "10.1093/gerona/glac135",
@@ -81992,6 +83326,33 @@
 "Journal Article"
 ]
 },
+"pmid:36082625": {
+"autoren": "Hoffmann I, Shojaa M, Kohl M, von Stengel S, Becker C, Gosch M, Jakob F, Kerschan-Schindl K, Kladny B, Clausen J, Lange U, Middeldorf S, Peters S, Schoene D, Sieber C, Tholen R, Thomasius F, Bischoff-Ferrari HA, Bischoff-Ferrari HA, Uder M, Kemmler W.",
+"doi": "10.1002/jbmr.4683",
+"iso": "J Bone Miner Res",
+"jahr": "2022",
+"journal": "Journal of bone and mineral research : the official journal of the American Society for Bone and Mineral Research",
+"korr": [],
+"mesh": [
+"Bone and Bones",
+"Humans",
+"Exercise",
+"Fracture Fixation",
+"Aged",
+"Middle Aged",
+"Osteoporotic Fractures"
+],
+"pmcid": "",
+"pmid": "36082625",
+"quelle": "MED",
+"titel": "Exercise Reduces the Number of Overall and Major Osteoporotic Fractures in Adults. Does Supervision Make a Difference? Systematic Review and Meta-Analysis.",
+"typen": [
+"Meta-Analysis",
+"Research Support, Non-U.S. Gov't",
+"Systematic Review",
+"Journal Article"
+]
+},
 "pmid:36091780": {
 "autoren": "Xie L, Yang K, Liang Y, Zhu Z, Yuan Z, Du Z.",
 "doi": "10.3389/fphar.2022.944801",
@@ -82258,6 +83619,23 @@
 "Research Support, U.S. Gov't, Non-P.H.S.",
 "Journal Article",
 "Research Support, N.I.H., Extramural"
+]
+},
+"pmid:36178453": {
+"autoren": "Pfaar O, Ankermann T, Augustin M, Bubel P, Böing S, Brehler R, Eng PA, Fischer PJ, Gerstlauer M, Hamelmann E, Jakob T, Kleine-Tebbe J, Kopp MV, Lau S, Mülleneisen N, Müller C, Nemat K, Pfützner W, Saloga J, Strömer K, Schmid-Grendelmeier P, Schuster A, Sturm GJ, Taube C, Szépfalusi Z, Vogelberg C, Wagenmann M, Wehrmann W, Werfel T, Wöhrl S, Worm M, Wedi B, Commenting participation and process support:, Kaul S, Mahler V, Schwalfenberg A.",
+"doi": "10.5414/alx02331e",
+"iso": "Allergol Select",
+"jahr": "2022",
+"journal": "Allergologie select",
+"korr": [],
+"mesh": [],
+"pmcid": "PMC9513845",
+"pmid": "36178453",
+"quelle": "MED",
+"titel": "Guideline on allergen immunotherapy in IgE-mediated allergic diseases: S2K Guideline of the German Society of Allergology and Clinical Immunology (DGAKI), Society of Pediatric Allergology and Environmental Medicine (GPA), Medical Association of German Allergologists (AeDA), Austrian Society of Allergology and Immunology (ÖGAI), Swiss Society for Allergology and Immunology (SSAI), German Dermatological Society (DDG), German Society of Oto-Rhino-Laryngology, Head and Neck Surgery (DGHNO-KHC), German Society of Pediatrics and Adolescent Medicine (DGKJ), Society of Pediatric Pulmonology (GPP), German Respiratory Society (DGP), German Professional Association of Otolaryngologists (BVHNO), German Association of Paediatric and Adolescent Care Specialists (BVKJ), Federal Association of Pneumologists, Sleep and Respiratory Physicians (BdP), Professional Association of German Dermatologists (BVDD).",
+"typen": [
+"other",
+"Journal Article"
 ]
 },
 "pmid:36185698": {
@@ -84873,6 +86251,32 @@
 "Journal Article"
 ]
 },
+"pmid:37062428": {
+"autoren": "Wolffsohn JS, Lingham G, Downie LE, Huntjens B, Inomata T, Jivraj S, Kobia-Acquah E, Muntz A, Mohamed-Noriega K, Plainis S, Read M, Sayegh RR, Singh S, Utheim TP, Craig JP.",
+"doi": "10.1016/j.jtos.2023.04.004",
+"iso": "Ocul Surf",
+"jahr": "2023",
+"journal": "The ocular surface",
+"korr": [],
+"mesh": [
+"Tears",
+"Humans",
+"Eye Diseases",
+"Asthenopia",
+"Dry Eye Syndromes",
+"Life Style",
+"Quality of Life"
+],
+"pmcid": "",
+"pmid": "37062428",
+"quelle": "MED",
+"titel": "TFOS Lifestyle: Impact of the digital environment on the ocular surface.",
+"typen": [
+"Research Support, Non-U.S. Gov't",
+"Systematic Review",
+"Journal Article"
+]
+},
 "pmid:37086366": {
 "autoren": "Bawamia B, Spray L, Wangsaputra VK, Bennaceur K, Vahabi S, Stellos K, Kharatikoopaei E, Ogundimu E, Gale CP, Keavney B, Maier R, Hancock H, Richardson G, Austin D, Spyridopoulos I.",
 "doi": "10.1007/s11357-023-00794-6",
@@ -86752,6 +88156,34 @@
 "Journal Article"
 ]
 },
+"pmid:37593770": {
+"autoren": "Singh S, Keller PR, Busija L, McMillan P, Makrai E, Lawrenson JG, Hull CC, Downie LE.",
+"doi": "10.1002/14651858.cd013244.pub2",
+"iso": "Cochrane Database Syst Rev",
+"jahr": "2023",
+"journal": "The Cochrane database of systematic reviews",
+"korr": [],
+"mesh": [
+"Humans",
+"Asthenopia",
+"Melatonin",
+"Eyeglasses",
+"Sleep",
+"Light",
+"Adult",
+"Drug-Related Side Effects and Adverse Reactions"
+],
+"pmcid": "PMC10436683",
+"pmid": "37593770",
+"quelle": "MED",
+"titel": "Blue-light filtering spectacle lenses for visual performance, sleep, and macular health in adults.",
+"typen": [
+"Research Support, Non-U.S. Gov't",
+"Systematic Review",
+"systematic-review",
+"Journal Article"
+]
+},
 "pmid:37626685": {
 "autoren": "Capra AP, Ardizzone A, Crupi L, Calapai F, Campolo M, Cuzzocrea S, Esposito E.",
 "doi": "10.3390/biomedicines11082189",
@@ -88559,6 +89991,32 @@
 "typen": [
 "Research Support, U.S. Gov't, Non-P.H.S.",
 "Journal Article"
+]
+},
+"pmid:38199397": {
+"autoren": "Reilly TJ, Patel S, Unachukwu IC, Knox CL, Wilson CA, Craig MC, Schmalenberger KM, Eisenlohr-Moul TA, Cullen AE.",
+"doi": "10.1016/j.jad.2024.01.066",
+"iso": "J Affect Disord",
+"jahr": "2024",
+"journal": "Journal of affective disorders",
+"korr": [],
+"mesh": [
+"Humans",
+"Prevalence",
+"Adult",
+"Female",
+"Premenstrual Dysphoric Disorder"
+],
+"pmcid": "",
+"pmid": "38199397",
+"quelle": "MED",
+"titel": "The prevalence of premenstrual dysphoric disorder: Systematic review and meta-analysis.",
+"typen": [
+"Meta-Analysis",
+"Research Support, Non-U.S. Gov't",
+"Systematic Review",
+"Journal Article",
+"Research Support, N.I.H., Extramural"
 ]
 },
 "pmid:38201930": {
@@ -91756,6 +93214,36 @@
 "Journal Article"
 ]
 },
+"pmid:39140320": {
+"autoren": "Jespersen C, Lauritsen MP, Frokjaer VG, Schroll JB.",
+"doi": "10.1002/14651858.cd001396.pub4",
+"iso": "Cochrane Database Syst Rev",
+"jahr": "2024",
+"journal": "The Cochrane database of systematic reviews",
+"korr": [],
+"mesh": [
+"Humans",
+"Premenstrual Syndrome",
+"Sertraline",
+"Luteal Phase",
+"Adult",
+"Female",
+"Randomized Controlled Trials as Topic",
+"Premenstrual Dysphoric Disorder",
+"Bias",
+"Selective Serotonin Reuptake Inhibitors"
+],
+"pmcid": "PMC11323276",
+"pmid": "39140320",
+"quelle": "MED",
+"titel": "Selective serotonin reuptake inhibitors for premenstrual syndrome and premenstrual dysphoric disorder.",
+"typen": [
+"Meta-Analysis",
+"Systematic Review",
+"systematic-review",
+"Journal Article"
+]
+},
 "pmid:39141382": {
 "autoren": "Lamas GA, Anstrom KJ, Navas-Acien A, Boineau R, Nemeth H, Huang Z, Wen J, Rosenberg Y, Stylianou M, Jones TLZ, Joubert BR, Yu Q, Santella RM, Mon AC, Ujueta F, Escolar E, Nathan DM, Fonseca VA, Aude YW, Ehrman JK, Elliott T, Prashad R, Lewis EF, Lopes RD, Farkouh ME, Elliott AM, Newman JD, Mark DB, TACT2 Investigators.",
 "doi": "10.1001/jama.2024.11463",
@@ -94578,6 +96066,32 @@
 "Journal Article"
 ]
 },
+"pmid:39986438": {
+"autoren": "Ballesteros-Sánchez A, Rocha-de-Lossada C, Sánchez-González JM.",
+"doi": "10.1016/j.jtos.2025.02.008",
+"iso": "Ocul Surf",
+"jahr": "2025",
+"journal": "The ocular surface",
+"korr": [],
+"mesh": [
+"Eyelids",
+"Meibomian Glands",
+"Tears",
+"Humans",
+"Treatment Outcome",
+"Hyperthermia, Induced",
+"Meibomian Gland Dysfunction"
+],
+"pmcid": "",
+"pmid": "39986438",
+"quelle": "MED",
+"titel": "Efficacy of eyelid warming devices as first-step treatment in meibomian gland dysfunction: A systematic review with meta-analysis.",
+"typen": [
+"Meta-Analysis",
+"Systematic Review",
+"Journal Article"
+]
+},
 "pmid:39987124": {
 "autoren": "Mohammadi S, Fulop T, Khalil A, Ebrahimi S, Hasani M, Ziaei S, Farsi F, Mirtaheri E, Afsharianfar M, Heshmati J.",
 "doi": "10.1186/s12906-025-04819-9",
@@ -94661,6 +96175,32 @@
 "titel": "Physiologic concentrations of beta-lipotropin stimulate lipolysis in rabbit adipocytes.",
 "typen": [
 "Research Support, Non-U.S. Gov't",
+"Journal Article"
+]
+},
+"pmid:40005471": {
+"autoren": "Kawada K, Sato C, Ishida T, Nagao Y, Yamamoto T, Jobu K, Hamada Y, Izawa Ishizawa Y, Ishizawa K, Abe S.",
+"doi": "10.3390/medicina61020355",
+"iso": "Medicina (Kaunas)",
+"jahr": "2025",
+"journal": "Medicina (Kaunas, Lithuania)",
+"korr": [],
+"mesh": [
+"Humans",
+"Vitamin D",
+"Dietary Supplements",
+"Female",
+"Randomized Controlled Trials as Topic",
+"Rhinitis, Allergic"
+],
+"pmcid": "PMC11857834",
+"pmid": "40005471",
+"quelle": "MED",
+"titel": "Vitamin D Supplementation and Allergic Rhinitis: A Systematic Review and Meta-Analysis.",
+"typen": [
+"Meta-Analysis",
+"Systematic Review",
+"review-article",
 "Journal Article"
 ]
 },
@@ -96606,6 +98146,36 @@
 "Journal Article"
 ]
 },
+"pmid:40467388": {
+"autoren": "Wolffsohn JS, Travé-Huarte S, Bahra I, Finch C, Anyaegbu U, Garcia-Porta N, Kingsnorth A.",
+"doi": "10.1016/j.clae.2025.102453",
+"iso": "Cont Lens Anterior Eye",
+"jahr": "2025",
+"journal": "Contact lens & anterior eye : the journal of the British Contact Lens Association",
+"korr": [],
+"mesh": [
+"Tears",
+"Humans",
+"Dry Eye Syndromes",
+"Treatment Outcome",
+"Exercise Therapy",
+"Blinking",
+"Adult",
+"Aged",
+"Middle Aged",
+"Female",
+"Male",
+"Surveys and Questionnaires"
+],
+"pmcid": "",
+"pmid": "40467388",
+"quelle": "MED",
+"titel": "Optimisation of blinking exercises for dry eye disease.",
+"typen": [
+"Randomized Controlled Trial",
+"Journal Article"
+]
+},
 "pmid:40470618": {
 "autoren": "Bayat D, Azizi M, Behpour N, Tinsley GM.",
 "doi": "10.1080/15502783.2025.2513944",
@@ -97655,6 +99225,31 @@
 "titel": "Coronary atherosclerosis screening in asymptomatic adults using coronary artery calcium for cardiovascular prevention: a systematic review of randomised controlled trials and prospective cohorts.",
 "typen": [
 "research-article",
+"Systematic Review",
+"Journal Article"
+]
+},
+"pmid:40618891": {
+"autoren": "Lai YR, Liao YH, Huang L, Phuong Linh HB, Utami FA, Del Giudice MM, Ciprandi G, Chen YC.",
+"doi": "10.1016/j.jaip.2025.06.032",
+"iso": "J Allergy Clin Immunol Pract",
+"jahr": "2025",
+"journal": "The journal of allergy and clinical immunology. In practice",
+"korr": [],
+"mesh": [
+"Humans",
+"Quality of Life",
+"Rhinitis, Allergic, Seasonal",
+"Randomized Controlled Trials as Topic",
+"Polyphenols",
+"Rhinitis, Allergic"
+],
+"pmcid": "",
+"pmid": "40618891",
+"quelle": "MED",
+"titel": "Clinical Effects of Polyphenolic Compounds on Allergic Rhinitis: A Systematic Review and Meta-Analysis.",
+"typen": [
+"Meta-Analysis",
 "Systematic Review",
 "Journal Article"
 ]
@@ -99305,6 +100900,23 @@
 "typen": [
 "review-article",
 "Review",
+"Journal Article"
+]
+},
+"pmid:40878114": {
+"autoren": "Bakri S, Saleh R, Cayan S, Birowo P, Atmoko W, Zainal ATF, Makkaraka MAG, Agarwal A.",
+"doi": "10.5534/wjmh.250159",
+"iso": "World J Mens Health",
+"jahr": "2026",
+"journal": "The world journal of men's health",
+"korr": [],
+"mesh": [],
+"pmcid": "PMC13646325",
+"pmid": "40878114",
+"quelle": "MED",
+"titel": "Efficacy and Safety of Coenzyme Q10 in Idiopathic Male Infertility: A Systematic Review and Meta-Analysis of Randomized Trials.",
+"typen": [
+"research-article",
 "Journal Article"
 ]
 },
@@ -102143,6 +103755,36 @@
 "Meta-Analysis",
 "Systematic Review",
 "review-article",
+"Journal Article"
+]
+},
+"pmid:41330355": {
+"autoren": "Coleman CM, Wesselink AK, Yland JJ, Sommer GJ, Eisenberg ML, Bertisch SM, Rothman KJ, Hatch EE, Wise LA.",
+"doi": "10.1093/humrep/deaf228",
+"iso": "Hum Reprod",
+"jahr": "2026",
+"journal": "Human reproduction (Oxford, England)",
+"korr": [],
+"mesh": [
+"Humans",
+"Sperm Count",
+"Cross-Sectional Studies",
+"Sleep",
+"Sperm Motility",
+"Adult",
+"North America",
+"Male",
+"Semen Analysis",
+"Young Adult",
+"Self Report",
+"Sleep Wake Disorders",
+"Sleep Quality"
+],
+"pmcid": "",
+"pmid": "41330355",
+"quelle": "MED",
+"titel": "A North American preconception study of sleep health and semen quality.",
+"typen": [
 "Journal Article"
 ]
 },
@@ -105147,6 +106789,24 @@
 "Journal Article"
 ]
 },
+"pmid:41657584": {
+"autoren": "Yuan D, Liu Y, Chen Z, Hu Z, Li X, Zhang W, Mao K, Ma W, Lan L.",
+"doi": "10.3389/fmed.2025.1730505",
+"iso": "Front Med (Lausanne)",
+"jahr": "2025",
+"journal": "Frontiers in medicine",
+"korr": [],
+"mesh": [],
+"pmcid": "PMC12876241",
+"pmid": "41657584",
+"quelle": "MED",
+"titel": "Heat therapy for primary dysmenorrhea: a systematic review and meta-analysis.",
+"typen": [
+"Systematic Review",
+"systematic-review",
+"Journal Article"
+]
+},
 "pmid:41667089": {
 "autoren": "Martínez-González MA, Bes-Rastrollo M, Sayon-Orea C, Ruiz-Canela M, Timiraos J, Toledo E, Sorlí JV, Salas-Salvado J, Gómez-Gracia E, Fiol M, Shröeder H, Lapetra J, Serra-Majem L, Pintó X, Barbería-Latasa M, Ros E, Babio N, Ortega C, de la Torre R, Lamuela-Raventos RM, Estruch R.",
 "doi": "10.1093/eurheartj/ehaf1081",
@@ -106617,6 +108277,35 @@
 "Journal Article"
 ]
 },
+"pmid:41779026": {
+"autoren": "Schini M, Johansson H, Harvey NC, Lorentzon M, Liu E, Vandenput L, Leslie WD, Åkesson KE, Anderson FA, Azagra-Ledesma R, Bager CL, Beaudart C, Bischoff-Ferrari HA, Biver E, Bruyère O, Cauley JA, Center JR, Chapurlat R, Christiansen C, Cooper C, Crandall CJ, Cummings SR, da Silva JAP, Dawson-Hughes B, Diez-Perez A, Dufour AB, Eisman JA, Elders PJM, Ferrari S, Fujita Y, Fujiwara S, Glüer CC, Goldshtein I, Goltzman D, Gudnason V, Hall J, Hans D, Hoff M, Hollick RJ, Huisman M, Iki M, Ish-Shalom S, Jones G, Karlsson MK, Khosla S, Kiel DP, Koh WP, Koromani F, Kotowicz MA, Kröger H, Kwok T, Lamy O, Langhammer A, Larijani B, Lippuner K, McGuigan FEA, Mellström D, Merlijn T, Nguyen TV, Nordström A, Nordström P, Obermayer-Pietsch B, Ohlsson C, O'Neill TW, Orwoll ES, Pasco JA, Rivadeneira F, Schei B, Schott AM, Shiroma EJ, Siggeirsdottir K, Simonsick EM, Sornay-Rendu E, Sund R, Swart KM, Szulc P, Tamaki J, Torgerson DJ, van Schoor NM, van Staa TP, Vila J, Wareham NJ, Wright NC, Yoshimura N, Zillikens M, Zwart M, Kanis JA, McCloskey EV.",
+"doi": "10.1007/s00198-026-07853-6",
+"iso": "Osteoporos Int",
+"jahr": "2026",
+"journal": "Osteoporosis international : a journal established as result of cooperation between the European Foundation for Osteoporosis and the National Osteoporosis Foundation of the USA",
+"korr": [],
+"mesh": [
+"Femur Neck",
+"Humans",
+"Hip Fractures",
+"Risk Assessment",
+"Smoking",
+"Bone Density",
+"Middle Aged",
+"Female",
+"Male",
+"Osteoporotic Fractures"
+],
+"pmcid": "",
+"pmid": "41779026",
+"quelle": "MED",
+"titel": "A meta-analysis of smoking and fracture risk to update the FRAX® tool.",
+"typen": [
+"Meta-Analysis",
+"Review",
+"Journal Article"
+]
+},
 "pmid:41780731": {
 "autoren": "Ceglia L, Konieczynski E, Danico E, Trinquart L, Koethe B, Xiang Q, Fielding RA, Evans WJ, Shankaran M, Dawson-Hughes B.",
 "doi": "10.1016/j.ajcnut.2026.101257",
@@ -107946,6 +109635,32 @@
 "Meta-Analysis",
 "Comparative Study",
 "Systematic Review",
+"Journal Article"
+]
+},
+"pmid:41877472": {
+"autoren": "Vieira RJ, Sousa-Pinto B, Bousquet J, Schünemann HJ, Zuberbier T, Bognanni A, Togias A, Samolinski B, Valiulis A, Williams S, Bedbrook A, Czarlewski W, Torres MJ, Shamji MH, Morais-Almeida M, Canonica GW, Vecillas LL, Dykewicz MS, Jacomelli C, Klimek L, Leemann L, Lourenço O, Papadopoulos NG, Pereira AM, Savouré M, Toppila-Salmi SK, Ventura MT, Yepes-Nuñez JJ, Cruz AA, Ciprandi G, Gemicioglu B, Giovannini M, Gradauskiene B, Jartti T, Jeseňák M, Kuna P, Kvedariene V, Larenas-Linnemann DE, Latiff AHA, Mohammad Y, Ohta K, Mahesh PA, Pali-Schöll I, Pfaar O, Regateiro FS, Roche N, Taborda-Barata L, Ulrik CS, Viegi G, Zhang L, Haahtela T, Cherrez-Ojeda I, Ivancevich JC, Khaltaev N, Yorgancioglu A, Abdullah B, Al-Ahmad M, Al-Nesf MA, Amaral R, Asllani J, Bergmann KC, Bernstein JA, Blaiss MS, Toskala E, Carreiro-Martins P, Casale T, Cecchi L, Fiocchi A, Giuliano AFM, Christoff G, Cirule I, de Sousa JC, Costa EM, Devillier P, Hossny E, Iinuma T, Ispayeva Z, Julge K, Kaidashev I, Bennoor KS, Kraxner H, Kull I, Kulus M, Kupczyk M, Kurchenko A, La Grutta S, Miculinic N, Tuyet LLT, Lee SM, Montefort S, Moreira A, Mullol J, Nadif R, Nakonechna A, Neffen HE, Niedoszytko M, O'Hehir RE, Ogulur I, Okamoto Y, Olze H, Palomares O, Panzner P, Patella V, Pitsios C, Puggioni F, Quirce S, Ramonaité A, Repka-Ramirez MS, Roberts G, Robles-Velasco K, Rottem M, Salapatas M, Sastre J, Scichilone N, Sisul JC, Solé D, Soto-Martinez ME, Sova M, Tantilipikorn P, Todo-Bom A, Tsaryk V, Tsiligianni I, Urrutia-Pereira M, Valovirta E, Vasankari T, Wallace D, Wang Y, Worm M, Yusuf OM, Gil-Mata S, Marques-Cruz M, Mahboub B, Romano A, Aberer W, Artesani MC, Azzolini E, Barreto B, Bartra J, Becker S, Beghe B, Boner A, Borowiack E, Bouchard J, Brussino L, Buhl R, Catamerò F, Charpin D, Chavannes NH, Chełmińska M, Cheng L, Chkhartishvili E, Cho SH, Chong-Neto HJ, Chu DK, Cingi C, Compalati E, Costa RA, Cvetkovski B, Cardona V, D'Amato G, Davies JM, Di Bona D, Gonzalez Diaz SN, Dimou MV, Doulaptsi M, Ferreira-da-Silva R, Gawlik R, Calvo-Gil M, Gómez MR, Gotua M, Grigoreas C, Guzman MA, House R, Hyland M, Ierodiakonou D, Karavelia A, Keith P, Kisiel M, Kosak TS, Kosnik M, Koyuncu IV, Kritikos V, Litynska J, Lombardi C, Louis G, Luo X, Martini M, Meço C, Mesonjesi E, Mihaltan F, Moniuszko M, Naclerio RN, Neisinger S, Ollert M, Ordak M, Paoletti G, Parmelli E, Perdomo-Flores EA, Pereira H, Pérez JMF, Pham-Thi N, Prokopakis E, Ribeiro-Vaz I, Rolla G, Romantowski J, Rombaux P, Rouadi PW, Ryan D, Sadowska E, Sakurai D, Salameh L, Serrano E, Da Silva J, Soyka MB, Specjalski K, Tomic-Spiric V, Stevanovic K, Subramaniam A, Thomander T, Tong W, Vachova M, van Hage M, Wagenmann M, Ko FWS, Werminghaus P, Xepapadaki PV, Xiang YK, Yang Q, Zhang H, Zuberbier J, Fonseca JA.",
+"doi": "10.1111/all.70305",
+"iso": "Allergy",
+"jahr": "2026",
+"journal": "Allergy",
+"korr": [],
+"mesh": [
+"Humans",
+"Asthma",
+"Histamine Antagonists",
+"Anti-Allergic Agents",
+"Administration, Oral",
+"Practice Guidelines as Topic",
+"Rhinitis, Allergic"
+],
+"pmcid": "PMC13256267",
+"pmid": "41877472",
+"quelle": "MED",
+"titel": "Allergic Rhinitis and Its Impact on Asthma (ARIA)-EAACI Guidelines-2024-2025 Revision: Part II-Guidelines on Oral and Ocular Treatments.",
+"typen": [
+"other",
+"Practice Guideline",
 "Journal Article"
 ]
 },
@@ -120735,6 +122450,23 @@
 "Journal Article"
 ]
 },
+"pmid:42658561": {
+"autoren": "Tran TTH, Dao TD, Doan XL.",
+"doi": "10.1177/19458924261461323",
+"iso": "Am J Rhinol Allergy",
+"jahr": "2026",
+"journal": "American journal of rhinology & allergy",
+"korr": [],
+"mesh": [],
+"pmcid": "",
+"pmid": "42658561",
+"quelle": "MED",
+"titel": "Evidence Synthesis of Probiotic Supplementation for Allergic Rhinitis in Adults: A Systematic Review and Network Meta-Analysis.",
+"typen": [
+"Review",
+"Journal Article"
+]
+},
 "pmid:42660124": {
 "autoren": "Petersen MC, Smith GI, Farabi SS, Palacios HH, Shankaran M, Hellerstein MK, Patterson BW, Klein S.",
 "doi": "10.1016/j.cmet.2026.07.020",
@@ -132898,6 +134630,37 @@
 "titel": "Dose-dependent effects of Cerebrolysin on EEG and short-term memory of healthy volunteers during control and hyperventilation induced cerebral ischemia.",
 "typen": [
 "Clinical Trial",
+"Randomized Controlled Trial",
+"Journal Article"
+]
+},
+"pmid:9731851": {
+"autoren": "Thys-Jacobs S, Starkey P, Bernstein D, Tian J.",
+"doi": "10.1016/s0002-9378(98)70377-1",
+"iso": "Am J Obstet Gynecol",
+"jahr": "1998",
+"journal": "American journal of obstetrics and gynecology",
+"korr": [],
+"mesh": [
+"Humans",
+"Premenstrual Syndrome",
+"Calcium Carbonate",
+"Prospective Studies",
+"Double-Blind Method",
+"Menstruation",
+"Adolescent",
+"Adult",
+"Middle Aged",
+"Female"
+],
+"pmcid": "",
+"pmid": "9731851",
+"quelle": "MED",
+"titel": "Calcium carbonate and the premenstrual syndrome: effects on premenstrual and menstrual symptoms. Premenstrual Syndrome Study Group.",
+"typen": [
+"Clinical Trial",
+"Research Support, Non-U.S. Gov't",
+"Multicenter Study",
 "Randomized Controlled Trial",
 "Journal Article"
 ]
