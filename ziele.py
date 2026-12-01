@@ -35,6 +35,16 @@ ZIELE = {
     'prostata': r'prostata|harndrang|blase',
     'fettleber': r'fettleber|leberfett|masld|nafld',
     'cholesterin-senken': r'cholesterin|\bldl\b|lipoprotein',
+    'eisenmangel': r'eisenmangel|ferritin',
+    'winterblues': r'winterblues|winterdepression|saisonal',
+    'erkaeltung': r'erkältung|schnupfen|husten',
+    'muskelkater': r'muskelkater',
+    'wadenkraempfe': r'wadenkr|muskelkrampf|krämpfe',
+    'verstopfung': r'verstopfung|obstipation',
+    'sodbrennen': r'sodbrennen|reflux',
+    'knieschmerzen': r'knie|gonarthrose',
+    'nackenschmerzen': r'nackenschmerz|nacken',
+    'rueckenschmerzen': r'rückenschmerz|kreuzschmerz|hexenschuss',
 }
 MAX = 30
 # Warnseiten (Anabolika, SARMs) und Aromatasehemmer passen nur über Stichwörter, nicht inhaltlich – nie listen.

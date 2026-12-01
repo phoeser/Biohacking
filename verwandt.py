@@ -92,8 +92,23 @@ for p in sorted(glob.glob('problem/*.html') + glob.glob('vergleich/*.html') + gl
         for b in ziel:
             if a < b: MIT[(a, b)] += 1
     if not p.startswith('tipp/'):
+        # Rang (seit 01.12.2026, mit den Alltagsseiten wurden es mehr Fragen als Plätze): direkter Vergleich des
+        # Themas zuerst, dann Frageseiten, die das Thema im Text oder in „Was die Datenbank dazu sagt“ behandeln,
+        # dann Frageseiten, die es nur im Kasten „Weitere Themen dazu“ führen, zuletzt Sammelübersichten.
+        ohne_kasten = re.sub(r'<!-- ziele:start -->.*?<!-- ziele:end -->', '', s, flags=re.S)
+        im_text = set(re.findall(r'href="/?thema/([^"#/]+)\.html"', ohne_kasten))
+        slug = os.path.basename(p)[:-5]
         for a in ziel:
-            FRAGEN[a].append(('/' + p, kurz(titel(s))))
+            if p.startswith('vergleich/'):
+                rang = 0 if a in slug.split('-vs-') or slug.startswith(a + '-vs-') or slug.endswith('-vs-' + a) else 3
+            else:
+                rang = 1 if a in im_text else 2
+            # innerhalb eines Rangs: je früher die Seite das Thema nennt, desto zentraler ist es dort
+            m = re.search(r'href="/?thema/%s\.html"' % re.escape(a), ohne_kasten)
+            pos = round(m.start() / max(len(ohne_kasten), 1), 3) if m else 1.0
+            FRAGEN[a].append((rang, pos, '/' + p, kurz(titel(s))))
+for a in FRAGEN:
+    FRAGEN[a] = [(u, t) for _, _, u, t in sorted(FRAGEN[a])]
 
 # ---- Textähnlichkeit ------------------------------------------------------
 from sklearn.feature_extraction.text import TfidfVectorizer
@@ -148,7 +163,7 @@ def baue(a, s):
     for url, t in FRAGEN.get(a, []):
         if url not in gesehen and t:
             gesehen.add(url); fragen.append((url, t))
-    fragen = fragen[:4]
+    fragen = fragen[:6]
     if not auswahl and not fragen:
         return ''
     z = ['    ' + START]

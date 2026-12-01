@@ -5,7 +5,7 @@
 > BK-Score, der den WISSENSSTAND bewertet (nicht die Substanz).
 > Betrieben von Paul Hoeser. Begleitender Podcast "Biohacking Kompakt" mit den
 > KI-Stimmen Paul & Paula, vollstaendig KI-produziert, redaktionell verantwortet.
-> Grundlage: ueber 4.400 ausgewertete Studien (rund 1.500 randomisierte Studien, ueber
+> Grundlage: ueber 4.500 ausgewertete Studien (rund 1.500 randomisierte Studien, ueber
 > 1.000 Meta-Analysen) und ueber 900 Leitlinien, Behoerden- und Rechtsquellen (Stand 30.11.2026).
 
 ## Über die Seite
@@ -182,6 +182,16 @@ Inhalte sind Information, kein medizinischer Rat.
 - [Dauerstress und innere Unruhe – was hilft?](https://biohackingkompakt.de/problem/stress-anspannung.html): Dauerstress und innere Unruhe: was Bewegung, Atemübungen und Meditation nachweislich bringen und was Ashwagandha, L-Theanin und Rhodiola leisten können.
 - [Blähbauch und Verdauungsprobleme – was hilft?](https://biohackingkompakt.de/problem/verdauung-blaehbauch.html): Blähbauch, Bauchschmerzen, wechselnder Stuhl: Was Low-FODMAP, Flohsamen, Bewegung, Probiotika, Pfefferminzöl und Darmtests nachweislich bringen.
 - [Wechseljahresbeschwerden – was ist belegt?](https://biohackingkompakt.de/problem/wechseljahre.html): Hitzewallungen, Schlaf, Stimmung, Knochen: Was Hormontherapie, hormonfreie Mittel, Krafttraining und Supplemente in den Wechseljahren nachweislich leisten.
+- [Rückenschmerzen und Hexenschuss – was hilft?](https://biohackingkompakt.de/problem/rueckenschmerzen.html): Rückenschmerzen und Hexenschuss: warum Bewegung besser hilft als Bettruhe, was Wärme und Training bringen und wann ein Arztbesuch dringend ist.
+- [Nackenschmerzen und verspannter Nacken – was hilft?](https://biohackingkompakt.de/problem/nackenschmerzen.html): Nackenschmerzen: warum gezieltes Krafttraining am besten belegt ist, was Wärme, Massage und Ergonomie bringen und welche Warnzeichen ärztlich gehören.
+- [Knieschmerzen und Kniearthrose – was hilft?](https://biohackingkompakt.de/problem/knieschmerzen.html): Knieschmerzen und Kniearthrose: warum Training und Abnehmen am meisten bringen, was Spritzen und Arthroskopie leisten und wann du zum Arzt solltest.
+- [Sodbrennen und Reflux – was hilft?](https://biohackingkompakt.de/problem/sodbrennen.html): Sodbrennen: Warum Abnehmen, frühes Abendessen, ein erhöhtes Kopfteil und die Linksseitenlage wirken und was Alginate und Säureblocker leisten.
+- [Verstopfung – was hilft?](https://biohackingkompakt.de/problem/verstopfung.html): Verstopfung lösen: was Flohsamenschalen, Kiwi und Pflaumen leisten, wann mehr Trinken hilft und warum sich der Darm kaum an Abführmittel gewöhnt.
+- [Nächtliche Wadenkrämpfe – was hilft?](https://biohackingkompakt.de/problem/wadenkraempfe.html): Wadenkrämpfe nachts: Dehnen hilft akut und vorbeugend, Magnesium kaum. Was Medikamente, Flüssigkeit, Gurkenwasser, Vitamin K2 und Chinin zeigen.
+- [Muskelkater – was hilft?](https://biohackingkompakt.de/problem/muskelkater.html): Muskelkater: woher er kommt, wie lange er dauert, ob du trotzdem trainieren kannst und was Massage, Kälte, Wärme und Supplements laut Studien bringen.
+- [Erkältung – was hilft?](https://biohackingkompakt.de/problem/erkaeltung.html): Erkältung: was die Dauer laut Studien verkürzt, von Salzwasser-Nasenspray über Honig bis Zink, was Vitamin C und D bringen und wann du zum Arzt solltest.
+- [Winterblues – was hilft?](https://biohackingkompakt.de/problem/winterblues.html): Winterblues oder Winterdepression: was Licht am Morgen, Lichttherapie, Bewegung und ein fester Schlafrhythmus bringen und was Vitamin D wirklich kann.
+- [Eisenmangel erkennen – was hilft?](https://biohackingkompakt.de/problem/eisenmangel.html): Eisenmangel: welche Symptome typisch sind, wie du Ferritin und Transferrinsättigung liest, warum die Ursache zählt und was Ernährung und Eisen leisten.
 
 ## Themen (Supplements, Peptide, Behandlungen)
 

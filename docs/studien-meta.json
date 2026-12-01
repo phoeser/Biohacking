@@ -3738,6 +3738,7 @@
 "Journal Article"
 ]
 },
+"doi:10.1016/s1088-3371(98)00011-4": {},
 "doi:10.1016/s2213-8587(26)00119-1": {
 "autoren": "Varady KA, Chow LS, Peterson CM.",
 "doi": "10.1016/s2213-8587(26)00119-1",
@@ -9863,6 +9864,7 @@
 "Journal Article"
 ]
 },
+"doi:10.25259/jcas_56_2025": {},
 "doi:10.26355/eurrev_202601_37647": {
 "autoren": "Konno H, Naganuma K, Kamada Y.",
 "doi": "10.26355/eurrev_202601_37647",
@@ -11548,6 +11550,7 @@
 "Journal Article"
 ]
 },
+"doi:10.4172/2329-8847.1000166": {},
 "doi:10.4236/health.2013.53053": {},
 "doi:10.5177/ntvt.2012.12.12192": {
 "autoren": "Gambon DL, Brand HS, Veerman EC.",
@@ -13429,6 +13432,41 @@
 "titel": "Does desensitization to hexarelin occur?",
 "typen": [
 "Clinical Trial",
+"Journal Article"
+]
+},
+"pmid:10999016": {
+"autoren": "Hurrell RF, Reddy M, Cook JD.",
+"doi": "10.1017/s0007114599000537",
+"iso": "Br J Nutr",
+"jahr": "1999",
+"journal": "The British journal of nutrition",
+"korr": [],
+"mesh": [
+"Erythrocytes",
+"Milk",
+"Animals",
+"Humans",
+"Iron",
+"Phenols",
+"Intestinal Absorption",
+"Dose-Response Relationship, Drug",
+"Beverages",
+"Coffee",
+"Tea",
+"Bread",
+"Adult",
+"Female",
+"Male"
+],
+"pmcid": "",
+"pmid": "10999016",
+"quelle": "MED",
+"titel": "Inhibition of non-haem iron absorption in man by polyphenolic-containing beverages.",
+"typen": [
+"Comparative Study",
+"Clinical Trial",
+"Research Support, Non-U.S. Gov't",
 "Journal Article"
 ]
 },
@@ -15340,6 +15378,40 @@
 "Journal Article"
 ]
 },
+"pmid:12110735": {
+"autoren": "Moseley JB, O'Malley K, Petersen NJ, Menke TJ, Brody BA, Kuykendall DH, Hollingsworth JC, Ashton CM, Wray NP.",
+"doi": "10.1056/nejmoa013259",
+"iso": "N Engl J Med",
+"jahr": "2002",
+"journal": "The New England journal of medicine",
+"korr": [],
+"mesh": [
+"Humans",
+"Osteoarthritis, Knee",
+"Pain",
+"Arthroscopy",
+"Treatment Failure",
+"Walking",
+"Debridement",
+"Double-Blind Method",
+"Placebo Effect",
+"Aged",
+"Middle Aged",
+"Female",
+"Male",
+"Therapeutic Irrigation"
+],
+"pmcid": "",
+"pmid": "12110735",
+"quelle": "MED",
+"titel": "A controlled trial of arthroscopic surgery for osteoarthritis of the knee.",
+"typen": [
+"Clinical Trial",
+"Randomized Controlled Trial",
+"Research Support, U.S. Gov't, Non-P.H.S.",
+"Journal Article"
+]
+},
 "pmid:12117397": {
 "autoren": "Rossouw JE, Anderson GL, Prentice RL, LaCroix AZ, Kooperberg C, Stefanick ML, Jackson RD, Beresford SA, Howard BV, Johnson KC, Kotchen JM, Ockene J, Writing Group for the Women's Health Initiative Investigators.",
 "doi": "10.1001/jama.288.3.321",
@@ -16528,6 +16600,33 @@
 "Research Support, Non-U.S. Gov't",
 "Multicenter Study",
 "Randomized Controlled Trial",
+"Journal Article"
+]
+},
+"pmid:12617692": {
+"autoren": "Cheung K, Hume P, Maxwell L.",
+"doi": "10.2165/00007256-200333020-00005",
+"iso": "Sports Med",
+"jahr": "2003",
+"journal": "Sports medicine (Auckland, N.Z.)",
+"korr": [],
+"mesh": [
+"Muscle, Skeletal",
+"Humans",
+"Muscular Diseases",
+"Athletic Injuries",
+"Recurrence",
+"Exercise",
+"Time Factors",
+"Sports"
+],
+"pmcid": "",
+"pmid": "12617692",
+"quelle": "MED",
+"titel": "Delayed onset muscle soreness : treatment strategies and performance factors.",
+"typen": [
+"Research Support, Non-U.S. Gov't",
+"Review",
 "Journal Article"
 ]
 },
@@ -19736,6 +19835,33 @@
 "Journal Article"
 ]
 },
+"pmid:15654804": {
+"autoren": "Müller-Lissner SA, Kamm MA, Scarpignato C, Wald A.",
+"doi": "10.1111/j.1572-0241.2005.40885.x",
+"iso": "Am J Gastroenterol",
+"jahr": "2005",
+"journal": "The American journal of gastroenterology",
+"korr": [],
+"mesh": [
+"Colon",
+"Humans",
+"Chronic Disease",
+"Constipation",
+"Gonadal Steroid Hormones",
+"Cathartics",
+"Gastrointestinal Transit",
+"Diet",
+"Life Style"
+],
+"pmcid": "",
+"pmid": "15654804",
+"quelle": "MED",
+"titel": "Myths and misconceptions about chronic constipation.",
+"typen": [
+"Review",
+"Journal Article"
+]
+},
 "pmid:15699539": {
 "autoren": "Laferrère B, Abraham C, Russell CD, Bowers CY.",
 "doi": "10.1210/jc.2004-1719",
@@ -20019,6 +20145,36 @@
 "typen": [
 "Research Support, Non-U.S. Gov't",
 "research-article",
+"Journal Article"
+]
+},
+"pmid:15800134": {
+"autoren": "Golden RN, Gaynes BN, Ekstrom RD, Hamer RM, Jacobsen FM, Suppes T, Wisner KL, Nemeroff CB.",
+"doi": "10.1176/appi.ajp.162.4.656",
+"iso": "Am J Psychiatry",
+"jahr": "2005",
+"journal": "The American journal of psychiatry",
+"korr": [],
+"mesh": [
+"Humans",
+"Psychotropic Drugs",
+"Placebos",
+"Treatment Outcome",
+"Phototherapy",
+"Mood Disorders",
+"Depressive Disorder",
+"Seasonal Affective Disorder",
+"Research Design",
+"Adult",
+"Randomized Controlled Trials as Topic"
+],
+"pmcid": "",
+"pmid": "15800134",
+"quelle": "MED",
+"titel": "The efficacy of light therapy in the treatment of mood disorders: a review and meta-analysis of the evidence.",
+"typen": [
+"Meta-Analysis",
+"Comparative Study",
 "Journal Article"
 ]
 },
@@ -21347,6 +21503,44 @@
 "Research Support, N.I.H., Extramural"
 ]
 },
+"pmid:16393212": {
+"autoren": "Fujiwara Y, Machida A, Watanabe Y, Shiba M, Tominaga K, Watanabe T, Oshitani N, Higuchi K, Arakawa T.",
+"doi": "10.1111/j.1572-0241.2005.00354.x",
+"iso": "Am J Gastroenterol",
+"jahr": "2005",
+"journal": "The American journal of gastroenterology",
+"korr": [],
+"mesh": [
+"Humans",
+"Gastroesophageal Reflux",
+"Esophagitis, Peptic",
+"Severity of Illness Index",
+"Confidence Intervals",
+"Probability",
+"Odds Ratio",
+"Risk Assessment",
+"Case-Control Studies",
+"Follow-Up Studies",
+"Beds",
+"Eating",
+"Time Factors",
+"Reference Values",
+"Adult",
+"Aged",
+"Middle Aged",
+"Female",
+"Male"
+],
+"pmcid": "",
+"pmid": "16393212",
+"quelle": "MED",
+"titel": "Association between dinner-to-bed time and gastro-esophageal reflux disease.",
+"typen": [
+"Comparative Study",
+"Research Support, Non-U.S. Gov't",
+"Journal Article"
+]
+},
 "pmid:16399214": {
 "autoren": "Vitiello MV, Moe KE, Merriam GR, Mazzoni G, Buchner DH, Schwartz RS.",
 "doi": "10.1016/j.neurobiolaging.2005.01.010",
@@ -21885,6 +22079,38 @@
 "Journal Article"
 ]
 },
+"pmid:16531187": {
+"autoren": "Maroon JC, Bost JW.",
+"doi": "10.1016/j.surneu.2005.10.023",
+"iso": "Surg Neurol",
+"jahr": "2006",
+"journal": "Surgical neurology",
+"korr": [],
+"mesh": [
+"Humans",
+"Arthralgia",
+"Back Pain",
+"Neck Pain",
+"Inflammation",
+"Fatty Acids, Omega-3",
+"Dinoprostone",
+"Alprostadil",
+"Anti-Inflammatory Agents, Non-Steroidal",
+"Inflammation Mediators",
+"Cyclooxygenase Inhibitors",
+"Treatment Outcome",
+"Intervertebral Disc Displacement",
+"Surveys and Questionnaires"
+],
+"pmcid": "",
+"pmid": "16531187",
+"quelle": "MED",
+"titel": "Omega-3 fatty acids (fish oil) as an anti-inflammatory: an alternative to nonsteroidal anti-inflammatory drugs for discogenic pain.",
+"typen": [
+"Clinical Trial",
+"Journal Article"
+]
+},
 "pmid:16538529": {
 "autoren": "Ingle JN, Suman VJ, Mailliard JA, Kugler JW, Krook JE, Michalak JC, Pisansky TM, Wold LE, Donohue JH, Goetz MP, Perez EA.",
 "doi": "10.1007/s10549-005-9152-1",
@@ -22207,6 +22433,43 @@
 "Research Support, Non-U.S. Gov't",
 "Journal Article",
 "Research Support, N.I.H., Extramural"
+]
+},
+"pmid:16648320": {
+"autoren": "Lam RW, Levitt AJ, Levitan RD, Enns MW, Morehouse R, Michalak EE, Tam EM.",
+"doi": "10.1176/ajp.2006.163.5.805",
+"iso": "Am J Psychiatry",
+"jahr": "2006",
+"journal": "The American journal of psychiatry",
+"korr": [],
+"mesh": [
+"Humans",
+"Fluoxetine",
+"Treatment Outcome",
+"Combined Modality Therapy",
+"Phototherapy",
+"Double-Blind Method",
+"Seasonal Affective Disorder",
+"Psychiatric Status Rating Scales",
+"Seasons",
+"Diagnostic and Statistical Manual of Mental Disorders",
+"Adult",
+"Patient Satisfaction",
+"Canada",
+"Female",
+"Male",
+"Selective Serotonin Reuptake Inhibitors"
+],
+"pmcid": "",
+"pmid": "16648320",
+"quelle": "MED",
+"titel": "The Can-SAD study: a randomized controlled trial of the effectiveness of light therapy and fluoxetine in patients with winter seasonal affective disorder.",
+"typen": [
+"Comparative Study",
+"Research Support, Non-U.S. Gov't",
+"Multicenter Study",
+"Randomized Controlled Trial",
+"Journal Article"
 ]
 },
 "pmid:16671579": {
@@ -22604,6 +22867,38 @@
 "pmid": "16845694",
 "quelle": "MED",
 "titel": "Randomized clinical trial of the influence of local water-filtered infrared A irradiation on wound healing after abdominal surgery.",
+"typen": [
+"Research Support, Non-U.S. Gov't",
+"Randomized Controlled Trial",
+"Journal Article"
+]
+},
+"pmid:16847171": {
+"autoren": "Miller TR, Wagner JD, Baack BR, Eisbach KJ.",
+"doi": "10.1001/archfaci.8.4.252",
+"iso": "Arch Facial Plast Surg",
+"jahr": "2006",
+"journal": "Archives of facial plastic surgery",
+"korr": [],
+"mesh": [
+"Skin",
+"Humans",
+"Erythema",
+"Postoperative Complications",
+"Carbon Dioxide",
+"Copper",
+"Oligopeptides",
+"Administration, Topical",
+"Follow-Up Studies",
+"Aged",
+"Middle Aged",
+"Laser Therapy",
+"Dermatologic Surgical Procedures"
+],
+"pmcid": "",
+"pmid": "16847171",
+"quelle": "MED",
+"titel": "Effects of topical copper tripeptide complex on CO2 laser-resurfaced skin.",
 "typen": [
 "Research Support, Non-U.S. Gov't",
 "Randomized Controlled Trial",
@@ -25407,6 +25702,34 @@
 "Research Support, N.I.H., Extramural"
 ]
 },
+"pmid:18163419": {
+"autoren": "Andersen LL, Kjaer M, Søgaard K, Hansen L, Kryger AI, Sjøgaard G.",
+"doi": "10.1002/art.23256",
+"iso": "Arthritis Rheum",
+"jahr": "2008",
+"journal": "Arthritis and rheumatism",
+"korr": [],
+"mesh": [
+"Humans",
+"Neck Pain",
+"Occupational Diseases",
+"Chronic Disease",
+"Exercise Therapy",
+"Adult",
+"Middle Aged",
+"Female"
+],
+"pmcid": "",
+"pmid": "18163419",
+"quelle": "MED",
+"titel": "Effect of two contrasting types of physical exercise on chronic neck muscle pain.",
+"typen": [
+"Comparative Study",
+"Research Support, Non-U.S. Gov't",
+"Randomized Controlled Trial",
+"Journal Article"
+]
+},
 "pmid:18187367": {
 "autoren": "Shah NL, Zacharias I, Khettry U, Afdhal N, Gordon FD.",
 "doi": "10.1016/j.cgh.2007.11.010",
@@ -27280,6 +27603,33 @@
 "Case Reports"
 ]
 },
+"pmid:18843608": {
+"autoren": "Linde K, Berner MM, Kriston L.",
+"doi": "10.1002/14651858.cd000448.pub3",
+"iso": "Cochrane Database Syst Rev",
+"jahr": "2008",
+"journal": "The Cochrane database of systematic reviews",
+"korr": [],
+"mesh": [
+"Humans",
+"Hypericum",
+"Antidepressive Agents",
+"Plant Extracts",
+"Phytotherapy",
+"Depressive Disorder",
+"Adult",
+"Randomized Controlled Trials as Topic"
+],
+"pmcid": "PMC7032678",
+"pmid": "18843608",
+"quelle": "MED",
+"titel": "St John's wort for major depression.",
+"typen": [
+"Systematic Review",
+"systematic-review",
+"Journal Article"
+]
+},
 "pmid:18843638": {
 "autoren": "Khadilkar A, Odebiyi DO, Brosseau L, Wells GA.",
 "doi": "10.1002/14651858.cd003008.pub3",
@@ -28232,6 +28582,22 @@
 "Research Support, N.I.H., Extramural"
 ]
 },
+"pmid:19251079": {
+"autoren": "Carroll LJ, Hogg-Johnson S, van der Velde G, Haldeman S, Holm LW, Carragee EJ, Hurwitz EL, Côté P, Nordin M, Peloso PM, Guzman J, Cassidy JD.",
+"doi": "10.1016/j.jmpt.2008.11.013",
+"iso": "J Manipulative Physiol Ther",
+"jahr": "2009",
+"journal": "Journal of manipulative and physiological therapeutics",
+"korr": [],
+"mesh": [],
+"pmcid": "",
+"pmid": "19251079",
+"quelle": "MED",
+"titel": "Course and prognostic factors for neck pain in the general population: results of the Bone and Joint Decade 2000-2010 Task Force on Neck Pain and Its Associated Disorders.",
+"typen": [
+"Journal Article"
+]
+},
 "pmid:19260845": {
 "autoren": "Zenico T, Cicero AF, Valmorri L, Mercuriali M, Bercovich E.",
 "doi": "10.1111/j.1439-0272.2008.00892.x",
@@ -28537,6 +28903,45 @@
 "quelle": "MED",
 "titel": "Microcalorimetric study of human blood lymphocytes culture at presence of copper, cadmium and prostamax.",
 "typen": [
+"Journal Article"
+]
+},
+"pmid:19362552": {
+"autoren": "Reimer C, Søndergaard B, Hilsted L, Bytzer P.",
+"doi": "10.1053/j.gastro.2009.03.058",
+"iso": "Gastroenterology",
+"jahr": "2009",
+"journal": "Gastroenterology",
+"korr": [],
+"mesh": [
+"Gastric Mucosa",
+"Gastric Acid",
+"Humans",
+"Gastroesophageal Reflux",
+"Dyspepsia",
+"Heartburn",
+"Treatment Outcome",
+"Drug Administration Schedule",
+"Severity of Illness Index",
+"Double-Blind Method",
+"Time Factors",
+"Reference Values",
+"Adolescent",
+"Adult",
+"Middle Aged",
+"Female",
+"Male",
+"Proton Pump Inhibitors",
+"Young Adult",
+"Esomeprazole"
+],
+"pmcid": "",
+"pmid": "19362552",
+"quelle": "MED",
+"titel": "Proton-pump inhibitor therapy induces acid-related symptoms in healthy volunteers after withdrawal of therapy.",
+"typen": [
+"Research Support, Non-U.S. Gov't",
+"Randomized Controlled Trial",
 "Journal Article"
 ]
 },
@@ -30006,6 +30411,33 @@
 "Research Support, Non-U.S. Gov't",
 "Multicenter Study",
 "Randomized Controlled Trial",
+"Journal Article"
+]
+},
+"pmid:19997012": {
+"autoren": "Miller KC, Mack GW, Knight KL, Hopkins JT, Draper DO, Fields PJ, Hunter I.",
+"doi": "10.1249/mss.0b013e3181c0647e",
+"iso": "Med Sci Sports Exerc",
+"jahr": "2010",
+"journal": "Medicine and science in sports and exercise",
+"korr": [],
+"mesh": [
+"Humans",
+"Muscle Cramp",
+"Dehydration",
+"Electrolytes",
+"Acetic Acid",
+"Electric Stimulation",
+"Male",
+"Young Adult"
+],
+"pmcid": "",
+"pmid": "19997012",
+"quelle": "MED",
+"titel": "Reflex inhibition of electrically induced muscle cramps in hypohydrated humans.",
+"typen": [
+"Comparative Study",
+"Research Support, Non-U.S. Gov't",
 "Journal Article"
 ]
 },
@@ -31812,6 +32244,34 @@
 "Journal Article"
 ]
 },
+"pmid:20556780": {
+"autoren": "Dahm KT, Brurberg KG, Jamtvedt G, Hagen KB.",
+"doi": "10.1002/14651858.cd007612.pub2",
+"iso": "Cochrane Database Syst Rev",
+"jahr": "2010",
+"journal": "The Cochrane database of systematic reviews",
+"korr": [],
+"mesh": [
+"Humans",
+"Low Back Pain",
+"Sciatica",
+"Bed Rest",
+"Exercise",
+"Exercise Therapy",
+"Patient Education as Topic",
+"Randomized Controlled Trials as Topic"
+],
+"pmcid": "PMC12161166",
+"pmid": "20556780",
+"quelle": "MED",
+"titel": "Advice to rest in bed versus advice to stay active for acute low-back pain and sciatica.",
+"typen": [
+"Meta-Analysis",
+"Systematic Review",
+"systematic-review",
+"Journal Article"
+]
+},
 "pmid:20564425": {
 "autoren": "Armakolas A, Philippou A, Panteleakou Z, Nezos A, Sourla A, Petraki C, Koutsilieris M.",
 "doi": "10.1002/pros.21158",
@@ -32228,6 +32688,40 @@
 "typen": [
 "Clinical Trial",
 "Randomized Controlled Trial",
+"Journal Article"
+]
+},
+"pmid:20721598": {
+"autoren": "Hostynek JJ, Dreher F, Maibach HI.",
+"doi": "10.1007/s00011-010-0238-9",
+"iso": "Inflamm Res",
+"jahr": "2011",
+"journal": "Inflammation research : official journal of the European Histamine Research Society ... [et al.]",
+"korr": [],
+"mesh": [
+"Skin",
+"Animals",
+"Humans",
+"Inflammation",
+"Copper",
+"Acetates",
+"Oligopeptides",
+"Anti-Inflammatory Agents",
+"Administration, Cutaneous",
+"Molecular Structure",
+"Permeability",
+"Adult",
+"Middle Aged",
+"Female",
+"Male",
+"Young Adult"
+],
+"pmcid": "PMC3016279",
+"pmid": "20721598",
+"quelle": "MED",
+"titel": "Human skin penetration of a copper tripeptide in vitro as a function of skin layer.",
+"typen": [
+"research-article",
 "Journal Article"
 ]
 },
@@ -33077,6 +33571,35 @@
 "titel": "Increased running speed and previous cramps rather than dehydration or serum sodium changes predict exercise-associated muscle cramping: a prospective cohort study in 210 Ironman triathletes.",
 "typen": [
 "Research Support, Non-U.S. Gov't",
+"Journal Article"
+]
+},
+"pmid:21177034": {
+"autoren": "Andersen LL, Saervoll CA, Mortensen OS, Poulsen OM, Hannerz H, Zebis MK.",
+"doi": "10.1016/j.pain.2010.11.016",
+"iso": "Pain",
+"jahr": "2011",
+"journal": "Pain",
+"korr": [],
+"mesh": [
+"Humans",
+"Shoulder Pain",
+"Neck Pain",
+"Exercise Therapy",
+"Adult",
+"Middle Aged",
+"Female",
+"Male",
+"Resistance Training"
+],
+"pmcid": "",
+"pmid": "21177034",
+"quelle": "MED",
+"titel": "Effectiveness of small daily amounts of progressive resistance training for frequent neck/shoulder pain: randomised controlled trial.",
+"typen": [
+"Comparative Study",
+"Research Support, Non-U.S. Gov't",
+"Randomized Controlled Trial",
 "Journal Article"
 ]
 },
@@ -34616,6 +35139,31 @@
 "Research Support, N.I.H., Extramural"
 ]
 },
+"pmid:21735398": {
+"autoren": "Herbert RD, de Noronha M, Kamper SJ.",
+"doi": "10.1002/14651858.cd004577.pub3",
+"iso": "Cochrane Database Syst Rev",
+"jahr": "2011",
+"journal": "The Cochrane database of systematic reviews",
+"korr": [],
+"mesh": [
+"Humans",
+"Muscular Diseases",
+"Pain",
+"Exercise",
+"Muscle Stretching Exercises",
+"Randomized Controlled Trials as Topic"
+],
+"pmcid": "",
+"pmid": "21735398",
+"quelle": "MED",
+"titel": "Stretching to prevent or reduce muscle soreness after exercise.",
+"typen": [
+"Meta-Analysis",
+"Systematic Review",
+"Journal Article"
+]
+},
 "pmid:21739343": {
 "autoren": "Grundlingh J, Dargan PI, El-Zanfaly M, Wood DM.",
 "doi": "10.1007/s13181-011-0162-6",
@@ -35939,6 +36487,40 @@
 "Research Support, N.I.H., Extramural"
 ]
 },
+"pmid:22157068": {
+"autoren": "Garrison SR, Dormuth CR, Morrow RL, Carney GA, Khan KM.",
+"doi": "10.1001/archinternmed.2011.1029",
+"iso": "Arch Intern Med",
+"jahr": "2012",
+"journal": "Archives of internal medicine",
+"korr": [],
+"mesh": [
+"Humans",
+"Muscle Cramp",
+"Sleep-Wake Transition Disorders",
+"Quinine",
+"Adrenergic beta-Agonists",
+"Muscle Relaxants, Central",
+"Sodium Channel Blockers",
+"Hydroxymethylglutaryl-CoA Reductase Inhibitors",
+"Proportional Hazards Models",
+"Databases, Factual",
+"Middle Aged",
+"Canada",
+"Sodium Chloride Symporter Inhibitors",
+"Sodium Potassium Chloride Symporter Inhibitors",
+"Drug Prescriptions",
+"Confounding Factors, Epidemiologic"
+],
+"pmcid": "",
+"pmid": "22157068",
+"quelle": "MED",
+"titel": "Nocturnal leg cramps and prescription use that precedes them: a sequence symmetry analysis.",
+"typen": [
+"Research Support, Non-U.S. Gov't",
+"Journal Article"
+]
+},
 "pmid:22164761": {
 "autoren": "Gaullier JM, Sleboda J, Øfjord ES, Ulvestad E, Nurminiemi M, Moe C, Tor A, Gudmundsen O.",
 "doi": "10.1615/intjmedmushr.v13.i4.10",
@@ -36249,6 +36831,34 @@
 "typen": [
 "Research Support, Non-U.S. Gov't",
 "systematic-review",
+"Journal Article"
+]
+},
+"pmid:22341378": {
+"autoren": "Hallegraeff JM, van der Schans CP, de Ruiter R, de Greef MH.",
+"doi": "10.1016/s1836-9553(12)70068-1",
+"iso": "J Physiother",
+"jahr": "2012",
+"journal": "Journal of physiotherapy",
+"korr": [],
+"mesh": [
+"Humans",
+"Sleep-Wake Transition Disorders",
+"Treatment Outcome",
+"Severity of Illness Index",
+"Aged",
+"Middle Aged",
+"Female",
+"Male",
+"Physical Therapy Modalities",
+"Muscle Stretching Exercises"
+],
+"pmcid": "",
+"pmid": "22341378",
+"quelle": "MED",
+"titel": "Stretching before sleep reduces the frequency and severity of nocturnal leg cramps in older adults: a randomised trial.",
+"typen": [
+"Randomized Controlled Trial",
 "Journal Article"
 ]
 },
@@ -36846,6 +37456,35 @@
 "Research Support, U.S. Gov't, Non-P.H.S.",
 "Journal Article",
 "Research Support, N.I.H., Extramural"
+]
+},
+"pmid:22586331": {
+"autoren": "da C Menezes Costa L, Maher CG, Hancock MJ, McAuley JH, Herbert RD, Costa LO, Costa LO.",
+"doi": "10.1503/cmaj.111271",
+"iso": "CMAJ",
+"jahr": "2012",
+"journal": "CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne",
+"korr": [],
+"mesh": [
+"Humans",
+"Low Back Pain",
+"Disability Evaluation",
+"Prognosis",
+"Regression Analysis",
+"Quality of Life",
+"Chronic Pain",
+"Acute Pain",
+"Persons with Disabilities"
+],
+"pmcid": "PMC3414626",
+"pmid": "22586331",
+"quelle": "MED",
+"titel": "The prognosis of acute and persistent low-back pain: a meta-analysis.",
+"typen": [
+"Meta-Analysis",
+"Research Support, Non-U.S. Gov't",
+"research-article",
+"Journal Article"
 ]
 },
 "pmid:22609157": {
@@ -39476,6 +40115,42 @@
 "Journal Article"
 ]
 },
+"pmid:23358462": {
+"autoren": "Ness-Jensen E, Lindam A, Lagergren J, Hveem K.",
+"doi": "10.1038/ajg.2012.466",
+"iso": "Am J Gastroenterol",
+"jahr": "2013",
+"journal": "The American journal of gastroenterology",
+"korr": [],
+"mesh": [
+"Humans",
+"Gastroesophageal Reflux",
+"Weight Loss",
+"Heartburn",
+"Body Mass Index",
+"Treatment Outcome",
+"Health Surveys",
+"Longitudinal Studies",
+"Prospective Studies",
+"Smoking",
+"Adult",
+"Aged",
+"Aged, 80 and over",
+"Middle Aged",
+"Norway",
+"Female",
+"Male",
+"Surveys and Questionnaires"
+],
+"pmcid": "",
+"pmid": "23358462",
+"quelle": "MED",
+"titel": "Weight loss and reduction in gastroesophageal reflux. A prospective population-based cohort study: the HUNT study.",
+"typen": [
+"Research Support, Non-U.S. Gov't",
+"Journal Article"
+]
+},
 "pmid:23359310": {
 "autoren": "Younger J, Noor N, McCue R, Mackey S.",
 "doi": "10.1002/art.37734",
@@ -39565,6 +40240,45 @@
 "titel": "Serratiopeptidase: a systematic review of the existing evidence.",
 "typen": [
 "Systematic Review",
+"Journal Article"
+]
+},
+"pmid:23384256": {
+"autoren": "Yousef AA, Al-deeb AE.",
+"doi": "10.1111/anae.12107",
+"iso": "Anaesthesia",
+"jahr": "2013",
+"journal": "Anaesthesia",
+"korr": [],
+"mesh": [
+"Lumbar Vertebrae",
+"Humans",
+"Pain",
+"Low Back Pain",
+"Neuralgia",
+"Peripheral Nervous System Diseases",
+"Chronic Disease",
+"Magnesium Sulfate",
+"Analgesics",
+"Pain Measurement",
+"Range of Motion, Articular",
+"Treatment Outcome",
+"Administration, Oral",
+"Infusions, Intravenous",
+"Drug Administration Schedule",
+"Cohort Studies",
+"Follow-Up Studies",
+"Double-Blind Method",
+"Middle Aged",
+"Female",
+"Male"
+],
+"pmcid": "",
+"pmid": "23384256",
+"quelle": "MED",
+"titel": "A double-blinded randomised controlled study of the value of sequential intravenous and oral magnesium therapy in patients with chronic low back pain with a neuropathic component.",
+"typen": [
+"Randomized Controlled Trial",
 "Journal Article"
 ]
 },
@@ -39997,6 +40711,46 @@
 "research-article",
 "Multicenter Study",
 "Randomized Controlled Trial",
+"Journal Article",
+"Research Support, N.I.H., Extramural"
+]
+},
+"pmid:23532991": {
+"autoren": "Singh M, Lee J, Gupta N, Gaddam S, Smith BK, Wani SB, Sullivan DK, Rastogi A, Bansal A, Donnelly JE, Sharma P.",
+"doi": "10.1002/oby.20279",
+"iso": "Obesity (Silver Spring)",
+"jahr": "2013",
+"journal": "Obesity (Silver Spring, Md.)",
+"korr": [],
+"mesh": [
+"Humans",
+"Gastroesophageal Reflux",
+"Obesity",
+"Weight Loss",
+"Body Mass Index",
+"Prevalence",
+"Risk Factors",
+"Follow-Up Studies",
+"Prospective Studies",
+"Motor Activity",
+"Life Style",
+"Adolescent",
+"Adult",
+"Aged",
+"Middle Aged",
+"Female",
+"Male",
+"Overweight",
+"Young Adult",
+"Surveys and Questionnaires"
+],
+"pmcid": "PMC3853378",
+"pmid": "23532991",
+"quelle": "MED",
+"titel": "Weight loss can lead to resolution of gastroesophageal reflux disease symptoms: a prospective intervention trial.",
+"typen": [
+"Clinical Trial",
+"research-article",
 "Journal Article",
 "Research Support, N.I.H., Extramural"
 ]
@@ -40591,6 +41345,39 @@
 "quelle": "MED",
 "titel": "Effect of peptides Lys-Glu-Asp-Gly and Ala-Glu-Asp-Gly on the morphology of the thymus in hypophysectomized young and old birds.",
 "typen": [
+"Journal Article"
+]
+},
+"pmid:23664654": {
+"autoren": "Vasseljen O, Woodhouse A, Bjørngaard JH, Leivseth L.",
+"doi": "10.1016/j.pain.2013.03.032",
+"iso": "Pain",
+"jahr": "2013",
+"journal": "Pain",
+"korr": [],
+"mesh": [
+"Humans",
+"Back Pain",
+"Low Back Pain",
+"Pain Measurement",
+"Cohort Studies",
+"Time Factors",
+"Adult",
+"Aged",
+"Middle Aged",
+"Sick Leave",
+"Community Health Planning",
+"Norway",
+"Female",
+"Male",
+"Young Adult"
+],
+"pmcid": "",
+"pmid": "23664654",
+"quelle": "MED",
+"titel": "Natural course of acute neck and low back pain in the general population: the HUNT study.",
+"typen": [
+"Research Support, Non-U.S. Gov't",
 "Journal Article"
 ]
 },
@@ -42467,6 +43254,41 @@
 "Journal Article"
 ]
 },
+"pmid:24293504": {
+"autoren": "Mork PJ, Vik KL, Moe B, Lier R, Bardal EM, Nilsen TI.",
+"doi": "10.1093/eurpub/ckt198",
+"iso": "Eur J Public Health",
+"jahr": "2014",
+"journal": "European journal of public health",
+"korr": [],
+"mesh": [
+"Humans",
+"Shoulder Pain",
+"Back Pain",
+"Neck Pain",
+"Obesity",
+"Exercise",
+"Risk Factors",
+"Prospective Studies",
+"Adult",
+"Aged",
+"Middle Aged",
+"Norway",
+"Female",
+"Male",
+"Musculoskeletal Pain",
+"Chronic Pain",
+"Sleep Wake Disorders"
+],
+"pmcid": "",
+"pmid": "24293504",
+"quelle": "MED",
+"titel": "Sleep problems, exercise and obesity and risk of chronic musculoskeletal pain: the Norwegian HUNT study.",
+"typen": [
+"Research Support, Non-U.S. Gov't",
+"Journal Article"
+]
+},
 "pmid:24299050": {
 "autoren": "Schoenfeld BJ, Aragon AA, Krieger JW.",
 "doi": "10.1186/1550-2783-10-53",
@@ -42533,6 +43355,44 @@
 "quelle": "MED",
 "titel": "Melanoma associated with the use of melanotan-II.",
 "typen": [
+"Journal Article"
+]
+},
+"pmid:24369076": {
+"autoren": "Sihvonen R, Paavola M, Malmivaara A, Itälä A, Joukainen A, Nurmi H, Kalske J, Järvinen TL, Finnish Degenerative Meniscal Lesion Study (FIDELITY) Group.",
+"doi": "10.1056/nejmoa1305189",
+"iso": "N Engl J Med",
+"jahr": "2013",
+"journal": "The New England journal of medicine",
+"korr": [],
+"mesh": [
+"Menisci, Tibial",
+"Humans",
+"Pain",
+"Knee Injuries",
+"Placebos",
+"Pain Measurement",
+"Arthroscopy",
+"Treatment Outcome",
+"Exercise Therapy",
+"Postoperative Care",
+"Double-Blind Method",
+"Adult",
+"Aged",
+"Middle Aged",
+"Female",
+"Male",
+"Intention to Treat Analysis",
+"Tibial Meniscus Injuries"
+],
+"pmcid": "",
+"pmid": "24369076",
+"quelle": "MED",
+"titel": "Arthroscopic partial meniscectomy versus sham surgery for a degenerative meniscal tear.",
+"typen": [
+"Research Support, Non-U.S. Gov't",
+"Multicenter Study",
+"Randomized Controlled Trial",
 "Journal Article"
 ]
 },
@@ -43289,6 +44149,34 @@
 "Research Support, Non-U.S. Gov't",
 "Multicenter Study",
 "Randomized Controlled Trial",
+"Journal Article"
+]
+},
+"pmid:24554461": {
+"autoren": "Karsch-Völk M, Barrett B, Kiefer D, Bauer R, Ardjomand-Woelkart K, Linde K.",
+"doi": "10.1002/14651858.cd000530.pub3",
+"iso": "Cochrane Database Syst Rev",
+"jahr": "2014",
+"journal": "The Cochrane database of systematic reviews",
+"korr": [],
+"mesh": [
+"Humans",
+"Echinacea",
+"Common Cold",
+"Plant Extracts",
+"Phytotherapy",
+"Randomized Controlled Trials as Topic"
+],
+"pmcid": "PMC4068831",
+"pmid": "24554461",
+"quelle": "MED",
+"titel": "Echinacea for preventing and treating the common cold.",
+"typen": [
+"Meta-Analysis",
+"Research Support, N.I.H., Intramural",
+"Research Support, Non-U.S. Gov't",
+"Systematic Review",
+"systematic-review",
 "Journal Article"
 ]
 },
@@ -45155,6 +46043,33 @@
 "Journal Article"
 ]
 },
+"pmid:25098945": {
+"autoren": "Fage SW, Faurschou A, Thyssen JP.",
+"doi": "10.1111/cod.12273",
+"iso": "Contact Dermatitis",
+"jahr": "2014",
+"journal": "Contact dermatitis",
+"korr": [],
+"mesh": [
+"Animals",
+"Humans",
+"Drug Hypersensitivity",
+"Ions",
+"Copper",
+"Nickel",
+"Patch Tests",
+"Prevalence",
+"Cross Reactions"
+],
+"pmcid": "",
+"pmid": "25098945",
+"quelle": "MED",
+"titel": "Copper hypersensitivity.",
+"typen": [
+"Review",
+"Journal Article"
+]
+},
 "pmid:25099397": {
 "autoren": "Calabrese JR, Frye MA, Yang R, Ketter TA, Armodafinil Treatment Trial Study Network.",
 "doi": "10.4088/jcp.13m08951",
@@ -46027,6 +46942,32 @@
 "Journal Article"
 ]
 },
+"pmid:25384620": {
+"autoren": "Badenhorst T, Svirskis D, Wu Z.",
+"doi": "10.3109/10837450.2014.979944",
+"iso": "Pharm Dev Technol",
+"jahr": "2016",
+"journal": "Pharmaceutical development and technology",
+"korr": [],
+"mesh": [
+"Dermis",
+"Peptides",
+"Oligopeptides",
+"Administration, Cutaneous",
+"Wound Healing",
+"Aging",
+"Chemistry, Pharmaceutical",
+"Solubility"
+],
+"pmcid": "",
+"pmid": "25384620",
+"quelle": "MED",
+"titel": "Physicochemical characterization of native glycyl-l-histidyl-l-lysine tripeptide for wound healing and anti-aging: a preformulation study for dermal delivery.",
+"typen": [
+"Research Support, Non-U.S. Gov't",
+"Journal Article"
+]
+},
 "pmid:25387363": {
 "autoren": "Brines M, Dunne AN, van Velzen M, Proto PL, Ostenson CG, Kirk RI, Petropoulos IN, Javed S, Malik RA, Cerami A, Dahan A.",
 "doi": "10.2119/molmed.2014.00215",
@@ -46520,6 +47461,43 @@
 "Journal Article"
 ]
 },
+"pmid:25536022": {
+"autoren": "Oltean H, Robbins C, van Tulder MW, Berman BM, Bombardier C, Gagnier JJ.",
+"doi": "10.1002/14651858.cd004504.pub4",
+"iso": "Cochrane Database Syst Rev",
+"jahr": "2014",
+"journal": "The Cochrane database of systematic reviews",
+"korr": [],
+"mesh": [
+"Humans",
+"Harpagophytum",
+"Salix",
+"Capsicum",
+"Low Back Pain",
+"Benzyl Alcohols",
+"Lactones",
+"Sulfones",
+"Glucosides",
+"Phytotherapy",
+"Adult",
+"Cyclooxygenase 2 Inhibitors",
+"Randomized Controlled Trials as Topic",
+"Chronic Pain",
+"Acute Pain"
+],
+"pmcid": "PMC7197042",
+"pmid": "25536022",
+"quelle": "MED",
+"titel": "Herbal medicine for low-back pain.",
+"typen": [
+"Meta-Analysis",
+"Research Support, Non-U.S. Gov't",
+"Systematic Review",
+"systematic-review",
+"Journal Article",
+"Research Support, N.I.H., Extramural"
+]
+},
 "pmid:25545331": {
 "autoren": "Taylor BA, Lorson L, White CM, Thompson PD.",
 "doi": "10.1016/j.atherosclerosis.2014.12.016",
@@ -46836,6 +47814,41 @@
 "Journal Article"
 ]
 },
+"pmid:25690343": {
+"autoren": "Li H, Low YS, Chong HP, Zin MT, Lee CY, Li B, Leolukman M, Kang L.",
+"doi": "10.1007/s11095-015-1652-z",
+"iso": "Pharm Res",
+"jahr": "2015",
+"journal": "Pharmaceutical research",
+"korr": [],
+"mesh": [
+"Cell Line",
+"Keratinocytes",
+"Skin",
+"Animals",
+"Swine",
+"Humans",
+"Rats",
+"Copper",
+"Oligopeptides",
+"Irritants",
+"Drug Delivery Systems",
+"Diffusion Chambers, Culture",
+"Administration, Cutaneous",
+"Needles",
+"Cell Survival",
+"Skin Absorption",
+"In Vitro Techniques"
+],
+"pmcid": "",
+"pmid": "25690343",
+"quelle": "MED",
+"titel": "Microneedle-Mediated Delivery of Copper Peptide Through Skin.",
+"typen": [
+"Research Support, Non-U.S. Gov't",
+"Journal Article"
+]
+},
 "pmid:25694037": {
 "autoren": "Knapen MH, Braam LA, Drummen NE, Bekers O, Hoeks AP, Vermeer C.",
 "doi": "10.1160/th14-08-0675",
@@ -46919,6 +47932,36 @@
 "typen": [
 "review-article",
 "Review",
+"Journal Article"
+]
+},
+"pmid:25700159": {
+"autoren": "Tolkien Z, Stecher L, Mander AP, Pereira DI, Powell JJ.",
+"doi": "10.1371/journal.pone.0117383",
+"iso": "PLoS One",
+"jahr": "2015",
+"journal": "PloS one",
+"korr": [],
+"mesh": [
+"Humans",
+"Gastrointestinal Diseases",
+"Anemia, Iron-Deficiency",
+"Ferrous Compounds",
+"Odds Ratio",
+"Placebo Effect",
+"Dietary Supplements",
+"Databases, Factual",
+"Clinical Trials as Topic"
+],
+"pmcid": "PMC4336293",
+"pmid": "25700159",
+"quelle": "MED",
+"titel": "Ferrous sulfate supplementation causes significant gastrointestinal side-effects in adults: a systematic review and meta-analysis.",
+"typen": [
+"Meta-Analysis",
+"Research Support, Non-U.S. Gov't",
+"research-article",
+"Systematic Review",
 "Journal Article"
 ]
 },
@@ -47407,6 +48450,68 @@
 "titel": "The interaction of amino acids, peptides, and proteins with DNA.",
 "typen": [
 "Journal Article"
+]
+},
+"pmid:25842375": {
+"autoren": "El-Tawil S, Al Musa T, Valli H, Lunn MP, Brassington R, El-Tawil T, Weber M.",
+"doi": "10.1002/14651858.cd005044.pub3",
+"iso": "Cochrane Database Syst Rev",
+"jahr": "2015",
+"journal": "The Cochrane database of systematic reviews",
+"korr": [],
+"mesh": [
+"Humans",
+"Muscle Cramp",
+"Lidocaine",
+"Quinine",
+"Vitamin E",
+"Theophylline",
+"Vitamins",
+"Muscle Relaxants, Central",
+"Drug Therapy, Combination",
+"Randomized Controlled Trials as Topic"
+],
+"pmcid": "PMC11055607",
+"pmid": "25842375",
+"quelle": "MED",
+"titel": "Quinine for muscle cramps.",
+"typen": [
+"Meta-Analysis",
+"Systematic Review",
+"systematic-review",
+"Journal Article"
+]
+},
+"pmid:25859764": {
+"autoren": "Rohan KJ, Mahon JN, Evans M, Ho SY, Meyerhoff J, Postolache TT, Vacek PM.",
+"doi": "10.1176/appi.ajp.2015.14101293",
+"iso": "Am J Psychiatry",
+"jahr": "2015",
+"journal": "The American journal of psychiatry",
+"korr": [],
+"mesh": [
+"Humans",
+"Treatment Outcome",
+"Phototherapy",
+"Seasonal Affective Disorder",
+"Psychiatric Status Rating Scales",
+"Adult",
+"Middle Aged",
+"Female",
+"Male",
+"Cognitive Behavioral Therapy",
+"Major Depressive Disorder"
+],
+"pmcid": "PMC7962797",
+"pmid": "25859764",
+"quelle": "MED",
+"titel": "Randomized Trial of Cognitive-Behavioral Therapy Versus Light Therapy for Seasonal Affective Disorder: Acute Outcomes.",
+"typen": [
+"Comparative Study",
+"research-article",
+"Randomized Controlled Trial",
+"Journal Article",
+"Research Support, N.I.H., Extramural"
 ]
 },
 "pmid:25865049": {
@@ -49911,6 +51016,41 @@
 "Journal Article"
 ]
 },
+"pmid:26539881": {
+"autoren": "Rohan KJ, Meyerhoff J, Ho SY, Evans M, Postolache TT, Vacek PM.",
+"doi": "10.1176/appi.ajp.2015.15060773",
+"iso": "Am J Psychiatry",
+"jahr": "2016",
+"journal": "The American journal of psychiatry",
+"korr": [],
+"mesh": [
+"Humans",
+"Phototherapy",
+"Follow-Up Studies",
+"Depression",
+"Cognition",
+"Seasonal Affective Disorder",
+"Psychiatric Status Rating Scales",
+"Adult",
+"Female",
+"Male",
+"Secondary Prevention",
+"Comparative Effectiveness Research",
+"Cognitive Behavioral Therapy",
+"Outcome Assessment, Health Care"
+],
+"pmcid": "PMC4939843",
+"pmid": "26539881",
+"quelle": "MED",
+"titel": "Outcomes One and Two Winters Following Cognitive-Behavioral Therapy or Light Therapy for Seasonal Affective Disorder.",
+"typen": [
+"Research Support, Non-U.S. Gov't",
+"research-article",
+"Randomized Controlled Trial",
+"Journal Article",
+"Research Support, N.I.H., Extramural"
+]
+},
 "pmid:26551272": {
 "autoren": "SPRINT Research Group, Wright JT, Williamson JD, Whelton PK, Snyder JK, Sink KM, Rocco MV, Reboussin DM, Rahman M, Oparil S, Lewis CE, Kimmel PL, Johnson KC, Goff DC, Fine LJ, Cutler JA, Cushman WC, Cheung AK, Ambrosius WT.",
 "doi": "10.1056/nejmoa1511939",
@@ -50556,6 +51696,30 @@
 "typen": [
 "Meta-Analysis",
 "Research Support, Non-U.S. Gov't",
+"Journal Article"
+]
+},
+"pmid:26752509": {
+"autoren": "Steffens D, Maher CG, Pereira LS, Stevens ML, Oliveira VC, Chapple M, Teixeira-Salmela LF, Hancock MJ.",
+"doi": "10.1001/jamainternmed.2015.7431",
+"iso": "JAMA Intern Med",
+"jahr": "2016",
+"journal": "JAMA internal medicine",
+"korr": [],
+"mesh": [
+"Humans",
+"Low Back Pain",
+"Exercise",
+"Sick Leave",
+"Patient Education as Topic"
+],
+"pmcid": "",
+"pmid": "26752509",
+"quelle": "MED",
+"titel": "Prevention of Low Back Pain: A Systematic Review and Meta-analysis.",
+"typen": [
+"Meta-Analysis",
+"Systematic Review",
 "Journal Article"
 ]
 },
@@ -53290,6 +54454,33 @@
 "Journal Article"
 ]
 },
+"pmid:27782911": {
+"autoren": "Hyldahl RD, Chen TC, Nosaka K.",
+"doi": "10.1249/jes.0000000000000095",
+"iso": "Exerc Sport Sci Rev",
+"jahr": "2017",
+"journal": "Exercise and sport sciences reviews",
+"korr": [],
+"mesh": [
+"Muscle, Skeletal",
+"Tendons",
+"Motor Neurons",
+"Extracellular Matrix",
+"Humans",
+"Inflammation",
+"Exercise",
+"Adaptation, Physiological",
+"Biomechanical Phenomena"
+],
+"pmcid": "",
+"pmid": "27782911",
+"quelle": "MED",
+"titel": "Mechanisms and Mediators of the Skeletal Muscle Repeated Bout Effect.",
+"typen": [
+"Review",
+"Journal Article"
+]
+},
 "pmid:27797728": {
 "autoren": "Saunders B, Elliott-Sale K, Artioli GG, Swinton PA, Dolan E, Roschel H, Sale C, Gualano B.",
 "doi": "10.1136/bjsports-2016-096396",
@@ -54101,6 +55292,73 @@
 "Journal Article"
 ]
 },
+"pmid:28173795": {
+"autoren": "Skou ST, Roos EM.",
+"doi": "10.1186/s12891-017-1439-y",
+"iso": "BMC Musculoskelet Disord",
+"jahr": "2017",
+"journal": "BMC musculoskeletal disorders",
+"korr": [],
+"mesh": [
+"Humans",
+"Osteoarthritis",
+"Exercise Therapy",
+"Registries",
+"Follow-Up Studies",
+"Evidence-Based Medicine",
+"Adolescent",
+"Adult",
+"Aged",
+"Aged, 80 and over",
+"Middle Aged",
+"Certification",
+"Denmark",
+"Female",
+"Male",
+"Physical Therapy Modalities",
+"Patient Education as Topic",
+"Young Adult",
+"Physical Therapists"
+],
+"pmcid": "PMC5297181",
+"pmid": "28173795",
+"quelle": "MED",
+"titel": "Good Life with osteoArthritis in Denmark (GLA:D™): evidence-based education and supervised neuromuscular exercise delivered by certified physiotherapists nationwide.",
+"typen": [
+"Research Support, Non-U.S. Gov't",
+"research-article",
+"Journal Article"
+]
+},
+"pmid:28192789": {
+"autoren": "Qaseem A, Wilt TJ, McLean RM, Forciea MA, Clinical Guidelines Committee of the American College of Physicians, Denberg TD, Barry MJ, Boyd C, Chow RD, Fitterman N, Harris RP, Humphrey LL, Vijan S.",
+"doi": "10.7326/m16-2367",
+"iso": "Ann Intern Med",
+"jahr": "2017",
+"journal": "Annals of internal medicine",
+"korr": [],
+"mesh": [
+"Humans",
+"Low Back Pain",
+"Analgesics",
+"Acupuncture Therapy",
+"Psychotherapy",
+"Physical Therapy Modalities",
+"Laser Therapy",
+"Hot Temperature",
+"Mind-Body Therapies",
+"Chronic Pain",
+"Acute Pain"
+],
+"pmcid": "",
+"pmid": "28192789",
+"quelle": "MED",
+"titel": "Noninvasive Treatments for Acute, Subacute, and Chronic Low Back Pain: A Clinical Practice Guideline From the American College of Physicians.",
+"typen": [
+"Practice Guideline",
+"Journal Article"
+]
+},
 "pmid:28237263": {
 "autoren": "le Roux CW, Astrup A, Fujioka K, Greenway F, Lau DCW, Van Gaal L, Ortiz RV, Wilding JPH, Skjøth TV, Manning LS, Pi-Sunyer X, SCALE Obesity Prediabetes NN8022-1839 Study Group.",
 "doi": "10.1016/s0140-6736(17)30069-7",
@@ -54621,6 +55879,39 @@
 "Journal Article"
 ]
 },
+"pmid:28375448": {
+"autoren": "Leiman DA, Riff BP, Morgan S, Metz DC, Falk GW, French B, Umscheid CA, Lewis JD.",
+"doi": "10.1093/dote/dow020",
+"iso": "Dis Esophagus",
+"jahr": "2017",
+"journal": "Diseases of the esophagus : official journal of the International Society for Diseases of the Esophagus",
+"korr": [],
+"mesh": [
+"Humans",
+"Gastroesophageal Reflux",
+"Glucuronic Acid",
+"Hexuronic Acids",
+"Alginates",
+"Histamine H2 Antagonists",
+"Antacids",
+"Treatment Outcome",
+"Adult",
+"Female",
+"Male",
+"Randomized Controlled Trials as Topic",
+"Proton Pump Inhibitors"
+],
+"pmcid": "PMC6036656",
+"pmid": "28375448",
+"quelle": "MED",
+"titel": "Alginate therapy is effective treatment for GERD symptoms: a systematic review and meta-analysis.",
+"typen": [
+"Meta-Analysis",
+"research-article",
+"Systematic Review",
+"Journal Article"
+]
+},
 "pmid:28395997": {
 "autoren": "Park HJ, Park NC, Kim TN, Baek SR, Lee KM, Choe S.",
 "doi": "10.1016/j.esxm.2017.02.003",
@@ -55043,6 +56334,55 @@
 "Research Support, N.I.H., Extramural"
 ]
 },
+"pmid:28490431": {
+"autoren": "Siemieniuk RAC, Harris IA, Agoritsas T, Poolman RW, Brignardello-Petersen R, Van de Velde S, Buchbinder R, Englund M, Lytvyn L, Quinlan C, Helsingen L, Knutsen G, Olsen NR, Macdonald H, Hailey L, Wilson HM, Lydiatt A, Kristiansen A.",
+"doi": "10.1136/bmj.j1982",
+"iso": "BMJ",
+"jahr": "2017",
+"journal": "BMJ (Clinical research ed.)",
+"korr": [],
+"mesh": [
+"Knee Joint",
+"Humans",
+"Osteoarthritis",
+"Osteoarthritis, Knee",
+"Arthroscopy",
+"Middle Aged"
+],
+"pmcid": "PMC5426368",
+"pmid": "28490431",
+"quelle": "MED",
+"titel": "Arthroscopic surgery for degenerative knee arthritis and meniscal tears: a clinical practice guideline.",
+"typen": [
+"other",
+"Practice Guideline",
+"Journal Article"
+]
+},
+"pmid:28504066": {
+"autoren": "Alentorn-Geli E, Samuelsson K, Musahl V, Green CL, Bhandari M, Karlsson J.",
+"doi": "10.2519/jospt.2017.7137",
+"iso": "J Orthop Sports Phys Ther",
+"jahr": "2017",
+"journal": "The Journal of orthopaedic and sports physical therapy",
+"korr": [],
+"mesh": [
+"Humans",
+"Osteoarthritis, Knee",
+"Osteoarthritis, Hip",
+"Athletic Injuries",
+"Running"
+],
+"pmcid": "",
+"pmid": "28504066",
+"quelle": "MED",
+"titel": "The Association of Recreational and Competitive Running With Hip and Knee Osteoarthritis: A Systematic Review and Meta-analysis.",
+"typen": [
+"Meta-Analysis",
+"Systematic Review",
+"Journal Article"
+]
+},
 "pmid:28509500": {
 "autoren": "Goncharova ND, Ivanova LG, Oganyan TE, Vengerin AA, Khavinson VK.",
 "doi": "",
@@ -55072,6 +56412,23 @@
 "quelle": "MED",
 "titel": "[Correction of impaired glucose tolerance using tetrapeptide (Pancragen) in old female rhesus monkeys].",
 "typen": [
+"Journal Article"
+]
+},
+"pmid:28515951": {
+"autoren": "Hemilä H.",
+"doi": "10.1177/2054270417694291",
+"iso": "JRSM Open",
+"jahr": "2017",
+"journal": "JRSM open",
+"korr": [],
+"mesh": [],
+"pmcid": "PMC5418896",
+"pmid": "28515951",
+"quelle": "MED",
+"titel": "Zinc lozenges and the common cold: a meta-analysis comparing zinc acetate and zinc gluconate, and the role of zinc dosage.",
+"typen": [
+"research-article",
 "Journal Article"
 ]
 },
@@ -55905,6 +57262,38 @@
 "typen": [
 "Research Support, Non-U.S. Gov't",
 "research-article",
+"Journal Article"
+]
+},
+"pmid:28834248": {
+"autoren": "Lilja M, Mandić M, Apró W, Melin M, Olsson K, Rosenborg S, Gustafsson T, Lundberg TR.",
+"doi": "10.1111/apha.12948",
+"iso": "Acta Physiol (Oxf)",
+"jahr": "2018",
+"journal": "Acta physiologica (Oxford, England)",
+"korr": [],
+"mesh": [
+"Muscle, Skeletal",
+"Humans",
+"Aspirin",
+"Ibuprofen",
+"Anti-Inflammatory Agents",
+"Adaptation, Physiological",
+"Adolescent",
+"Adult",
+"Female",
+"Male",
+"Muscle Strength",
+"Resistance Training",
+"Young Adult"
+],
+"pmcid": "",
+"pmid": "28834248",
+"quelle": "MED",
+"titel": "High doses of anti-inflammatory drugs compromise muscle strength and hypertrophic adaptations to resistance training in young adults.",
+"typen": [
+"Research Support, Non-U.S. Gov't",
+"Randomized Controlled Trial",
 "Journal Article"
 ]
 },
@@ -57272,6 +58661,40 @@
 "Journal Article"
 ]
 },
+"pmid:29238948": {
+"autoren": "Ranchordas MK, Rogerson D, Soltani H, Costello JT.",
+"doi": "10.1002/14651858.cd009789.pub2",
+"iso": "Cochrane Database Syst Rev",
+"jahr": "2017",
+"journal": "The Cochrane database of systematic reviews",
+"korr": [],
+"mesh": [
+"Humans",
+"Antioxidants",
+"Exercise",
+"Time Factors",
+"Dietary Supplements",
+"Food, Fortified",
+"Adolescent",
+"Adult",
+"Middle Aged",
+"Female",
+"Male",
+"Randomized Controlled Trials as Topic",
+"Myalgia"
+],
+"pmcid": "PMC6486214",
+"pmid": "29238948",
+"quelle": "MED",
+"titel": "Antioxidants for preventing and reducing muscle soreness after exercise.",
+"typen": [
+"Meta-Analysis",
+"Research Support, Non-U.S. Gov't",
+"Systematic Review",
+"systematic-review",
+"Journal Article"
+]
+},
 "pmid:29248433": {
 "autoren": "Bruton A, Lee A, Yardley L, Raftery J, Arden-Close E, Kirby S, Zhu S, Thiruvothiyur M, Webley F, Taylor L, Gibson D, Yao G, Stafford-Watson M, Versnel J, Moore M, George S, Little P, Djukanovic R, Price D, Pavord ID, Holgate ST, Thomas M.",
 "doi": "10.1016/s2213-2600(17)30474-5",
@@ -57464,6 +58887,41 @@
 "Systematic Review",
 "systematic-review",
 "Journal Article"
+]
+},
+"pmid:29306972": {
+"autoren": "Damasceno GM, Ferreira AS, Nogueira LAC, Reis FJJ, Andrade ICS, Meziat-Filho N.",
+"doi": "10.1007/s00586-017-5444-5",
+"iso": "Eur Spine J",
+"jahr": "2018",
+"journal": "European spine journal : official publication of the European Spine Society, the European Spinal Deformity Society, and the European Section of the Cervical Spine Research Society",
+"korr": [],
+"mesh": [
+"Neck",
+"Humans",
+"Neck Pain",
+"Risk Factors",
+"Cross-Sectional Studies",
+"Self Concept",
+"Posture",
+"Adolescent",
+"Adult",
+"Brazil",
+"Female",
+"Male",
+"Young Adult",
+"Self Report",
+"Text Messaging",
+"Surveys and Questionnaires",
+"Cell Phone"
+],
+"pmcid": "",
+"pmid": "29306972",
+"quelle": "MED",
+"titel": "Text neck and neck pain in 18-21-year-old young adults.",
+"typen": [
+"Journal Article",
+"Observational Study"
 ]
 },
 "pmid:29319408": {
@@ -58984,6 +60442,36 @@
 "Retraction Notice"
 ]
 },
+"pmid:29911741": {
+"autoren": "Messier SP, Resnik AE, Beavers DP, Mihalko SL, Miller GD, Nicklas BJ, deVita P, Hunter DJ, Lyles MF, Eckstein F, Guermazi A, Loeser RF.",
+"doi": "10.1002/acr.23608",
+"iso": "Arthritis Care Res (Hoboken)",
+"jahr": "2018",
+"journal": "Arthritis care & research",
+"korr": [],
+"mesh": [
+"Humans",
+"Osteoarthritis, Knee",
+"Obesity",
+"Weight Loss",
+"Exercise",
+"Body Composition",
+"Aged",
+"Middle Aged",
+"Female",
+"Male"
+],
+"pmcid": "PMC6203601",
+"pmid": "29911741",
+"quelle": "MED",
+"titel": "Intentional Weight Loss in Overweight and Obese Patients With Knee Osteoarthritis: Is More Better?",
+"typen": [
+"research-article",
+"Randomized Controlled Trial",
+"Journal Article",
+"Research Support, N.I.H., Extramural"
+]
+},
 "pmid:29926099": {
 "autoren": "Burgess S, Ference BA, Staley JR, Freitag DF, Mason AM, Nielsen SF, Willeit P, Young R, Surendran P, Karthikeyan S, Bolton TR, Peters JE, Kamstrup PR, Tybjærg-Hansen A, Benn M, Langsted A, Schnohr P, Vedel-Krogh S, Kobylecki CJ, Ford I, Packard C, Trompet S, Jukema JW, Sattar N, Di Angelantonio E, Saleheen D, Howson JMM, Nordestgaard BG, Butterworth AS, Danesh J, European Prospective Investigation Into Cancer and Nutrition–Cardiovascular Disease (EPIC-CVD) Consortium.",
 "doi": "10.1001/jamacardio.2018.1470",
@@ -60411,6 +61899,35 @@
 "titel": "[Dose-dependent effects of cortexin in chronic cerebral ischemia (results of a multicenter randomized controlled study)].",
 "typen": [
 "Randomized Controlled Trial",
+"Journal Article"
+]
+},
+"pmid:30346317": {
+"autoren": "Modi RM, Hinton A, Pinkhas D, Groce R, Meyer MM, Balasubramanian G, Levine E, Stanich PP.",
+"doi": "10.1097/mcg.0000000000001143",
+"iso": "J Clin Gastroenterol",
+"jahr": "2019",
+"journal": "Journal of clinical gastroenterology",
+"korr": [],
+"mesh": [
+"Humans",
+"Prospective Studies",
+"Cross-Over Studies",
+"Equipment Design",
+"Defecation",
+"Posture",
+"Adult",
+"Female",
+"Male",
+"Healthy Volunteers",
+"Bathroom Equipment"
+],
+"pmcid": "PMC6382038",
+"pmid": "30346317",
+"quelle": "MED",
+"titel": "Implementation of a Defecation Posture Modification Device: Impact on Bowel Movement Patterns in Healthy Subjects.",
+"typen": [
+"research-article",
 "Journal Article"
 ]
 },
@@ -62166,6 +63683,31 @@
 "Journal Article"
 ]
 },
+"pmid:30843436": {
+"autoren": "Gao R, Tao Y, Zhou C, Li J, Wang X, Chen L, Li F, Guo L.",
+"doi": "10.1080/00365521.2019.1568544",
+"iso": "Scand J Gastroenterol",
+"jahr": "2019",
+"journal": "Scandinavian journal of gastroenterology",
+"korr": [],
+"mesh": [
+"Humans",
+"Constipation",
+"Exercise",
+"Exercise Therapy",
+"Quality of Life",
+"Randomized Controlled Trials as Topic"
+],
+"pmcid": "",
+"pmid": "30843436",
+"quelle": "MED",
+"titel": "Exercise therapy in patients with constipation: a systematic review and meta-analysis of randomized controlled trials.",
+"typen": [
+"Meta-Analysis",
+"Systematic Review",
+"Journal Article"
+]
+},
 "pmid:30844537": {
 "autoren": "Fogacci F, Banach M, Mikhailidis DP, Bruckert E, Toth PP, Watts GF, Reiner Ž, Mancini J, Rizzo M, Mitchenko O, Pella D, Fras Z, Sahebkar A, Vrablik M, Cicero AFG, Lipid and Blood Pressure Meta-analysis Collaboration (LBPMC) Group, International Lipid Expert Panel (ILEP).",
 "doi": "10.1016/j.phrs.2019.02.028",
@@ -62345,6 +63887,32 @@
 "typen": [
 "review-article",
 "Review",
+"Journal Article"
+]
+},
+"pmid:30883670": {
+"autoren": "Nussbaumer-Streit B, Forneris CA, Morgan LC, Van Noord MG, Gaynes BN, Greenblatt A, Wipplinger J, Lux LJ, Winkler D, Gartlehner G.",
+"doi": "10.1002/14651858.cd011269.pub3",
+"iso": "Cochrane Database Syst Rev",
+"jahr": "2019",
+"journal": "The Cochrane database of systematic reviews",
+"korr": [],
+"mesh": [
+"Humans",
+"Phototherapy",
+"Seasonal Affective Disorder",
+"Adult",
+"Female",
+"Male"
+],
+"pmcid": "PMC6422319",
+"pmid": "30883670",
+"quelle": "MED",
+"titel": "Light therapy for preventing seasonal affective disorder.",
+"typen": [
+"Research Support, Non-U.S. Gov't",
+"Systematic Review",
+"systematic-review",
 "Journal Article"
 ]
 },
@@ -64101,6 +65669,33 @@
 "Research Support, N.I.H., Extramural"
 ]
 },
+"pmid:31383846": {
+"autoren": "Liao Y, Xie B, Zhang H, He Q, Guo L, Subramanieapillai M, Fan B, Lu C, McIntyre RS.",
+"doi": "10.1038/s41398-019-0515-5",
+"iso": "Transl Psychiatry",
+"jahr": "2019",
+"journal": "Translational psychiatry",
+"korr": [],
+"mesh": [
+"Humans",
+"Fatty Acids, Omega-3",
+"Treatment Outcome",
+"Double-Blind Method",
+"Depressive Disorder",
+"Randomized Controlled Trials as Topic"
+],
+"pmcid": "PMC6683166",
+"pmid": "31383846",
+"quelle": "MED",
+"titel": "Efficacy of omega-3 PUFAs in depression: A meta-analysis.",
+"typen": [
+"Meta-Analysis",
+"Research Support, Non-U.S. Gov't",
+"review-article",
+"Review",
+"Journal Article"
+]
+},
 "pmid:31397289": {
 "autoren": "Hanna MG, Badrising UA, Benveniste O, Lloyd TE, Needham M, Chinoy H, Aoki M, Machado PM, Liang C, Reardon KA, de Visser M, Ascherman DP, Barohn RJ, Dimachkie MM, Miller JAL, Kissel JT, Oskarsson B, Joyce NC, Van den Bergh P, Baets J, De Bleecker JL, Karam C, David WS, Mirabella M, Nations SP, Jung HH, Pegoraro E, Maggi L, Rodolico C, Filosto M, Shaibani AI, Sivakumar K, Goyal NA, Mori-Yoshimura M, Yamashita S, Suzuki N, Katsuno M, Murata K, Nodera H, Nishino I, Romano CD, Williams VSL, Vissing J, Auberson LZ, Wu M, de Vera A, Papanicolaou DA, Amato AA, RESILIENT Study Group.",
 "doi": "10.1016/s1474-4422(19)30200-5",
@@ -64129,6 +65724,32 @@
 "Clinical Trial, Phase II",
 "Research Support, Non-U.S. Gov't",
 "Randomized Controlled Trial",
+"Journal Article"
+]
+},
+"pmid:31413088": {
+"autoren": "Stoffel NU, Zeder C, Brittenham GM, Moretti D, Zimmermann MB.",
+"doi": "10.3324/haematol.2019.220830",
+"iso": "Haematologica",
+"jahr": "2020",
+"journal": "Haematologica",
+"korr": [],
+"mesh": [
+"Humans",
+"Anemia, Iron-Deficiency",
+"Iron",
+"Cross-Over Studies",
+"Dietary Supplements",
+"Switzerland",
+"Female",
+"Hepcidins"
+],
+"pmcid": "PMC7193469",
+"pmid": "31413088",
+"quelle": "MED",
+"titel": "Iron absorption from supplements is greater with alternate day than with consecutive day dosing in iron-deficient anemic women.",
+"typen": [
+"research-article",
 "Journal Article"
 ]
 },
@@ -64878,6 +66499,48 @@
 "pmid": "31572171",
 "quelle": "MED",
 "titel": "A Pilot Study Investigating Changes in the Human Plasma and Urine NAD+ Metabolome During a 6 Hour Intravenous Infusion of NAD.",
+"typen": [
+"research-article",
+"Journal Article"
+]
+},
+"pmid:31574513": {
+"autoren": "Pjrek E, Friedrich ME, Cambioli L, Dold M, Jäger F, Komorowski A, Lanzenberger R, Kasper S, Winkler D.",
+"doi": "10.1159/000502891",
+"iso": "Psychother Psychosom",
+"jahr": "2020",
+"journal": "Psychotherapy and psychosomatics",
+"korr": [],
+"mesh": [
+"Humans",
+"Treatment Outcome",
+"Phototherapy",
+"Seasonal Affective Disorder",
+"Psychiatric Status Rating Scales",
+"Adult",
+"Randomized Controlled Trials as Topic"
+],
+"pmcid": "",
+"pmid": "31574513",
+"quelle": "MED",
+"titel": "The Efficacy of Light Therapy in the Treatment of Seasonal Affective Disorder: A Meta-Analysis of Randomized Controlled Trials.",
+"typen": [
+"Meta-Analysis",
+"Journal Article"
+]
+},
+"pmid:31587548": {
+"autoren": "Mori S, Tomita T, Fujimura K, Asano H, Ogawa T, Yamasaki T, Kondo T, Kono T, Tozawa K, Oshima T, Fukui H, Kimura T, Watari J, Miwa H.",
+"doi": "10.5056/jnm18194",
+"iso": "J Neurogastroenterol Motil",
+"jahr": "2019",
+"journal": "Journal of neurogastroenterology and motility",
+"korr": [],
+"mesh": [],
+"pmcid": "PMC6786451",
+"pmid": "31587548",
+"quelle": "MED",
+"titel": "A Randomized Double-blind Placebo-controlled Trial on the Effect of Magnesium Oxide in Patients With Chronic Constipation.",
 "typen": [
 "research-article",
 "Journal Article"
@@ -65871,6 +67534,36 @@
 "titel": "Contribution of iodized salt to total iodine and total salt intake in Germany.",
 "typen": [
 "Journal Article"
+]
+},
+"pmid:31786327": {
+"autoren": "Mehta RS, Song M, Staller K, Chan AT.",
+"doi": "10.1016/j.cgh.2019.11.040",
+"iso": "Clin Gastroenterol Hepatol",
+"jahr": "2020",
+"journal": "Clinical gastroenterology and hepatology : the official clinical practice journal of the American Gastroenterological Association",
+"korr": [],
+"mesh": [
+"Humans",
+"Gastroesophageal Reflux",
+"Incidence",
+"Risk Factors",
+"Prospective Studies",
+"Beverages",
+"Coffee",
+"Tea",
+"Adult",
+"Middle Aged",
+"Female",
+"Surveys and Questionnaires"
+],
+"pmcid": "",
+"pmid": "31786327",
+"quelle": "MED",
+"titel": "Association Between Beverage Intake and Incidence of Gastroesophageal Reflux Symptoms.",
+"typen": [
+"Journal Article",
+"Research Support, N.I.H., Extramural"
 ]
 },
 "pmid:31805963": {
@@ -67523,6 +69216,31 @@
 "Journal Article"
 ]
 },
+"pmid:32382573": {
+"autoren": "Lv ZT, Zhang JM, Zhu WT.",
+"doi": "10.1155/2020/8062017",
+"iso": "Biomed Res Int",
+"jahr": "2020",
+"journal": "BioMed research international",
+"korr": [],
+"mesh": [
+"Humans",
+"Fatty Acids, Omega-3",
+"Dietary Supplements",
+"Randomized Controlled Trials as Topic",
+"Myalgia"
+],
+"pmcid": "PMC7195643",
+"pmid": "32382573",
+"quelle": "MED",
+"titel": "Omega-3 Polyunsaturated Fatty Acid Supplementation for Reducing Muscle Soreness after Eccentric Exercise: A Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
+"typen": [
+"Meta-Analysis",
+"research-article",
+"Systematic Review",
+"Journal Article"
+]
+},
 "pmid:32383334": {
 "autoren": "AlJameel AH, Almalki SA.",
 "doi": "10.1111/idh.12444",
@@ -69160,6 +70878,42 @@
 "Journal Article"
 ]
 },
+"pmid:32749491": {
+"autoren": "Okereke OI, Reynolds CF, Mischoulon D, Chang G, Vyas CM, Cook NR, Weinberg A, Bubes V, Copeland T, Friedenberg G, Lee IM, Buring JE, Manson JE.",
+"doi": "10.1001/jama.2020.10224",
+"iso": "JAMA",
+"jahr": "2020",
+"journal": "JAMA",
+"korr": [],
+"mesh": [
+"Humans",
+"Recurrence",
+"Cholecalciferol",
+"Vitamins",
+"Incidence",
+"Double-Blind Method",
+"Depression",
+"Affect",
+"Depressive Disorder",
+"Dietary Supplements",
+"Aged",
+"Middle Aged",
+"Female",
+"Male",
+"Surveys and Questionnaires"
+],
+"pmcid": "PMC7403921",
+"pmid": "32749491",
+"quelle": "MED",
+"titel": "Effect of Long-term Vitamin D3 Supplementation vs Placebo on Risk of Depression or Clinically Relevant Depressive Symptoms and on Change in Mood Scores: A Randomized Clinical Trial.",
+"typen": [
+"Comparative Study",
+"research-article",
+"Randomized Controlled Trial",
+"Journal Article",
+"Research Support, N.I.H., Extramural"
+]
+},
 "pmid:32761980": {
 "autoren": "Reay J, Wetherell MA, Morton E, Lillis J, Badmaev V.",
 "doi": "10.1002/hup.2753",
@@ -69284,6 +71038,31 @@
 "pmid": "32816795",
 "quelle": "MED",
 "titel": "Aerobic performance among healthy (non-asthmatic) adults using beta2-agonists: a systematic review and meta-analysis of randomised controlled trials.",
+"typen": [
+"Meta-Analysis",
+"Systematic Review",
+"Journal Article"
+]
+},
+"pmid:32817011": {
+"autoren": "Abuelgasim H, Albury C, Lee J.",
+"doi": "10.1136/bmjebm-2020-111336",
+"iso": "BMJ Evid Based Med",
+"jahr": "2021",
+"journal": "BMJ evidence-based medicine",
+"korr": [],
+"mesh": [
+"Humans",
+"Respiratory Tract Infections",
+"Cough",
+"Anti-Bacterial Agents",
+"Honey",
+"Child"
+],
+"pmcid": "",
+"pmid": "32817011",
+"quelle": "MED",
+"titel": "Effectiveness of honey for symptomatic relief in upper respiratory tract infections: a systematic review and meta-analysis.",
 "typen": [
 "Meta-Analysis",
 "Systematic Review",
@@ -69734,6 +71513,40 @@
 "typen": [
 "review-article",
 "Review",
+"Journal Article"
+]
+},
+"pmid:32969946": {
+"autoren": "Morishita D, Tomita T, Mori S, Kimura T, Oshima T, Fukui H, Miwa H.",
+"doi": "10.14309/ajg.0000000000000942",
+"iso": "Am J Gastroenterol",
+"jahr": "2021",
+"journal": "The American journal of gastroenterology",
+"korr": [],
+"mesh": [
+"Humans",
+"Chronic Disease",
+"Constipation",
+"Magnesium Oxide",
+"Treatment Outcome",
+"Double-Blind Method",
+"Quality of Life",
+"Adult",
+"Aged",
+"Middle Aged",
+"Female",
+"Male",
+"Laxatives",
+"Young Adult",
+"Sennosides"
+],
+"pmcid": "",
+"pmid": "32969946",
+"quelle": "MED",
+"titel": "Senna Versus Magnesium Oxide for the Treatment of Chronic Constipation: A Randomized, Placebo-Controlled Trial.",
+"typen": [
+"Comparative Study",
+"Randomized Controlled Trial",
 "Journal Article"
 ]
 },
@@ -70806,6 +72619,44 @@
 "Research Support, N.I.H., Extramural"
 ]
 },
+"pmid:33275278": {
+"autoren": "Luo L, Zhou K, Zhang J, Xu L, Yin W.",
+"doi": "10.1002/14651858.cd010655.pub3",
+"iso": "Cochrane Database Syst Rev",
+"jahr": "2020",
+"journal": "The Cochrane database of systematic reviews",
+"korr": [],
+"mesh": [
+"Leg",
+"Humans",
+"Muscle Cramp",
+"Pregnancy Complications",
+"Calcium",
+"Magnesium",
+"Ascorbic Acid",
+"Vitamins",
+"Vitamin B Complex",
+"Placebos",
+"Administration, Oral",
+"Pregnancy",
+"Quality of Life",
+"Adult",
+"Female",
+"Randomized Controlled Trials as Topic",
+"Pain Management",
+"Bias"
+],
+"pmcid": "PMC8094374",
+"pmid": "33275278",
+"quelle": "MED",
+"titel": "Interventions for leg cramps in pregnancy.",
+"typen": [
+"Research Support, Non-U.S. Gov't",
+"Systematic Review",
+"systematic-review",
+"Journal Article"
+]
+},
 "pmid:33308806": {
 "autoren": "Rhim HC, Kim SJ, Park J, Jang KM.",
 "doi": "10.1016/j.jshs.2020.02.003",
@@ -70979,6 +72830,35 @@
 "Research Support, Non-U.S. Gov't",
 "Randomized Controlled Trial",
 "Journal Article"
+]
+},
+"pmid:33393976": {
+"autoren": "Mehta RS, Nguyen LH, Ma W, Staller K, Song M, Chan AT.",
+"doi": "10.1001/jamainternmed.2020.7238",
+"iso": "JAMA Intern Med",
+"jahr": "2021",
+"journal": "JAMA internal medicine",
+"korr": [],
+"mesh": [
+"Humans",
+"Gastroesophageal Reflux",
+"Prospective Studies",
+"Adult",
+"Middle Aged",
+"United States",
+"Female",
+"Diet, Healthy"
+],
+"pmcid": "PMC7783590",
+"pmid": "33393976",
+"quelle": "MED",
+"titel": "Association of Diet and Lifestyle With the Risk of Gastroesophageal Reflux Disease Symptoms in US Women.",
+"typen": [
+"Research Support, Non-U.S. Gov't",
+"research-article",
+"Journal Article",
+"Research Support, N.I.H., Extramural",
+"Observational Study"
 ]
 },
 "pmid:33396470": {
@@ -71162,6 +73042,32 @@
 "Journal Article",
 "Case Reports",
 "case-report"
+]
+},
+"pmid:33468060": {
+"autoren": "Albarqouni L, Moynihan R, Clark J, Scott AM, Duggan A, Del Mar C.",
+"doi": "10.1186/s12875-021-01369-0",
+"iso": "BMC Fam Pract",
+"jahr": "2021",
+"journal": "BMC family practice",
+"korr": [],
+"mesh": [
+"Humans",
+"Gastroesophageal Reflux",
+"Histamine H2 Antagonists",
+"Gastrointestinal Agents",
+"Research Design",
+"Adult",
+"Proton Pump Inhibitors"
+],
+"pmcid": "PMC7816499",
+"pmid": "33468060",
+"quelle": "MED",
+"titel": "Head of bed elevation to relieve gastroesophageal reflux symptoms: a systematic review.",
+"typen": [
+"research-article",
+"Systematic Review",
+"Journal Article"
 ]
 },
 "pmid:33473109": {
@@ -71652,6 +73558,50 @@
 "Journal Article"
 ]
 },
+"pmid:33631721": {
+"autoren": "Northeast B, Clifford T.",
+"doi": "10.1123/ijsnem.2020-0282",
+"iso": "Int J Sport Nutr Exerc Metab",
+"jahr": "2021",
+"journal": "International journal of sport nutrition and exercise metabolism",
+"korr": [],
+"mesh": [
+"Humans",
+"Myositis",
+"Creatine",
+"L-Lactate Dehydrogenase",
+"Creatine Kinase",
+"Muscle Proteins",
+"Range of Motion, Articular",
+"Exercise",
+"Confidence Intervals",
+"Chi-Square Distribution",
+"Recovery of Function",
+"Oxidative Stress",
+"Time Factors",
+"Dietary Supplements",
+"Publication Bias",
+"Adult",
+"Middle Aged",
+"Female",
+"Male",
+"Muscle Strength",
+"Randomized Controlled Trials as Topic",
+"Young Adult",
+"Performance-Enhancing Substances",
+"Myalgia",
+"Biomarkers"
+],
+"pmcid": "",
+"pmid": "33631721",
+"quelle": "MED",
+"titel": "The Effect of Creatine Supplementation on Markers of Exercise-Induced Muscle Damage: A Systematic Review and Meta-Analysis of Human Intervention Trials.",
+"typen": [
+"Meta-Analysis",
+"Systematic Review",
+"Journal Article"
+]
+},
 "pmid:33639244": {
 "autoren": "Vañó-Galván S, Pirmez R, Hermosa-Gelbard A, Moreno-Arrones ÓM, Saceda-Corralo D, Rodrigues-Barata R, Jimenez-Cauhe J, Koh WL, Poa JE, Jerjen R, Trindade de Carvalho L, John JM, Salas-Callo CI, Vincenzi C, Yin L, Lo-Sicco K, Waskiel-Burnat A, Starace M, Zamorano JL, Jaén-Olasolo P, Piraccini BM, Rudnicka L, Shapiro J, Tosti A, Sinclair R, Bhoyrul B.",
 "doi": "10.1016/j.jaad.2021.02.054",
@@ -71827,6 +73777,47 @@
 "typen": [
 "Systematic Review",
 "systematic-review",
+"Journal Article"
+]
+},
+"pmid:33722257": {
+"autoren": "Lau WY, Kato H, Nosaka K.",
+"doi": "10.1186/s12970-021-00414-8",
+"iso": "J Int Soc Sports Nutr",
+"jahr": "2021",
+"journal": "Journal of the International Society of Sports Nutrition",
+"korr": [],
+"mesh": [
+"Humans",
+"Muscle Cramp",
+"Disease Susceptibility",
+"Chlorides",
+"Potassium",
+"Sodium",
+"Magnesium",
+"Hemoglobin A",
+"Rehydration Solutions",
+"Body Mass Index",
+"Hematocrit",
+"Exercise",
+"Cross-Over Studies",
+"Drinking",
+"Running",
+"Osmolar Concentration",
+"Time Factors",
+"Mineral Waters",
+"Adult",
+"Male",
+"Hot Temperature",
+"Young Adult",
+"Drinking Water"
+],
+"pmcid": "PMC7962362",
+"pmid": "33722257",
+"quelle": "MED",
+"titel": "Effect of oral rehydration solution versus spring water intake during exercise in the heat on muscle cramp susceptibility of young men.",
+"typen": [
+"research-article",
 "Journal Article"
 ]
 },
@@ -72061,6 +74052,32 @@
 "titel": "Reduced Nicotinamide Mononucleotide (NMNH) Potently Enhances NAD<sup>+</sup> and Suppresses Glycolysis, the TCA Cycle, and Cell Growth.",
 "typen": [
 "Research Support, Non-U.S. Gov't",
+"Journal Article"
+]
+},
+"pmid:33798465": {
+"autoren": "Jolliffe DA, Camargo CA, Sluyter JD, Aglipay M, Aloia JF, Ganmaa D, Bergman P, Bischoff-Ferrari HA, Borzutzky A, Damsgaard CT, Dubnov-Raz G, Esposito S, Gilham C, Ginde AA, Golan-Tripto I, Goodall EC, Grant CC, Griffiths CJ, Hibbs AM, Janssens W, Khadilkar AV, Laaksi I, Lee MT, Loeb M, Maguire JL, Majak P, Mauger DT, Manaseki-Holland S, Murdoch DR, Nakashima A, Neale RE, Pham H, Rake C, Rees JR, Rosendahl J, Scragg R, Shah D, Shimizu Y, Simpson-Yap S, Trilok-Kumar G, Urashima M, Martineau AR.",
+"doi": "10.1016/s2213-8587(21)00051-6",
+"iso": "Lancet Diabetes Endocrinol",
+"jahr": "2021",
+"journal": "The lancet. Diabetes & endocrinology",
+"korr": [],
+"mesh": [
+"Humans",
+"Respiratory Tract Infections",
+"Vitamin D",
+"Treatment Outcome",
+"Dietary Supplements",
+"Randomized Controlled Trials as Topic"
+],
+"pmcid": "",
+"pmid": "33798465",
+"quelle": "MED",
+"titel": "Vitamin D supplementation to prevent acute respiratory infections: a systematic review and meta-analysis of aggregate data from randomised controlled trials.",
+"typen": [
+"Meta-Analysis",
+"Research Support, Non-U.S. Gov't",
+"Systematic Review",
 "Journal Article"
 ]
 },
@@ -72861,6 +74878,36 @@
 "typen": [
 "review-article",
 "Review",
+"Journal Article"
+]
+},
+"pmid:34074830": {
+"autoren": "Chey SW, Chey WD, Jackson K, Eswaran S.",
+"doi": "10.14309/ajg.0000000000001149",
+"iso": "Am J Gastroenterol",
+"jahr": "2021",
+"journal": "The American journal of gastroenterology",
+"korr": [],
+"mesh": [
+"Humans",
+"Prunus",
+"Actinidia",
+"Fruit",
+"Chronic Disease",
+"Constipation",
+"Psyllium",
+"Adult",
+"Female",
+"Male",
+"Comparative Effectiveness Research"
+],
+"pmcid": "",
+"pmid": "34074830",
+"quelle": "MED",
+"titel": "Exploratory Comparative Effectiveness Trial of Green Kiwifruit, Psyllium, or Prunes in US Patients With Chronic Constipation.",
+"typen": [
+"Research Support, Non-U.S. Gov't",
+"Randomized Controlled Trial",
 "Journal Article"
 ]
 },
@@ -73935,6 +75982,30 @@
 "Journal Article"
 ]
 },
+"pmid:34497146": {
+"autoren": "Snook J, Bhala N, Beales ILP, Cannings D, Kightley C, Logan RP, Pritchard DM, Sidhu R, Surgenor S, Thomas W, Verma AM, Goddard AF.",
+"doi": "10.1136/gutjnl-2021-325210",
+"iso": "Gut",
+"jahr": "2021",
+"journal": "Gut",
+"korr": [],
+"mesh": [
+"Humans",
+"Anemia, Iron-Deficiency",
+"Iron",
+"Adult",
+"United Kingdom"
+],
+"pmcid": "PMC8515119",
+"pmid": "34497146",
+"quelle": "MED",
+"titel": "British Society of Gastroenterology guidelines for the management of iron deficiency anaemia in adults.",
+"typen": [
+"other",
+"Practice Guideline",
+"Journal Article"
+]
+},
 "pmid:34514386": {
 "autoren": "Citherlet T, Crettaz von Roten F, Kayser B, Guex K.",
 "doi": "10.3389/fspor.2021.700757",
@@ -74710,6 +76781,32 @@
 "Multicenter Study",
 "Randomized Controlled Trial",
 "Journal Article"
+]
+},
+"pmid:34807007": {
+"autoren": "Katz PO, Dunbar KB, Schnoll-Sussman FH, Greer KB, Yadlapati R, Spechler SJ.",
+"doi": "10.14309/ajg.0000000000001538",
+"iso": "Am J Gastroenterol",
+"jahr": "2022",
+"journal": "The American journal of gastroenterology",
+"korr": [],
+"mesh": [
+"Humans",
+"Gastroesophageal Reflux",
+"Endoscopy, Digestive System",
+"Disease Management",
+"Proton Pump Inhibitors"
+],
+"pmcid": "PMC8754510",
+"pmid": "34807007",
+"quelle": "MED",
+"titel": "ACG Clinical Guideline for the Diagnosis and Management of Gastroesophageal Reflux Disease.",
+"typen": [
+"research-article",
+"Practice Guideline",
+"Review",
+"Journal Article",
+"Research Support, N.I.H., Extramural"
 ]
 },
 "pmid:34812657": {
@@ -77006,6 +79103,37 @@
 "Journal Article"
 ]
 },
+"pmid:35662478": {
+"autoren": "European Association for the Study of the Liver.",
+"doi": "10.1016/j.jhep.2022.03.033",
+"iso": "J Hepatol",
+"jahr": "2022",
+"journal": "Journal of hepatology",
+"korr": [],
+"mesh": [
+"Humans",
+"Carcinoma, Hepatocellular",
+"Liver Neoplasms",
+"Liver Cirrhosis",
+"Hemochromatosis",
+"Iron Overload",
+"Fibrosis",
+"Iron",
+"Transferrin",
+"Female",
+"Male",
+"Ferritins",
+"Hemochromatosis Protein"
+],
+"pmcid": "",
+"pmid": "35662478",
+"quelle": "MED",
+"titel": "EASL Clinical Practice Guidelines on haemochromatosis.",
+"typen": [
+"Practice Guideline",
+"Journal Article"
+]
+},
 "pmid:35677200": {
 "autoren": "Tessema B, Sack U, König B, Serebrovska Z, Egorov E.",
 "doi": "10.3389/fnagi.2022.878278",
@@ -78510,6 +80638,28 @@
 "Journal Article"
 ]
 },
+"pmid:36223785": {
+"autoren": "Andresen V, Becker G, Frieling T, Goebel-Stengel M, Gundling F, Herold A, Karaus M, Keller J, Kim M, Klose P, Krammer H, Kreis ME, Kuhlbusch-Zicklam R, Langhorst J, Layer P, Lenzen-Großimlinghaus R, Madisch A, Mönnikes H, Müller-Lissner S, Rubin D, Schemann M, Schwille-Kiuntke J, Stengel A, Storr M, van der Voort I, Voderholzer W, Wedel T, Wirz S, Witzigmann H, Pehl C, In Zusammenarbeit mit:, Deutsche Gesellschaft für Allgemein- und Viszeralchirurgie (DGAV)/Chirurgische Arbeitsgemeinschaft für Coloproktologie (CACP), Deutsche Gesellschaft für Ernährungsmedizin (DGEM), Deutsche Gesellschaft für Naturheilkunde (DGNHK), Deutsche Gesellschaft für Geriatrie (DGG), Deutsche Gesellschaft für Koloproktologie (DGK), Deutsche Gesellschaft für Innere Medizin (DGIM), Deutsche Gesellschaft für Palliativmedizin e. V. (DGP), Deutsche Schmerzgesellschaft e. V., MAGDA Patientenforum (MAGDA).",
+"doi": "10.1055/a-1880-1928",
+"iso": "Z Gastroenterol",
+"jahr": "2022",
+"journal": "Zeitschrift fur Gastroenterologie",
+"korr": [],
+"mesh": [
+"Gastrointestinal Tract",
+"Humans",
+"Metabolic Diseases",
+"Constipation",
+"Gastroenterology"
+],
+"pmcid": "",
+"pmid": "36223785",
+"quelle": "MED",
+"titel": "Aktualisierte S2k-Leitlinie chronische Obstipation der Deutschen Gesellschaft für Gastroenterologie, Verdauungs- und Stoffwechselkrankheiten (DGVS) und der Deutschen Gesellschaft für Neurogastroenterologie & Motilität (DGNM) – April 2022 – AWMF-Registriernummer: 021–019.",
+"typen": [
+"Journal Article"
+]
+},
 "pmid:3622582": {
 "autoren": "Schneider-Helmert D.",
 "doi": "10.1159/000116143",
@@ -79071,6 +81221,31 @@
 "Journal Article"
 ]
 },
+"pmid:36333100": {
+"autoren": "Pereira TV, Jüni P, Saadat P, Xing D, Yao L, Bobos P, Agarwal A, Hincapié CA, da Costa BR.",
+"doi": "10.1136/bmj-2022-069722",
+"iso": "BMJ",
+"jahr": "2022",
+"journal": "BMJ (Clinical research ed.)",
+"korr": [],
+"mesh": [
+"Humans",
+"Osteoarthritis, Knee",
+"Pain",
+"Pain Measurement",
+"Viscosupplementation"
+],
+"pmcid": "PMC9258606",
+"pmid": "36333100",
+"quelle": "MED",
+"titel": "Viscosupplementation for knee osteoarthritis: systematic review and meta-analysis.",
+"typen": [
+"Meta-Analysis",
+"research-article",
+"Systematic Review",
+"Journal Article"
+]
+},
 "pmid:36351458": {
 "autoren": "Nuffield Department of Population Health Renal Studies Group, SGLT2 inhibitor Meta-Analysis Cardio-Renal Trialists' Consortium.",
 "doi": "10.1016/s0140-6736(22)02074-8",
@@ -79102,6 +81277,33 @@
 "typen": [
 "Meta-Analysis",
 "research-article",
+"Systematic Review",
+"Journal Article"
+]
+},
+"pmid:36372047": {
+"autoren": "van der Schoot A, Helander C, Whelan K, Dimidi E.",
+"doi": "10.1016/j.clnu.2022.10.015",
+"iso": "Clin Nutr",
+"jahr": "2022",
+"journal": "Clinical nutrition (Edinburgh, Scotland)",
+"korr": [],
+"mesh": [
+"Humans",
+"Constipation",
+"Probiotics",
+"Adult",
+"Randomized Controlled Trials as Topic",
+"Synbiotics",
+"Bifidobacterium animalis"
+],
+"pmcid": "",
+"pmid": "36372047",
+"quelle": "MED",
+"titel": "Probiotics and synbiotics in chronic constipation in adults: A systematic review and meta-analysis of randomized controlled trials.",
+"typen": [
+"Meta-Analysis",
+"Research Support, Non-U.S. Gov't",
 "Systematic Review",
 "Journal Article"
 ]
@@ -79312,6 +81514,33 @@
 "Randomized Controlled Trial",
 "Journal Article",
 "English Abstract"
+]
+},
+"pmid:36537785": {
+"autoren": "Gearry R, Fukudo S, Barbara G, Kuhn-Sherlock B, Ansell J, Blatchford P, Eady S, Wallace A, Butts C, Cremon C, Barbaro MR, Pagano I, Okawa Y, Muratubaki T, Okamoto T, Fuda M, Endo Y, Kano M, Kanazawa M, Nakaya N, Nakaya K, Drummond L.",
+"doi": "10.14309/ajg.0000000000002124",
+"iso": "Am J Gastroenterol",
+"jahr": "2023",
+"journal": "The American journal of gastroenterology",
+"korr": [],
+"mesh": [
+"Intestines",
+"Humans",
+"Irritable Bowel Syndrome",
+"Constipation",
+"Treatment Outcome",
+"Double-Blind Method"
+],
+"pmcid": "PMC10226473",
+"pmid": "36537785",
+"quelle": "MED",
+"titel": "Consumption of 2 Green Kiwifruits Daily Improves Constipation and Abdominal Comfort-Results of an International Multicenter Randomized Controlled Trial.",
+"typen": [
+"Research Support, Non-U.S. Gov't",
+"research-article",
+"Multicenter Study",
+"Randomized Controlled Trial",
+"Journal Article"
 ]
 },
 "pmid:36543841": {
@@ -81255,6 +83484,39 @@
 "Journal Article"
 ]
 },
+"pmid:37211380": {
+"autoren": "Chang L, Chey WD, Imdad A, Almario CV, Bharucha AE, Diem S, Greer KB, Hanson B, Harris LA, Ko C, Murad MH, Patel A, Shah ED, Lembo AJ, Sultan S.",
+"doi": "10.1053/j.gastro.2023.03.214",
+"iso": "Gastroenterology",
+"jahr": "2023",
+"journal": "Gastroenterology",
+"korr": [],
+"mesh": [
+"Humans",
+"Constipation",
+"Magnesium Oxide",
+"Polyethylene Glycols",
+"Citrates",
+"Organometallic Compounds",
+"Picolines",
+"Lactulose",
+"Gastroenterology",
+"Quality of Life",
+"Adult",
+"Laxatives",
+"Lubiprostone",
+"Sennosides"
+],
+"pmcid": "PMC10542656",
+"pmid": "37211380",
+"quelle": "MED",
+"titel": "American Gastroenterological Association-American College of Gastroenterology Clinical Practice Guideline: Pharmacological Management of Chronic Idiopathic Constipation.",
+"typen": [
+"research-article",
+"Practice Guideline",
+"Journal Article"
+]
+},
 "pmid:37217632": {
 "autoren": "Sandalova E, Goh J, Lim ZX, Lim ZM, Barardo D, Dorajoo R, Kennedy BK, Maier AB.",
 "doi": "10.1007/s11357-023-00813-6",
@@ -81406,6 +83668,33 @@
 "Randomized Controlled Trial",
 "Journal Article",
 "Research Support, N.I.H., Extramural"
+]
+},
+"pmid:37246930": {
+"autoren": "Schuitenmaker JM, Kuipers T, Schijven MP, Smout AJPM, Fockens P, Bredenoord AJ.",
+"doi": "10.1111/nmo.14614",
+"iso": "Neurogastroenterol Motil",
+"jahr": "2023",
+"journal": "Neurogastroenterology and motility",
+"korr": [],
+"mesh": [
+"Humans",
+"Gastroesophageal Reflux",
+"Prospective Studies",
+"Electric Impedance",
+"Hydrogen-Ion Concentration",
+"Middle Aged",
+"Female",
+"Esophageal pH Monitoring",
+"Proton Pump Inhibitors"
+],
+"pmcid": "",
+"pmid": "37246930",
+"quelle": "MED",
+"titel": "The effect of sleep positional therapy on nocturnal gastroesophageal reflux measured by esophageal pH-impedance monitoring.",
+"typen": [
+"Research Support, Non-U.S. Gov't",
+"Journal Article"
 ]
 },
 "pmid:37252983": {
@@ -82066,6 +84355,36 @@
 "titel": "Presence and Quantity of Botanical Ingredients With Purported Performance-Enhancing Properties in Sports Supplements.",
 "typen": [
 "research-article",
+"Journal Article"
+]
+},
+"pmid:37460208": {
+"autoren": "Talebi S, Mohammadi H, Zeraattalab-Motlagh S, Arab A, Keshavarz Mohammadian M, Ghoreishy SM, Abbaspour Tehrani Fard M, Amiri Khosroshahi R, Djafarian K.",
+"doi": "10.1093/nutrit/nuad078",
+"iso": "Nutr Rev",
+"jahr": "2024",
+"journal": "Nutrition reviews",
+"korr": [],
+"mesh": [
+"Muscles",
+"Humans",
+"Curcumin",
+"Anthocyanins",
+"Carnitine",
+"Amino Acids, Branched-Chain",
+"Plant Extracts",
+"Dietary Supplements",
+"Meta-Analysis as Topic",
+"Randomized Controlled Trials as Topic",
+"Myalgia",
+"Systematic Reviews as Topic"
+],
+"pmcid": "",
+"pmid": "37460208",
+"quelle": "MED",
+"titel": "Nutritional interventions for exercise-induced muscle damage: an umbrella review of systematic reviews and meta-analyses of randomized trials.",
+"typen": [
+"Systematic Review",
 "Journal Article"
 ]
 },
@@ -84821,6 +87140,35 @@
 "Research Support, N.I.H., Extramural"
 ]
 },
+"pmid:38355154": {
+"autoren": "Noetel M, Sanders T, Gallardo-Gómez D, Taylor P, Del Pozo Cruz B, van den Hoek D, Smith JJ, Mahoney J, Spathis J, Moresi M, Pagano R, Pagano L, Vasconcellos R, Arnott H, Varley B, Parker P, Biddle S, Lonsdale C.",
+"doi": "10.1136/bmj-2023-075847",
+"iso": "BMJ",
+"jahr": "2024",
+"journal": "BMJ (Clinical research ed.)",
+"korr": [],
+"mesh": [
+"Humans",
+"Antidepressive Agents",
+"Treatment Outcome",
+"Yoga",
+"Exercise",
+"Exercise Therapy",
+"Psychotherapy",
+"Randomized Controlled Trials as Topic",
+"Major Depressive Disorder"
+],
+"pmcid": "PMC10870815",
+"pmid": "38355154",
+"quelle": "MED",
+"titel": "Effect of exercise for depression: systematic review and network meta-analysis of randomised controlled trials.",
+"typen": [
+"research-article",
+"Systematic Review",
+"Network Meta-Analysis",
+"Journal Article"
+]
+},
 "pmid:38360929": {
 "autoren": "Hadanny A, Zilberman-Itskovich S, Catalogna M, Elman-Shina K, Lang E, Finci S, Polak N, Shorer R, Parag Y, Efrati S.",
 "doi": "10.1038/s41598-024-53091-3",
@@ -85017,6 +87365,35 @@
 "Meta-Analysis",
 "Systematic Review",
 "review-article",
+"Journal Article"
+]
+},
+"pmid:38415786": {
+"autoren": "Gross AR, Lee H, Ezzo J, Chacko N, Gelley G, Forget M, Morien A, Graham N, Santaguida PL, Rice M, Dixon C.",
+"doi": "10.1002/14651858.cd004871.pub5",
+"iso": "Cochrane Database Syst Rev",
+"jahr": "2024",
+"journal": "The Cochrane database of systematic reviews",
+"korr": [],
+"mesh": [
+"Neck",
+"Humans",
+"Neck Pain",
+"Radiculopathy",
+"Adjuvants, Immunologic",
+"Massage",
+"Adult",
+"Female",
+"Male",
+"Post-Traumatic Headache"
+],
+"pmcid": "PMC10900303",
+"pmid": "38415786",
+"quelle": "MED",
+"titel": "Massage for neck pain.",
+"typen": [
+"Systematic Review",
+"systematic-review",
 "Journal Article"
 ]
 },
@@ -86967,6 +89344,40 @@
 "Journal Article"
 ]
 },
+"pmid:39004091": {
+"autoren": "Little P, Vennik J, Rumsby K, Stuart B, Becque T, Moore M, Francis N, Hay AD, Verheij T, Bradbury K, Greenwell K, Dennison L, Holt S, Denison-Day J, Ainsworth B, Raftery J, Thomas T, Butler CC, Richards-Hall S, Smith D, Patel H, Williams S, Barnett J, Middleton K, Miller S, Johnson S, Nuttall J, Webley F, Sach T, Yardley L, Geraghty AWA.",
+"doi": "10.1016/s2213-2600(24)00140-1",
+"iso": "Lancet Respir Med",
+"jahr": "2024",
+"journal": "The Lancet. Respiratory medicine",
+"korr": [],
+"mesh": [
+"Humans",
+"Respiratory Tract Infections",
+"Exercise",
+"Stress, Psychological",
+"Behavior Therapy",
+"Adult",
+"Aged",
+"Middle Aged",
+"Primary Health Care",
+"Female",
+"Male",
+"Nasal Sprays",
+"United Kingdom",
+"COVID-19",
+"SARS-CoV-2"
+],
+"pmcid": "",
+"pmid": "39004091",
+"quelle": "MED",
+"titel": "Nasal sprays and behavioural interventions compared with usual care for acute respiratory illness in primary care: a randomised, controlled, open-label, parallel-group trial.",
+"typen": [
+"Research Support, Non-U.S. Gov't",
+"Randomized Controlled Trial",
+"Journal Article"
+]
+},
 "pmid:39034917": {
 "autoren": "Verhaar BJH, Wijdeveld M, Wortelboer K, Rampanelli E, Levels JHM, Collard D, Cammenga M, Nageswaran V, Haghikia A, Landmesser U, Li XS, DiDonato JA, Hazen SL, Garrelds IM, Danser AHJ, van den Born BH, Nieuwdorp M, Muller M.",
 "doi": "10.1161/hypertensionaha.123.22437",
@@ -87906,6 +90317,29 @@
 "Journal Article"
 ]
 },
+"pmid:39389106": {
+"autoren": "Authors, Collaborators.",
+"doi": "10.1055/a-2344-6282",
+"iso": "Z Gastroenterol",
+"jahr": "2024",
+"journal": "Zeitschrift fur Gastroenterologie",
+"korr": [],
+"mesh": [
+"Humans",
+"Gastroesophageal Reflux",
+"Gastroenterology",
+"Germany",
+"Eosinophilic Esophagitis"
+],
+"pmcid": "",
+"pmid": "39389106",
+"quelle": "MED",
+"titel": "S2k guideline Gastroesophageal reflux disease and eosinophilic esophagitis of the German Society of Gastroenterology, Digestive and Metabolic Diseases (DGVS).",
+"typen": [
+"Practice Guideline",
+"Journal Article"
+]
+},
 "pmid:39398731": {
 "autoren": "Grujić M, Živković Radojević M, Janković K, Milosavljević N.",
 "doi": "10.7759/cureus.69137",
@@ -88217,6 +90651,38 @@
 "Journal Article"
 ]
 },
+"pmid:39466236": {
+"autoren": "Tan J, Zhu R, Li Y, Wang L, Liao S, Cheng L, Mao L, Jing D.",
+"doi": "10.1001/jamainternmed.2024.5726",
+"iso": "JAMA Intern Med",
+"jahr": "2024",
+"journal": "JAMA internal medicine",
+"korr": [],
+"mesh": [
+"Humans",
+"Muscle Cramp",
+"Sleep-Wake Transition Disorders",
+"Vitamin K 2",
+"Vitamins",
+"Treatment Outcome",
+"Double-Blind Method",
+"Aged",
+"China",
+"Female",
+"Male"
+],
+"pmcid": "PMC11581596",
+"pmid": "39466236",
+"quelle": "MED",
+"titel": "Vitamin K2 in Managing Nocturnal Leg Cramps: A Randomized Clinical Trial.",
+"typen": [
+"Research Support, Non-U.S. Gov't",
+"research-article",
+"Multicenter Study",
+"Randomized Controlled Trial",
+"Journal Article"
+]
+},
 "pmid:39474788": {
 "autoren": "Zeng M, Zhang K, Yang J, Zhang Y, You P, Yan L, Weng Y.",
 "doi": "10.1002/ptr.8359",
@@ -88273,6 +90739,34 @@
 "quelle": "MED",
 "titel": "Breathing techniques to reduce symptoms in people with serious respiratory illness: a systematic review.",
 "typen": [
+"research-article",
+"Systematic Review",
+"Journal Article"
+]
+},
+"pmid:39477425": {
+"autoren": "Lee TJ, Tsai RY, Ho CC, Chen CM, Li CP.",
+"doi": "10.21873/invivo.13778",
+"iso": "In Vivo",
+"jahr": "2024",
+"journal": "In vivo (Athens, Greece)",
+"korr": [],
+"mesh": [
+"Humans",
+"Low Back Pain",
+"Vitamin D",
+"Treatment Outcome",
+"Quality of Life",
+"Dietary Supplements",
+"Randomized Controlled Trials as Topic",
+"Chronic Pain"
+],
+"pmcid": "PMC11535934",
+"pmid": "39477425",
+"quelle": "MED",
+"titel": "Updated Meta-analysis Reveals Limited Efficacy of Vitamin D Supplementation in Chronic Low Back Pain.",
+"typen": [
+"Meta-Analysis",
 "research-article",
 "Systematic Review",
 "Journal Article"
@@ -88864,6 +91358,37 @@
 "titel": "ReCLAIM-2: A Randomized Phase II Clinical Trial Evaluating Elamipretide in Age-related Macular Degeneration, Geographic Atrophy Growth, Visual Function, and Ellipsoid Zone Preservation.",
 "typen": [
 "research-article",
+"Journal Article"
+]
+},
+"pmid:39625083": {
+"autoren": "Lawford BJ, Hall M, Hinman RS, Van der Esch M, Harmer AR, Spiers L, Kimp A, Dell'Isola A, Bennell KL.",
+"doi": "10.1002/14651858.cd004376.pub4",
+"iso": "Cochrane Database Syst Rev",
+"jahr": "2024",
+"journal": "The Cochrane database of systematic reviews",
+"korr": [],
+"mesh": [
+"Humans",
+"Osteoarthritis, Knee",
+"Pain Measurement",
+"Exercise",
+"Exercise Therapy",
+"Quality of Life",
+"Aged",
+"Middle Aged",
+"Female",
+"Male",
+"Randomized Controlled Trials as Topic",
+"Bias"
+],
+"pmcid": "PMC11613324",
+"pmid": "39625083",
+"quelle": "MED",
+"titel": "Exercise for osteoarthritis of the knee.",
+"typen": [
+"Systematic Review",
+"systematic-review",
 "Journal Article"
 ]
 },
@@ -93365,6 +95890,31 @@
 "Meta-Analysis",
 "Systematic Review",
 "systematic-review",
+"Journal Article"
+]
+},
+"pmid:40665902": {
+"autoren": "El-Allawy A, Hecht N, Luedtke K, Schleicher P, Weidner N, Kötter T.",
+"doi": "10.3238/arztebl.m2025.0119",
+"iso": "Dtsch Arztebl Int",
+"jahr": "2025",
+"journal": "Deutsches Arzteblatt international",
+"korr": [],
+"mesh": [
+"Humans",
+"Neck Pain",
+"Adult",
+"Germany",
+"Physical Therapy Modalities"
+],
+"pmcid": "PMC12620902",
+"pmid": "40665902",
+"quelle": "MED",
+"titel": "Clinical Practice Guideline: Nonspecific Neck Pain.",
+"typen": [
+"Research Support, Non-U.S. Gov't",
+"research-article",
+"Practice Guideline",
 "Journal Article"
 ]
 },
@@ -109825,6 +112375,24 @@
 "Journal Article"
 ]
 },
+"pmid:42311469": {
+"autoren": "Wilfling D, El-Allawy A, Muche-Borowski C, Kötter T.",
+"doi": "10.2147/jpr.s605284",
+"iso": "J Pain Res",
+"jahr": "2026",
+"journal": "Journal of pain research",
+"korr": [],
+"mesh": [],
+"pmcid": "PMC13269032",
+"pmid": "42311469",
+"quelle": "MED",
+"titel": "Use of Heat for the Self-Management of Non-Specific Neck Pain: A Systematic Review.",
+"typen": [
+"review-article",
+"Review",
+"Journal Article"
+]
+},
 "pmid:42312398": {
 "autoren": "Li W, Zheng C, Yuan X, Wu Z, Li C, Li C, Hu Z, Nie B, Shi Y, Yu Q.",
 "doi": "10.1080/09546634.2026.2687842",
@@ -117313,6 +119881,22 @@
 "Journal Article"
 ]
 },
+"pmid:42730843": {
+"autoren": "Moesgaard L, Uhrenholt SS, Jessen S, Hasgaard RB, Backer V, Dehnes Y, Bangsbo J, Hostrup M.",
+"doi": "10.1007/s40279-026-02522-4",
+"iso": "Sports Med",
+"jahr": "2026",
+"journal": "Sports medicine (Auckland, N.Z.)",
+"korr": [],
+"mesh": [],
+"pmcid": "",
+"pmid": "42730843",
+"quelle": "MED",
+"titel": "Effects of Clenbuterol on Body Composition and Strength Following Resistance Training, Detraining, and Retraining in Healthy Adults: A Randomized Controlled Trial.",
+"typen": [
+"Journal Article"
+]
+},
 "pmid:42730846": {
 "autoren": "Mattioni Maturana F, Zadon NHA, Cocks M, Nieß AM, Thijssen DHJ, Dawson EA.",
 "doi": "10.1007/s40279-026-02528-y",
@@ -120859,6 +123443,33 @@
 "typen": [
 "Research Support, Non-U.S. Gov't",
 "research-article",
+"Journal Article"
+]
+},
+"pmid:42946017": {
+"autoren": "Mehta P, Stubbs PW, Tamminga SJ, Trøstrup J, Stynes SM, Koes BW, Verhagen AP.",
+"doi": "10.1002/14651858.cd014644.pub2",
+"iso": "Cochrane Database Syst Rev",
+"jahr": "2026",
+"journal": "The Cochrane database of systematic reviews",
+"korr": [],
+"mesh": [
+"Humans",
+"Shoulder Pain",
+"Neck Pain",
+"Occupational Diseases",
+"Cumulative Trauma Disorders",
+"Adult",
+"Randomized Controlled Trials as Topic",
+"Ergonomics"
+],
+"pmcid": "",
+"pmid": "42946017",
+"quelle": "MED",
+"titel": "Ergonomic interventions for treating work-related complaints of the arm, neck or shoulder in adults.",
+"typen": [
+"Meta-Analysis",
+"Systematic Review",
 "Journal Article"
 ]
 },
@@ -128125,6 +130736,33 @@
 "Comparative Study",
 "Clinical Trial",
 "Research Support, U.S. Gov't, P.H.S.",
+"Journal Article"
+]
+},
+"pmid:9684123": {
+"autoren": "Anti M, Pignataro G, Armuzzi A, Valenti A, Iascone E, Marmo R, Lamazza A, Pretaroli AR, Pace V, Leo P, Castelli A, Gasbarrini G.",
+"doi": "",
+"iso": "Hepatogastroenterology",
+"jahr": "1998",
+"journal": "Hepato-gastroenterology",
+"korr": [],
+"mesh": [
+"Humans",
+"Constipation",
+"Cathartics",
+"Drinking",
+"Dietary Fiber",
+"Adolescent",
+"Adult",
+"Middle Aged"
+],
+"pmcid": "",
+"pmid": "9684123",
+"quelle": "MED",
+"titel": "Water supplementation enhances the effect of high-fiber diet on stool frequency and laxative consumption in adult patients with functional constipation.",
+"typen": [
+"Clinical Trial",
+"Randomized Controlled Trial",
 "Journal Article"
 ]
 },
