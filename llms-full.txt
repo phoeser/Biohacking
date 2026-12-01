@@ -78,10 +78,30 @@ https://biohackingkompakt.de/problem/herz-blutdruck.html
 
 Eine ganze Menge. Eine salzarme, gemüsereiche Ernährung senkte den oberen Blutdruckwert in Studien um bis zu elf mmHg, regelmäßiges Training um vier bis acht, und wer viel trinkt, gewinnt durch weniger Alkohol spürbar. Der erste Schritt ist aber, richtig zu messen, denn Praxiswerte liegen oft deutlich über den Werten in Ruhe. Die europäische Leitlinie von 2024 stuft schon Werte ab 120 zu 70 als erhöht ein und empfiehlt, mit Behandlung einen oberen Wert zwischen 120 und 129 anzustreben. Lebensstil und Medikamente sind dabei keine Gegensätze, sie wirken zusammen.
 
+## Herzstolpern – harmlos oder ein Warnzeichen?
+https://biohackingkompakt.de/problem/herzstolpern.html
+
+Herzstolpern sind fast immer Extrasystolen, also einzelne zu früh kommende Herzschläge. Sie sind bei Gesunden die Regel: Im 24-Stunden-EKG hatte nur 1 Prozent der über 50-Jährigen keinen einzigen Extraschlag aus dem Vorhof. Der am besten belegte Auslöser ist Alkohol, schon ein Drink verdoppelte in einer Studie die Wahrscheinlichkeit einer Vorhofflimmern-Episode. Kaffee ist harmloser als sein Ruf. Was hilft: weniger Alkohol, genug Schlaf, regelmäßige Bewegung, eine Schlafapnoe behandeln. Magnesium wirkt bei nachgewiesenem Mangel, für Gesunde sind die Daten dünn. Herzstolpern mit Ohnmacht, Brustschmerz, Atemnot, bei Belastung oder mit völlig unregelmäßigem Puls gehört sofort ärztlich abgeklärt.
+
 ## Immunsystem stärken – was bringt wirklich etwas?
 https://biohackingkompakt.de/problem/immunsystem.html
 
 Ein gesundes Immunsystem lässt sich nicht „boostern", aber du kannst ihm gute Arbeitsbedingungen geben. Am besten belegt sind ausreichend Schlaf, regelmäßige Bewegung und die empfohlenen Impfungen. Unter den Supplementen gibt es Lichtblicke: Probiotika senkten in Studien die Zahl der Atemwegsinfekte, Zink kann eine Erkältung womöglich verkürzen, Vitamin C hilft vor allem Menschen unter extremer körperlicher Belastung. Vitamin D schützt nach der neuesten Meta-Analyse im Durchschnitt nicht messbar vor Infekten, ein ausgeglichener Mangel bleibt trotzdem sinnvoll.
+
+## Innere Unruhe und Nervosität – was beruhigt nachweislich?
+https://biohackingkompakt.de/problem/innere-unruhe.html
+
+Gegen akute innere Unruhe helfen am verlässlichsten Hebel, die das Alarmsystem direkt dämpfen: weniger Koffein, regelmäßige Ausdauerbewegung, langsames Atmen mit langer Ausatmung und genug Schlaf. Koffein steigerte in einer Meta-Analyse bei Gesunden die Angst deutlich, Ausdauertraining senkte erhöhte Angst in randomisierten Studien. Achtsamkeitstraining war in einer großen Studie bei Angststörungen ähnlich wirksam wie ein Standardmedikament. Unter den Pflanzen hat oral eingenommenes Lavendelöl die besten Daten, Ashwagandha bringt Leber- und Schilddrüsenrisiken mit, Kava ist in Deutschland nicht mehr als Arzneimittel zugelassen. Wichtig ist auch, körperliche Ursachen wie eine Schilddrüsenüberfunktion auszuschließen. Hält die Unruhe über Monate an, ist kognitive Verhaltenstherapie der Standard.
+
+## Jetlag und Schichtarbeit – was der inneren Uhr hilft
+https://biohackingkompakt.de/problem/jetlag-schichtarbeit.html
+
+Gegen Jetlag und die Folgen von Schichtarbeit hilft am meisten, was die innere Uhr gezielt verstellt: helles Licht zur richtigen Zeit suchen und zur falschen meiden, Schlaf- und Essenszeiten früh an den Zielrhythmus anpassen, Koffein und kurze Nickerchen gezielt einsetzen. Nach Osten dauert die Anpassung länger, weil sich die innere Uhr leichter nach hinten als nach vorn schieben lässt; als Faustregel gilt etwa ein Tag pro Zeitzone. Melatonin linderte Jetlag in 9 von 10 randomisierten Studien, die EU erlaubt dafür eine Gesundheitsangabe. Bei Schichtarbeit zählen vor allem vorwärts rotierende Schichtpläne mit wenigen Nachtschichten am Stück. Sekundenschlaf am Steuer und monatelange Schlafprobleme gehören ärztlich abgeklärt.
+
+## Kater nach Alkohol – was hilft wirklich?
+https://biohackingkompakt.de/problem/kater.html
+
+Gegen einen Kater hilft am verlässlichsten, was vorher passiert: weniger trinken. Wie schlimm der Morgen wird, hängt vor allem davon ab, wie betrunken du warst, nicht von der Reihenfolge von Bier und Wein. Ein Kater ist vor allem eine Entzündungsreaktion mit Acetaldehyd und gestörtem Schlaf, kein reiner Flüssigkeitsmangel. Wasser lindert deshalb den Durst, kaum aber den Kater. Helle Getränke wie Wodka machen etwas weniger Kater als dunkle wie Bourbon. Für kein Anti-Kater-Mittel gibt es mehr als sehr schwache Belege, das gilt auch für NAC, Ginseng und Feigenkaktus. Konterbier verschiebt den Kater nur. Nicht weckbar, langsame Atmung oder Krampfanfall heißt: 112.
 
 ## Knieschmerzen und Kniearthrose – was hilft?
 https://biohackingkompakt.de/problem/knieschmerzen.html
@@ -133,6 +153,11 @@ https://biohackingkompakt.de/problem/regeneration-sport.html
 
 Die schnellste Regeneration beginnt nachts: Schlaf ist der Hebel, den keine Methode ersetzt. Danach kommen genug Protein über den Tag und eine Trainingsplanung, die harte und leichte Tage abwechselt. Massage, Kompression und kaltes Wasser lindern Muskelkater nachweislich, wobei Kälte direkt nach dem Krafttraining den Muskelaufbau bremsen kann. Kreatin ist das am besten untersuchte Supplement für Kraftsport, und HRV-Messungen können helfen, die Belastung klüger zu steuern.
 
+## Unruhige Beine am Abend (Restless Legs) – was hilft?
+https://biohackingkompakt.de/problem/restless-legs.html
+
+Bei unruhigen Beinen am Abend ist der wichtigste Schritt ein Bluttest: Ferritin und Transferrinsättigung zeigen, ob die Eisenspeicher zu leer sind. Für Restless Legs gelten dabei strengere Schwellen als sonst, und Eisen besserte die Beschwerden im Cochrane-Review mit mäßiger Sicherheit. Danach kommen Auslöser auf den Prüfstand: bestimmte Antidepressiva, Antihistaminika und Neuroleptika, außerdem Alkohol und Koffein. Regelmäßiges Training half in einer kleinen randomisierten Studie, Kompressionsmanschetten in einer weiteren. Magnesium und Vitamin D sind kaum bzw. negativ untersucht. Wichtig bei Medikamenten: Die US-Leitlinie von 2025 stellt Gabapentinoide und Eisen vor Dopaminagonisten, weil diese auf Dauer die Beschwerden verstärken können.
+
 ## Rückenschmerzen und Hexenschuss – was hilft?
 https://biohackingkompakt.de/problem/rueckenschmerzen.html
 
@@ -142,6 +167,11 @@ Hinter den meisten Rückenschmerzen und auch hinter einem Hexenschuss steckt kei
 https://biohackingkompakt.de/problem/schlecht-schlafen.html
 
 Am stärksten wirken Maßnahmen, die nichts kosten: feste Aufstehzeiten, Koffein nur bis in den frühen Tag, ein dunkles, kühles Schlafzimmer und kein stundenlanges Wachliegen im Bett. Bei einer echten, anhaltenden Schlafstörung ist die kognitive Verhaltenstherapie für Insomnie die erste Wahl, noch vor jedem Schlafmittel. Supplements wie Magnesium, L-Theanin oder Glycin zeigen kleine positive Effekte, vor allem auf das subjektive Schlaferleben. Melatonin hilft vor allem bei verschobenem Rhythmus und Jetlag, bei klassischer Schlaflosigkeit ist der Effekt klein. Wer laut schnarcht und tagsüber einnickt, sollte eine Schlafapnoe ausschließen lassen.
+
+## Schnarchen – harmlos oder Schlafapnoe, und was hilft?
+https://biohackingkompakt.de/problem/schnarchen.html
+
+Schnarchen allein ist meist harmlos, aber laut und lästig. Entscheidend ist die Frage, ob dahinter eine obstruktive Schlafapnoe steckt, bei der die Atmung nachts immer wieder stockt. Darauf deuten beobachtete Atemaussetzer, starke Tagesmüdigkeit und Bluthochdruck hin. Am besten belegt sind Hebel ohne Gerät: Abnehmen bei Übergewicht, nicht auf dem Rücken schlafen und abends keinen Alkohol. Training der Mund- und Rachenmuskulatur halbierte die Atemaussetzer in kleinen Studien etwa. Eine Unterkieferschiene vom Zahnarzt hilft vielen Schnarchern. Bei echter Schlafapnoe ist die Atemmaske CPAP der Standard. Mundtape ist kaum untersucht und bei verstopfter Nase riskant.
 
 ## Sodbrennen und Reflux – was hilft?
 https://biohackingkompakt.de/problem/sodbrennen.html
@@ -158,10 +188,20 @@ https://biohackingkompakt.de/problem/stress-anspannung.html
 
 Gegen Dauerstress wirkt nichts so breit belegt wie regelmäßige Bewegung, sie senkt Angst- und Stresssymptome in sehr vielen Studien spürbar. Gleich dahinter kommen Techniken, die du sofort anwenden kannst: langsames Atmen mit betonter Ausatmung und Achtsamkeitsmeditation. Schlaf ist dabei Ursache und Folge zugleich. Pflanzliche Mittel wie Ashwagandha zeigen in kleinen Studien weniger Stresserleben, bringen aber eigene Risiken mit, L-Theanin und Rhodiola haben schwächere Daten. Wenn Unruhe, Angst oder Erschöpfung über Wochen den Alltag bestimmen, ist professionelle Hilfe der richtige Weg.
 
+## Tinnitus – was hilft gegen das Ohrgeräusch?
+https://biohackingkompakt.de/problem/tinnitus.html
+
+Tinnitus lässt sich selten ganz abstellen, aber meist leiser im Kopf machen: Das Geräusch bleibt, stört aber weniger. Am besten belegt ist kognitive Verhaltenstherapie. In 28 Studien mit 2.733 Teilnehmenden senkte sie die Tinnitus-Belastung messbar, die deutsche S3-Leitlinie empfiehlt sie mit starker Empfehlung. Wer schlechter hört, profitiert von Hörgeräten, dazu kommen gute Aufklärung, Schlaf und weniger Stress. Ginkgo, Zink, Magnesium, Melatonin, Vitamin B12 und Betahistin zeigen in Studien keinen gesicherten Nutzen, die deutsche wie die europäische Leitlinie raten von Nahrungsergänzungsmitteln ab. Ein plötzlicher Hörverlust, einseitiges oder pulssynchrones Rauschen gehören zeitnah in die HNO-Praxis.
+
 ## Blähbauch und Verdauungsprobleme – was hilft?
 https://biohackingkompakt.de/problem/verdauung-blaehbauch.html
 
 Ein Blähbauch ist meistens harmlos, kann aber sehr lästig sein. Wenn er immer wiederkehrt, steckt oft ein Reizdarm oder eine Unverträglichkeit dahinter, und dafür gibt es gut untersuchte Hilfen. Flohsamenschalen, eine zeitlich begrenzte Low-FODMAP-Ernährung, mehr Bewegung und ausgewählte Probiotika haben in Studien geholfen, ebenso Pfefferminzöl und darmbezogene Hypnose oder Verhaltenstherapie. Kommerzielle Mikrobiom-Tests liefern dagegen keine verlässliche Grundlage für Ernährungspläne. Gewichtsverlust, Blut im Stuhl, Fieber oder Blässe gehören immer ärztlich abgeklärt.
+
+## Vergesslichkeit und Gedächtnis ab 40 – was hilft?
+https://biohackingkompakt.de/problem/vergesslichkeit.html
+
+Dass dir ab 40 Namen schwerer einfallen oder du öfter den Schlüssel suchst, ist meist normales Altern oder Überlastung. Häufig steckt Behebbares dahinter: zu wenig Schlaf, Stress oder Depression, Alkohol, Medikamente mit anticholinerger Wirkung, ein Vitamin-B12-Mangel, die Schilddrüse, Hörverlust oder die Wechseljahre. Langfristig schützt das Gehirn, was auch Herz und Gefäße schützt: Laut Lancet-Kommission hängt knapp die Hälfte der Demenzfälle an 14 beeinflussbaren Risikofaktoren. Am besten geprüft sind ein gut eingestellter Blutdruck, Hörversorgung bei Schwerhörigkeit, Bewegung und kombinierte Lebensstilprogramme. Supplements leisten wenig, B-Vitamine zeigen nur bei erhöhtem Homocystein einen Effekt. Wenn die Vergesslichkeit den Alltag stört oder anderen auffällt, gehört sie ärztlich abgeklärt.
 
 ## Verstopfung – was hilft?
 https://biohackingkompakt.de/problem/verstopfung.html
@@ -2625,7 +2665,7 @@ Beide sind körpereigene Steroid-Vorstufen, Pregnenolon steht dabei am Anfang de
 ## Evidenz-Datenbanken für Supplements im Vergleich
 https://biohackingkompakt.de/vergleich/evidenz-datenbanken-im-vergleich.html
 
-Es gibt keine beste Datenbank für alles. Examine liefert die gründlichste Aufbereitung auf Englisch, den vollen Zugang aber nur gegen Bezahlung. Das NIH Office of Dietary Supplements ist die amtliche Referenz zu Vitaminen und Mineralstoffen. Klartext Nahrungsergänzung der Verbraucherzentralen ist stark beim Verbraucherschutz, bewertet aber keine einzelnen Stoffe. MikroScore vergleicht Produkte, SuppScience bietet die größte Breite in fünf Sprachen. Biohacking Kompakt bewertet 528 Einträge auf Deutsch und Englisch mit fünf getrennten Achsen, auch im Graubereich von Peptiden und Forschungsstoffen, gestützt auf über 4.500 Studien.
+Es gibt keine beste Datenbank für alles. Examine liefert die gründlichste Aufbereitung auf Englisch, den vollen Zugang aber nur gegen Bezahlung. Das NIH Office of Dietary Supplements ist die amtliche Referenz zu Vitaminen und Mineralstoffen. Klartext Nahrungsergänzung der Verbraucherzentralen ist stark beim Verbraucherschutz, bewertet aber keine einzelnen Stoffe. MikroScore vergleicht Produkte, SuppScience bietet die größte Breite in fünf Sprachen. Biohacking Kompakt bewertet 528 Einträge auf Deutsch und Englisch mit fünf getrennten Achsen, auch im Graubereich von Peptiden und Forschungsstoffen, gestützt auf über 4.600 Studien.
 
 ## Finasterid vs. Minoxidil
 https://biohackingkompakt.de/vergleich/finasterid-vs-minoxidil.html

@@ -2142,7 +2142,7 @@ Stand: 01.12.2026. Alle Studien und Behördenquellen, auf die sich die Seiten vo
 10 Studien: 7 Meta-Analyse / Übersicht, 3 Randomisierte Studie.
 - Meta-Analyse / Übersicht, 2026: Ginkgo biloba Extract for Intermittent Claudication in Patients with Peripheral Arterial Disease: A Systematic Review and Meta-Analysis of Randomized Controlled Trials (Ohe H et al., J Clin Med). https://pubmed.ncbi.nlm.nih.gov/43030747/
 - Meta-Analyse / Übersicht, 2026: Ginkgo biloba for cognitive impairment and dementia (Wieland LS et al., Cochrane Database Syst Rev). https://pubmed.ncbi.nlm.nih.gov/41641880/
-- Meta-Analyse / Übersicht, 2022: Ginkgo biloba for tinnitus (Sereda M et al., Cochrane Database Syst Rev). https://doi.org/10.1002/14651858.CD013514.pub2
+- Meta-Analyse / Übersicht, 2022: Ginkgo biloba for tinnitus (Sereda M et al., Cochrane Database Syst Rev). https://pubmed.ncbi.nlm.nih.gov/36383762/
 - Meta-Analyse / Übersicht, 2015: Efficacy and adverse effects of ginkgo biloba for cognitive impairment and dementia: a systematic review and meta-analysis (Tan MS et al., J Alzheimers Dis). https://pubmed.ncbi.nlm.nih.gov/25114079/
 - Meta-Analyse / Übersicht, 2012: Is Ginkgo biloba a cognitive enhancer in healthy individuals? A meta-analysis (Laws KR et al., Hum Psychopharmacol). https://pubmed.ncbi.nlm.nih.gov/23001963/
 - Meta-Analyse / Übersicht, 2011: Is there a risk of bleeding associated with standardized Ginkgo biloba extract therapy? A systematic review and meta-analysis (Kellermann AJ et al., Pharmacotherapy). https://pubmed.ncbi.nlm.nih.gov/21923430/
@@ -3687,7 +3687,7 @@ Stand: 01.12.2026. Alle Studien und Behördenquellen, auf die sich die Seiten vo
 - Meta-Analyse / Übersicht, 2026: The Effect of Melatonin on Sleep Quality in Hemodialysis Patients: A Systematic Review and Meta-Analysis of Randomized Controlled Trials (da Silva AGS et al., Ther Apher Dial). https://pubmed.ncbi.nlm.nih.gov/42230276/
 - Meta-Analyse / Übersicht, 2013: Meta-analysis: melatonin for the treatment of primary sleep disorders (Ferracioli-Oda E et al., PLoS One). https://pubmed.ncbi.nlm.nih.gov/23691095/
 - Meta-Analyse / Übersicht, 2005: The efficacy and safety of exogenous melatonin for primary sleep disorders. A meta-analysis (Buscemi N et al., J Gen Intern Med). https://europepmc.org/article/MED/16423108
-- Meta-Analyse / Übersicht, 2002: Melatonin for the prevention and treatment of jet lag (Herxheimer A et al., Cochrane Database Syst Rev). https://europepmc.org/article/MED/12076414
+- Meta-Analyse / Übersicht, 2002: Melatonin for the prevention and treatment of jet lag (Herxheimer A et al., Cochrane Database Syst Rev). https://pubmed.ncbi.nlm.nih.gov/12076414/
 - Beobachtungsstudie, 2026: Melatonin and cardiovascular risk: an NHANES reality check after recent heart failure concerns (Khan B et al., Open Heart). https://europepmc.org/article/MED/42167796
 - Beobachtungsstudie, 2022: Pediatric Melatonin Ingestions - United States, 2012-2021 (Lelak K et al., MMWR Morb Mortal Wkly Rep). https://europepmc.org/article/MED/35653284
 - Sonstige Studie, 2023: Quantity of Melatonin and CBD in Melatonin Gummies Sold in the US (Cohen PA et al., JAMA). https://europepmc.org/article/MED/37097362
@@ -3860,7 +3860,7 @@ Stand: 01.12.2026. Alle Studien und Behördenquellen, auf die sich die Seiten vo
 
 ## Thema: Mikronährstoff-Konzentrate (LaVita & Co.) (https://biohackingkompakt.de/thema/mikronaehrstoff-konzentrate.html)
 12 Studien: 8 Randomisierte Studie, 2 Meta-Analyse / Übersicht, 1 Beobachtungsstudie, 1 Leitlinie / Konsens.
-- Meta-Analyse / Übersicht, 2024: Effect of multivitamin-mineral supplementation versus placebo on cognitive function: results from the clinic subcohort of the COcoa Supplement and Multivitamin Outcomes Study (COSMOS) randomized clinical trial and meta-analysis of 3 cognitive studies within COSMOS (Vyas CM et al., Am J Clin Nutr). https://europepmc.org/article/MED/38244989
+- Meta-Analyse / Übersicht, 2024: Effect of multivitamin-mineral supplementation versus placebo on cognitive function: results from the clinic subcohort of the COcoa Supplement and Multivitamin Outcomes Study (COSMOS) randomized clinical trial and meta-analysis of 3 cognitive studies within COSMOS (Vyas CM et al., Am J Clin Nutr). https://pubmed.ncbi.nlm.nih.gov/38244989/
 - Meta-Analyse / Übersicht, 2022: Vitamin and Mineral Supplements for the Primary Prevention of Cardiovascular Disease and Cancer: Updated Evidence Report and Systematic Review for the US Preventive Services Task Force (O'Connor EA et al., JAMA). https://europepmc.org/article/MED/35727272
 - Randomisierte Studie, 2026: Effect of a multivitamin and cocoa flavanol extract on changes in neurofilament light, N-terminal tau fragment, and oligomeric amyloid-β levels in COSMOS-clinic (Rist PM et al., J Alzheimers Dis). https://pubmed.ncbi.nlm.nih.gov/42775737/
 - Randomisierte Studie, 2026: Effects of daily multivitamin-multimineral and cocoa extract supplementation on epigenetic aging clocks in the COSMOS randomized clinical trial (Li S et al., Nat Med). https://pubmed.ncbi.nlm.nih.gov/41803341/
@@ -4048,7 +4048,7 @@ Stand: 01.12.2026. Alle Studien und Behördenquellen, auf die sich die Seiten vo
 - Behörde/Recht (Verbraucherzentrale): Verbraucherzentrale – Mönchspfeffer-Kapseln. https://www.verbraucherzentrale.de/faq/lebensmittel/moenchspfefferkapseln-37641
 
 ## Thema: NAC (N-Acetyl-Cystein) (https://biohackingkompakt.de/thema/nac.html)
-14 Studien: 9 Randomisierte Studie, 4 Meta-Analyse / Übersicht, 1 Klinische Studie.
+15 Studien: 10 Randomisierte Studie, 4 Meta-Analyse / Übersicht, 1 Klinische Studie.
 - Meta-Analyse / Übersicht, 2026: The efficacy of N-acetylcysteine in the management of chronic obstructive pulmonary disease: a systematic review and meta-analysis (Cai X et al., PeerJ). https://pubmed.ncbi.nlm.nih.gov/42473447/
 - Meta-Analyse / Übersicht, 2024: Efficacy of N-acetylcysteine for patients with depression: An updated systematic review and meta-analysis (Peng TR et al., Gen Hosp Psychiatry). https://pubmed.ncbi.nlm.nih.gov/39504621/
 - Meta-Analyse / Übersicht, 2022: Antioxidants for male subfertility (de Ligny W et al., Cochrane Database Syst Rev). https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD007411.pub5/full
@@ -4058,6 +4058,7 @@ Stand: 01.12.2026. Alle Studien und Behördenquellen, auf die sich die Seiten vo
 - Randomisierte Studie, 2026: Protective effect of N-acetylcysteine on oxaliplatin-induced peripheral neuropathy in colorectal cancer: a randomized controlled trial (Hegazy ZK et al., Cancer Chemother Pharmacol). https://pubmed.ncbi.nlm.nih.gov/42909655/
 - Randomisierte Studie, 2026: Randomized, placebo-controlled trial of N-acetylcysteine in Parkinson's disease patients: a pilot study (Ghafari BM et al., Metab Brain Dis). https://pubmed.ncbi.nlm.nih.gov/42776345/
 - Randomisierte Studie, 2024: Effect of high-dose N-acetylcysteine on exacerbations and lung function in patients with mild-to-moderate COPD: a double-blind, parallel group, multicentre randomised clinical trial (Zhou Y et al., Nat Commun). https://pubmed.ncbi.nlm.nih.gov/39349461/
+- Randomisierte Studie, 2021: The use of N-acetylcysteine in the prevention of hangover: a randomized trial (Coppersmith V et al., Sci Rep). https://pubmed.ncbi.nlm.nih.gov/34183702/
 - Randomisierte Studie, 2018: Repeated-Dose Oral N-Acetylcysteine in Parkinson's Disease: Pharmacokinetics and Effect on Brain Glutathione and Oxidative Stress (Coles LD et al., J Clin Pharmacol). https://pubmed.ncbi.nlm.nih.gov/28940353/
 - Randomisierte Studie, 2014: Reduction of adverse effects from intravenous acetylcysteine treatment for paracetamol poisoning: a randomised controlled trial (Bateman DN et al., Lancet). https://pubmed.ncbi.nlm.nih.gov/24290406/
 - Randomisierte Studie, 2014: Twice daily N-acetylcysteine 600 mg for exacerbations of chronic obstructive pulmonary disease (PANTHEON): a randomised, double-blind placebo-controlled trial (Zheng JP et al., Lancet Respir Med). https://pubmed.ncbi.nlm.nih.gov/24621680/
@@ -5908,7 +5909,7 @@ Stand: 01.12.2026. Alle Studien und Behördenquellen, auf die sich die Seiten vo
 - Randomisierte Studie, 2025: Tirzepatide as Compared with Semaglutide for the Treatment of Obesity (Aronne LJ et al., N Engl J Med). https://europepmc.org/article/MED/40353578
 - Randomisierte Studie, 2025: Tirzepatide for Heart Failure with Preserved Ejection Fraction and Obesity (Packer M et al., N Engl J Med). https://europepmc.org/article/MED/39555826
 - Randomisierte Studie, 2024: Continued Treatment With Tirzepatide for Maintenance of Weight Reduction in Adults With Obesity: The SURMOUNT-4 Randomized Clinical Trial (Aronne LJ et al., JAMA). https://europepmc.org/article/MED/38078870
-- Randomisierte Studie, 2024: Tirzepatide for the Treatment of Obstructive Sleep Apnea and Obesity (Malhotra A et al., N Engl J Med). https://europepmc.org/article/MED/38912654
+- Randomisierte Studie, 2024: Tirzepatide for the Treatment of Obstructive Sleep Apnea and Obesity (Malhotra A et al., N Engl J Med). https://pubmed.ncbi.nlm.nih.gov/38912654/
 - Randomisierte Studie, 2022: Tirzepatide Once Weekly for the Treatment of Obesity (Jastreboff AM et al., N Engl J Med). https://pubmed.ncbi.nlm.nih.gov/35658024/
 - Behörde/Recht (Europäische Arzneimittel-Agentur (EMA)): EMA - Mounjaro, europäischer Bewertungsbericht. https://www.ema.europa.eu/en/medicines/human/EPAR/mounjaro
 - Behörde/Recht (Europäische Arzneimittel-Agentur (EMA)): EMA - Mounjaro, Produktinformation (Abschnitt 5.1 mit den Schlafapnoe-Daten). https://www.ema.europa.eu/en/documents/product-information/mounjaro-epar-product-information_en.pdf
@@ -7045,6 +7046,21 @@ Stand: 01.12.2026. Alle Studien und Behördenquellen, auf die sich die Seiten vo
 - Randomisierte Studie, 2016: Advice to walk after meals is more effective for lowering postprandial glycaemia in type 2 diabetes mellitus than advice that does not specify timing: a randomised crossover study (Reynolds AN et al., Diabetologia). https://pubmed.ncbi.nlm.nih.gov/27747394/
 - Beobachtungsstudie, 2021: Postprandial glycaemic dips predict appetite and energy intake in healthy individuals (Wyatt P et al., Nat Metab). https://pubmed.ncbi.nlm.nih.gov/33846643/
 
+## Frage: Herzstolpern (https://biohackingkompakt.de/problem/herzstolpern.html)
+12 Studien: 5 Randomisierte Studie, 5 Beobachtungsstudie, 1 Leitlinie / Konsens, 1 Sonstige Studie.
+- Randomisierte Studie, 2023: Acute Effects of Coffee Consumption on Health among Ambulatory Adults (Marcus GM et al., N Engl J Med). https://pubmed.ncbi.nlm.nih.gov/36947466/
+- Randomisierte Studie, 2020: Alcohol Abstinence in Drinkers with Atrial Fibrillation (Voskoboinik A et al., N Engl J Med). https://pubmed.ncbi.nlm.nih.gov/31893513/
+- Randomisierte Studie, 2019: Large-Scale Assessment of a Smartwatch to Identify Atrial Fibrillation (Perez MV et al., N Engl J Med). https://pubmed.ncbi.nlm.nih.gov/31722151/
+- Randomisierte Studie, 2012: Successful improvement of frequency and symptoms of premature complexes after oral magnesium administration (Falco CN et al., Arq Bras Cardiol). https://pubmed.ncbi.nlm.nih.gov/22584491/
+- Randomisierte Studie, 1997: Antiarrhythmic effects of increasing the daily intake of magnesium and potassium in patients with frequent ventricular arrhythmias. Magnesium in Cardiac Arrhythmias (MAGICA) Investigators (Zehender M et al., J Am Coll Cardiol). https://pubmed.ncbi.nlm.nih.gov/9120155/
+- Beobachtungsstudie, 2021: Acute Consumption of Alcohol and Discrete Atrial Fibrillation Events (Marcus GM et al., Ann Intern Med). https://pubmed.ncbi.nlm.nih.gov/34461028/
+- Beobachtungsstudie, 2017: Risk factors for premature ventricular contractions in young and healthy adults (von Rotz M et al., Heart). https://pubmed.ncbi.nlm.nih.gov/27798051/
+- Beobachtungsstudie, 2016: Consumption of Caffeinated Products and Cardiac Ectopy (Dixit S et al., J Am Heart Assoc). https://pubmed.ncbi.nlm.nih.gov/26813889/
+- Beobachtungsstudie, 2012: Premature atrial contractions in the general population: frequency and risk factors (Conen D et al., Circulation). https://pubmed.ncbi.nlm.nih.gov/23048073/
+- Beobachtungsstudie, 2006: Association of nocturnal arrhythmias with sleep-disordered breathing: The Sleep Heart Health Study (Mehra R et al., Am J Respir Crit Care Med). https://pubmed.ncbi.nlm.nih.gov/16424443/
+- Leitlinie / Konsens, 2024: 2024 ESC Guidelines for the management of atrial fibrillation developed in collaboration with the European Association for Cardio-Thoracic Surgery (EACTS) (Van Gelder IC et al., Eur Heart J). https://pubmed.ncbi.nlm.nih.gov/39210723/
+- Sonstige Studie, 2022: 2022 ESC Guidelines for the management of patients with ventricular arrhythmias and the prevention of sudden cardiac death (Zeppenfeld K et al., Eur Heart J). https://pubmed.ncbi.nlm.nih.gov/36017572/
+
 ## Tipp: HIIT 1–2× pro Woche (https://biohackingkompakt.de/tipp/hiit.html)
 11 Studien: 5 Randomisierte Studie, 3 Meta-Analyse / Übersicht, 2 Sonstige Studie, 1 Beobachtungsstudie.
 - Meta-Analyse / Übersicht, 2026: Effects of High-Intensity Interval Training on Body Composition and Cardiometabolic Health in Physically Inactive Individuals: A Systematic Review and Meta-Analysis of Randomized Controlled Trials (Lan C et al., Metabolites). https://doi.org/10.3390/metabo16070514
@@ -7163,6 +7179,21 @@ Stand: 01.12.2026. Alle Studien und Behördenquellen, auf die sich die Seiten vo
 - Klinische Studie, 2015: Behaviorally Assessed Sleep and Susceptibility to the Common Cold (Prather AA et al., Sleep). https://pubmed.ncbi.nlm.nih.gov/26118561/
 - Behörde/Recht (Robert Koch-Institut): Robert Koch-Institut, STIKO-Impfempfehlung Influenza. https://www.rki.de/SharedDocs/FAQs/DE/Impfen/Influenza/FAQ_Liste_Impfempfehlung.html
 
+## Frage: Innere Unruhe und Nervosität (https://biohackingkompakt.de/problem/innere-unruhe.html)
+9 Studien: 6 Meta-Analyse / Übersicht, 3 Randomisierte Studie.
+- Meta-Analyse / Übersicht, 2026: Cognitive and affective effects of L-Theanine: a systematic review and meta-analysis of 31 randomized trials (Gerolymos C et al., Mol Psychiatry). https://pubmed.ncbi.nlm.nih.gov/42410082/
+- Meta-Analyse / Übersicht, 2024: Caffeine intake and anxiety: a meta-analysis (Liu C et al., Front Psychol). https://pubmed.ncbi.nlm.nih.gov/38362247/
+- Meta-Analyse / Übersicht, 2023: Effect of breathwork on stress and mental health: A meta-analysis of randomised-controlled trials (Fincham GW et al., Sci Rep). https://pubmed.ncbi.nlm.nih.gov/36624160/
+- Meta-Analyse / Übersicht, 2023: Efficacy of Silexan in patients with anxiety disorders: a meta-analysis of randomized, placebo-controlled trials (Dold M et al., Eur Arch Psychiatry Clin Neurosci). https://pubmed.ncbi.nlm.nih.gov/36717399/
+- Meta-Analyse / Übersicht, 2022: Does Ashwagandha supplementation have a beneficial effect on the management of anxiety and stress? A systematic review and meta-analysis of randomized controlled trials (Akhgarjand C et al., Phytother Res). https://pubmed.ncbi.nlm.nih.gov/36017529/
+- Meta-Analyse / Übersicht, 2018: Exercise in the treatment of clinical anxiety in general practice - a systematic review and meta-analysis (Aylett E et al., BMC Health Serv Res). https://pubmed.ncbi.nlm.nih.gov/30012142/
+- Randomisierte Studie, 2023: Mindfulness-Based Stress Reduction vs Escitalopram for the Treatment of Adults With Anxiety Disorders: A Randomized Clinical Trial (Hoge EA et al., JAMA Psychiatry). https://pubmed.ncbi.nlm.nih.gov/36350591/
+- Randomisierte Studie, 2020: Kava for generalised anxiety disorder: A 16-week double-blind, randomised, placebo-controlled study (Sarris J et al., Aust N Z J Psychiatry). https://pubmed.ncbi.nlm.nih.gov/31813230/
+- Randomisierte Studie, 2014: Lavender oil preparation Silexan is effective in generalized anxiety disorder--a randomized, double-blind comparison to placebo and paroxetine (Kasper S et al., Int J Neuropsychopharmacol). https://pubmed.ncbi.nlm.nih.gov/24456909/
+- Behörde/Recht (AWMF-Leitlinien): DGPM, DGPPN u. a.: S3-Leitlinie Behandlung von Angststörungen, AWMF 051-028, 2021. https://register.awmf.org/assets/guidelines/051-028k_S3_Behandlung-von-Angststoerungen_2021-06.pdf
+- Behörde/Recht (Bundesinstitut für Risikobewertung (BfR)): BfR: Ashwagandha – Schlafbeeren-Präparate mit möglichen Gesundheitsrisiken, Mitteilung 039/2024. https://www.bfr.bund.de/cm/343/ashwagandha-schlafbeeren-praeparate-mit-moeglichen-gesundheitsrisiken.pdf
+- Behörde/Recht (Europäische Arzneimittel-Agentur (EMA)): EMA/HMPC: Passiflorae herba (Passionsblume). https://www.ema.europa.eu/en/medicines/herbal/passiflorae-herba
+
 ## Tipp: Intermittierendes Hypoxietraining (IHT) (https://biohackingkompakt.de/tipp/iht.html)
 8 Studien: 6 Meta-Analyse / Übersicht, 1 Klinische Studie, 1 Randomisierte Studie.
 - Meta-Analyse / Übersicht, 2026: Effectiveness of intermittent hypoxia-hyperoxia therapy for pain and general health in adults with musculoskeletal dysfunctions: A systematic review and meta-analysis (Shabbir R et al., J Back Musculoskelet Rehabil). https://pubmed.ncbi.nlm.nih.gov/41706612/
@@ -7189,6 +7220,21 @@ Stand: 01.12.2026. Alle Studien und Behördenquellen, auf die sich die Seiten vo
 - Randomisierte Studie, 2019: Early Time-Restricted Feeding Improves 24-Hour Glucose Levels and Affects Markers of the Circadian Clock, Aging, and Autophagy in Humans (Jamshed H et al., Nutrients). https://europepmc.org/article/MED/31151228
 - Randomisierte Studie, 2018: Early Time-Restricted Feeding Improves Insulin Sensitivity, Blood Pressure, and Oxidative Stress Even without Weight Loss in Men with Prediabetes (Sutton EF et al., Cell Metab). https://doi.org/10.1016/j.cmet.2018.04.010
 - Klinische Studie, 2015: Endogenous circadian system and circadian misalignment impact glucose tolerance via separate mechanisms in humans (Morris CJ et al., Proc Natl Acad Sci U S A). https://doi.org/10.1073/pnas.1418955112
+
+## Frage: Jetlag und Schichtarbeit (https://biohackingkompakt.de/problem/jetlag-schichtarbeit.html)
+9 Studien: 4 Meta-Analyse / Übersicht, 2 Sonstige Studie, 1 Leitlinie / Konsens, 1 Beobachtungsstudie, 1 Randomisierte Studie.
+- Meta-Analyse / Übersicht, 2016: Person-directed, non-pharmacological interventions for sleepiness at work and sleep disturbances caused by shift work (Slanger TE et al., Cochrane Database Syst Rev). https://pubmed.ncbi.nlm.nih.gov/27549931/
+- Meta-Analyse / Übersicht, 2014: Pharmacological interventions for sleepiness and sleep disturbances caused by shift work (Liira J et al., Cochrane Database Syst Rev). https://pubmed.ncbi.nlm.nih.gov/25113164/
+- Meta-Analyse / Übersicht, 2012: Shift work and vascular events: systematic review and meta-analysis (Vyas MV et al., BMJ). https://pubmed.ncbi.nlm.nih.gov/22835925/
+- Meta-Analyse / Übersicht, 2002: Melatonin for the prevention and treatment of jet lag (Herxheimer A et al., Cochrane Database Syst Rev). https://pubmed.ncbi.nlm.nih.gov/12076414/
+- Randomisierte Studie, 2003: Combinations of bright light, scheduled dark, sunglasses, and melatonin to facilitate circadian entrainment to night shift work (Crowley SJ et al., J Biol Rhythms). https://pubmed.ncbi.nlm.nih.gov/14667152/
+- Beobachtungsstudie, 2007: Circadian rhythm sleep disorders: part I, basic principles, shift work and jet lag disorders. An American Academy of Sleep Medicine review (Sack RL et al., Sleep). https://pubmed.ncbi.nlm.nih.gov/18041480/
+- Leitlinie / Konsens, 2015: Clinical Practice Guideline for the Treatment of Intrinsic Circadian Rhythm Sleep-Wake Disorders: Advanced Sleep-Wake Phase Disorder (ASWPD), Delayed Sleep-Wake Phase Disorder (DSWPD), Non-24-Hour Sleep-Wake Rhythm Disorder (N24SWD), and Irregular Sleep-Wake Rhythm Disorder (ISWRD). An Update for 2015: An American Academy of Sleep Medicine Clinical Practice Guideline (Auger RR et al., J Clin Sleep Med). https://pubmed.ncbi.nlm.nih.gov/26414986/
+- Sonstige Studie, 2024: BfR: Melatoninhaltige Nahrungsergänzungsmittel, Stellungnahme 038/2024. https://doi.org/10.17590/20240808-103443-0
+- Sonstige Studie, 2019: Carcinogenicity of night shift work (IARC Monographs Vol 124 group, Lancet Oncol). https://pubmed.ncbi.nlm.nih.gov/31281097/
+- Behörde/Recht (AWMF-Leitlinien): DGAUM: S2k-Leitlinie Gesundheitliche Aspekte und Gestaltung von Nacht- und Schichtarbeit, AWMF 002-030, 2020/2021. https://register.awmf.org/assets/guidelines/002-030k_S2k_Gesundheitliche-Aspekte-Gestaltung-Nacht-und-Schichtarbeit_2021-08.pdf
+- Behörde/Recht (CDC): Riedy & Williams, CDC Yellow Book 2026: Jet Lag Disorder. https://cdc.gov/yellow-book/hcp/travel-air-sea/jet-lag-disorder.html
+- Behörde/Recht (EU-Recht (EUR-Lex)): Verordnung (EU) Nr. 432/2012, konsolidierte Fassung (zugelassene Gesundheitsangabe Melatonin/Jetlag; EFSA Journal 2010;8(2):1467). https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:02012R0432-20210517
 
 ## Tipp: Jährliches Blutbild (https://biohackingkompakt.de/tipp/blutwerte.html)
 8 Studien: 4 Meta-Analyse / Übersicht, 4 Beobachtungsstudie.
@@ -7226,6 +7272,21 @@ Stand: 01.12.2026. Alle Studien und Behördenquellen, auf die sich die Seiten vo
 - Übersichtsartikel, 2026: Beyond hypothermia: mechanisms of death, rescue, and prevention in cold water immersion (Leuci L et al., J Appl Physiol (1985)). https://doi.org/10.1152/japplphysiol.00578.2026
 - Sonstige Studie, 2023: Short-Term Head-Out Whole-Body Cold-Water Immersion Facilitates Positive Affect and Increases Interaction between Large-Scale Brain Networks (Yankouskaya A et al., Biology (Basel)). https://doi.org/10.3390/biology12020211
 - Sonstige Studie, 2018: Acute Anxiety Predicts Components of the Cold Shock Response on Cold Water Immersion: Toward an Integrated Psychophysiological Model of Acute Cold Water Survival (Barwood MJ et al., Front Psychol). https://doi.org/10.3389/fpsyg.2018.00510
+
+## Frage: Kater nach Alkohol (https://biohackingkompakt.de/problem/kater.html)
+10 Studien: 4 Randomisierte Studie, 2 Übersichtsartikel, 2 Sonstige Studie, 2 Meta-Analyse / Übersicht.
+- Meta-Analyse / Übersicht, 2022: The efficacy and tolerability of pharmacologically active interventions for alcohol-induced hangover symptomatology: a systematic review of the evidence from randomised placebo-controlled trials (Roberts E et al., Addiction). https://pubmed.ncbi.nlm.nih.gov/34972259/
+- Meta-Analyse / Übersicht, 2005: Interventions for preventing or treating alcohol hangover: systematic review of randomised controlled trials (Pittler MH et al., BMJ). https://pubmed.ncbi.nlm.nih.gov/16373736/
+- Randomisierte Studie, 2021: The use of N-acetylcysteine in the prevention of hangover: a randomized trial (Coppersmith V et al., Sci Rep). https://pubmed.ncbi.nlm.nih.gov/34183702/
+- Randomisierte Studie, 2020: L-Cysteine Containing Vitamin Supplement Which Prevents or Alleviates Alcohol-related Hangover Symptoms: Nausea, Headache, Stress and Anxiety (Eriksson CJP et al., Alcohol Alcohol). https://pubmed.ncbi.nlm.nih.gov/32808029/
+- Randomisierte Studie, 2019: Grape or grain but never the twain? A randomized controlled multiarm matched-triplet crossover trial of beer and wine (Köchling J et al., Am J Clin Nutr). https://pubmed.ncbi.nlm.nih.gov/30753321/
+- Randomisierte Studie, 2004: Effect of Opuntia ficus indica on symptoms of the alcohol hangover (Wiese J et al., Arch Intern Med). https://pubmed.ncbi.nlm.nih.gov/15226168/
+- Übersichtsartikel, 2024: Alcohol hangover versus dehydration revisited: The effect of drinking water to prevent or alleviate the alcohol hangover (Mackus M et al., Alcohol). https://pubmed.ncbi.nlm.nih.gov/39069212/
+- Übersichtsartikel, 2010: The pathology of alcohol hangover (Penning R et al., Curr Drug Abuse Rev). https://pubmed.ncbi.nlm.nih.gov/20712596/
+- Sonstige Studie, 2023: Predictors of Hangover Frequency and Severity: The Impact of Alcohol Consumption, Mental Resilience, Personality, Lifestyle, Coping and Mood (Verster JC et al., J Clin Med). https://pubmed.ncbi.nlm.nih.gov/37298006/
+- Sonstige Studie, 2010: Intoxication with bourbon versus vodka: effects on hangover, sleep, and next-day neurocognitive performance in young adults (Rohsenow DJ et al., Alcohol Clin Exp Res). https://pubmed.ncbi.nlm.nih.gov/20028364/
+- Behörde/Recht (AWMF-Leitlinien): AWMF: S3-Leitlinie Screening, Diagnose und Behandlung alkoholbezogener Störungen (076-001), Kurzfassung 2021. https://register.awmf.org/assets/guideline_bkp/076-001k_S3-Screening-Diagnose-Behandlung-alkoholbezogene-Stoerungen_2021-02.pdf
+- Behörde/Recht (Weitere Quellen): BIÖG: Infotelefon zur Suchtvorbeugung (kenn-dein-limit.de). https://www.kenn-dein-limit.de/alkoholberatung/
 
 ## Tipp: Kein Handy in der ersten Stunde (https://biohackingkompakt.de/tipp/digital-detox.html)
 8 Studien: 3 Randomisierte Studie, 2 Beobachtungsstudie, 1 Sonstige Studie, 1 Meta-Analyse / Übersicht, 1 Leitlinie / Konsens.
@@ -7702,6 +7763,20 @@ Stand: 01.12.2026. Alle Studien und Behördenquellen, auf die sich die Seiten vo
 - Behörde/Recht (Weitere Quellen): Pressemitteilung UT Austin zu Haghayegh et al., 19.07.2019. https://news.utexas.edu/2019/07/19/take-a-warm-bath-1-2-hours-before-bedtime-to-get-better-sleep-researchers-find/
 - Behörde/Recht (Weltgesundheitsorganisation (WHO)): WHO Housing and health guidelines, Genf 2018. https://www.who.int/publications/i/item/9789241550376
 
+## Frage: Schnarchen (https://biohackingkompakt.de/problem/schnarchen.html)
+11 Studien: 4 Meta-Analyse / Übersicht, 3 Randomisierte Studie, 2 Sonstige Studie, 2 Beobachtungsstudie.
+- Meta-Analyse / Übersicht, 2025: Breaking social media fads and uncovering the safety and efficacy of mouth taping in patients with mouth breathing, sleep disordered breathing, or obstructive sleep apnea: A systematic review (Rhee J et al., PLoS One). https://pubmed.ncbi.nlm.nih.gov/40397877/
+- Meta-Analyse / Übersicht, 2019: Positional therapy for obstructive sleep apnoea (Srijithesh PR et al., Cochrane Database Syst Rev). https://pubmed.ncbi.nlm.nih.gov/31041813/
+- Meta-Analyse / Übersicht, 2018: The impact of alcohol on breathing parameters during sleep: A systematic review and meta-analysis (Kolla BP et al., Sleep Med Rev). https://pubmed.ncbi.nlm.nih.gov/30017492/
+- Meta-Analyse / Übersicht, 2015: Myofunctional Therapy to Treat Obstructive Sleep Apnea: A Systematic Review and Meta-analysis (Camacho M et al., Sleep). https://pubmed.ncbi.nlm.nih.gov/25348130/
+- Randomisierte Studie, 2024: Tirzepatide for the Treatment of Obstructive Sleep Apnea and Obesity (Malhotra A et al., N Engl J Med). https://pubmed.ncbi.nlm.nih.gov/38912654/
+- Randomisierte Studie, 2009: A randomized study on the effect of weight loss on obstructive sleep apnea among obese patients with type 2 diabetes: the Sleep AHEAD study (Foster GD et al., Arch Intern Med). https://pubmed.ncbi.nlm.nih.gov/19786682/
+- Randomisierte Studie, 2006: Didgeridoo playing as alternative treatment for obstructive sleep apnoea syndrome: randomised controlled trial (Puhan MA et al., BMJ). https://pubmed.ncbi.nlm.nih.gov/16377643/
+- Beobachtungsstudie, 2015: Prevalence of sleep-disordered breathing in the general population: the HypnoLaus study (Heinzer R et al., Lancet Respir Med). https://pubmed.ncbi.nlm.nih.gov/25682233/
+- Beobachtungsstudie, 2008: STOP questionnaire: a tool to screen patients for obstructive sleep apnea (Chung F et al., Anesthesiology). https://pubmed.ncbi.nlm.nih.gov/18431116/
+- Sonstige Studie, 2019: The Diagnosis and Treatment of Snoring in Adults (Stuck BA et al., Dtsch Arztebl Int). https://pubmed.ncbi.nlm.nih.gov/31888795/
+- Sonstige Studie, 2017: Mayer et al., Somnologie 2017 (DGSM: S3-Leitlinie Schlafbezogene Atmungsstörungen bei Erwachsenen). https://link.springer.com/content/pdf/10.1007/s11818-017-0136-2.pdf
+
 ## Frage: Schneller regenerieren nach dem Training (https://biohackingkompakt.de/problem/regeneration-sport.html)
 8 Studien: 5 Meta-Analyse / Übersicht, 1 Leitlinie / Konsens, 1 Randomisierte Studie, 1 Sonstige Studie.
 - Meta-Analyse / Übersicht, 2026: Effects of cold-water immersion at different body regions on post-exercise muscle damage recovery: a systematic review and meta-analysis (Zhu Y et al., Front Sports Act Living). https://pubmed.ncbi.nlm.nih.gov/41716304/
@@ -7768,6 +7843,21 @@ Stand: 01.12.2026. Alle Studien und Behördenquellen, auf die sich die Seiten vo
 - Sonstige Studie, 2010: Elevations in ostensibly anabolic hormones with resistance exercise enhance neither training-induced muscle hypertrophy nor strength of the elbow flexors (West DW et al., J Appl Physiol (1985)). https://doi.org/10.1152/japplphysiol.01147.2009
 - Behörde/Recht (Bundesinstitut für Risikobewertung (BfR)): Bundesinstitut für Risikobewertung, Höchstmengenvorschlag Bor. https://www.bfr.bund.de/cm/349/proposed-maximum-levels-for-the-addition-of-boron-to-foods-including-food-supplements.pdf
 
+## Frage: Tinnitus (https://biohackingkompakt.de/problem/tinnitus.html)
+12 Studien: 6 Meta-Analyse / Übersicht, 3 Randomisierte Studie, 2 Leitlinie / Konsens, 1 Klinische Studie.
+- Meta-Analyse / Übersicht, 2022: Ginkgo biloba for tinnitus (Sereda M et al., Cochrane Database Syst Rev). https://pubmed.ncbi.nlm.nih.gov/36383762/
+- Meta-Analyse / Übersicht, 2022: Global Prevalence and Incidence of Tinnitus: A Systematic Review and Meta-analysis (Jarach CM et al., JAMA Neurol). https://pubmed.ncbi.nlm.nih.gov/35939312/
+- Meta-Analyse / Übersicht, 2020: Cognitive behavioural therapy for tinnitus (Fuller T et al., Cochrane Database Syst Rev). https://pubmed.ncbi.nlm.nih.gov/31912887/
+- Meta-Analyse / Übersicht, 2018: Betahistine for tinnitus (Wegner I et al., Cochrane Database Syst Rev). https://pubmed.ncbi.nlm.nih.gov/30908589/
+- Meta-Analyse / Übersicht, 2018: Sound therapy (using amplification devices and/or sound generators) for tinnitus (Sereda M et al., Cochrane Database Syst Rev). https://pubmed.ncbi.nlm.nih.gov/30589445/
+- Meta-Analyse / Übersicht, 2016: Zinc supplementation for tinnitus (Person OC et al., Cochrane Database Syst Rev). https://pubmed.ncbi.nlm.nih.gov/27879981/
+- Randomisierte Studie, 2024: The effect of vitamin B12 on idiopathic tinnitus (Dadgarnia M et al., Am J Otolaryngol). https://pubmed.ncbi.nlm.nih.gov/37647778/
+- Randomisierte Studie, 2022: Different bimodal neuromodulation settings reduce tinnitus symptoms in a large randomized trial (Conlon B et al., Sci Rep). https://pubmed.ncbi.nlm.nih.gov/35773272/
+- Randomisierte Studie, 2020: Bimodal neuromodulation combining sound and tongue stimulation reduces tinnitus symptoms in a large randomized clinical study (Conlon B et al., Sci Transl Med). https://pubmed.ncbi.nlm.nih.gov/33028707/
+- Klinische Studie, 2011: Phase 2 study examining magnesium-dependent tinnitus (Cevette MJ et al., Int Tinnitus J). https://pubmed.ncbi.nlm.nih.gov/22249877/
+- Leitlinie / Konsens, 2022: S3 Guideline: Chronic Tinnitus : German Society for Otorhinolaryngology, Head and Neck Surgery e. V. (DGHNO-KHC) (Mazurek B et al., HNO). https://pubmed.ncbi.nlm.nih.gov/36227338/
+- Leitlinie / Konsens, 2019: A multidisciplinary European guideline for tinnitus: diagnostics, assessment, and treatment (Cima RFF et al., HNO). https://pubmed.ncbi.nlm.nih.gov/30847513/
+
 ## Tipp: Training am Zyklus ausrichten (Frauen) (https://biohackingkompakt.de/tipp/zyklus-tracking.html)
 8 Studien: 4 Meta-Analyse / Übersicht, 3 Sonstige Studie, 1 Randomisierte Studie.
 - Meta-Analyse / Übersicht, 2025: Effects of menstrual cycle phases on athletic performance and related physiological outcomes: a systematic review of studies using high methodological standards (Schlie J et al., J Appl Physiol (1985)). https://doi.org/10.1152/japplphysiol.00223.2025
@@ -7778,6 +7868,36 @@ Stand: 01.12.2026. Alle Studien und Behördenquellen, auf die sich die Seiten vo
 - Sonstige Studie, 2025: Oura Ring as a Tool for Ovulation Detection: Validation Analysis (Thigpen N et al., J Med Internet Res). https://doi.org/10.2196/60667
 - Sonstige Studie, 2019: Real-world menstrual cycle characteristics of more than 600,000 menstrual cycles (Bull JR et al., NPJ Digit Med). https://doi.org/10.1038/s41746-019-0152-7
 - Sonstige Studie, 2018: Plausibility of Menstrual Cycle Apps Claiming to Support Conception (Freis A et al., Front Public Health). https://doi.org/10.3389/fpubh.2018.00098
+
+## Frage: Unruhige Beine am Abend (Restless Legs) (https://biohackingkompakt.de/problem/restless-legs.html)
+12 Studien: 4 Meta-Analyse / Übersicht, 3 Randomisierte Studie, 2 Leitlinie / Konsens, 2 Sonstige Studie, 1 Beobachtungsstudie.
+- Meta-Analyse / Übersicht, 2019: Iron for the treatment of restless legs syndrome (Trotti LM et al., Cochrane Database Syst Rev). https://pubmed.ncbi.nlm.nih.gov/30609006/
+- Meta-Analyse / Übersicht, 2019: Magnesium supplementation for the treatment of restless legs syndrome and periodic limb movement disorder: A systematic review (Marshall NS et al., Sleep Med Rev). https://pubmed.ncbi.nlm.nih.gov/31678660/
+- Meta-Analyse / Übersicht, 2018: Prevalence of restless legs syndrome during pregnancy: A systematic review and meta-analysis (Chen SJ et al., Sleep Med Rev). https://pubmed.ncbi.nlm.nih.gov/29169861/
+- Meta-Analyse / Übersicht, 2018: The influence of antidepressants on restless legs syndrome and periodic limb movements: A systematic review (Kolla BP et al., Sleep Med Rev). https://pubmed.ncbi.nlm.nih.gov/28822709/
+- Randomisierte Studie, 2019: Efficacy of vitamin D replacement therapy in restless legs syndrome: a randomized control trial (Wali SO et al., Sleep Breath). https://pubmed.ncbi.nlm.nih.gov/30430372/
+- Randomisierte Studie, 2009: Pneumatic compression devices are an effective therapy for restless legs syndrome: a prospective, randomized, double-blinded, sham-controlled trial (Lettieri CJ et al., Chest). https://pubmed.ncbi.nlm.nih.gov/19017878/
+- Randomisierte Studie, 2006: Exercise and restless legs syndrome: a randomized controlled trial (Aukerman MM et al., J Am Board Fam Med). https://pubmed.ncbi.nlm.nih.gov/16951298/
+- Beobachtungsstudie, 2005: Restless legs syndrome prevalence and impact: REST general population study (Allen RP et al., Arch Intern Med). https://pubmed.ncbi.nlm.nih.gov/15956009/
+- Leitlinie / Konsens, 2025: Treatment of restless legs syndrome and periodic limb movement disorder: an American Academy of Sleep Medicine clinical practice guideline (Winkelman JW et al., J Clin Sleep Med). https://pubmed.ncbi.nlm.nih.gov/39324694/
+- Leitlinie / Konsens, 2014: Restless legs syndrome/Willis-Ekbom disease diagnostic criteria: updated International Restless Legs Syndrome Study Group (IRLSSG) consensus criteria--history, rationale, description, and significance (Allen RP et al., Sleep Med). https://pubmed.ncbi.nlm.nih.gov/25023924/
+- Sonstige Studie, 2024: Restless legs syndrome: abbreviated guidelines by the German sleep society and the German neurological society (Trenkwalder C et al., Neurol Res Pract). https://pmc.ncbi.nlm.nih.gov/articles/PMC11539677/
+- Sonstige Studie, 2016: Guidelines for the first-line treatment of restless legs syndrome/Willis-Ekbom disease, prevention and treatment of dopaminergic augmentation: a combined task force of the IRLSSG, EURLSSG, and the RLS-foundation (Garcia-Borreguero D et al., Sleep Med). https://pubmed.ncbi.nlm.nih.gov/27448465/
+
+## Frage: Vergesslichkeit und Gedächtnis ab 40 (https://biohackingkompakt.de/problem/vergesslichkeit.html)
+11 Studien: 7 Randomisierte Studie, 2 Meta-Analyse / Übersicht, 1 Sonstige Studie, 1 Beobachtungsstudie.
+- Meta-Analyse / Übersicht, 2024: Effect of multivitamin-mineral supplementation versus placebo on cognitive function: results from the clinic subcohort of the COcoa Supplement and Multivitamin Outcomes Study (COSMOS) randomized clinical trial and meta-analysis of 3 cognitive studies within COSMOS (Vyas CM et al., Am J Clin Nutr). https://pubmed.ncbi.nlm.nih.gov/38244989/
+- Meta-Analyse / Übersicht, 2018: Exercise interventions for cognitive function in adults older than 50: a systematic review with meta-analysis (Northey JM et al., Br J Sports Med). https://pubmed.ncbi.nlm.nih.gov/28438770/
+- Randomisierte Studie, 2025: Structured vs Self-Guided Multidomain Lifestyle Interventions for Global Cognitive Function: The US POINTER Randomized Clinical Trial (Baker LD et al., JAMA). https://pubmed.ncbi.nlm.nih.gov/40720610/
+- Randomisierte Studie, 2023: Hearing intervention versus health education control to reduce cognitive decline in older adults with hearing loss in the USA (ACHIEVE): a multicentre, randomised controlled trial (Lin FR et al., Lancet). https://pubmed.ncbi.nlm.nih.gov/37478886/
+- Randomisierte Studie, 2019: Effect of Intensive vs Standard Blood Pressure Control on Probable Dementia: A Randomized Clinical Trial (SPRINT MIND Investigators for the SPRINT Research Group et al., JAMA). https://pubmed.ncbi.nlm.nih.gov/30688979/
+- Randomisierte Studie, 2015: A 2 year multidomain intervention of diet, exercise, cognitive training, and vascular risk monitoring versus control to prevent cognitive decline in at-risk elderly people (FINGER): a randomised controlled trial (Ngandu T et al., Lancet). https://pubmed.ncbi.nlm.nih.gov/25771249/
+- Randomisierte Studie, 2014: Ten-year effects of the advanced cognitive training for independent and vital elderly cognitive training trial on cognition and everyday functioning in older adults (Rebok GW et al., J Am Geriatr Soc). https://pubmed.ncbi.nlm.nih.gov/24417410/
+- Randomisierte Studie, 2010: Homocysteine-lowering by B vitamins slows the rate of accelerated brain atrophy in mild cognitive impairment: a randomized controlled trial (Smith AD et al., PLoS One). https://pubmed.ncbi.nlm.nih.gov/20838622/
+- Randomisierte Studie, 2008: Ginkgo biloba for prevention of dementia: a randomized controlled trial (DeKosky ST et al., JAMA). https://pubmed.ncbi.nlm.nih.gov/19017911/
+- Beobachtungsstudie, 2019: Anticholinergic Drug Exposure and the Risk of Dementia: A Nested Case-Control Study (Coupland CAC et al., JAMA Intern Med). https://pubmed.ncbi.nlm.nih.gov/31233095/
+- Sonstige Studie, 2024: Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission (Livingston G et al., Lancet). https://pubmed.ncbi.nlm.nih.gov/39096926/
+- Behörde/Recht (AWMF-Leitlinien): DGN/DGPPN: S3-Leitlinie Demenzen, AWMF-Register 038-013, 2023. https://register.awmf.org/de/leitlinien/detail/038-013
 
 ## Frage: Vergrößerte Prostata und nächtlicher Harndrang (https://biohackingkompakt.de/problem/prostata.html)
 11 Studien: 5 Randomisierte Studie, 5 Meta-Analyse / Übersicht, 1 Beobachtungsstudie.

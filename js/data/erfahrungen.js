@@ -324,7 +324,7 @@ const ERFAHRUNGEN = [
     datum: '2026-08-26',
     dauer: null,
     dosis: null,
-    bewertung: 2,
+    bewertung: null,
     fazit: 'Als Spray keine wirklich spuerbare Veraenderung. Die Vermutung im Umfeld: Man muesste es wohl spritzen.',
     text: 'Zu DSIP als Nasenspray hoere ich das Gegenteil von MOTS-c: Es passiert wenig. Keine wirklich gute Veraenderung, so wurde es mir erzaehlt – kein deutlich besserer Schlaf, kein klarer Effekt, an dem man es festmachen koennte. Die Vermutung derer, die es probiert haben, ist, dass man es spritzen muesste, damit ueberhaupt etwas ankommt.\n\nEinordnung von mir: Diese Vermutung ist nicht aus der Luft gegriffen. Peptide ueber die Nasenschleimhaut aufzunehmen funktioniert grundsaetzlich schlecht – es sind vergleichsweise grosse Molekuele, und nur ein kleiner Teil schafft es durch die Schleimhaut, bevor der Rest abgebaut oder verschluckt wird. Ein ausbleibender Effekt beim Spray sagt deshalb wenig darueber, ob der Wirkstoff etwas kann; er sagt zuerst etwas ueber den Aufnahmeweg. Genau deshalb steht in dieser Bewertung ausdruecklich „als Nasenspray" und nicht „DSIP".\n\nWas man dazu wissen sollte: DSIP wurde in den siebziger Jahren aus dem Hirnblut von Kaninchen im Tiefschlaf isoliert. Die Humandatenlage ist ausgesprochen duenn und stammt ueberwiegend aus dieser alten Forschungsphase; kontrollierte moderne Studien zum Schlaf gibt es praktisch nicht. Zugelassen ist es nirgends. Dass ein Effekt ausbleibt, ist bei dieser Datenlage also auch nicht ueberraschend – die zwei Sterne stehen fuer die berichtete Erfahrung mit dieser Darreichungsform, nicht fuer ein Urteil ueber den Wirkstoff.',
     positiv: [

@@ -1671,6 +1671,7 @@
 "Journal Article"
 ]
 },
+"doi:10.1007/s11818-017-0136-2.pdf": {},
 "doi:10.1007/s40123-026-01427-9": {
 "autoren": "Waisberg E, Ong J, Yaldo L, Kumar R, Wang W, Calabresi V, Coco G, Gonzalez-Lima F, Lee AG, Giannaccare G.",
 "doi": "10.1007/s40123-026-01427-9",
@@ -9522,6 +9523,7 @@
 ]
 },
 "doi:10.17590/20240222-141910-0": {},
+"doi:10.17590/20240808-103443-0": {},
 "doi:10.17590/20251219-142600-0": {},
 "doi:10.18632/aging.103571": {
 "autoren": "Hadanny A, Daniel-Kotovsky M, Suzin G, Boussi-Gross, Catalogna M, Dagan K, Hachmo Y, Abu Hamed R, Sasson E, Fishlev G, Lang E, Polak N, Doenyas K, Friedman M, Tal S, Zemel Y, Bechor Y, Efrati S.",
@@ -11866,6 +11868,23 @@
 "titel": "Mortality Among Users of Anabolic Steroids.",
 "typen": [
 "Research Support, Non-U.S. Gov't",
+"research-article",
+"Journal Article"
+]
+},
+"pmcid:PMC11539677": {
+"autoren": "Trenkwalder C, Stefani A, Bachmann CG, Maihöfner C, Mathis J, Muntean L, Mollin J, Paulus J, Heidbreder A.",
+"doi": "10.1186/s42466-024-00353-0",
+"iso": "Neurol Res Pract",
+"jahr": "2024",
+"journal": "Neurological research and practice",
+"korr": [],
+"mesh": [],
+"pmcid": "PMC11539677",
+"pmid": "39501372",
+"quelle": "MED",
+"titel": "Restless legs syndrome: abbreviated guidelines by the German sleep society and the German neurological society.",
+"typen": [
 "research-article",
 "Journal Article"
 ]
@@ -18090,6 +18109,41 @@
 "Journal Article"
 ]
 },
+"pmid:14667152": {
+"autoren": "Crowley SJ, Lee C, Tseng CY, Fogg LF, Eastman CI.",
+"doi": "10.1177/0748730403258422",
+"iso": "J Biol Rhythms",
+"jahr": "2003",
+"journal": "Journal of biological rhythms",
+"korr": [],
+"mesh": [
+"Humans",
+"Melatonin",
+"Photic Stimulation",
+"Sleep",
+"Adaptation, Physiological",
+"Biological Clocks",
+"Circadian Rhythm",
+"Light",
+"Darkness",
+"Photoperiod",
+"Work Schedule Tolerance",
+"Clothing",
+"Adult",
+"Female",
+"Male"
+],
+"pmcid": "",
+"pmid": "14667152",
+"quelle": "MED",
+"titel": "Combinations of bright light, scheduled dark, sunglasses, and melatonin to facilitate circadian entrainment to night shift work.",
+"typen": [
+"Controlled Clinical Trial",
+"Clinical Trial",
+"Research Support, U.S. Gov't, P.H.S.",
+"Journal Article"
+]
+},
 "pmid:14671195": {
 "autoren": "Mauras N, Lima J, Patel D, Rini A, di Salle E, Kwok A, Lippe B.",
 "doi": "10.1210/jc.2003-031279",
@@ -19054,6 +19108,50 @@
 "Research Support, Non-U.S. Gov't",
 "Journal Article",
 "Case Reports"
+]
+},
+"pmid:15226168": {
+"autoren": "Wiese J, McPherson S, Odden MC, Shlipak MG.",
+"doi": "10.1001/archinte.164.12.1334",
+"iso": "Arch Intern Med",
+"jahr": "2004",
+"journal": "Archives of internal medicine",
+"korr": [],
+"mesh": [
+"Humans",
+"Opuntia",
+"Alcoholic Intoxication",
+"Substance Withdrawal Syndrome",
+"Ethanol",
+"Hydrocortisone",
+"Glycosides",
+"C-Reactive Protein",
+"Central Nervous System Depressants",
+"Plant Preparations",
+"Phytotherapy",
+"Severity of Illness Index",
+"Follow-Up Studies",
+"Cross-Over Studies",
+"Double-Blind Method",
+"Alcohol Drinking",
+"Adult",
+"Louisiana",
+"Female",
+"Male",
+"Biomarkers"
+],
+"pmcid": "",
+"pmid": "15226168",
+"quelle": "MED",
+"titel": "Effect of Opuntia ficus indica on symptoms of the alcohol hangover.",
+"typen": [
+"Comparative Study",
+"Clinical Trial",
+"Research Support, U.S. Gov't, P.H.S.",
+"Research Support, Non-U.S. Gov't",
+"Randomized Controlled Trial",
+"Research Support, U.S. Gov't, Non-P.H.S.",
+"Journal Article"
 ]
 },
 "pmid:15238910": {
@@ -20588,6 +20686,38 @@
 "Journal Article"
 ]
 },
+"pmid:15956009": {
+"autoren": "Allen RP, Walters AS, Montplaisir J, Hening W, Myers A, Bell TJ, Ferini-Strambi L.",
+"doi": "10.1001/archinte.165.11.1286",
+"iso": "Arch Intern Med",
+"jahr": "2005",
+"journal": "Archives of internal medicine",
+"korr": [],
+"mesh": [
+"Humans",
+"Restless Legs Syndrome",
+"Sickness Impact Profile",
+"Prevalence",
+"Quality of Life",
+"Adolescent",
+"Adult",
+"Aged",
+"Aged, 80 and over",
+"Middle Aged",
+"United States",
+"Europe",
+"Female",
+"Male"
+],
+"pmcid": "",
+"pmid": "15956009",
+"quelle": "MED",
+"titel": "Restless legs syndrome prevalence and impact: REST general population study.",
+"typen": [
+"Research Support, Non-U.S. Gov't",
+"Journal Article"
+]
+},
 "pmid:15978972": {
 "autoren": "Duschek EJ, Gooren LJ, Netelenbos C.",
 "doi": "10.1016/j.maturitas.2004.08.011",
@@ -21400,6 +21530,61 @@
 "Journal Article"
 ]
 },
+"pmid:16373736": {
+"autoren": "Pittler MH, Verster JC, Ernst E.",
+"doi": "10.1136/bmj.331.7531.1515",
+"iso": "BMJ",
+"jahr": "2005",
+"journal": "BMJ (Clinical research ed.)",
+"korr": [],
+"mesh": [
+"Humans",
+"Alcoholic Intoxication",
+"Substance Withdrawal Syndrome",
+"Complementary Therapies",
+"Randomized Controlled Trials as Topic"
+],
+"pmcid": "PMC1322250",
+"pmid": "16373736",
+"quelle": "MED",
+"titel": "Interventions for preventing or treating alcohol hangover: systematic review of randomised controlled trials.",
+"typen": [
+"research-article",
+"Systematic Review",
+"Journal Article"
+]
+},
+"pmid:16377643": {
+"autoren": "Puhan MA, Suarez A, Lo Cascio C, Zahn A, Heitz M, Braendli O.",
+"doi": "10.1136/bmj.38705.470590.55",
+"iso": "BMJ",
+"jahr": "2006",
+"journal": "BMJ (Clinical research ed.)",
+"korr": [],
+"mesh": [
+"Humans",
+"Sleep Apnea Syndromes",
+"Treatment Outcome",
+"Music Therapy",
+"Quality of Life",
+"Adult",
+"Aged",
+"Middle Aged",
+"Patient Satisfaction",
+"Female",
+"Male"
+],
+"pmcid": "PMC1360393",
+"pmid": "16377643",
+"quelle": "MED",
+"titel": "Didgeridoo playing as alternative treatment for obstructive sleep apnoea syndrome: randomised controlled trial.",
+"typen": [
+"Research Support, Non-U.S. Gov't",
+"research-article",
+"Randomized Controlled Trial",
+"Journal Article"
+]
+},
 "pmid:16382061": {
 "autoren": "Breast International Group (BIG) 1-98 Collaborative Group, Thürlimann B, Keshaviah A, Coates AS, Mouridsen H, Mauriac L, Forbes JF, Paridaens R, Castiglione-Gertsch M, Gelber RD, Rabaglio M, Smith I, Wardley A, Price KN, Goldhirsch A.",
 "doi": "10.1056/nejmoa052258",
@@ -21673,6 +21858,45 @@
 "Research Support, U.S. Gov't, P.H.S.",
 "Systematic Review",
 "review-article",
+"Journal Article",
+"Research Support, N.I.H., Extramural"
+]
+},
+"pmid:16424443": {
+"autoren": "Mehra R, Benjamin EJ, Shahar E, Gottlieb DJ, Nawabit R, Kirchner HL, Sahadevan J, Redline S, Sleep Heart Health Study.",
+"doi": "10.1164/rccm.200509-1442oc",
+"iso": "Am J Respir Crit Care Med",
+"jahr": "2006",
+"journal": "American journal of respiratory and critical care medicine",
+"korr": [],
+"mesh": [
+"Humans",
+"Sleep Apnea, Obstructive",
+"Electrocardiography",
+"Polysomnography",
+"Severity of Illness Index",
+"Prevalence",
+"Odds Ratio",
+"Risk Factors",
+"Retrospective Studies",
+"Follow-Up Studies",
+"Sleep",
+"Circadian Rhythm",
+"Aged",
+"Aged, 80 and over",
+"Middle Aged",
+"Female",
+"Male",
+"Arrhythmias, Cardiac"
+],
+"pmcid": "PMC2662909",
+"pmid": "16424443",
+"quelle": "MED",
+"titel": "Association of nocturnal arrhythmias with sleep-disordered breathing: The Sleep Heart Health Study.",
+"typen": [
+"Comparative Study",
+"research-article",
+"Multicenter Study",
 "Journal Article",
 "Research Support, N.I.H., Extramural"
 ]
@@ -23215,6 +23439,37 @@
 "Comparative Study",
 "Research Support, Non-U.S. Gov't",
 "Multicenter Study",
+"Randomized Controlled Trial",
+"Journal Article"
+]
+},
+"pmid:16951298": {
+"autoren": "Aukerman MM, Aukerman D, Bayard M, Tudiver F, Thorp L, Bailey B.",
+"doi": "10.3122/jabfm.19.5.487",
+"iso": "J Am Board Fam Med",
+"jahr": "2006",
+"journal": "Journal of the American Board of Family Medicine : JABFM",
+"korr": [],
+"mesh": [
+"Humans",
+"Restless Legs Syndrome",
+"Treatment Outcome",
+"Exercise Therapy",
+"Severity of Illness Index",
+"Follow-Up Studies",
+"Exercise Tolerance",
+"Adult",
+"Middle Aged",
+"Female",
+"Male",
+"Surveys and Questionnaires"
+],
+"pmcid": "",
+"pmid": "16951298",
+"quelle": "MED",
+"titel": "Exercise and restless legs syndrome: a randomized controlled trial.",
+"typen": [
+"Research Support, Non-U.S. Gov't",
 "Randomized Controlled Trial",
 "Journal Article"
 ]
@@ -25564,6 +25819,42 @@
 "Journal Article"
 ]
 },
+"pmid:18041480": {
+"autoren": "Sack RL, Auckley D, Auger RR, Carskadon MA, Wright KP, Vitiello MV, Zhdanova IV, American Academy of Sleep Medicine.",
+"doi": "10.1093/sleep/30.11.1460",
+"iso": "Sleep",
+"jahr": "2007",
+"journal": "Sleep",
+"korr": [],
+"mesh": [
+"Humans",
+"Jet Lag Syndrome",
+"Sleep Disorders, Circadian Rhythm",
+"Disorders of Excessive Somnolence",
+"Polysomnography",
+"Phototherapy",
+"Severity of Illness Index",
+"Prevalence",
+"Risk Factors",
+"Adult",
+"Aged",
+"Aged, 80 and over",
+"Middle Aged",
+"Employment",
+"Female",
+"Male",
+"Surveys and Questionnaires"
+],
+"pmcid": "PMC2082105",
+"pmid": "18041480",
+"quelle": "MED",
+"titel": "Circadian rhythm sleep disorders: part I, basic principles, shift work and jet lag disorders. An American Academy of Sleep Medicine review.",
+"typen": [
+"research-article",
+"Review",
+"Journal Article"
+]
+},
 "pmid:18061177": {
 "autoren": "Dalmasso G, Charrier-Hisamuddin L, Nguyen HT, Yan Y, Sitaraman S, Merlin D.",
 "doi": "10.1053/j.gastro.2007.10.026",
@@ -26404,6 +26695,33 @@
 "titel": "Letrozole once a week normalizes serum testosterone in obesity-related male hypogonadism.",
 "typen": [
 "Clinical Trial",
+"Journal Article"
+]
+},
+"pmid:18431116": {
+"autoren": "Chung F, Yegneswaran B, Liao P, Chung SA, Vairavanathan S, Islam S, Khajehdehi A, Shapiro CM.",
+"doi": "10.1097/aln.0b013e31816d83e4",
+"iso": "Anesthesiology",
+"jahr": "2008",
+"journal": "Anesthesiology",
+"korr": [],
+"mesh": [
+"Humans",
+"Sleep Apnea, Obstructive",
+"Mass Screening",
+"Polysomnography",
+"Body Mass Index",
+"Body Size",
+"Female",
+"Male",
+"Surveys and Questionnaires"
+],
+"pmcid": "",
+"pmid": "18431116",
+"quelle": "MED",
+"titel": "STOP questionnaire: a tool to screen patients for obstructive sleep apnea.",
+"typen": [
+"Research Support, Non-U.S. Gov't",
 "Journal Article"
 ]
 },
@@ -28029,6 +28347,40 @@
 "typen": [
 "Clinical Trial, Phase III",
 "Research Support, Non-U.S. Gov't",
+"Randomized Controlled Trial",
+"Journal Article"
+]
+},
+"pmid:19017878": {
+"autoren": "Lettieri CJ, Eliasson AH.",
+"doi": "10.1378/chest.08-1665",
+"iso": "Chest",
+"jahr": "2009",
+"journal": "Chest",
+"korr": [],
+"mesh": [
+"Humans",
+"Disorders of Excessive Somnolence",
+"Restless Legs Syndrome",
+"Fatigue",
+"Treatment Outcome",
+"Severity of Illness Index",
+"Follow-Up Studies",
+"Prospective Studies",
+"Double-Blind Method",
+"Intermittent Pneumatic Compression Devices",
+"Quality of Life",
+"Adult",
+"Middle Aged",
+"Patient Satisfaction",
+"Female",
+"Male"
+],
+"pmcid": "",
+"pmid": "19017878",
+"quelle": "MED",
+"titel": "Pneumatic compression devices are an effective therapy for restless legs syndrome: a prospective, randomized, double-blinded, sham-controlled trial.",
+"typen": [
 "Randomized Controlled Trial",
 "Journal Article"
 ]
@@ -29854,6 +30206,41 @@
 "Journal Article"
 ]
 },
+"pmid:19786682": {
+"autoren": "Foster GD, Borradaile KE, Sanders MH, Millman R, Zammit G, Newman AB, Wadden TA, Kelley D, Wing RR, Pi-Sunyer FX, Reboussin D, Kuna ST, Sleep AHEAD Research Group of Look AHEAD Research Group.",
+"doi": "10.1001/archinternmed.2009.266",
+"iso": "Arch Intern Med",
+"jahr": "2009",
+"journal": "Archives of internal medicine",
+"korr": [],
+"mesh": [
+"Humans",
+"Sleep Apnea, Obstructive",
+"Diabetes Mellitus, Type 2",
+"Obesity",
+"Weight Loss",
+"Body Mass Index",
+"Treatment Outcome",
+"Severity of Illness Index",
+"Behavior Therapy",
+"Aged",
+"Middle Aged",
+"Female",
+"Male",
+"Hypoxia"
+],
+"pmcid": "PMC2879275",
+"pmid": "19786682",
+"quelle": "MED",
+"titel": "A randomized study on the effect of weight loss on obstructive sleep apnea among obese patients with type 2 diabetes: the Sleep AHEAD study.",
+"typen": [
+"research-article",
+"Multicenter Study",
+"Randomized Controlled Trial",
+"Journal Article",
+"Research Support, N.I.H., Extramural"
+]
+},
 "pmid:19801973": {
 "autoren": "Eisenberg T, Knauer H, Schauer A, Büttner S, Ruckenstuhl C, Carmona-Gutierrez D, Ring J, Schroeder S, Magnes C, Antonacci L, Fussi H, Deszcz L, Hartl R, Schraml E, Criollo A, Megalou E, Weiskopf D, Laun P, Heeren G, Breitenbach M, Grubeck-Loebenstein B, Herker E, Fahrenkrog B, Fröhlich KU, Sinner F, Tavernarakis N, Minois N, Kroemer G, Madeo F.",
 "doi": "10.1038/ncb1975",
@@ -30479,6 +30866,39 @@
 "typen": [
 "research-article",
 "Randomized Controlled Trial",
+"Journal Article",
+"Research Support, N.I.H., Extramural"
+]
+},
+"pmid:20028364": {
+"autoren": "Rohsenow DJ, Howland J, Arnedt JT, Almeida AB, Greece J, Minsky S, Kempler CS, Sales S.",
+"doi": "10.1111/j.1530-0277.2009.01116.x",
+"iso": "Alcohol Clin Exp Res",
+"jahr": "2010",
+"journal": "Alcoholism, clinical and experimental research",
+"korr": [],
+"mesh": [
+"Humans",
+"Alcoholic Intoxication",
+"Ethanol",
+"Central Nervous System Depressants",
+"Polysomnography",
+"Cognition",
+"Psychomotor Performance",
+"Sleep",
+"Alcoholic Beverages",
+"Adult",
+"Female",
+"Male",
+"Young Adult"
+],
+"pmcid": "PMC3674844",
+"pmid": "20028364",
+"quelle": "MED",
+"titel": "Intoxication with bourbon versus vodka: effects on hangover, sleep, and next-day neurocognitive performance in young adults.",
+"typen": [
+"Comparative Study",
+"research-article",
 "Journal Article",
 "Research Support, N.I.H., Extramural"
 ]
@@ -32634,6 +33054,28 @@
 "Research Support, Non-U.S. Gov't",
 "research-article",
 "Systematic Review",
+"Journal Article"
+]
+},
+"pmid:20712596": {
+"autoren": "Penning R, van Nuland M, Fliervoet LA, Olivier B, Verster JC.",
+"doi": "10.2174/1874473711003020068",
+"iso": "Curr Drug Abuse Rev",
+"jahr": "2010",
+"journal": "Current drug abuse reviews",
+"korr": [],
+"mesh": [
+"Humans",
+"Alcoholic Intoxication",
+"Ethanol",
+"Alcohol Drinking"
+],
+"pmcid": "",
+"pmid": "20712596",
+"quelle": "MED",
+"titel": "The pathology of alcohol hangover.",
+"typen": [
+"Review",
 "Journal Article"
 ]
 },
@@ -36665,6 +37107,39 @@
 "Journal Article"
 ]
 },
+"pmid:22249877": {
+"autoren": "Cevette MJ, Barrs DM, Patel A, Conroy KP, Sydlowski S, Noble BN, Nelson GA, Stepanek J.",
+"doi": "",
+"iso": "Int Tinnitus J",
+"jahr": "2011",
+"journal": "The international tinnitus journal",
+"korr": [],
+"mesh": [
+"Humans",
+"Tinnitus",
+"Magnesium Deficiency",
+"Magnesium",
+"Disability Evaluation",
+"Treatment Outcome",
+"Severity of Illness Index",
+"Follow-Up Studies",
+"Adult",
+"Aged",
+"Middle Aged",
+"Patient Satisfaction",
+"Female",
+"Male",
+"Surveys and Questionnaires"
+],
+"pmcid": "",
+"pmid": "22249877",
+"quelle": "MED",
+"titel": "Phase 2 study examining magnesium-dependent tinnitus.",
+"typen": [
+"Clinical Trial, Phase II",
+"Journal Article"
+]
+},
 "pmid:22268052": {
 "autoren": "Kuznik BI, Pateyuk AV, Rusaeva NS, Baranchugova LM, Obydenko VI.",
 "doi": "10.1007/s10517-011-1177-3",
@@ -37456,6 +37931,40 @@
 "Research Support, U.S. Gov't, Non-P.H.S.",
 "Journal Article",
 "Research Support, N.I.H., Extramural"
+]
+},
+"pmid:22584491": {
+"autoren": "Falco CN, Grupi C, Sosa E, Scanavacca M, Hachul D, Lara S, Sacilotto L, Pisani CF, Ramires JA, Darrieux F.",
+"doi": "10.1590/s0066-782x2012005000043",
+"iso": "Arq Bras Cardiol",
+"jahr": "2012",
+"journal": "Arquivos brasileiros de cardiologia",
+"korr": [],
+"mesh": [
+"Humans",
+"Atrial Premature Complexes",
+"Ventricular Premature Complexes",
+"Pyrrolidonecarboxylic Acid",
+"Treatment Outcome",
+"Statistics, Nonparametric",
+"Double-Blind Method",
+"Placebo Effect",
+"Time Factors",
+"Adolescent",
+"Adult",
+"Aged",
+"Middle Aged",
+"Female",
+"Male",
+"Young Adult"
+],
+"pmcid": "",
+"pmid": "22584491",
+"quelle": "MED",
+"titel": "Successful improvement of frequency and symptoms of premature complexes after oral magnesium administration.",
+"typen": [
+"Randomized Controlled Trial",
+"Journal Article"
 ]
 },
 "pmid:22586331": {
@@ -38273,6 +38782,37 @@
 "Journal Article"
 ]
 },
+"pmid:22835925": {
+"autoren": "Vyas MV, Garg AX, Iansavichus AV, Costella J, Donner A, Laugsand LE, Janszky I, Mrkobrada M, Parraga G, Hackam DG.",
+"doi": "10.1136/bmj.e4800",
+"iso": "BMJ",
+"jahr": "2012",
+"journal": "BMJ (Clinical research ed.)",
+"korr": [],
+"mesh": [
+"Humans",
+"Brain Ischemia",
+"Coronary Disease",
+"Myocardial Infarction",
+"Odds Ratio",
+"Risk Assessment",
+"Risk Factors",
+"Work Schedule Tolerance",
+"Personnel Staffing and Scheduling",
+"Stroke"
+],
+"pmcid": "PMC3406223",
+"pmid": "22835925",
+"quelle": "MED",
+"titel": "Shift work and vascular events: systematic review and meta-analysis.",
+"typen": [
+"Meta-Analysis",
+"Research Support, Non-U.S. Gov't",
+"research-article",
+"Systematic Review",
+"Journal Article"
+]
+},
 "pmid:22844688": {
 "autoren": "Drug Enforcement Administration (DEA), Department of Justice.",
 "doi": "",
@@ -38811,6 +39351,38 @@
 "typen": [
 "Research Support, Non-U.S. Gov't",
 "Randomized Controlled Trial",
+"Journal Article"
+]
+},
+"pmid:23048073": {
+"autoren": "Conen D, Adam M, Roche F, Barthelemy JC, Felber Dietrich D, Imboden M, Künzli N, von Eckardstein A, Regenass S, Hornemann T, Rochat T, Gaspoz JM, Probst-Hensch N, Carballo D.",
+"doi": "10.1161/circulationaha.112.112300",
+"iso": "Circulation",
+"jahr": "2012",
+"journal": "Circulation",
+"korr": [],
+"mesh": [
+"Humans",
+"Atrial Premature Complexes",
+"Electrocardiography, Ambulatory",
+"Prevalence",
+"Risk Factors",
+"Regression Analysis",
+"Cohort Studies",
+"Cross-Sectional Studies",
+"Aged",
+"Aged, 80 and over",
+"Middle Aged",
+"Switzerland",
+"Female",
+"Male"
+],
+"pmcid": "",
+"pmid": "23048073",
+"quelle": "MED",
+"titel": "Premature atrial contractions in the general population: frequency and risk factors.",
+"typen": [
+"Research Support, Non-U.S. Gov't",
 "Journal Article"
 ]
 },
@@ -43692,6 +44264,42 @@
 "Journal Article"
 ]
 },
+"pmid:24417410": {
+"autoren": "Rebok GW, Ball K, Guey LT, Jones RN, Kim HY, King JW, Marsiske M, Morris JN, Tennstedt SL, Unverzagt FW, Willis SL, ACTIVE Study Group.",
+"doi": "10.1111/jgs.12607",
+"iso": "J Am Geriatr Soc",
+"jahr": "2014",
+"journal": "Journal of the American Geriatrics Society",
+"korr": [],
+"mesh": [
+"Humans",
+"Memory Disorders",
+"Activities of Daily Living",
+"Follow-Up Studies",
+"Single-Blind Method",
+"Mental Processes",
+"Cognition Disorders",
+"Aging",
+"Aged",
+"Aged, 80 and over",
+"United States",
+"Female",
+"Male",
+"Independent Living",
+"Cognitive Behavioral Therapy"
+],
+"pmcid": "PMC4055506",
+"pmid": "24417410",
+"quelle": "MED",
+"titel": "Ten-year effects of the advanced cognitive training for independent and vital elderly cognitive training trial on cognition and everyday functioning in older adults.",
+"typen": [
+"Research Support, Non-U.S. Gov't",
+"research-article",
+"Randomized Controlled Trial",
+"Journal Article",
+"Research Support, N.I.H., Extramural"
+]
+},
 "pmid:24419562": {
 "autoren": "Misaka S, Yatabe J, Müller F, Takano K, Kawabe K, Glaeser H, Yatabe MS, Onoue S, Werba JP, Watanabe H, Yamada S, Fromm MF, Kimura J.",
 "doi": "10.1038/clpt.2013.241",
@@ -45746,6 +46354,34 @@
 "Journal Article"
 ]
 },
+"pmid:25023924": {
+"autoren": "Allen RP, Picchietti DL, Garcia-Borreguero D, Ondo WG, Walters AS, Winkelman JW, Zucconi M, Ferri R, Trenkwalder C, Lee HB, International Restless Legs Syndrome Study Group.",
+"doi": "10.1016/j.sleep.2014.03.025",
+"iso": "Sleep Med",
+"jahr": "2014",
+"journal": "Sleep medicine",
+"korr": [],
+"mesh": [
+"Humans",
+"Restless Legs Syndrome",
+"Diagnosis, Differential",
+"Age Factors",
+"History, 21st Century",
+"Adult",
+"Child",
+"Female",
+"Male"
+],
+"pmcid": "",
+"pmid": "25023924",
+"quelle": "MED",
+"titel": "Restless legs syndrome/Willis-Ekbom disease diagnostic criteria: updated International Restless Legs Syndrome Study Group (IRLSSG) consensus criteria--history, rationale, description, and significance.",
+"typen": [
+"Historical Article",
+"Consensus Statement",
+"Journal Article"
+]
+},
 "pmid:25030803": {
 "autoren": "Marx CE, Lee J, Subramaniam M, Rapisarda A, Bautista DC, Chan E, Kilts JD, Buchanan RW, Wai EP, Verma S, Sim K, Hariram J, Jacob R, Keefe RS, Chong SA.",
 "doi": "10.1007/s00213-014-3673-4",
@@ -46101,6 +46737,40 @@
 "Research Support, Non-U.S. Gov't",
 "Multicenter Study",
 "Randomized Controlled Trial",
+"Journal Article"
+]
+},
+"pmid:25113164": {
+"autoren": "Liira J, Verbeek JH, Costa G, Driscoll TR, Sallinen M, Isotalo LK, Ruotsalainen JH.",
+"doi": "10.1002/14651858.cd009776.pub2",
+"iso": "Cochrane Database Syst Rev",
+"jahr": "2014",
+"journal": "The Cochrane database of systematic reviews",
+"korr": [],
+"mesh": [
+"Humans",
+"Sleep Disorders, Circadian Rhythm",
+"Benzhydryl Compounds",
+"Piperazines",
+"Melatonin",
+"Caffeine",
+"Hypnotics and Sedatives",
+"Wakefulness",
+"Sleep",
+"Randomized Controlled Trials as Topic",
+"Azabicyclo Compounds",
+"Wakefulness-Promoting Agents",
+"Modafinil"
+],
+"pmcid": "PMC10025070",
+"pmid": "25113164",
+"quelle": "MED",
+"titel": "Pharmacological interventions for sleepiness and sleep disturbances caused by shift work.",
+"typen": [
+"Meta-Analysis",
+"Research Support, Non-U.S. Gov't",
+"Systematic Review",
+"systematic-review",
 "Journal Article"
 ]
 },
@@ -46836,6 +47506,38 @@
 "Research Support, Non-U.S. Gov't",
 "Systematic Review",
 "systematic-review",
+"Journal Article"
+]
+},
+"pmid:25348130": {
+"autoren": "Camacho M, Certal V, Abdullatif J, Zaghi S, Ruoff CM, Capasso R, Kushida CA.",
+"doi": "10.5665/sleep.4652",
+"iso": "Sleep",
+"jahr": "2015",
+"journal": "Sleep",
+"korr": [],
+"mesh": [
+"Humans",
+"Sleep Apnea, Obstructive",
+"Snoring",
+"Oxygen",
+"Polysomnography",
+"Myofunctional Therapy",
+"Adenoidectomy",
+"Tonsillectomy",
+"Palatal Expansion Technique",
+"Sleep Stages",
+"Adult",
+"Child"
+],
+"pmcid": "PMC4402674",
+"pmid": "25348130",
+"quelle": "MED",
+"titel": "Myofunctional Therapy to Treat Obstructive Sleep Apnea: A Systematic Review and Meta-analysis.",
+"typen": [
+"Meta-Analysis",
+"research-article",
+"Systematic Review",
 "Journal Article"
 ]
 },
@@ -47757,6 +48459,51 @@
 "Journal Article"
 ]
 },
+"pmid:25682233": {
+"autoren": "Heinzer R, Vat S, Marques-Vidal P, Marti-Soler H, Andries D, Tobback N, Mooser V, Preisig M, Malhotra A, Waeber G, Vollenweider P, Tafti M, Haba-Rubio J.",
+"doi": "10.1016/s2213-2600(15)00043-0",
+"iso": "Lancet Respir Med",
+"jahr": "2015",
+"journal": "The Lancet. Respiratory medicine",
+"korr": [],
+"mesh": [
+"Humans",
+"Sleep Apnea Syndromes",
+"Sleep Apnea, Central",
+"Sleep Apnea, Obstructive",
+"Hypertension",
+"Diabetes Mellitus",
+"Polysomnography",
+"Body Mass Index",
+"Severity of Illness Index",
+"Prevalence",
+"Logistic Models",
+"Odds Ratio",
+"Risk Factors",
+"Depression",
+"Alcohol Drinking",
+"Smoking",
+"Age Distribution",
+"Adult",
+"Aged",
+"Aged, 80 and over",
+"Middle Aged",
+"Switzerland",
+"Female",
+"Male",
+"Overweight",
+"Metabolic Syndrome"
+],
+"pmcid": "PMC4404207",
+"pmid": "25682233",
+"quelle": "MED",
+"titel": "Prevalence of sleep-disordered breathing in the general population: the HypnoLaus study.",
+"typen": [
+"Research Support, Non-U.S. Gov't",
+"research-article",
+"Journal Article"
+]
+},
 "pmid:25684733": {
 "autoren": "Rahnema CD, Crosnoe LE, Kim ED.",
 "doi": "10.1111/andr.307",
@@ -48254,6 +49001,38 @@
 "titel": "A double-blind, placebo-controlled study evaluating the effects of caffeine and L-theanine both alone and in combination on cerebral blood flow, cognition and mood.",
 "typen": [
 "research-article",
+"Randomized Controlled Trial",
+"Journal Article"
+]
+},
+"pmid:25771249": {
+"autoren": "Ngandu T, Lehtisalo J, Solomon A, Levälahti E, Ahtiluoto S, Antikainen R, Bäckman L, Hänninen T, Jula A, Laatikainen T, Lindström J, Mangialasche F, Paajanen T, Pajala S, Peltonen M, Rauramaa R, Stigsdotter-Neely A, Strandberg T, Tuomilehto J, Soininen H, Kivipelto M.",
+"doi": "10.1016/s0140-6736(15)60461-5",
+"iso": "Lancet",
+"jahr": "2015",
+"journal": "Lancet (London, England)",
+"korr": [],
+"mesh": [
+"Humans",
+"Vascular Diseases",
+"Exercise",
+"Exercise Therapy",
+"Diet",
+"Risk Assessment",
+"Double-Blind Method",
+"Cognition Disorders",
+"Neuropsychological Tests",
+"Aged",
+"Middle Aged",
+"Male"
+],
+"pmcid": "",
+"pmid": "25771249",
+"quelle": "MED",
+"titel": "A 2 year multidomain intervention of diet, exercise, cognitive training, and vascular risk monitoring versus control to prevent cognitive decline in at-risk elderly people (FINGER): a randomised controlled trial.",
+"typen": [
+"Research Support, Non-U.S. Gov't",
+"Multicenter Study",
 "Randomized Controlled Trial",
 "Journal Article"
 ]
@@ -50452,6 +51231,35 @@
 "Journal Article"
 ]
 },
+"pmid:26414986": {
+"autoren": "Auger RR, Burgess HJ, Emens JS, Deriy LV, Thomas SM, Sharkey KM.",
+"doi": "10.5664/jcsm.5100",
+"iso": "J Clin Sleep Med",
+"jahr": "2015",
+"journal": "Journal of clinical sleep medicine : JCSM : official publication of the American Academy of Sleep Medicine",
+"korr": [],
+"mesh": [
+"Humans",
+"Sleep Disorders, Circadian Rhythm",
+"Adolescent",
+"Adult",
+"Child",
+"Academies and Institutes",
+"United States",
+"Sleep Medicine Specialty",
+"Sleep Wake Disorders"
+],
+"pmcid": "PMC4582061",
+"pmid": "26414986",
+"quelle": "MED",
+"titel": "Clinical Practice Guideline for the Treatment of Intrinsic Circadian Rhythm Sleep-Wake Disorders: Advanced Sleep-Wake Phase Disorder (ASWPD), Delayed Sleep-Wake Phase Disorder (DSWPD), Non-24-Hour Sleep-Wake Rhythm Disorder (N24SWD), and Irregular Sleep-Wake Rhythm Disorder (ISWRD). An Update for 2015: An American Academy of Sleep Medicine Clinical Practice Guideline.",
+"typen": [
+"Research Support, Non-U.S. Gov't",
+"research-article",
+"Practice Guideline",
+"Journal Article"
+]
+},
 "pmid:26418275": {
 "autoren": "Tsilioni I, Taliou A, Francis K, Theoharides TC.",
 "doi": "10.1038/tp.2015.142",
@@ -52022,6 +52830,48 @@
 "Multicenter Study",
 "Randomized Controlled Trial",
 "Journal Article"
+]
+},
+"pmid:26813889": {
+"autoren": "Dixit S, Stein PK, Dewland TA, Dukes JW, Vittinghoff E, Heckbert SR, Marcus GM.",
+"doi": "10.1161/jaha.115.002503",
+"iso": "J Am Heart Assoc",
+"jahr": "2016",
+"journal": "Journal of the American Heart Association",
+"korr": [],
+"mesh": [
+"Humans",
+"Cacao",
+"Atrial Premature Complexes",
+"Ventricular Premature Complexes",
+"Caffeine",
+"Electrocardiography, Ambulatory",
+"Diet",
+"Risk Assessment",
+"Risk Factors",
+"Prospective Studies",
+"Feeding Behavior",
+"Heart Rate",
+"Time Factors",
+"Coffee",
+"Tea",
+"Aged",
+"United States",
+"Female",
+"Male",
+"Recommended Dietary Allowances",
+"Surveys and Questionnaires"
+],
+"pmcid": "PMC4859368",
+"pmid": "26813889",
+"quelle": "MED",
+"titel": "Consumption of Caffeinated Products and Cardiac Ectopy.",
+"typen": [
+"Research Support, Non-U.S. Gov't",
+"research-article",
+"Multicenter Study",
+"Journal Article",
+"Research Support, N.I.H., Extramural"
 ]
 },
 "pmid:26840185": {
@@ -53739,6 +54589,30 @@
 "Journal Article"
 ]
 },
+"pmid:27448465": {
+"autoren": "Garcia-Borreguero D, Silber MH, Winkelman JW, Högl B, Bainbridge J, Buchfuhrer M, Hadjigeorgiou G, Inoue Y, Manconi M, Oertel W, Ondo W, Winkelmann J, Allen RP.",
+"doi": "10.1016/j.sleep.2016.01.017",
+"iso": "Sleep Med",
+"jahr": "2016",
+"journal": "Sleep medicine",
+"korr": [],
+"mesh": [
+"Humans",
+"Restless Legs Syndrome",
+"Dopamine Agonists",
+"Consensus",
+"Evidence-Based Medicine",
+"Drug Synergism",
+"Practice Guidelines as Topic"
+],
+"pmcid": "",
+"pmid": "27448465",
+"quelle": "MED",
+"titel": "Guidelines for the first-line treatment of restless legs syndrome/Willis-Ekbom disease, prevention and treatment of dopaminergic augmentation: a combined task force of the IRLSSG, EURLSSG, and the RLS-foundation.",
+"typen": [
+"Journal Article"
+]
+},
 "pmid:27456316": {
 "autoren": "Zhang MS, Sandouk A, Houtman JC.",
 "doi": "10.1038/srep30225",
@@ -54147,6 +55021,36 @@
 "Journal Article"
 ]
 },
+"pmid:27549931": {
+"autoren": "Slanger TE, Gross JV, Pinger A, Morfeld P, Bellinger M, Duhme AL, Reichardt Ortega RA, Costa G, Driscoll TR, Foster RG, Fritschi L, Sallinen M, Liira J, Erren TC.",
+"doi": "10.1002/14651858.cd010641.pub2",
+"iso": "Cochrane Database Syst Rev",
+"jahr": "2016",
+"journal": "The Cochrane database of systematic reviews",
+"korr": [],
+"mesh": [
+"Humans",
+"Sleep Disorders, Circadian Rhythm",
+"Disorders of Excessive Somnolence",
+"Bed Rest",
+"Exercise",
+"Phototherapy",
+"Time Factors",
+"Work Schedule Tolerance",
+"Randomized Controlled Trials as Topic"
+],
+"pmcid": "PMC8406755",
+"pmid": "27549931",
+"quelle": "MED",
+"titel": "Person-directed, non-pharmacological interventions for sleepiness at work and sleep disturbances caused by shift work.",
+"typen": [
+"Meta-Analysis",
+"Research Support, Non-U.S. Gov't",
+"Systematic Review",
+"systematic-review",
+"Journal Article"
+]
+},
 "pmid:27571048": {
 "autoren": "McEvoy RD, Antic NA, Heeley E, Luo Y, Ou Q, Zhang X, Mediano O, Chen R, Drager LF, Liu Z, Chen G, Du B, McArdle N, Mukherjee S, Tripathi M, Billot L, Li Q, Lorenzi-Filho G, Barbe F, Redline S, Wang J, Arima H, Neal B, White DP, Grunstein RR, Zhong N, Anderson CS, SAVE Investigators and Coordinators.",
 "doi": "10.1056/nejmoa1606599",
@@ -54508,6 +55412,44 @@
 "Journal Article"
 ]
 },
+"pmid:27798051": {
+"autoren": "von Rotz M, Aeschbacher S, Bossard M, Schoen T, Blum S, Schneider S, Estis J, Todd J, Risch M, Risch L, Conen D.",
+"doi": "10.1136/heartjnl-2016-309632",
+"iso": "Heart",
+"jahr": "2017",
+"journal": "Heart (British Cardiac Society)",
+"korr": [],
+"mesh": [
+"Humans",
+"Ventricular Premature Complexes",
+"Electrocardiography, Ambulatory",
+"Prognosis",
+"Multivariate Analysis",
+"Linear Models",
+"Odds Ratio",
+"Risk Factors",
+"Chi-Square Distribution",
+"Life Style",
+"Age Factors",
+"Comorbidity",
+"Health Status",
+"Adult",
+"Educational Status",
+"Liechtenstein",
+"Female",
+"Male",
+"Healthy Volunteers",
+"Biomarkers"
+],
+"pmcid": "",
+"pmid": "27798051",
+"quelle": "MED",
+"titel": "Risk factors for premature ventricular contractions in young and healthy adults.",
+"typen": [
+"Research Support, Non-U.S. Gov't",
+"Journal Article"
+]
+},
 "pmid:27841876": {
 "autoren": "Eisenberg T, Abdellatif M, Schroeder S, Primessnig U, Stekovic S, Pendl T, Harger A, Schipke J, Zimmermann A, Schmidt A, Tong M, Ruckenstuhl C, Dammbrueck C, Gross AS, Herbst V, Magnes C, Trausinger G, Narath S, Meinitzer A, Hu Z, Kirsch A, Eller K, Carmona-Gutierrez D, Büttner S, Pietrocola F, Knittelfelder O, Schrepfer E, Rockenfeller P, Simonini C, Rahn A, Horsch M, Moreth K, Beckers J, Fuchs H, Gailus-Durner V, Neff F, Janik D, Rathkolb B, Rozman J, de Angelis MH, Moustafa T, Haemmerle G, Mayr M, Willeit P, von Frieling-Salewsky M, Pieske B, Scorrano L, Pieber T, Pechlaner R, Willeit J, Sigrist SJ, Linke WA, Mühlfeld C, Sadoshima J, Dengjel J, Kiechl S, Kroemer G, Sedej S, Madeo F.",
 "doi": "10.1038/nm.4222",
@@ -54629,6 +55571,36 @@
 "research-article",
 "Journal Article",
 "Research Support, N.I.H., Extramural"
+]
+},
+"pmid:27879981": {
+"autoren": "Person OC, Puga ME, da Silva EM, Torloni MR.",
+"doi": "10.1002/14651858.cd009832.pub2",
+"iso": "Cochrane Database Syst Rev",
+"jahr": "2016",
+"journal": "The Cochrane database of systematic reviews",
+"korr": [],
+"mesh": [
+"Humans",
+"Tinnitus",
+"Zinc",
+"Treatment Outcome",
+"Administration, Oral",
+"Adult",
+"Aged",
+"Middle Aged",
+"Randomized Controlled Trials as Topic",
+"Surveys and Questionnaires"
+],
+"pmcid": "PMC6464312",
+"pmid": "27879981",
+"quelle": "MED",
+"titel": "Zinc supplementation for tinnitus.",
+"typen": [
+"Research Support, Non-U.S. Gov't",
+"Systematic Review",
+"systematic-review",
+"Journal Article"
 ]
 },
 "pmid:27881567": {
@@ -56153,6 +57125,36 @@
 "Journal Article"
 ]
 },
+"pmid:28438770": {
+"autoren": "Northey JM, Cherbuin N, Pumpa KL, Smee DJ, Rattray B.",
+"doi": "10.1136/bjsports-2016-096587",
+"iso": "Br J Sports Med",
+"jahr": "2018",
+"journal": "British journal of sports medicine",
+"korr": [],
+"mesh": [
+"Humans",
+"Tai Ji",
+"Exercise",
+"Exercise Therapy",
+"Cognition",
+"Memory, Short-Term",
+"Attention",
+"Middle Aged",
+"Randomized Controlled Trials as Topic",
+"Resistance Training",
+"Executive Function"
+],
+"pmcid": "",
+"pmid": "28438770",
+"quelle": "MED",
+"titel": "Exercise interventions for cognitive function in adults older than 50: a systematic review with meta-analysis.",
+"typen": [
+"Meta-Analysis",
+"Systematic Review",
+"Journal Article"
+]
+},
 "pmid:28439881": {
 "autoren": "Ried K, Fakler P, Stocks NP.",
 "doi": "10.1002/14651858.cd008893.pub3",
@@ -57194,6 +58196,31 @@
 "Research Support, Non-U.S. Gov't",
 "Systematic Review",
 "systematic-review",
+"Journal Article"
+]
+},
+"pmid:28822709": {
+"autoren": "Kolla BP, Mansukhani MP, Bostwick JM.",
+"doi": "10.1016/j.smrv.2017.06.002",
+"iso": "Sleep Med Rev",
+"jahr": "2018",
+"journal": "Sleep medicine reviews",
+"korr": [],
+"mesh": [
+"Humans",
+"Restless Legs Syndrome",
+"Antidepressive Agents",
+"Prospective Studies",
+"Cross-Sectional Studies",
+"Sleep",
+"Comorbidity"
+],
+"pmcid": "",
+"pmid": "28822709",
+"quelle": "MED",
+"titel": "The influence of antidepressants on restless legs syndrome and periodic limb movements: A systematic review.",
+"typen": [
+"Systematic Review",
 "Journal Article"
 ]
 },
@@ -58512,6 +59539,34 @@
 "titel": "On the Metabolism of Exogenous Ketones in Humans.",
 "typen": [
 "research-article",
+"Journal Article"
+]
+},
+"pmid:29169861": {
+"autoren": "Chen SJ, Shi L, Bao YP, Sun YK, Lin X, Que JY, Vitiello MV, Zhou YX, Wang YQ, Lu L.",
+"doi": "10.1016/j.smrv.2017.10.003",
+"iso": "Sleep Med Rev",
+"jahr": "2018",
+"journal": "Sleep medicine reviews",
+"korr": [],
+"mesh": [
+"Humans",
+"Restless Legs Syndrome",
+"Pregnancy Complications",
+"Prevalence",
+"Pregnancy",
+"Female",
+"Global Health",
+"Surveys and Questionnaires"
+],
+"pmcid": "",
+"pmid": "29169861",
+"quelle": "MED",
+"titel": "Prevalence of restless legs syndrome during pregnancy: A systematic review and meta-analysis.",
+"typen": [
+"Meta-Analysis",
+"Research Support, Non-U.S. Gov't",
+"Systematic Review",
 "Journal Article"
 ]
 },
@@ -60822,6 +61877,61 @@
 "Journal Article"
 ]
 },
+"pmid:30012142": {
+"autoren": "Aylett E, Small N, Bower P.",
+"doi": "10.1186/s12913-018-3313-5",
+"iso": "BMC Health Serv Res",
+"jahr": "2018",
+"journal": "BMC health services research",
+"korr": [],
+"mesh": [
+"Humans",
+"Exercise",
+"Exercise Therapy",
+"Control Groups",
+"Anxiety Disorders",
+"Waiting Lists",
+"Randomized Controlled Trials as Topic",
+"General Practice",
+"Outcome Assessment, Health Care"
+],
+"pmcid": "PMC6048763",
+"pmid": "30012142",
+"quelle": "MED",
+"titel": "Exercise in the treatment of clinical anxiety in general practice - a systematic review and meta-analysis.",
+"typen": [
+"Meta-Analysis",
+"Research Support, Non-U.S. Gov't",
+"research-article",
+"Systematic Review",
+"Journal Article"
+]
+},
+"pmid:30017492": {
+"autoren": "Kolla BP, Foroughi M, Saeidifard F, Chakravorty S, Wang Z, Mansukhani MP.",
+"doi": "10.1016/j.smrv.2018.05.007",
+"iso": "Sleep Med Rev",
+"jahr": "2018",
+"journal": "Sleep medicine reviews",
+"korr": [],
+"mesh": [
+"Humans",
+"Sleep Apnea, Obstructive",
+"Oxygen",
+"Alcohol Drinking",
+"Randomized Controlled Trials as Topic"
+],
+"pmcid": "PMC8520474",
+"pmid": "30017492",
+"quelle": "MED",
+"titel": "The impact of alcohol on breathing parameters during sleep: A systematic review and meta-analysis.",
+"typen": [
+"Meta-Analysis",
+"research-article",
+"Systematic Review",
+"Journal Article"
+]
+},
 "pmid:30021096": {
 "autoren": "Niihara Y, Miller ST, Kanter J, Lanzkron S, Smith WR, Hsu LL, Gordeuk VR, Viswanathan K, Sarnaik S, Osunkwo I, Guillaume E, Sadanandan S, Sieger L, Lasky JL, Panosyan EH, Blake OA, New TN, Bellevue R, Tran LT, Razon RL, Stark CW, Neumayr LD, Vichinsky EP, Investigators of the Phase 3 Trial of l-Glutamine in Sickle Cell Disease.",
 "doi": "10.1056/nejmoa1715971",
@@ -62369,6 +63479,39 @@
 "Journal Article"
 ]
 },
+"pmid:30430372": {
+"autoren": "Wali SO, Abaalkhail B, Alhejaili F, Pandi-Perumal SR.",
+"doi": "10.1007/s11325-018-1751-2",
+"iso": "Sleep Breath",
+"jahr": "2019",
+"journal": "Sleep & breathing = Schlaf & Atmung",
+"korr": [],
+"mesh": [
+"Substantia Nigra",
+"Corpus Striatum",
+"Humans",
+"Restless Legs Syndrome",
+"Dopamine",
+"Vitamin D",
+"Treatment Failure",
+"Administration, Oral",
+"Prevalence",
+"Double-Blind Method",
+"Adult",
+"Middle Aged",
+"Saudi Arabia",
+"Female",
+"Male"
+],
+"pmcid": "",
+"pmid": "30430372",
+"quelle": "MED",
+"titel": "Efficacy of vitamin D replacement therapy in restless legs syndrome: a randomized control trial.",
+"typen": [
+"Randomized Controlled Trial",
+"Journal Article"
+]
+},
 "pmid:30443217": {
 "autoren": "Liu J, Zhang G, Cong X, Wen C.",
 "doi": "10.3389/fphys.2018.01435",
@@ -62850,6 +63993,34 @@
 "Journal Article"
 ]
 },
+"pmid:30589445": {
+"autoren": "Sereda M, Xia J, El Refaie A, Hall DA, Hoare DJ.",
+"doi": "10.1002/14651858.cd013094.pub2",
+"iso": "Cochrane Database Syst Rev",
+"jahr": "2018",
+"journal": "The Cochrane database of systematic reviews",
+"korr": [],
+"mesh": [
+"Humans",
+"Tinnitus",
+"Acoustic Stimulation",
+"Hearing Aids",
+"Sound",
+"Adult",
+"Randomized Controlled Trials as Topic"
+],
+"pmcid": "PMC6517157",
+"pmid": "30589445",
+"quelle": "MED",
+"titel": "Sound therapy (using amplification devices and/or sound generators) for tinnitus.",
+"typen": [
+"Meta-Analysis",
+"Research Support, Non-U.S. Gov't",
+"Systematic Review",
+"systematic-review",
+"Journal Article"
+]
+},
 "pmid:3059186": {
 "autoren": "Smilkstein MJ, Knapp GL, Kulig KW, Rumack BH.",
 "doi": "10.1056/nejm198812153192401",
@@ -62903,6 +64074,41 @@
 "titel": "[The influence of peptides on the morphofunctional state of old rats kidneys.]",
 "typen": [
 "Journal Article"
+]
+},
+"pmid:30609006": {
+"autoren": "Trotti LM, Becker LA.",
+"doi": "10.1002/14651858.cd007834.pub3",
+"iso": "Cochrane Database Syst Rev",
+"jahr": "2019",
+"journal": "The Cochrane database of systematic reviews",
+"korr": [],
+"mesh": [
+"Humans",
+"Restless Legs Syndrome",
+"Iron",
+"Trace Elements",
+"Ferric Compounds",
+"Ferrous Compounds",
+"Maltose",
+"Dopamine Agonists",
+"Treatment Outcome",
+"Quality of Life",
+"Patient Dropouts",
+"Randomized Controlled Trials as Topic",
+"Pramipexole",
+"Ferric Oxide, Saccharated"
+],
+"pmcid": "PMC6353229",
+"pmid": "30609006",
+"quelle": "MED",
+"titel": "Iron for the treatment of restless legs syndrome.",
+"typen": [
+"Meta-Analysis",
+"Systematic Review",
+"systematic-review",
+"Journal Article",
+"Research Support, N.I.H., Extramural"
 ]
 },
 "pmid:30616998": {
@@ -63567,6 +64773,42 @@
 "Research Support, N.I.H., Extramural"
 ]
 },
+"pmid:30753321": {
+"autoren": "Köchling J, Geis B, Wirth S, Hensel KO.",
+"doi": "10.1093/ajcn/nqy309",
+"iso": "Am J Clin Nutr",
+"jahr": "2019",
+"journal": "The American journal of clinical nutrition",
+"korr": [],
+"mesh": [
+"Humans",
+"Vitis",
+"Alcoholic Intoxication",
+"Vomiting",
+"Ethanol",
+"Breath Tests",
+"Cross-Over Studies",
+"Alcohol Drinking",
+"Universities",
+"Beer",
+"Wine",
+"Adult",
+"Female",
+"Male",
+"Young Adult",
+"Edible Grain"
+],
+"pmcid": "PMC6410559",
+"pmid": "30753321",
+"quelle": "MED",
+"titel": "Grape or grain but never the twain? A randomized controlled multiarm matched-triplet crossover trial of beer and wine.",
+"typen": [
+"Research Support, Non-U.S. Gov't",
+"research-article",
+"Randomized Controlled Trial",
+"Journal Article"
+]
+},
 "pmid:30753815": {
 "autoren": "Neelakantan H, Brightwell CR, Graber TG, Maroto R, Wang HL, McHardy SF, Papaconstantinou J, Fry CS, Watowich SJ.",
 "doi": "10.1016/j.bcp.2019.02.008",
@@ -63729,6 +64971,27 @@
 "typen": [
 "Meta-Analysis",
 "Systematic Review",
+"Journal Article"
+]
+},
+"pmid:30847513": {
+"autoren": "Cima RFF, Mazurek B, Haider H, Kikidis D, Lapira A, Noreña A, Hoare DJ.",
+"doi": "10.1007/s00106-019-0633-7",
+"iso": "HNO",
+"jahr": "2019",
+"journal": "HNO",
+"korr": [],
+"mesh": [
+"Humans",
+"Tinnitus",
+"Interdisciplinary Studies"
+],
+"pmcid": "",
+"pmid": "30847513",
+"quelle": "MED",
+"titel": "A multidisciplinary European guideline for tinnitus: diagnostics, assessment, and treatment.",
+"typen": [
+"Practice Guideline",
 "Journal Article"
 ]
 },
@@ -63994,6 +65257,24 @@
 "typen": [
 "research-article",
 "Multicenter Study",
+"Journal Article"
+]
+},
+"pmid:30908589": {
+"autoren": "Wegner I, Hall DA, Smit AL, McFerran D, Stegeman I.",
+"doi": "10.1002/14651858.cd013093.pub2",
+"iso": "Cochrane Database Syst Rev",
+"jahr": "2018",
+"journal": "The Cochrane database of systematic reviews",
+"korr": [],
+"mesh": [],
+"pmcid": "PMC6433459",
+"pmid": "30908589",
+"quelle": "MED",
+"titel": "Betahistine for tinnitus.",
+"typen": [
+"systematic-review",
+"Review",
 "Journal Article"
 ]
 },
@@ -64589,6 +65870,32 @@
 "typen": [
 "Meta-Analysis",
 "Research Support, Non-U.S. Gov't",
+"Systematic Review",
+"systematic-review",
+"Journal Article"
+]
+},
+"pmid:31041813": {
+"autoren": "Srijithesh PR, Aghoram R, Goel A, Dhanya J.",
+"doi": "10.1002/14651858.cd010990.pub2",
+"iso": "Cochrane Database Syst Rev",
+"jahr": "2019",
+"journal": "The Cochrane database of systematic reviews",
+"korr": [],
+"mesh": [
+"Humans",
+"Sleep Apnea, Obstructive",
+"Continuous Positive Airway Pressure",
+"Supine Position",
+"Quality of Life",
+"Randomized Controlled Trials as Topic",
+"Outcome Assessment, Health Care"
+],
+"pmcid": "PMC6491901",
+"pmid": "31041813",
+"quelle": "MED",
+"titel": "Positional therapy for obstructive sleep apnoea.",
+"typen": [
 "Systematic Review",
 "systematic-review",
 "Journal Article"
@@ -65357,6 +66664,23 @@
 "Observational Study"
 ]
 },
+"pmid:31233095": {
+"autoren": "Coupland CAC, Hill T, Dening T, Morriss R, Moore M, Hippisley-Cox J.",
+"doi": "10.1001/jamainternmed.2019.0677",
+"iso": "JAMA Intern Med",
+"jahr": "2019",
+"journal": "JAMA internal medicine",
+"korr": [],
+"mesh": [],
+"pmcid": "PMC6593623",
+"pmid": "31233095",
+"quelle": "MED",
+"titel": "Anticholinergic Drug Exposure and the Risk of Dementia: A Nested Case-Control Study.",
+"typen": [
+"research-article",
+"Journal Article"
+]
+},
 "pmid:31262018": {
 "autoren": "Fang Y, He X, Zhang P, Shen C, Mwangi J, Xu C, Mo G, Lai R, Zhang Z.",
 "doi": "10.3390/toxins11070379",
@@ -65518,6 +66842,27 @@
 "research-article",
 "Randomized Controlled Trial",
 "Journal Article"
+]
+},
+"pmid:31281097": {
+"autoren": "IARC Monographs Vol 124 group.",
+"doi": "10.1016/s1470-2045(19)30455-3",
+"iso": "Lancet Oncol",
+"jahr": "2019",
+"journal": "The Lancet. Oncology",
+"korr": [],
+"mesh": [
+"Animals",
+"Humans",
+"Neoplasms",
+"Shift Work Schedule"
+],
+"pmcid": "",
+"pmid": "31281097",
+"quelle": "MED",
+"titel": "Carcinogenicity of night shift work.",
+"typen": [
+"News"
 ]
 },
 "pmid:31294678": {
@@ -67152,6 +68497,31 @@
 "Journal Article"
 ]
 },
+"pmid:31678660": {
+"autoren": "Marshall NS, Serinel Y, Killick R, Child JM, Raisin I, Berry CM, Lallukka T, Wassing R, Lee RW, Ratnavadivel R, Vedam H, Grunstein R, Wong KK, Hoyos CM, Cayanan EA, Comas M, Chapman JL, Yee BJ.",
+"doi": "10.1016/j.smrv.2019.101218",
+"iso": "Sleep Med Rev",
+"jahr": "2019",
+"journal": "Sleep medicine reviews",
+"korr": [],
+"mesh": [
+"Humans",
+"Nocturnal Myoclonus Syndrome",
+"Restless Legs Syndrome",
+"Magnesium",
+"Polysomnography",
+"Dietary Supplements"
+],
+"pmcid": "",
+"pmid": "31678660",
+"quelle": "MED",
+"titel": "Magnesium supplementation for the treatment of restless legs syndrome and periodic limb movement disorder: A systematic review.",
+"typen": [
+"Research Support, Non-U.S. Gov't",
+"Systematic Review",
+"Journal Article"
+]
+},
 "pmid:31680053": {
 "autoren": "Phetkate P, Kummalue T, Rinthong PO, Kietinun S, Sriyakul K.",
 "doi": "10.1016/j.joim.2019.10.002",
@@ -67254,6 +68624,41 @@
 "quelle": "MED",
 "titel": "Coatings Releasing the Relaxin Peptide Analogue B7-33 Reduce Fibrotic Encapsulation.",
 "typen": [
+"Journal Article"
+]
+},
+"pmid:31722151": {
+"autoren": "Perez MV, Mahaffey KW, Hedlin H, Rumsfeld JS, Garcia A, Ferris T, Balasubramanian V, Russo AM, Rajmane A, Cheung L, Hung G, Lee J, Kowey P, Talati N, Nag D, Gummidipundi SE, Beatty A, Hills MT, Desai S, Granger CB, Desai M, Turakhia MP, Apple Heart Study Investigators.",
+"doi": "10.1056/nejmoa1901183",
+"iso": "N Engl J Med",
+"jahr": "2019",
+"journal": "The New England journal of medicine",
+"korr": [],
+"mesh": [
+"Humans",
+"Atrial Fibrillation",
+"Electrocardiography",
+"Prospective Studies",
+"Predictive Value of Tests",
+"Confidentiality",
+"Telemedicine",
+"Algorithms",
+"Adult",
+"Aged",
+"Middle Aged",
+"Female",
+"Male",
+"Mobile Applications",
+"Wearable Electronic Devices"
+],
+"pmcid": "PMC8112605",
+"pmid": "31722151",
+"quelle": "MED",
+"titel": "Large-Scale Assessment of a Smartwatch to Identify Atrial Fibrillation.",
+"typen": [
+"Research Support, Non-U.S. Gov't",
+"research-article",
+"Pragmatic Clinical Trial",
 "Journal Article"
 ]
 },
@@ -67911,6 +69316,29 @@
 "Journal Article"
 ]
 },
+"pmid:31888795": {
+"autoren": "Stuck BA, Hofauer B.",
+"doi": "10.3238/arztebl.2019.0817",
+"iso": "Dtsch Arztebl Int",
+"jahr": "2019",
+"journal": "Deutsches Arzteblatt international",
+"korr": [],
+"mesh": [
+"Humans",
+"Snoring",
+"Adult",
+"Germany",
+"Randomized Controlled Trials as Topic"
+],
+"pmcid": "PMC6947688",
+"pmid": "31888795",
+"quelle": "MED",
+"titel": "The Diagnosis and Treatment of Snoring in Adults.",
+"typen": [
+"research-article",
+"Journal Article"
+]
+},
 "pmid:31891407": {
 "autoren": "Stamp LK, Chapman P, Frampton C, Duffull SB, Drake J, Zhang Y, Neogi T.",
 "doi": "10.1093/rheumatology/kez606",
@@ -67975,6 +69403,36 @@
 "Research Support, Non-U.S. Gov't",
 "Multicenter Study",
 "Randomized Controlled Trial",
+"Journal Article"
+]
+},
+"pmid:31912887": {
+"autoren": "Fuller T, Cima R, Langguth B, Mazurek B, Vlaeyen JW, Hoare DJ.",
+"doi": "10.1002/14651858.cd012614.pub2",
+"iso": "Cochrane Database Syst Rev",
+"jahr": "2020",
+"journal": "The Cochrane database of systematic reviews",
+"korr": [],
+"mesh": [
+"Humans",
+"Tinnitus",
+"Treatment Outcome",
+"Depression",
+"Anxiety",
+"Quality of Life",
+"Waiting Lists",
+"Randomized Controlled Trials as Topic",
+"Cognitive Behavioral Therapy"
+],
+"pmcid": "PMC6956618",
+"pmid": "31912887",
+"quelle": "MED",
+"titel": "Cognitive behavioural therapy for tinnitus.",
+"typen": [
+"Meta-Analysis",
+"Research Support, Non-U.S. Gov't",
+"Systematic Review",
+"systematic-review",
 "Journal Article"
 ]
 },
@@ -71019,6 +72477,37 @@
 "Journal Article"
 ]
 },
+"pmid:32808029": {
+"autoren": "Eriksson CJP, Metsälä M, Möykkynen T, Mäkisalo H, Kärkkäinen O, Palmén M, Salminen JE, Kauhanen J.",
+"doi": "10.1093/alcalc/agaa082",
+"iso": "Alcohol Alcohol",
+"jahr": "2020",
+"journal": "Alcohol and alcoholism (Oxford, Oxfordshire)",
+"korr": [],
+"mesh": [
+"Humans",
+"Headache",
+"Alcoholic Intoxication",
+"Nausea",
+"Cysteine",
+"Vitamins",
+"Double-Blind Method",
+"Anxiety",
+"Dietary Supplements",
+"Adult",
+"Middle Aged",
+"Male",
+"Young Adult"
+],
+"pmcid": "",
+"pmid": "32808029",
+"quelle": "MED",
+"titel": "L-Cysteine Containing Vitamin Supplement Which Prevents or Alleviates Alcohol-related Hangover Symptoms: Nausea, Headache, Stress and Anxiety.",
+"typen": [
+"Randomized Controlled Trial",
+"Journal Article"
+]
+},
 "pmid:32816795": {
 "autoren": "Riiser A, Stensrud T, Stang J, Andersen LB.",
 "doi": "10.1136/bjsports-2019-100984",
@@ -71803,6 +73292,34 @@
 "titel": "The Psychonauts' World of Cognitive Enhancers.",
 "typen": [
 "research-article",
+"Journal Article"
+]
+},
+"pmid:33028707": {
+"autoren": "Conlon B, Langguth B, Hamilton C, Hughes S, Meade E, Connor CO, Schecklmann M, Hall DA, Vanneste S, Leong SL, Subramaniam T, D'Arcy S, Lim HH.",
+"doi": "10.1126/scitranslmed.abb2830",
+"iso": "Sci Transl Med",
+"jahr": "2020",
+"journal": "Science translational medicine",
+"korr": [],
+"mesh": [
+"Tongue",
+"Animals",
+"Humans",
+"Tinnitus",
+"Treatment Outcome",
+"Cohort Studies",
+"Electric Stimulation",
+"Research Design",
+"Adult"
+],
+"pmcid": "",
+"pmid": "33028707",
+"quelle": "MED",
+"titel": "Bimodal neuromodulation combining sound and tongue stimulation reduces tinnitus symptoms in a large randomized clinical study.",
+"typen": [
+"Research Support, Non-U.S. Gov't",
+"Randomized Controlled Trial",
 "Journal Article"
 ]
 },
@@ -74980,6 +76497,39 @@
 "Journal Article"
 ]
 },
+"pmid:34183702": {
+"autoren": "Coppersmith V, Hudgins S, Stoltzfus J, Stankewicz H.",
+"doi": "10.1038/s41598-021-92676-0",
+"iso": "Sci Rep",
+"jahr": "2021",
+"journal": "Scientific reports",
+"korr": [],
+"mesh": [
+"Humans",
+"Alcoholic Intoxication",
+"Nausea",
+"Ethanol",
+"Acetylcysteine",
+"Cross-Over Studies",
+"Double-Blind Method",
+"Alcohol Drinking",
+"Beer",
+"Adult",
+"Female",
+"Male",
+"Young Adult"
+],
+"pmcid": "PMC8238992",
+"pmid": "34183702",
+"quelle": "MED",
+"titel": "The use of N-acetylcysteine in the prevention of hangover: a randomized trial.",
+"typen": [
+"Research Support, Non-U.S. Gov't",
+"research-article",
+"Randomized Controlled Trial",
+"Journal Article"
+]
+},
 "pmid:34195023": {
 "autoren": "Szychowski KA, Skóra B, Pomianek T, Gmiński J.",
 "doi": "10.1016/j.jtcme.2020.08.003",
@@ -75808,6 +77358,34 @@
 "Multicenter Study",
 "Randomized Controlled Trial",
 "Journal Article"
+]
+},
+"pmid:34461028": {
+"autoren": "Marcus GM, Vittinghoff E, Whitman IR, Joyce S, Yang V, Nah G, Gerstenfeld EP, Moss JD, Lee RJ, Lee BK, Tseng ZH, Vedantham V, Olgin JE, Scheinman MM, Hsia H, Gladstone R, Fan S, Lee E, Fang C, Ogomori K, Fatch R, Hahn JA.",
+"doi": "10.7326/m21-0228",
+"iso": "Ann Intern Med",
+"jahr": "2021",
+"journal": "Annals of internal medicine",
+"korr": [],
+"mesh": [
+"Humans",
+"Atrial Fibrillation",
+"Electrocardiography, Ambulatory",
+"Prospective Studies",
+"Cross-Over Studies",
+"Alcohol Drinking",
+"Middle Aged",
+"Female",
+"Male",
+"Blood Alcohol Content"
+],
+"pmcid": "",
+"pmid": "34461028",
+"quelle": "MED",
+"titel": "Acute Consumption of Alcohol and Discrete Atrial Fibrillation Events.",
+"typen": [
+"Journal Article",
+"Research Support, N.I.H., Extramural"
 ]
 },
 "pmid:34468204": {
@@ -77205,6 +78783,30 @@
 "titel": "Revisiting meta-analytic estimates of validity in personnel selection: Addressing systematic overcorrection for restriction of range.",
 "typen": [
 "Meta-Analysis",
+"Journal Article"
+]
+},
+"pmid:34972259": {
+"autoren": "Roberts E, Smith R, Hotopf M, Drummond C.",
+"doi": "10.1111/add.15786",
+"iso": "Addiction",
+"jahr": "2022",
+"journal": "Addiction (Abingdon, England)",
+"korr": [],
+"mesh": [
+"Humans",
+"Alcoholic Intoxication",
+"Pyrithioxin",
+"Adult",
+"Randomized Controlled Trials as Topic"
+],
+"pmcid": "",
+"pmid": "34972259",
+"quelle": "MED",
+"titel": "The efficacy and tolerability of pharmacologically active interventions for alcohol-induced hangover symptomatology: a systematic review of the evidence from randomised placebo-controlled trials.",
+"typen": [
+"Research Support, Non-U.S. Gov't",
+"Systematic Review",
 "Journal Article"
 ]
 },
@@ -79352,6 +80954,34 @@
 "Journal Article"
 ]
 },
+"pmid:35773272": {
+"autoren": "Conlon B, Hamilton C, Meade E, Leong SL, O Connor C, Langguth B, Vanneste S, Hall DA, Hughes S, Lim HH.",
+"doi": "10.1038/s41598-022-13875-x",
+"iso": "Sci Rep",
+"jahr": "2022",
+"journal": "Scientific reports",
+"korr": [],
+"mesh": [
+"Animals",
+"Humans",
+"Tinnitus",
+"Treatment Outcome",
+"Acoustic Stimulation",
+"Double-Blind Method",
+"Noise",
+"Neuronal Plasticity"
+],
+"pmcid": "PMC9246951",
+"pmid": "35773272",
+"quelle": "MED",
+"titel": "Different bimodal neuromodulation settings reduce tinnitus symptoms in a large randomized trial.",
+"typen": [
+"Research Support, Non-U.S. Gov't",
+"research-article",
+"Randomized Controlled Trial",
+"Journal Article"
+]
+},
 "pmid:35785236": {
 "autoren": "Nontakham J, Siripong P, Sato H, Chewchinda S, Arunrungvichian K, Yahuafai J, Goli AS, Sato VH.",
 "doi": "10.1016/j.heliyon.2022.e09764",
@@ -79689,6 +81319,33 @@
 "quelle": "MED",
 "titel": "Cardiorespiratory Fitness and Mortality Risk Across the Spectra of Age, Race, and Sex.",
 "typen": [
+"Journal Article"
+]
+},
+"pmid:35939312": {
+"autoren": "Jarach CM, Lugo A, Scala M, van den Brandt PA, Cederroth CR, Odone A, Garavello W, Schlee W, Langguth B, Gallus S.",
+"doi": "10.1001/jamaneurol.2022.2189",
+"iso": "JAMA Neurol",
+"jahr": "2022",
+"journal": "JAMA neurology",
+"korr": [],
+"mesh": [
+"Humans",
+"Tinnitus",
+"Incidence",
+"Prevalence",
+"Female",
+"Male"
+],
+"pmcid": "PMC9361184",
+"pmid": "35939312",
+"quelle": "MED",
+"titel": "Global Prevalence and Incidence of Tinnitus: A Systematic Review and Meta-analysis.",
+"typen": [
+"Meta-Analysis",
+"Research Support, Non-U.S. Gov't",
+"research-article",
+"Systematic Review",
 "Journal Article"
 ]
 },
@@ -80075,6 +81732,54 @@
 "typen": [
 "Systematic Review",
 "review-article",
+"Journal Article"
+]
+},
+"pmid:36017529": {
+"autoren": "Akhgarjand C, Asoudeh F, Bagheri A, Kalantar Z, Vahabi Z, Shab-Bidar S, Rezvani H, Djafarian K.",
+"doi": "10.1002/ptr.7598",
+"iso": "Phytother Res",
+"jahr": "2022",
+"journal": "Phytotherapy research : PTR",
+"korr": [],
+"mesh": [
+"Humans",
+"Withania",
+"Plant Extracts",
+"Anxiety",
+"Anxiety Disorders",
+"Dietary Supplements",
+"Adult",
+"Middle Aged",
+"Randomized Controlled Trials as Topic"
+],
+"pmcid": "",
+"pmid": "36017529",
+"quelle": "MED",
+"titel": "Does Ashwagandha supplementation have a beneficial effect on the management of anxiety and stress? A systematic review and meta-analysis of randomized controlled trials.",
+"typen": [
+"Meta-Analysis",
+"Systematic Review",
+"Journal Article"
+]
+},
+"pmid:36017572": {
+"autoren": "Zeppenfeld K, Tfelt-Hansen J, de Riva M, Winkel BG, Behr ER, Blom NA, Charron P, Corrado D, Dagres N, de Chillou C, Eckardt L, Friede T, Haugaa KH, Hocini M, Lambiase PD, Marijon E, Merino JL, Peichl P, Priori SG, Reichlin T, Schulz-Menger J, Sticherling C, Tzeis S, Verstrael A, Volterrani M, ESC Scientific Document Group.",
+"doi": "10.1093/eurheartj/ehac262",
+"iso": "Eur Heart J",
+"jahr": "2022",
+"journal": "European heart journal",
+"korr": [],
+"mesh": [
+"Humans",
+"Death, Sudden, Cardiac",
+"Arrhythmias, Cardiac"
+],
+"pmcid": "",
+"pmid": "36017572",
+"quelle": "MED",
+"titel": "2022 ESC Guidelines for the management of patients with ventricular arrhythmias and the prevention of sudden cardiac death.",
+"typen": [
 "Journal Article"
 ]
 },
@@ -80691,6 +82396,30 @@
 "Journal Article"
 ]
 },
+"pmid:36227338": {
+"autoren": "Mazurek B, Hesse G, Sattel H, Kratzsch V, Lahmann C, Dobel C.",
+"doi": "10.1007/s00106-022-01207-4",
+"iso": "HNO",
+"jahr": "2022",
+"journal": "HNO",
+"korr": [],
+"mesh": [
+"Humans",
+"Tinnitus",
+"Otolaryngology",
+"Germany"
+],
+"pmcid": "PMC9581878",
+"pmid": "36227338",
+"quelle": "MED",
+"titel": "S3 Guideline: Chronic Tinnitus : German Society for Otorhinolaryngology, Head and Neck Surgery e. V. (DGHNO-KHC).",
+"typen": [
+"Practice Guideline",
+"review-article",
+"Review",
+"Journal Article"
+]
+},
 "pmid:362297": {
 "autoren": "Wolff G, Rieche K.",
 "doi": "10.1159/000213943",
@@ -81246,6 +82975,38 @@
 "Journal Article"
 ]
 },
+"pmid:36350591": {
+"autoren": "Hoge EA, Bui E, Mete M, Dutton MA, Baker AW, Simon NM.",
+"doi": "10.1001/jamapsychiatry.2022.3679",
+"iso": "JAMA Psychiatry",
+"jahr": "2023",
+"journal": "JAMA psychiatry",
+"korr": [],
+"mesh": [
+"Humans",
+"Treatment Outcome",
+"Stress, Psychological",
+"Anxiety",
+"Anxiety Disorders",
+"Adult",
+"Female",
+"Male",
+"Mindfulness",
+"Escitalopram"
+],
+"pmcid": "PMC9647561",
+"pmid": "36350591",
+"quelle": "MED",
+"titel": "Mindfulness-Based Stress Reduction vs Escitalopram for the Treatment of Adults With Anxiety Disorders: A Randomized Clinical Trial.",
+"typen": [
+"Equivalence Trial",
+"Research Support, Non-U.S. Gov't",
+"research-article",
+"Randomized Controlled Trial",
+"Journal Article",
+"Research Support, N.I.H., Extramural"
+]
+},
 "pmid:36351458": {
 "autoren": "Nuffield Department of Population Health Renal Studies Group, SGLT2 inhibitor Meta-Analysis Cardio-Renal Trialists' Consortium.",
 "doi": "10.1016/s0140-6736(22)02074-8",
@@ -81305,6 +83066,35 @@
 "Meta-Analysis",
 "Research Support, Non-U.S. Gov't",
 "Systematic Review",
+"Journal Article"
+]
+},
+"pmid:36383762": {
+"autoren": "Sereda M, Xia J, Scutt P, Hilton MP, El Refaie A, Hoare DJ.",
+"doi": "10.1002/14651858.cd013514.pub2",
+"iso": "Cochrane Database Syst Rev",
+"jahr": "2022",
+"journal": "The Cochrane database of systematic reviews",
+"korr": [],
+"mesh": [
+"Humans",
+"Ginkgo biloba",
+"Tinnitus",
+"Seizures",
+"Headache",
+"Hypersensitivity",
+"Adult",
+"Child",
+"Randomized Controlled Trials as Topic"
+],
+"pmcid": "PMC9668350",
+"pmid": "36383762",
+"quelle": "MED",
+"titel": "Ginkgo biloba for tinnitus.",
+"typen": [
+"Research Support, Non-U.S. Gov't",
+"Systematic Review",
+"systematic-review",
 "Journal Article"
 ]
 },
@@ -82601,6 +84391,47 @@
 "Journal Article"
 ]
 },
+"pmid:36947466": {
+"autoren": "Marcus GM, Rosenthal DG, Nah G, Vittinghoff E, Fang C, Ogomori K, Joyce S, Yilmaz D, Yang V, Kessedjian T, Wilson E, Yang M, Chang K, Wall G, Olgin JE.",
+"doi": "10.1056/nejmoa2204737",
+"iso": "N Engl J Med",
+"jahr": "2023",
+"journal": "The New England journal of medicine",
+"korr": [],
+"mesh": [
+"Humans",
+"Atrial Premature Complexes",
+"Ventricular Premature Complexes",
+"Caffeine",
+"Glucose",
+"Blood Glucose",
+"Electrocardiography, Ambulatory",
+"Blood Glucose Self-Monitoring",
+"Walking",
+"Prospective Studies",
+"Cross-Over Studies",
+"Drinking",
+"Coffee",
+"Adult",
+"Middle Aged",
+"Female",
+"Male",
+"Text Messaging",
+"Accelerometry",
+"Mobile Applications",
+"Sleep Duration"
+],
+"pmcid": "PMC10167887",
+"pmid": "36947466",
+"quelle": "MED",
+"titel": "Acute Effects of Coffee Consumption on Health among Ambulatory Adults.",
+"typen": [
+"Research Support, U.S. Gov't, P.H.S.",
+"research-article",
+"Randomized Controlled Trial",
+"Journal Article"
+]
+},
 "pmid:36960315": {
 "autoren": "McClure C, Bollen M, Buttolph L, Stack E, Langley BO, Hanes D, Wright KM, Tibbitts D, Bradley R.",
 "doi": "10.1016/j.aimed.2022.04.003",
@@ -83865,6 +85696,23 @@
 "Journal Article"
 ]
 },
+"pmid:37298006": {
+"autoren": "Verster JC, Donders JA, Boogaard AS, Bruce G.",
+"doi": "10.3390/jcm12113811",
+"iso": "J Clin Med",
+"jahr": "2023",
+"journal": "Journal of clinical medicine",
+"korr": [],
+"mesh": [],
+"pmcid": "PMC10253648",
+"pmid": "37298006",
+"quelle": "MED",
+"titel": "Predictors of Hangover Frequency and Severity: The Impact of Alcohol Consumption, Mental Resilience, Personality, Lifestyle, Coping and Mood.",
+"typen": [
+"research-article",
+"Journal Article"
+]
+},
 "pmid:37326322": {
 "autoren": "Lincoff AM, Bhasin S, Flevaris P, Mitchell LM, Basaria S, Boden WE, Cunningham GR, Granger CB, Khera M, Thompson IM, Wang Q, Wolski K, Davey D, Kalahasti V, Khan N, Miller MG, Snabes MC, Chan A, Dubcenco E, Li X, Yi T, Huang B, Pencina KM, Travison TG, Nissen SE, TRAVERSE Study Investigators.",
 "doi": "10.1056/nejmoa2215025",
@@ -84502,6 +86350,38 @@
 "Journal Article"
 ]
 },
+"pmid:37478886": {
+"autoren": "Lin FR, Pike JR, Albert MS, Arnold M, Burgard S, Chisolm T, Couper D, Deal JA, Goman AM, Glynn NW, Gmelin T, Gravens-Mueller L, Hayden KM, Huang AR, Knopman D, Mitchell CM, Mosley T, Pankow JS, Reed NS, Sanchez V, Schrack JA, Windham BG, Coresh J, ACHIEVE Collaborative Research Group.",
+"doi": "10.1016/s0140-6736(23)01406-x",
+"iso": "Lancet",
+"jahr": "2023",
+"journal": "Lancet (London, England)",
+"korr": [],
+"mesh": [
+"Humans",
+"Hearing Loss",
+"Cognition",
+"Hearing",
+"Health Education",
+"Aged",
+"Female",
+"Male",
+"Atherosclerosis",
+"Cognitive Dysfunction"
+],
+"pmcid": "PMC10529382",
+"pmid": "37478886",
+"quelle": "MED",
+"titel": "Hearing intervention versus health education control to reduce cognitive decline in older adults with hearing loss in the USA (ACHIEVE): a multicentre, randomised controlled trial.",
+"typen": [
+"research-article",
+"Multicenter Study",
+"Randomized Controlled Trial",
+"Research Support, U.S. Gov't, Non-P.H.S.",
+"Journal Article",
+"Research Support, N.I.H., Extramural"
+]
+},
 "pmid:37480520": {
 "autoren": "Miranda E, Bramono K, Yunir E, Reksodiputro MH, Suwarsa O, Rengganis I, Harahap AR, Subekti D, Suwarto S, Hayun H, Bardosono S, Baskoro JC.",
 "doi": "10.1007/s00403-023-02657-8",
@@ -84911,6 +86791,32 @@
 "Meta-Analysis",
 "Systematic Review",
 "review-article",
+"Journal Article"
+]
+},
+"pmid:37647778": {
+"autoren": "Dadgarnia M, Mandegari M, Zand V, Vaziribozorg S, Zare-Zardini H, Mousaviyazdi K, Kheradmandi M.",
+"doi": "10.1016/j.amjoto.2023.104028",
+"iso": "Am J Otolaryngol",
+"jahr": "2024",
+"journal": "American journal of otolaryngology",
+"korr": [],
+"mesh": [
+"Humans",
+"Hearing Loss",
+"Deafness",
+"Tinnitus",
+"Vitamin B 12",
+"Double-Blind Method",
+"Female",
+"Male"
+],
+"pmcid": "",
+"pmid": "37647778",
+"quelle": "MED",
+"titel": "The effect of vitamin B12 on idiopathic tinnitus.",
+"typen": [
+"Randomized Controlled Trial",
 "Journal Article"
 ]
 },
@@ -87224,6 +89130,24 @@
 "Journal Article"
 ]
 },
+"pmid:38362247": {
+"autoren": "Liu C, Wang L, Zhang C, Hu Z, Tang J, Xue J, Lu W.",
+"doi": "10.3389/fpsyg.2024.1270246",
+"iso": "Front Psychol",
+"jahr": "2024",
+"journal": "Frontiers in psychology",
+"korr": [],
+"mesh": [],
+"pmcid": "PMC10867825",
+"pmid": "38362247",
+"quelle": "MED",
+"titel": "Caffeine intake and anxiety: a meta-analysis.",
+"typen": [
+"Systematic Review",
+"systematic-review",
+"Journal Article"
+]
+},
 "pmid:38374343": {
 "autoren": "Ferrell M, Wang Z, Anderson JT, Li XS, Witkowski M, DiDonato JA, Hilser JR, Hartiala JA, Haghikia A, Cajka T, Fiehn O, Sangwan N, Demuth I, König M, Steinhagen-Thiessen E, Landmesser U, Tang WHW, Allayee H, Hazen SL.",
 "doi": "10.1038/s41591-023-02793-8",
@@ -89436,6 +91360,32 @@
 "Journal Article"
 ]
 },
+"pmid:39069212": {
+"autoren": "Mackus M, Stock AK, Garssen J, Scholey A, Verster JC.",
+"doi": "10.1016/j.alcohol.2024.07.006",
+"iso": "Alcohol",
+"jahr": "2024",
+"journal": "Alcohol (Fayetteville, N.Y.)",
+"korr": [],
+"mesh": [
+"Humans",
+"Dehydration",
+"Alcoholic Intoxication",
+"Alcohol Drinking",
+"Thirst",
+"Drinking",
+"Drinking Water",
+"Blood Alcohol Content"
+],
+"pmcid": "",
+"pmid": "39069212",
+"quelle": "MED",
+"titel": "Alcohol hangover versus dehydration revisited: The effect of drinking water to prevent or alleviate the alcohol hangover.",
+"typen": [
+"Review",
+"Journal Article"
+]
+},
 "pmid:39069269": {
 "autoren": "Robinson MK, Lee E, Ugalde-Nicalo PA, Skonieczny JW, Chun LF, Newton KP, Schwimmer JB.",
 "doi": "10.1016/j.tjnut.2024.07.030",
@@ -90001,6 +91951,30 @@
 "Journal Article"
 ]
 },
+"pmid:39210723": {
+"autoren": "Van Gelder IC, Rienstra M, Bunting KV, Casado-Arroyo R, Caso V, Crijns HJGM, De Potter TJR, Dwight J, Guasti L, Hanke T, Jaarsma T, Lettino M, Løchen ML, Lumbers RT, Maesen B, Mølgaard I, Rosano GMC, Sanders P, Schnabel RB, Suwalski P, Svennberg E, Tamargo J, Tica O, Traykov V, Tzeis S, Kotecha D, ESC Scientific Document Group.",
+"doi": "10.1093/eurheartj/ehae176",
+"iso": "Eur Heart J",
+"jahr": "2024",
+"journal": "European heart journal",
+"korr": [],
+"mesh": [
+"Humans",
+"Atrial Fibrillation",
+"Anticoagulants",
+"Catheter Ablation",
+"Europe",
+"Stroke"
+],
+"pmcid": "",
+"pmid": "39210723",
+"quelle": "MED",
+"titel": "2024 ESC Guidelines for the management of atrial fibrillation developed in collaboration with the European Association for Cardio-Thoracic Surgery (EACTS).",
+"typen": [
+"Practice Guideline",
+"Journal Article"
+]
+},
 "pmid:39230875": {
 "autoren": "Heianza Y, Sun Q, Wang X, Tiwari S, Watrous JD, Rexrode KM, Alotaibi M, Jain M, Mora S, Willett WC, Qi L, Manson JE.",
 "doi": "10.1093/eurjpc/zwae288",
@@ -90195,6 +92169,34 @@
 "Research Support, Non-U.S. Gov't",
 "Systematic Review",
 "Journal Article"
+]
+},
+"pmid:39324694": {
+"autoren": "Winkelman JW, Berkowski JA, DelRosso LM, Koo BB, Scharf MT, Sharon D, Zak RS, Kazmi U, Falck-Ytter Y, Shelgikar AV, Trotti LM, Walters AS.",
+"doi": "10.5664/jcsm.11390",
+"iso": "J Clin Sleep Med",
+"jahr": "2025",
+"journal": "Journal of clinical sleep medicine : JCSM : official publication of the American Academy of Sleep Medicine",
+"korr": [],
+"mesh": [
+"Humans",
+"Nocturnal Myoclonus Syndrome",
+"Restless Legs Syndrome",
+"Adult",
+"Child",
+"United States",
+"Sleep Medicine Specialty"
+],
+"pmcid": "PMC11701286",
+"pmid": "39324694",
+"quelle": "MED",
+"titel": "Treatment of restless legs syndrome and periodic limb movement disorder: an American Academy of Sleep Medicine clinical practice guideline.",
+"typen": [
+"Research Support, Non-U.S. Gov't",
+"research-article",
+"Practice Guideline",
+"Journal Article",
+"Research Support, N.I.H., Extramural"
 ]
 },
 "pmid:39344282": {
@@ -96256,6 +98258,45 @@
 "typen": [
 "Review",
 "Journal Article"
+]
+},
+"pmid:40720610": {
+"autoren": "Baker LD, Espeland MA, Whitmer RA, Snyder HM, Leng X, Lovato L, Papp KV, Yu M, Kivipelto M, Alexander AS, Antkowiak S, Cleveland M, Day C, Elbein R, Tomaszewski Farias S, Felton D, Garcia KR, Gitelman DR, Graef S, Howard M, Katula J, Lambert K, Matongo O, McDonald AM, Pavlik V, Raman R, Salloway S, Tangney C, Ventrelle J, Wilmoth S, Willliams BJ, Wing R, Woolard N, Carrillo MC.",
+"doi": "10.1001/jama.2025.12923",
+"iso": "JAMA",
+"jahr": "2025",
+"journal": "JAMA",
+"korr": [],
+"mesh": [
+"Humans",
+"Dementia",
+"Treatment Outcome",
+"Exercise",
+"Follow-Up Studies",
+"Single-Blind Method",
+"Cognition",
+"Aged",
+"Middle Aged",
+"Female",
+"Male",
+"Social Participation",
+"Cognitive Dysfunction",
+"Healthy Aging",
+"Sedentary Behavior",
+"Diet, Healthy"
+],
+"pmcid": "PMC12305445",
+"pmid": "40720610",
+"quelle": "MED",
+"titel": "Structured vs Self-Guided Multidomain Lifestyle Interventions for Global Cognitive Function: The US POINTER Randomized Clinical Trial.",
+"typen": [
+"Comparative Study",
+"Research Support, Non-U.S. Gov't",
+"research-article",
+"Multicenter Study",
+"Randomized Controlled Trial",
+"Journal Article",
+"Research Support, N.I.H., Extramural"
 ]
 },
 "pmid:40724061": {
@@ -129671,6 +131712,41 @@
 "Comparative Study",
 "Research Support, U.S. Gov't, P.H.S.",
 "Research Support, Non-U.S. Gov't",
+"Journal Article"
+]
+},
+"pmid:9120155": {
+"autoren": "Zehender M, Meinertz T, Faber T, Caspary A, Jeron A, Bremm K, Just H.",
+"doi": "10.1016/s0735-1097(97)00053-3",
+"iso": "J Am Coll Cardiol",
+"jahr": "1997",
+"journal": "Journal of the American College of Cardiology",
+"korr": [],
+"mesh": [
+"Heart",
+"Humans",
+"Potassium",
+"Magnesium",
+"Anti-Arrhythmia Agents",
+"Treatment Outcome",
+"Double-Blind Method",
+"Nutritional Requirements",
+"Food, Fortified",
+"Adult",
+"Aged",
+"Middle Aged",
+"Female",
+"Male",
+"Arrhythmias, Cardiac"
+],
+"pmcid": "",
+"pmid": "9120155",
+"quelle": "MED",
+"titel": "Antiarrhythmic effects of increasing the daily intake of magnesium and potassium in patients with frequent ventricular arrhythmias. Magnesium in Cardiac Arrhythmias (MAGICA) Investigators.",
+"typen": [
+"Clinical Trial",
+"Research Support, Non-U.S. Gov't",
+"Randomized Controlled Trial",
 "Journal Article"
 ]
 },
