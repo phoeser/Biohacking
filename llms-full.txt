@@ -83,6 +83,11 @@ https://biohackingkompakt.de/problem/herzstolpern.html
 
 Herzstolpern sind fast immer Extrasystolen, also einzelne zu früh kommende Herzschläge. Sie sind bei Gesunden die Regel: Im 24-Stunden-EKG hatte nur 1 Prozent der über 50-Jährigen keinen einzigen Extraschlag aus dem Vorhof. Der am besten belegte Auslöser ist Alkohol, schon ein Drink verdoppelte in einer Studie die Wahrscheinlichkeit einer Vorhofflimmern-Episode. Kaffee ist harmloser als sein Ruf. Was hilft: weniger Alkohol, genug Schlaf, regelmäßige Bewegung, eine Schlafapnoe behandeln. Magnesium wirkt bei nachgewiesenem Mangel, für Gesunde sind die Daten dünn. Herzstolpern mit Ohnmacht, Brustschmerz, Atemnot, bei Belastung oder mit völlig unregelmäßigem Puls gehört sofort ärztlich abgeklärt.
 
+## Heuschnupfen – was hilft wirklich?
+https://biohackingkompakt.de/problem/heuschnupfen.html
+
+Gegen Heuschnupfen tragen drei Dinge am meisten: Pollen von Nase und Schlafzimmer fernhalten, die Nase mit Salzlösung spülen und bei Bedarf die frei verkäuflichen Standardmittel nutzen. Die internationale Leitlinie zieht kortisonhaltige Nasensprays den Antihistamin-Tabletten vor. Die einzige Behandlung, die an der Ursache ansetzt, ist die spezifische Immuntherapie über mindestens drei Jahre, ärztlich verordnet. Unter den Supplements zeigen Probiotika kleine Effekte, Quercetin, Schwarzkümmel und Spirulina stützen sich auf wenige schwache Studien, Vitamin D war nicht gesichert wirksam. Pestwurz wirkte in Studien wie ein Antihistaminikum, ist in Deutschland aber kein zugelassenes Heuschnupfenmittel und hat eine Leberfrage. Husten in der Nacht oder pfeifende Atmung gehören ärztlich abgeklärt.
+
 ## Immunsystem stärken – was bringt wirklich etwas?
 https://biohackingkompakt.de/problem/immunsystem.html
 
@@ -103,10 +108,20 @@ https://biohackingkompakt.de/problem/kater.html
 
 Gegen einen Kater hilft am verlässlichsten, was vorher passiert: weniger trinken. Wie schlimm der Morgen wird, hängt vor allem davon ab, wie betrunken du warst, nicht von der Reihenfolge von Bier und Wein. Ein Kater ist vor allem eine Entzündungsreaktion mit Acetaldehyd und gestörtem Schlaf, kein reiner Flüssigkeitsmangel. Wasser lindert deshalb den Durst, kaum aber den Kater. Helle Getränke wie Wodka machen etwas weniger Kater als dunkle wie Bourbon. Für kein Anti-Kater-Mittel gibt es mehr als sehr schwache Belege, das gilt auch für NAC, Ginseng und Feigenkaktus. Konterbier verschiebt den Kater nur. Nicht weckbar, langsame Atmung oder Krampfanfall heißt: 112.
 
+## Kinderwunsch beim Mann – was die Spermienqualität wirklich verbessert
+https://biohackingkompakt.de/problem/kinderwunsch-mann.html
+
+Die besten Daten zur Spermienqualität betreffen Dinge, die du weglassen kannst: Rauchen, täglicher Alkohol, starkes Übergewicht und Hitze am Hoden gehen mit schlechteren Spermienwerten einher, und von außen zugeführtes Testosteron kann die Spermienbildung ganz abschalten. Bewegung und guter Schlaf passen ins Bild, sind aber nur aus Beobachtungsstudien gestützt. Nahrungsergänzungen verbessern in vielen kleinen Studien einzelne Spermienwerte, bei den Geburten wird es dünn: Die zwei größten sorgfältigen Studien, FAZST mit Folsäure und Zink und MOXI mit einem Antioxidantien-Mix, fanden keinen Nutzen. Klappt es nach zwölf Monaten nicht, gehören beide Partner zur Abklärung, beim Mann beginnt sie mit einem Spermiogramm.
+
 ## Knieschmerzen und Kniearthrose – was hilft?
 https://biohackingkompakt.de/problem/knieschmerzen.html
 
 Bei Knieschmerzen durch Arthrose ist gezieltes Training der stärkste Hebel, den du selbst in der Hand hast. Die Leitlinien aus Deutschland und Großbritannien stellen es an die erste Stelle, zusammen mit Abnehmen bei Übergewicht, und dabei gilt: Mehr Gewichtsverlust bringt dem Knie mehr. Freizeitlaufen schadet gesunden Knien nach den vorliegenden Daten nicht. Eine Kniespiegelung bei Verschleiß war in Studien mit Scheinoperation nicht besser als Placebo. Spritzen helfen begrenzt: Kortison nur kurzfristig, Hyaluronsäure kaum spürbar, Eigenblut (PRP) in der größten verblindeten Studie nicht besser als Kochsalz. Unter den Supplements bleibt wenig. Ein plötzlich heißes, dickes oder blockiertes Knie gehört ärztlich abgeklärt.
+
+## Knochen stark halten – was Osteoporose wirklich vorbeugt
+https://biohackingkompakt.de/problem/knochen-osteoporose.html
+
+Am meisten tust du für deine Knochen mit Training, das sie wirklich fordert: Krafttraining mit steigenden Lasten und, wenn die Knochen es zulassen, Stoß- und Sprungbelastung, im Jahresmittel mindestens zweimal pro Woche. Genauso wichtig ist es, Stürze zu verhindern, denn fast alle Brüche an Armen und Beinen entstehen bei einem Sturz. Dazu kommen genug Eiweiß und Kalzium über die Ernährung, ein Vitamin-D-Mangel gehört ausgeglichen, und Rauchen ist ein klarer Risikofaktor. Supplements bringen gesunden, selbstständig lebenden Menschen dagegen wenig: Vitamin D allein senkte in großen Studien die Zahl der Brüche nicht, die Kombination mit Kalzium kaum spürbar. Wer nach einem leichten Sturz einen Bruch hatte oder länger Kortison nimmt, sollte seine Knochen ärztlich prüfen lassen.
 
 ## Konzentrationsprobleme und Brain Fog – was hilft?
 https://biohackingkompakt.de/problem/konzentration-brain-fog.html
@@ -143,6 +158,11 @@ https://biohackingkompakt.de/problem/nackenschmerzen.html
 
 Ein steifer, verspannter Nacken ist meist harmlos und bessert sich oft innerhalb weniger Wochen, kommt aber bei vielen wieder. Am besten belegt ist gezieltes Krafttraining für Nacken und Schultern: In dänischen Studien mit Büroangestellten senkten schon wenige Minuten Übungen mit dem Gummiband pro Tag den Schmerz deutlich. Die deutsche Leitlinie setzt auf Bewegung statt Schonung, dazu Wärme in Eigenregie. Massage und manuelle Therapie tun vielen gut, ihr Nutzen gegenüber Placebo ist in Cochrane-Reviews aber unsicher. Für die „richtige“ Haltung, den „Handynacken“ und ergonomische Umbauten sind die Belege überraschend schwach. Schlechter Schlaf erhöht das Risiko für Dauerschmerz. Magnesium gegen Verspannung ist kaum untersucht. Ausstrahlung in den Arm mit Taubheit oder Kraftverlust gehört ärztlich abgeklärt.
 
+## PMS und Zyklusbeschwerden – was hilft?
+https://biohackingkompakt.de/problem/pms.html
+
+Gegen PMS tragen zuerst einfache Dinge: zwei Zyklen lang Beschwerden notieren, regelmäßig Sport treiben und bei Regelschmerzen Wärme nutzen. Unter den Pflanzenmitteln ist Mönchspfeffer am besten untersucht, in der wichtigsten Studie sprachen 52 Prozent der Frauen an, unter Placebo 24 Prozent. Kalzium senkte in einer großen Studie Stimmungstief, Wassereinlagerung, Heißhunger und Schmerzen, Vitamin B6 hat schwächere Daten, Nachtkerzenöl hat in den besten Studien nicht geholfen. Die Daten zu Bewegung und Pflanzenmitteln sind lückenhaft, die Richtung aber konsistent. Wenn die Stimmung vor der Periode so kippt, dass Alltag, Arbeit oder Beziehungen leiden, kann eine PMDS dahinterstecken. Dann gibt es wirksame ärztliche Optionen.
+
 ## Vergrößerte Prostata und nächtlicher Harndrang – was hilft?
 https://biohackingkompakt.de/problem/prostata.html
 
@@ -173,6 +193,11 @@ https://biohackingkompakt.de/problem/schnarchen.html
 
 Schnarchen allein ist meist harmlos, aber laut und lästig. Entscheidend ist die Frage, ob dahinter eine obstruktive Schlafapnoe steckt, bei der die Atmung nachts immer wieder stockt. Darauf deuten beobachtete Atemaussetzer, starke Tagesmüdigkeit und Bluthochdruck hin. Am besten belegt sind Hebel ohne Gerät: Abnehmen bei Übergewicht, nicht auf dem Rücken schlafen und abends keinen Alkohol. Training der Mund- und Rachenmuskulatur halbierte die Atemaussetzer in kleinen Studien etwa. Eine Unterkieferschiene vom Zahnarzt hilft vielen Schnarchern. Bei echter Schlafapnoe ist die Atemmaske CPAP der Standard. Mundtape ist kaum untersucht und bei verstopfter Nase riskant.
 
+## Schulterschmerzen – was hilft?
+https://biohackingkompakt.de/problem/schulterschmerzen.html
+
+Die meisten Schulterschmerzen kommen von den Sehnen der Rotatorenmanschette unter dem Schulterdach, seltener von Kalk in der Sehne oder einer Schultersteife. Der wichtigste Hebel ist aktiv: die Schulter weiter nutzen, Belastung dosieren statt schonen und, wenn es nicht besser wird, gezielt kräftigen. In Studien schnitt das ähnlich ab wie eine Kortisonspritze oder eine Operation, ohne deren Risiken, wenn auch bei schwacher Datenlage. Die Spritze lindert eher kurzfristig, die beliebte Erweiterung des Schulterdachs war in zwei großen Studien nicht besser als eine Scheinoperation. Bei Kalkschulter kann Stoßwelle helfen. Für Supplements gibt es bei Schulterschmerzen kaum Studien. Plötzlicher Kraftverlust, Schmerz nach einem Sturz oder Fieber gehören ärztlich abgeklärt.
+
 ## Sodbrennen und Reflux – was hilft?
 https://biohackingkompakt.de/problem/sodbrennen.html
 
@@ -192,6 +217,11 @@ Gegen Dauerstress wirkt nichts so breit belegt wie regelmäßige Bewegung, sie s
 https://biohackingkompakt.de/problem/tinnitus.html
 
 Tinnitus lässt sich selten ganz abstellen, aber meist leiser im Kopf machen: Das Geräusch bleibt, stört aber weniger. Am besten belegt ist kognitive Verhaltenstherapie. In 28 Studien mit 2.733 Teilnehmenden senkte sie die Tinnitus-Belastung messbar, die deutsche S3-Leitlinie empfiehlt sie mit starker Empfehlung. Wer schlechter hört, profitiert von Hörgeräten, dazu kommen gute Aufklärung, Schlaf und weniger Stress. Ginkgo, Zink, Magnesium, Melatonin, Vitamin B12 und Betahistin zeigen in Studien keinen gesicherten Nutzen, die deutsche wie die europäische Leitlinie raten von Nahrungsergänzungsmitteln ab. Ein plötzlicher Hörverlust, einseitiges oder pulssynchrones Rauschen gehören zeitnah in die HNO-Praxis.
+
+## Trockene Augen und Bildschirmarbeit – was hilft?
+https://biohackingkompakt.de/problem/trockene-augen.html
+
+Bei trockenen Augen am Bildschirm helfen vor allem einfache Dinge: vollständig blinzeln, regelmäßig Pausen machen, Zugluft und trockene Heizungsluft meiden und bei verstopften Lidranddrüsen die Lider wärmen und reinigen. Tränenersatzmittel ohne Konservierungsstoffe sind die Basis der Behandlung, große Unterschiede zwischen den Präparaten zeigen die Studien nicht. Omega-3 ist das bekannteste Supplement, doch die bisher größte und sauberste Studie, DREAM, fand nach einem Jahr keinen Vorteil gegenüber Placebo. Blaulichtfilter-Brillen zeigten in der Cochrane-Analyse keinen Nutzen gegen die Bildschirmbeschwerden. Zum Arzt gehören Schmerzen, Sehverschlechterung, Lichtscheu, ein einseitig stark gerötetes Auge und Beschwerden, die trotz Selbsthilfe bleiben.
 
 ## Blähbauch und Verdauungsprobleme – was hilft?
 https://biohackingkompakt.de/problem/verdauung-blaehbauch.html
