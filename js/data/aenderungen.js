@@ -20,6 +20,22 @@ const AENDERUNGEN = [
   {
     datum: '2026-12-01',
     typ: 'Korrektur',
+    titel: 'Kreatin: Verarbeitungsgeschwindigkeit fiel in der Metaanalyse besser aus, nicht schlechter',
+    ziel: { view: 'supplement', id: 'kreatin' },
+    text: 'Im Eintrag stand, die Verarbeitungsgeschwindigkeit sei in der Metaanalyse von Xu 2024 abgefallen. Richtig ist: Die Aufgaben wurden schneller gelöst (SMD −0,51; 95-%-Intervall −1,01 bis −0,01), bei niedriger Evidenzsicherheit. Gut gesichert bleibt nur der Gedächtnisbefund; Gesamtkognition und Exekutivfunktion erreichten keine Signifikanz. Die Zahlen des BK-Scores ändern sich nicht.',
+    quelle: { titel: 'Xu et al., Frontiers in Nutrition 2024', url: 'https://europepmc.org/article/MED/39070254' }
+  },
+  {
+    datum: '2026-12-01',
+    typ: 'Evidenz',
+    titel: 'Ashwagandha: Metaanalyse zum Schlaf ergänzt',
+    ziel: { view: 'supplement', id: 'ashwagandha' },
+    text: 'Der Faktencheck nennt jetzt die Metaanalyse von Cheah 2021: fünf randomisierte Studien mit 400 Teilnehmenden, kleiner, signifikanter Effekt auf den Schlaf (SMD −0,59), deutlicher bei diagnostizierter Insomnie, ohne Effekt auf die Lebensqualität. Die Zahlen des BK-Scores ändern sich nicht; die Warnung des BfR vor Leberschäden gilt unverändert.',
+    quelle: { titel: 'Cheah et al., PLoS ONE 2021', url: 'https://europepmc.org/article/MED/34559859' }
+  },
+  {
+    datum: '2026-12-01',
+    typ: 'Korrektur',
     titel: 'PRP bei Kniearthrose: Die deutsche Leitlinie lässt es seit 2024 als Option zu',
     ziel: { view: 'behandlungen', id: 'prp' },
     text: 'Im Eintrag stand, die deutsche Orthopädie-Fachgesellschaft empfehle PRP bei Kniearthrose nicht. Die S3-Leitlinie Gonarthrose von Juli 2024 enthält dazu eine neue, offene Empfehlung: PRP kann erwogen werden, wenn andere schmerzlindernde und funktionsverbessernde Maßnahmen nicht geeignet oder nicht wirksam sind. Die Zahlen des BK-Scores ändern sich nicht, die größte verblindete Studie (RESTORE) bleibt negativ.',

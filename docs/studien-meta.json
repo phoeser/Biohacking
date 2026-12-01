@@ -77671,6 +77671,34 @@
 "Research Support, N.I.H., Extramural"
 ]
 },
+"pmid:34559859": {
+"autoren": "Cheah KL, Norhayati MN, Husniati Yaacob L, Abdul Rahman R.",
+"doi": "10.1371/journal.pone.0257843",
+"iso": "PLoS One",
+"jahr": "2021",
+"journal": "PloS one",
+"korr": [],
+"mesh": [
+"Humans",
+"Sleep Initiation and Maintenance Disorders",
+"Plant Extracts",
+"Drug Administration Schedule",
+"Anxiety",
+"Sleep",
+"Quality of Life",
+"Randomized Controlled Trials as Topic"
+],
+"pmcid": "PMC8462692",
+"pmid": "34559859",
+"quelle": "MED",
+"titel": "Effect of Ashwagandha (Withania somnifera) extract on sleep: A systematic review and meta-analysis.",
+"typen": [
+"Meta-Analysis",
+"research-article",
+"Systematic Review",
+"Journal Article"
+]
+},
 "pmid:34565686": {
 "autoren": "LoRusso P, Hamilton E, Ma C, Vidula N, Bagley RG, Troy S, Annett M, Yu Z, Conlan MG, Weise A.",
 "doi": "10.1016/j.clbc.2021.08.003",
