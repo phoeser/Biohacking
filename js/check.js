@@ -176,27 +176,35 @@
     const verlauf = (ls.get('bk-check-verlauf') || []).slice(-6);
     const flags = e.warnungen.length ? `<section class="ec-flags" role="alert"><h2>Bitte zuerst lesen</h2>${e.warnungen.map(w =>
       `<p class="${w.art === 'krise' ? 'ec-krise' : ''}">${warnHTML(w)}</p>`).join('')}</section>` : '';
-    const hebel = e.hebel.map((h, i) => `<section class="ec-hebel"><h3>${i + 1}. ${h.icon} ${esc(h.name)} <span class="ec-wert">${h.wert}/100</span></h3><p>${esc(h.satz)}</p>${h.hinweis ? `<p class="ec-extra">${esc(h.hinweis)}</p>` : ''}
+    // Kompakte Fassung (Paul, 01.12.2026): oben Score, Radar und je Hebel ein nächster Schritt; alles Weitere aufklappbar.
+    const hebel = e.hebel.map((h, i) => `<section class="ec-hebel"><h3>${i + 1}. ${h.icon} ${esc(h.name)} <span class="ec-wert">${h.wert}/100</span></h3>
+        ${h.alltag.length ? `<p class="ec-next">Nächster Schritt: <a href="${h.alltag[0].href}">${esc(h.alltag[0].txt)}</a></p>` : ''}
+        <details class="ec-mehr"><summary>Mehr: Supplements, Checks, wen fragen</summary>
+        <p>${esc(h.satz)}</p>${h.hinweis ? `<p class="ec-extra">${esc(h.hinweis)}</p>` : ''}
         <div class="ec-spalten">
           <div><h4>Im Alltag</h4><ul>${liste(h.alltag)}</ul></div>
           <div><h4>Supplements mit Daten</h4><ul>${h.supplements.map(s => `<li><a href="${s.href}">${esc(s.name)}</a> <span class="ec-label">BK-Score: ${esc(s.label)}</span></li>`).join('') || '<li>Hier zählt zuerst der Alltag.</li>'}</ul></div>
           <div><h4>Checks &amp; Blutwerte</h4><ul>${liste(h.checks)}</ul></div>
           <div><h4>Wen fragen</h4><p>${esc(h.arzt)}</p></div>
-        </div></section>`).join('');
+        </div></details></section>`).join('');
+    const bereiche = R.bereiche.filter(b => e.teil[b.id] !== null).slice().sort((x, y) => e.teil[x.id] - e.teil[y.id])
+      .map(b => `<li>${b.icon} ${esc(b.name)}: <strong>${e.teil[b.id]}</strong>/100</li>`).join('');
     app.innerHTML = `${flags}
       <section class="ec-ergebnis">
         <p class="ec-typ">Dein BK Energy Check vom ${datum(heute)}</p>
         <div class="ec-kopf"><div class="ec-zahl">${e.gesamt}<span>/100</span></div>
-          <div><h2>Energy-Score: ${esc(e.stufe)}</h2><p>${e.hebel.length ? `Dein größter Hebel: <strong>${esc(e.hebel[0].name)}</strong>.` : ''} BMI ${komma(e.bmi, 1)}${e.whtr ? ` · Taille/Größe ${komma(e.whtr, 2)}` : ''}</p></div></div>
+          <div><h2>Energy-Score: ${esc(e.stufe)}</h2>${e.hebel.length ? `<p>Dein größter Hebel: <strong>${esc(e.hebel[0].name)}</strong>.</p>` : ''}</div></div>
         ${radar(e.teil)}
         ${verlauf.length ? `<p class="ec-verlauf">Frühere Ergebnisse: ${verlauf.map(v => `${datum(v.datum)}: <strong>${v.gesamt}</strong>`).join(' · ')}</p>` : ''}
       </section>
-      <h2>Deine größten Hebel</h2>${hebel}
-      ${e.hinweise.length ? `<section class="ec-hebel"><h3>Außerdem</h3>${e.hinweise.map(x => `<p>${esc(x)}</p>`).join('')}</section>` : ''}
+      ${e.hebel.length ? `<h2>${e.hebel.length === 1 ? 'Dein größter Hebel' : 'Deine ' + e.hebel.length + ' größten Hebel'}</h2>${hebel}` : ''}
+      <details class="ec-mehr ec-block"><summary>Alle ${R.bereiche.filter(b => e.teil[b.id] !== null).length} Bereiche ansehen</summary><ul class="ec-bereiche">${bereiche}</ul>
+        <p>BMI ${komma(e.bmi, 1)}${e.whtr ? ` · Taille/Größe ${komma(e.whtr, 2)}` : ''}</p></details>
+      ${e.hinweise.length ? `<details class="ec-mehr ec-block"><summary>Außerdem: ${e.hinweise.length} ${e.hinweise.length === 1 ? 'Hinweis' : 'Hinweise'}</summary>${e.hinweise.map(x => `<p>${esc(x)}</p>`).join('')}</details>` : ''}
+      <details class="ec-mehr ec-block"><summary>So rechnen wir</summary><p>${esc(e.methodik)}</p></details>
       <div class="ec-nav"><button class="btn" id="ec-speichern">Ergebnis auf diesem Gerät speichern</button><button class="btn sek" id="ec-neu">Neu starten</button></div>
       <p class="ec-hinweis" id="ec-gespeichert" aria-live="polite"></p>
-      <details class="ec-methodik"><summary>So rechnen wir</summary><p>${esc(e.methodik)}</p></details>
-      <section class="ec-tagescheck"><h2>Zusätzlich: Foto-Tagescheck</h2><p>Unser älterer Tagescheck schätzt deinen Tageszustand aus einem Selfie und ein paar Fragen. Anders als der Energy Check läuft er mit KI-Auswertung: Das Foto wird dafür an Google Gemini geschickt.</p><p><a class="btn sek" href="/#tagescheck">Zum Foto-Tagescheck</a></p></section>`;
+      <details class="ec-mehr ec-block"><summary>Zusätzlich: Foto-Tagescheck</summary><p>Unser älterer Tagescheck schätzt deinen Tageszustand aus einem Selfie und ein paar Fragen. Anders als der Energy Check läuft er mit KI-Auswertung: Das Foto wird dafür an Google Gemini geschickt.</p><p><a class="btn sek" href="/#tagescheck">Zum Foto-Tagescheck</a></p></details>`;
     $('#ec-speichern').onclick = () => {
       const v = (ls.get('bk-check-verlauf') || []); v.push({ datum: heute, gesamt: e.gesamt, teil: e.teil });
       $('#ec-gespeichert').textContent = ls.set('bk-check-verlauf', v.slice(-20)) ? 'Gespeichert, nur in diesem Browser. Mach den Check in vier Wochen noch einmal und vergleiche.' : 'Speichern ist in diesem Browser nicht möglich (privates Fenster?).';
