@@ -17,7 +17,7 @@ Generell viel Fragen stellen, die helfen, die Arbeit besser zu machen und besser
   `python3 bk.py status | pull | push -m "..."`. Nutzt die GitHub-Contents-API vom
   Rechner aus — gleiche Commits wie `auto_deploy.html`, nur ohne Browser-Seite.
   **Vor jeder Änderung `bk.py pull`** — die lokale Kopie war schon mehrfach veraltet
-  und damit eine Regressionsfalle. Nie `git push`. `auto_deploy.html` bleibt der
+  und damit eine Regressionsfalle. `git push` ist seit 01.12.2026 erlaubt (Paul), aber nur nach eigener Qualitätssicherung (Syntax-/Null-Byte-Check, Smoke-Test, Diff gegen live); bei ganz wichtigen Änderungen vorher Paul fragen. Bewährter Weg bleibt Branch → PR → Squash → Live-SHA-Prüfung. `auto_deploy.html` bleibt der
   Rückfallweg, falls der Token fehlt. Whitelist = 22 Dateien inkl. `js/vitals.js`;
   `bk.py` ohne Argumente deckt die fünf ab, die sich normalerweise ändern, jede
   weitere Datei wird explizit benannt.
