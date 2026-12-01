@@ -446,10 +446,11 @@ Stand: 01.12.2026. Alle Studien und Behördenquellen, auf die sich die Seiten vo
 - Behörde/Recht (Weitere Quellen): WADA Prohibited List 2026 (zweisprachige Fassung der JADA). https://www.playtruejapan.org/entry_img/2026_prohibited_List_jpn.pdf
 
 ## Thema: Ashwagandha (https://biohackingkompakt.de/thema/ashwagandha.html)
-12 Studien: 3 Randomisierte Studie, 3 Meta-Analyse / Übersicht, 2 Beobachtungsstudie, 2 Fallbericht, 1 Sonstige Studie, 1 Übersichtsartikel.
+13 Studien: 4 Meta-Analyse / Übersicht, 3 Randomisierte Studie, 2 Beobachtungsstudie, 2 Fallbericht, 1 Sonstige Studie, 1 Übersichtsartikel.
 - Meta-Analyse / Übersicht, 2026: Hormonal Modulation with Withania somnifera: Systematic Review and Meta-Analysis of Randomized-controlled Trials (Fornalik M et al., Planta Med). https://pubmed.ncbi.nlm.nih.gov/41740946/
 - Meta-Analyse / Übersicht, 2026: The effects of Ashwagandha (Withania somnifera) supplementation on fasting blood glucose and HbA1c: a systematic review and dose-response meta-analysis of randomized controlled trials (Farrin N et al., Diabetes Res Clin Pract). https://pubmed.ncbi.nlm.nih.gov/42641800/
 - Meta-Analyse / Übersicht, 2025: Effects of Ashwagandha Supplements on Cortisol, Stress, and Anxiety Levels in Adults: A Systematic Review and Meta-Analysis (Bachour G et al., BJPsych Open). https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12242034/
+- Meta-Analyse / Übersicht, 2021: Effect of Ashwagandha (Withania somnifera) extract on sleep: A systematic review and meta-analysis (Cheah KL et al., PLoS One). https://europepmc.org/article/MED/34559859
 - Randomisierte Studie, 2026: Effects of Withania somnifera root extract on sleep quality, body composition, and menopausal symptoms in postmenopausal women: a randomized, double-blind, placebo-controlled trial (Obhrai S et al., Menopause). https://pubmed.ncbi.nlm.nih.gov/42742071/
 - Randomisierte Studie, 2026: Safe prolonged prophylactic use and tolerability of Ashwagandha following COVISHIELD™ vaccination over 24 weeks: a multicentre randomized double-blind placebo-controlled trial (Chopra A et al., Front Med (Lausanne)). https://europepmc.org/article/MED/42694770
 - Randomisierte Studie, 2026: Safety of 8-Week Administration With Ashwagandha (Withania somnifera) Root Extract in Adults With Stress and Anxiety: Findings From a Prospective, Randomized, Multi-Center, Double-Blinded, Placebo-Controlled Study (Pakhale K et al., Phytother Res). https://europepmc.org/article/MED/41943502

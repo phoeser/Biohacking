@@ -149,6 +149,10 @@ Inhalte sind Information, kein medizinischer Rat.
 
 - [Biohacking-Report 2026: 527 Mittel im Faktencheck](https://biohackingkompakt.de/report/2026.html): Auswertung aller BK-Score-Einträge mit Kernzahlen, Grafiken und CSV-Download (CC BY 4.0).
 - [Hype-Index Q4 2026](https://biohackingkompakt.de/report/hype-index.html): quartalsweise Kennzahl – Anteil der Mittel, bei denen die Werbung weit vor den Daten liegt (Hype-Abstand ≤ 3: 268 von 527, 51 %), nach Bereich, mit CSV und Grafik (CC BY 4.0). Englisch: https://biohackingkompakt.de/en/report/hype-index.html
+- [Auswertungen und Daten](https://biohackingkompakt.de/report/): Übersicht aller Auswertungen mit fester Adresse, Bezugsgröße und Datenstand (CC BY 4.0).
+- [Gut belegt](https://biohackingkompakt.de/report/gut-belegt.html): Einträge mit dem Etikett „Gut belegt“ nach Bereich – Stand 01.12.2026: 39 von 528, bei Supplements 7 von 164; mit CSV.
+- [Untersucht und nicht bestätigt](https://biohackingkompakt.de/report/nicht-bestaetigt.html): Einträge, bei denen Humanstudien gegen den beworbenen Nutzen sprechen (Stand 01.12.2026: 21 von 528), je mit geprüfter Anwendung und Kernbefund; mit CSV.
+- [Studienbasis](https://biohackingkompakt.de/report/studienbasis.html): die Studien hinter dem BK-Score nach Typ, Erscheinungsjahr, Zeitschrift und Etikett; mit CSV.
 - [Alle Bewertungen als JSON](https://biohackingkompakt.de/scores.json): 0-10 je Achse, mit Begründung
 - [Themenübersicht](https://biohackingkompakt.de/thema/): alle Einträge mit eigener URL
 - [Fragen & Beschwerden](https://biohackingkompakt.de/problem/): Einstiege über Alltagsfragen („Ständig müde", „Schlecht schlafen") mit direkter Antwort und Verweis auf die passenden Themen

@@ -1,0 +1,79 @@
+﻿auswertung;gruppe;anzahl
+studientyp;Randomisierte Studie;1506
+studientyp;Meta-Analyse / Übersicht;1109
+studientyp;Sonstige Studie;675
+studientyp;Tier- oder Laborstudie;347
+studientyp;Beobachtungsstudie;340
+studientyp;Übersichtsartikel;239
+studientyp;Klinische Studie;164
+studientyp;Fallbericht;107
+studientyp;Studienregister;80
+studientyp;Leitlinie / Konsens;43
+erscheinungsjahr;vor 2000;283
+erscheinungsjahr;2000 bis 2009;529
+erscheinungsjahr;2010 bis 2019;1284
+erscheinungsjahr;2020 bis 2024;983
+erscheinungsjahr;2025 und später;1451
+erscheinungsjahr;ohne Jahresangabe;80
+zeitschrift;N Engl J Med;149
+zeitschrift;Cochrane Database Syst Rev;142
+zeitschrift;Nutrients;95
+zeitschrift;JAMA;86
+zeitschrift;Lancet;68
+zeitschrift;Am J Clin Nutr;52
+zeitschrift;J Clin Endocrinol Metab;51
+zeitschrift;Front Nutr;43
+zeitschrift;Nat Med;42
+zeitschrift;Sci Rep;42
+etikett_eintraege;Belegt, mit Einschränkungen;153
+etikett_eintraege;Dünne Humanevidenz;140
+etikett_eintraege;Nicht am Menschen untersucht;53
+etikett_eintraege;Hype weit vor Evidenz;52
+etikett_eintraege;Gut belegt, stark überhöht beworben;40
+etikett_eintraege;Gut belegt;39
+etikett_eintraege;Lange angewendet, kaum untersucht;23
+etikett_eintraege;Gut untersucht – Wirkung nicht bestätigt;14
+etikett_eintraege;Untersucht – Nutzen nicht gezeigt;7
+etikett_eintraege;Experimentell;4
+etikett_eintraege;Am Menschen geprüft, Ergebnisse unveröffentlicht;3
+etikett_median_quellen;Belegt, mit Einschränkungen;10
+etikett_median_quellen;Dünne Humanevidenz;9.0
+etikett_median_quellen;Nicht am Menschen untersucht;8
+etikett_median_quellen;Hype weit vor Evidenz;8.0
+etikett_median_quellen;Gut belegt, stark überhöht beworben;9.0
+etikett_median_quellen;Gut belegt;9
+etikett_median_quellen;Lange angewendet, kaum untersucht;7
+etikett_median_quellen;Gut untersucht – Wirkung nicht bestätigt;8.5
+etikett_median_quellen;Untersucht – Nutzen nicht gezeigt;10
+etikett_median_quellen;Experimentell;6.5
+etikett_median_quellen;Am Menschen geprüft, Ergebnisse unveröffentlicht;7
+etikett_mit_rct;Belegt, mit Einschränkungen;141
+etikett_mit_rct;Dünne Humanevidenz;133
+etikett_mit_rct;Nicht am Menschen untersucht;11
+etikett_mit_rct;Hype weit vor Evidenz;37
+etikett_mit_rct;Gut belegt, stark überhöht beworben;39
+etikett_mit_rct;Gut belegt;37
+etikett_mit_rct;Lange angewendet, kaum untersucht;17
+etikett_mit_rct;Gut untersucht – Wirkung nicht bestätigt;13
+etikett_mit_rct;Untersucht – Nutzen nicht gezeigt;6
+etikett_mit_rct;Experimentell;2
+etikett_mit_rct;Am Menschen geprüft, Ergebnisse unveröffentlicht;2
+etikett_mit_meta;Belegt, mit Einschränkungen;133
+etikett_mit_meta;Dünne Humanevidenz;87
+etikett_mit_meta;Nicht am Menschen untersucht;8
+etikett_mit_meta;Hype weit vor Evidenz;16
+etikett_mit_meta;Gut belegt, stark überhöht beworben;36
+etikett_mit_meta;Gut belegt;36
+etikett_mit_meta;Lange angewendet, kaum untersucht;12
+etikett_mit_meta;Gut untersucht – Wirkung nicht bestätigt;11
+etikett_mit_meta;Untersucht – Nutzen nicht gezeigt;5
+etikett_mit_meta;Experimentell;1
+etikett_mit_meta;Am Menschen geprüft, Ergebnisse unveröffentlicht;2
+weitere_quellen;Weitere Quellen;248
+weitere_quellen;Europäische Arzneimittel-Agentur (EMA);105
+weitere_quellen;US-Arzneimittelbehörde (FDA);79
+weitere_quellen;Bundesrecht (gesetze-im-internet.de);77
+weitere_quellen;Bundesinstitut für Risikobewertung (BfR);46
+weitere_quellen;Weitere Behörden;40
+weitere_quellen;EU-Recht (EUR-Lex);34
+weitere_quellen;Fachinformationen;30
