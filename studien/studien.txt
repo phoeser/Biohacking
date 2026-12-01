@@ -1,6 +1,6 @@
 # Studien-Datenbank von Biohacking Kompakt
 
-Stand: 30.11.2026. Alle Studien und Behördenquellen, auf die sich die Seiten von biohackingkompakt.de stützen, geordnet nach Thema. Der Studientyp kommt aus PubMed bzw. Europe PMC und ist eine Orientierung, keine Qualitätsnote: Eine Tierstudie sagt nichts über den Menschen. Die Bewertung eines Themas steht auf der jeweiligen Themenseite (BK-Score). Durchsuchbar unter https://biohackingkompakt.de/studien/
+Stand: 01.12.2026. Alle Studien und Behördenquellen, auf die sich die Seiten von biohackingkompakt.de stützen, geordnet nach Thema. Der Studientyp kommt aus PubMed bzw. Europe PMC und ist eine Orientierung, keine Qualitätsnote: Eine Tierstudie sagt nichts über den Menschen. Die Bewertung eines Themas steht auf der jeweiligen Themenseite (BK-Score). Durchsuchbar unter https://biohackingkompakt.de/studien/
 
 ## Thema: 17α-Estradiol (Alfatradiol) (https://biohackingkompakt.de/thema/17-alpha-estradiol.html)
 9 Studien: 6 Tier- oder Laborstudie, 2 Randomisierte Studie, 1 Übersichtsartikel.
@@ -1151,7 +1151,8 @@ Stand: 30.11.2026. Alle Studien und Behördenquellen, auf die sich die Seiten vo
 - Behörde/Recht (Weitere Quellen): Cosmo Pharmaceuticals, Pressemitteilung 15.04.2026 – 12-Monats-Daten der Phase-3-Studien, US-Zulassungsantrag Anfang 2027. https://www.newsfilecorp.com/release/292660/
 
 ## Thema: Clenbuterol (https://biohackingkompakt.de/thema/clenbuterol.html)
-10 Studien: 3 Sonstige Studie, 3 Randomisierte Studie, 3 Fallbericht, 1 Tier- oder Laborstudie.
+10 Studien: 4 Randomisierte Studie, 3 Fallbericht, 2 Sonstige Studie, 1 Tier- oder Laborstudie.
+- Randomisierte Studie, 2026: Effects of Clenbuterol on Body Composition and Strength Following Resistance Training, Detraining, and Retraining in Healthy Adults: A Randomized Controlled Trial (Moesgaard L et al., Sports Med). https://pubmed.ncbi.nlm.nih.gov/42730843/
 - Randomisierte Studie, 2026: Prolonged β2-agonist treatment enhances muscle-specific glucose uptake in individuals with overweight and obesity: a randomized placebo-controlled trial (Van Lier PMG et al., Nat Commun). https://pubmed.ncbi.nlm.nih.gov/42014715/
 - Randomisierte Studie, 2025: Clenbuterol induces lean mass and muscle protein accretion, but attenuates cardiorespiratory fitness and desensitizes muscle β2-adrenergic signalling (Hostrup M et al., J Physiol). https://pubmed.ncbi.nlm.nih.gov/40946331/
 - Randomisierte Studie, 2008: Clenbuterol increases lean muscle mass but not endurance in patients with chronic heart failure (Kamalakkannan G et al., J Heart Lung Transplant). https://pubmed.ncbi.nlm.nih.gov/18374884/
@@ -1159,7 +1160,6 @@ Stand: 30.11.2026. Alle Studien und Behördenquellen, auf die sich die Seiten vo
 - Fallbericht, 2016: A Case Series of Clenbuterol Toxicity Caused by Adulterated Heroin (Hieger MA et al., J Emerg Med). https://pubmed.ncbi.nlm.nih.gov/27431866/
 - Fallbericht, 2014: Clenbuterol toxicity: a NSW poisons information centre experience (Brett J et al., Med J Aust). https://pubmed.ncbi.nlm.nih.gov/24580525/
 - Tier- oder Laborstudie, 1998: Overview of the effects of beta-adrenergic receptor agonists on animal growth including mechanisms of action (Mersmann HJ, J Anim Sci). https://pubmed.ncbi.nlm.nih.gov/9464897/
-- Sonstige Studie, 2026: Moesgaard et al., Sports Med 2026 – RCT mit 32 Trainierenden über 8 Wochen: +1,7 kg Magermasse, mehr Kraft, Vorsprung nach 16 Wochen Pause verschwunden. https://pubmed.ncbi.nlm.nih.gov/42730843/
 - Sonstige Studie, 2013: Adverse analytical findings with clenbuterol among U-17 soccer players attributed to food contamination issues (Thevis M et al., Drug Test Anal). https://pubmed.ncbi.nlm.nih.gov/23559541/
 - Sonstige Studie, 1995: Epidemiologic study of an outbreak of clenbuterol poisoning in Catalonia, Spain (Salleras L et al., Public Health Rep). https://pubmed.ncbi.nlm.nih.gov/7610227/
 - Behörde/Recht (Bundesrecht (gesetze-im-internet.de)): Anti-Doping-Gesetz, § 2 bis § 4 und Anlage. https://www.gesetze-im-internet.de/antidopg/BJNR221010015.html
@@ -2088,10 +2088,13 @@ Stand: 30.11.2026. Alle Studien und Behördenquellen, auf die sich die Seiten vo
 - Behörde/Recht (US-Arzneimittelbehörde (FDA)): FDA, Bulk Drug Substances Nominated Under Section 503A, Stand 14.05.2026. https://www.fda.gov/media/94155/download
 
 ## Thema: GHK-Cu-Creme (Kupferpeptid für die Haut) (https://biohackingkompakt.de/thema/ghk-cu-creme.html)
-16 Studien: 10 Sonstige Studie, 2 Meta-Analyse / Übersicht, 2 Übersichtsartikel, 1 Randomisierte Studie, 1 Studienregister.
+16 Studien: 7 Sonstige Studie, 2 Meta-Analyse / Übersicht, 2 Übersichtsartikel, 2 Randomisierte Studie, 1 Tier- oder Laborstudie, 1 Beobachtungsstudie, 1 Studienregister.
 - Meta-Analyse / Übersicht, 2026: A Systematic Review of the Mechanisms and Therapeutic Applications of GHK-Cu (Glycyl-L-Histidyl-L-Lysine-Copper Complex) in Topical Microneedle Delivery: A Case for Expanded Clinical Trials (Najafi N et al., Arch Intern Med Res). https://pubmed.ncbi.nlm.nih.gov/42787770/
 - Meta-Analyse / Übersicht, 2026: Peptides for Hair Growth and Treatment of Hair Loss and Alopecia: A Systematic Review (Joerg L et al., J Drugs Dermatol). https://pubmed.ncbi.nlm.nih.gov/42976838/
+- Randomisierte Studie, 2006: Effects of topical copper tripeptide complex on CO2 laser-resurfaced skin (Miller TR et al., Arch Facial Plast Surg). https://pubmed.ncbi.nlm.nih.gov/16847171/
 - Randomisierte Studie, 1994: Enhanced healing of ulcers in patients with diabetes by topical treatment with glycyl-l-histidyl-l-lysine copper (Mulder GD et al., Wound Repair Regen). https://pubmed.ncbi.nlm.nih.gov/17147644/
+- Beobachtungsstudie, 2014: Copper hypersensitivity (Fage SW et al., Contact Dermatitis). https://pubmed.ncbi.nlm.nih.gov/25098945/
+- Tier- oder Laborstudie, 2015: Microneedle-Mediated Delivery of Copper Peptide Through Skin (Li H et al., Pharm Res). https://pubmed.ncbi.nlm.nih.gov/25690343/
 - Übersichtsartikel, 2026: GHK-Cu as a Bioactive Metallopeptide and Drug-Delivery Cargo: Coordination Chemistry, Formulation Science, Therapeutic Evidence, and a Translational Roadmap (Mateescu DM et al., Pharmaceutics). https://pubmed.ncbi.nlm.nih.gov/42797253/
 - Übersichtsartikel, 2015: GHK Peptide as a Natural Modulator of Multiple Cellular Pathways in Skin Regeneration (Pickart L et al., Biomed Res Int). https://pubmed.ncbi.nlm.nih.gov/26236730/
 - Studienregister: ClinicalTrials.gov NCT07437586 – Phase-2-Studie, GHK-Cu-Gel bei akuten Hautwunden, rekrutiert. https://clinicaltrials.gov/study/NCT07437586
@@ -2099,11 +2102,8 @@ Stand: 30.11.2026. Alle Studien und Behördenquellen, auf die sich die Seiten vo
 - Sonstige Studie, 2026: The Regenerative Potential of GHK-Cu in Aesthetic Medicine (Mokhtar J et al., Aesthet Surg J). https://pubmed.ncbi.nlm.nih.gov/42619529/
 - Sonstige Studie, 2025: Vignesh et al., J Cutan Aesthet Surg 2025 – Dermaroller mit und ohne Kupferpeptid-Serum bei Aknenarben. https://doi.org/10.25259/JCAS_56_2025
 - Sonstige Studie, 2016: Badenhorst T et al., J Aging Sci 2016 – GHK-Cu im Nano-Lipidträger, 40 Frauen, 8 Wochen, randomisiert und doppelblind. https://doi.org/10.4172/2329-8847.1000166
-- Sonstige Studie, 2016: Badenhorst T, Svirskis D, Wu Z, Pharm Dev Technol 2016 – Stabilität und Wasserlöslichkeit von GHK-Cu. https://pubmed.ncbi.nlm.nih.gov/25384620/
-- Sonstige Studie, 2015: Li H et al., Pharm Res 2015 – GHK-Cu durch menschliche Haut mit und ohne Mikronadeln. https://pubmed.ncbi.nlm.nih.gov/25690343/
-- Sonstige Studie, 2014: Fage SW, Faurschou A, Thyssen JP, Contact Dermatitis 2014 – Kupfer als Kontaktallergen, Übersicht. https://pubmed.ncbi.nlm.nih.gov/25098945/
-- Sonstige Studie, 2011: Hostynek JJ, Dreher F, Maibach HI, Inflamm Res 2011 – Kupfer aus GHK-Cu dringt in und durch menschliche Haut (Laborversuch). https://pubmed.ncbi.nlm.nih.gov/20721598/
-- Sonstige Studie, 2006: Miller TR et al., Arch Facial Plast Surg 2006 – GHK-Cu-Pflege nach CO2-Laser, randomisiert, 13 Teilnehmende. https://pubmed.ncbi.nlm.nih.gov/16847171/
+- Sonstige Studie, 2016: Physicochemical characterization of native glycyl-l-histidyl-l-lysine tripeptide for wound healing and anti-aging: a preformulation study for dermal delivery (Badenhorst T et al., Pharm Dev Technol). https://pubmed.ncbi.nlm.nih.gov/25384620/
+- Sonstige Studie, 2011: Human skin penetration of a copper tripeptide in vitro as a function of skin layer (Hostynek JJ et al., Inflamm Res). https://pubmed.ncbi.nlm.nih.gov/20721598/
 - Sonstige Studie, 1998: Abdulghani AA et al., Dis Manag Clin Outcomes 1998 – Biopsie-Pilotstudie: Cremes mit Vitamin C, Kupferpeptid und Melatonin im Vergleich mit Tretinoin. https://doi.org/10.1016/S1088-3371(98)00011-4
 - Behörde/Recht (EU-Recht (EUR-Lex)): Verordnung (EG) Nr. 1223/2009 über kosmetische Mittel. https://eur-lex.europa.eu/eli/reg/2009/1223/oj
 - Behörde/Recht (NIH Office of Dietary Supplements): NIH Office of Dietary Supplements, Copper Fact Sheet – Morbus Wilson, Obergrenze. https://ods.od.nih.gov/factsheets/Copper-HealthProfessional/
@@ -6829,6 +6829,20 @@ Stand: 30.11.2026. Alle Studien und Behördenquellen, auf die sich die Seiten vo
 - Übersichtsartikel, 2026: The cold-water immersion recovery-adaptation paradox: Reconciling acute parasympathetic and analgesic benefits with chronic hypertrophy attenuation (Tornero-Aguilera JF et al., Exp Physiol). https://doi.org/10.1113/EP094042
 - Sonstige Studie, 2026: Cardiac arrhythmia during cold-water immersion: a self-controlled field study with extended rhythm monitoring (Merkt B et al., J Exerc Sci Fit). https://doi.org/10.1016/j.jesf.2026.200479
 
+## Frage: Eisenmangel erkennen (https://biohackingkompakt.de/problem/eisenmangel.html)
+9 Studien: 3 Randomisierte Studie, 2 Leitlinie / Konsens, 2 Meta-Analyse / Übersicht, 1 Sonstige Studie, 1 Klinische Studie.
+- Meta-Analyse / Übersicht, 2018: Efficacy of iron supplementation on fatigue and physical capacity in non-anaemic iron-deficient adults: a systematic review of randomised controlled trials (Houston BL et al., BMJ Open). https://pubmed.ncbi.nlm.nih.gov/29626044/
+- Meta-Analyse / Übersicht, 2015: Ferrous sulfate supplementation causes significant gastrointestinal side-effects in adults: a systematic review and meta-analysis (Tolkien Z et al., PLoS One). https://pubmed.ncbi.nlm.nih.gov/25700159/
+- Randomisierte Studie, 2017: Iron absorption from oral iron supplements given on consecutive versus alternate days and as single morning doses versus twice-daily split dosing in iron-depleted women: two open-label, randomised controlled trials (Stoffel NU et al., Lancet Haematol). https://pubmed.ncbi.nlm.nih.gov/29032957/
+- Randomisierte Studie, 2012: Effect of iron supplementation on fatigue in nonanemic menstruating women with low ferritin: a randomized controlled trial (Vaucher P et al., CMAJ). https://pubmed.ncbi.nlm.nih.gov/22777991/
+- Randomisierte Studie, 2011: Intravenous iron for the treatment of fatigue in nonanemic, premenopausal women with low serum ferritin concentration (Krayenbuehl PA et al., Blood). https://pubmed.ncbi.nlm.nih.gov/21705493/
+- Klinische Studie, 1999: Inhibition of non-haem iron absorption in man by polyphenolic-containing beverages (Hurrell RF et al., Br J Nutr). https://pubmed.ncbi.nlm.nih.gov/10999016/
+- Leitlinie / Konsens, 2022: EASL Clinical Practice Guidelines on haemochromatosis (European Association for the Study of the Liver, J Hepatol). https://pubmed.ncbi.nlm.nih.gov/35662478/
+- Leitlinie / Konsens, 2021: British Society of Gastroenterology guidelines for the management of iron deficiency anaemia in adults (Snook J et al., Gut). https://pubmed.ncbi.nlm.nih.gov/34497146/
+- Sonstige Studie, 2020: Iron absorption from supplements is greater with alternate day than with consecutive day dosing in iron-deficient anemic women (Stoffel NU et al., Haematologica). https://pubmed.ncbi.nlm.nih.gov/31413088/
+- Behörde/Recht (Weitere Quellen): DGHO Onkopedia-Leitlinie Eisenmangel und Eisenmangelanämie, Stand 2025. https://www.onkopedia.com/de/onkopedia/guidelines/eisenmangel-und-eisenmangelanaemie/@@guideline/html/index.html
+- Behörde/Recht (Weltgesundheitsorganisation (WHO)): WHO: Guideline on use of ferritin concentrations to assess iron status, 2020. https://www.who.int/publications-detail/9789240000124
+
 ## Tipp: Eisenwerte & Hämoglobin optimieren (https://biohackingkompakt.de/tipp/eisen-ferritin.html)
 10 Studien: 5 Meta-Analyse / Übersicht, 3 Randomisierte Studie, 1 Sonstige Studie, 1 Beobachtungsstudie.
 - Meta-Analyse / Übersicht, 2026: The Effect of Diet and Dietary Supplements on Iron Status of Active Females: A Systematic Review and Meta-analysis of Interventional Trials (McCarthy E et al., Sports Med). https://pubmed.ncbi.nlm.nih.gov/42271116/
@@ -6853,6 +6867,21 @@ Stand: 30.11.2026. Alle Studien und Behördenquellen, auf die sich die Seiten vo
 - Behörde/Recht (Europäische Behörde für Lebensmittelsicherheit (EFSA)): EFSA, Dietary reference values for potassium, EFSA Journal 2016. https://www.efsa.europa.eu/en/efsajournal/pub/4592
 - Behörde/Recht (Europäische Behörde für Lebensmittelsicherheit (EFSA)): EFSA, Dietary reference values for sodium, EFSA Journal 2019. https://www.efsa.europa.eu/en/efsajournal/pub/5778
 - Behörde/Recht (Weitere Quellen): NICE Clinical Guideline CG32. https://www.nice.org.uk/guidance/cg32/chapter/Recommendations
+
+## Frage: Erkältung (https://biohackingkompakt.de/problem/erkaeltung.html)
+10 Studien: 8 Meta-Analyse / Übersicht, 1 Randomisierte Studie, 1 Klinische Studie.
+- Meta-Analyse / Übersicht, 2025: Vitamin D supplementation to prevent acute respiratory infections: systematic review and meta-analysis of stratified aggregate data (Jolliffe DA et al., Lancet Diabetes Endocrinol). https://pubmed.ncbi.nlm.nih.gov/39993397/
+- Meta-Analyse / Übersicht, 2024: Zinc for prevention and treatment of the common cold (Nault D et al., Cochrane Database Syst Rev). https://pubmed.ncbi.nlm.nih.gov/38719213/
+- Meta-Analyse / Übersicht, 2022: Probiotics for preventing acute upper respiratory tract infections (Zhao Y et al., Cochrane Database Syst Rev). https://pubmed.ncbi.nlm.nih.gov/36001877/
+- Meta-Analyse / Übersicht, 2021: Effectiveness of honey for symptomatic relief in upper respiratory tract infections: a systematic review and meta-analysis (Abuelgasim H et al., BMJ Evid Based Med). https://pubmed.ncbi.nlm.nih.gov/32817011/
+- Meta-Analyse / Übersicht, 2021: Vitamin D supplementation to prevent acute respiratory infections: a systematic review and meta-analysis of aggregate data from randomised controlled trials (Jolliffe DA et al., Lancet Diabetes Endocrinol). https://pubmed.ncbi.nlm.nih.gov/33798465/
+- Meta-Analyse / Übersicht, 2017: Zinc lozenges and the common cold: a meta-analysis comparing zinc acetate and zinc gluconate, and the role of zinc dosage (Hemilä H, JRSM Open). https://pubmed.ncbi.nlm.nih.gov/28515951/
+- Meta-Analyse / Übersicht, 2014: Echinacea for preventing and treating the common cold (Karsch-Völk M et al., Cochrane Database Syst Rev). https://pubmed.ncbi.nlm.nih.gov/24554461/
+- Meta-Analyse / Übersicht, 2013: Vitamin C for preventing and treating the common cold (Hemilä H et al., Cochrane Database Syst Rev). https://pubmed.ncbi.nlm.nih.gov/23440782/
+- Randomisierte Studie, 2024: Nasal sprays and behavioural interventions compared with usual care for acute respiratory illness in primary care: a randomised, controlled, open-label, parallel-group trial (Little P et al., Lancet Respir Med). https://pubmed.ncbi.nlm.nih.gov/39004091/
+- Klinische Studie, 2015: Behaviorally Assessed Sleep and Susceptibility to the Common Cold (Prather AA et al., Sleep). https://pubmed.ncbi.nlm.nih.gov/26118561/
+- Behörde/Recht (AWMF-Leitlinien): DEGAM: S3-Leitlinie Akuter und chronischer Husten, AWMF 053-013, 2021. https://register.awmf.org/assets/guidelines/053-013l_S3_akuter-und-chronischer-Husten_2022-01.pdf
+- Behörde/Recht (Weitere Quellen): IQWiG, gesundheitsinformation.de: Erkältung. https://www.gesundheitsinformation.de/erkaeltung
 
 ## Tipp: Erweitertes Biomarker-Panel (https://biohackingkompakt.de/tipp/blutbild-erweitert.html)
 10 Studien: 4 Beobachtungsstudie, 4 Meta-Analyse / Übersicht, 1 Sonstige Studie, 1 Übersichtsartikel.
@@ -7239,6 +7268,21 @@ Stand: 30.11.2026. Alle Studien und Behördenquellen, auf die sich die Seiten vo
 - Sonstige Studie, 2026: Longitudinal Data from the KETO-CTA Study: Plaque Predicts Plaque, ApoB Does Not: JACC Adv. 2025;4(7):101686 (Soto-Mota A et al., JACC Adv). https://pubmed.ncbi.nlm.nih.gov/42206798/
 - Sonstige Studie, 2022: Elevated LDL Cholesterol with a Carbohydrate-Restricted Diet: Evidence for a "Lean Mass Hyper-Responder" Phenotype (Norwitz NG et al., Curr Dev Nutr). https://pubmed.ncbi.nlm.nih.gov/35106434/
 
+## Frage: Knieschmerzen und Kniearthrose (https://biohackingkompakt.de/problem/knieschmerzen.html)
+10 Studien: 4 Meta-Analyse / Übersicht, 4 Randomisierte Studie, 1 Leitlinie / Konsens, 1 Beobachtungsstudie.
+- Meta-Analyse / Übersicht, 2026: Curcuma longa (turmeric) or its active ingredients for osteoarthritis (Shirinsky I et al., Cochrane Database Syst Rev). https://pubmed.ncbi.nlm.nih.gov/43051256/
+- Meta-Analyse / Übersicht, 2024: Exercise for osteoarthritis of the knee (Lawford BJ et al., Cochrane Database Syst Rev). https://pubmed.ncbi.nlm.nih.gov/39625083/
+- Meta-Analyse / Übersicht, 2022: Viscosupplementation for knee osteoarthritis: systematic review and meta-analysis (Pereira TV et al., BMJ). https://pubmed.ncbi.nlm.nih.gov/36333100/
+- Meta-Analyse / Übersicht, 2017: The Association of Recreational and Competitive Running With Hip and Knee Osteoarthritis: A Systematic Review and Meta-analysis (Alentorn-Geli E et al., J Orthop Sports Phys Ther). https://pubmed.ncbi.nlm.nih.gov/28504066/
+- Randomisierte Studie, 2021: Effect of Intra-articular Platelet-Rich Plasma vs Placebo Injection on Pain and Medial Tibial Cartilage Volume in Patients With Knee Osteoarthritis: The RESTORE Randomized Clinical Trial (Bennell KL et al., JAMA). https://pubmed.ncbi.nlm.nih.gov/34812863/
+- Randomisierte Studie, 2018: Intentional Weight Loss in Overweight and Obese Patients With Knee Osteoarthritis: Is More Better? (Messier SP et al., Arthritis Care Res (Hoboken)). https://pubmed.ncbi.nlm.nih.gov/29911741/
+- Randomisierte Studie, 2013: Arthroscopic partial meniscectomy versus sham surgery for a degenerative meniscal tear (Sihvonen R et al., N Engl J Med). https://pubmed.ncbi.nlm.nih.gov/24369076/
+- Randomisierte Studie, 2002: A controlled trial of arthroscopic surgery for osteoarthritis of the knee (Moseley JB et al., N Engl J Med). https://pubmed.ncbi.nlm.nih.gov/12110735/
+- Beobachtungsstudie, 2017: Good Life with osteoArthritis in Denmark (GLA:D™): evidence-based education and supervised neuromuscular exercise delivered by certified physiotherapists nationwide (Skou ST et al., BMC Musculoskelet Disord). https://pubmed.ncbi.nlm.nih.gov/28173795/
+- Leitlinie / Konsens, 2017: Arthroscopic surgery for degenerative knee arthritis and meniscal tears: a clinical practice guideline (Siemieniuk RAC et al., BMJ). https://pubmed.ncbi.nlm.nih.gov/28490431/
+- Behörde/Recht (AWMF-Leitlinien): AWMF/DGOU: S3-Leitlinie Prävention und Therapie der Gonarthrose (187-050), 2024. https://register.awmf.org/assets/guidelines/187-050l_KF_S3_Gonarthrose_2024-07.pdf
+- Behörde/Recht (Weitere Quellen): NICE: Osteoarthritis in over 16s (NG226), 2022. https://www.nice.org.uk/guidance/ng226/chapter/Recommendations
+
 ## Tipp: Kohlenhydrate abends reduzieren (https://biohackingkompakt.de/tipp/low-carb-abend.html)
 8 Studien: 3 Randomisierte Studie, 2 Meta-Analyse / Übersicht, 2 Klinische Studie, 1 Sonstige Studie.
 - Meta-Analyse / Übersicht, 2024: Meal Timing and Anthropometric and Metabolic Outcomes: A Systematic Review and Meta-Analysis (Liu HY et al., JAMA Netw Open). https://doi.org/10.1001/jamanetworkopen.2024.42163
@@ -7448,6 +7492,21 @@ Stand: 30.11.2026. Alle Studien und Behördenquellen, auf die sich die Seiten vo
 - Studienregister: PLATEAU, laufende Nachfolgestudie zu Enobosarm (Hauptziel Gewichtsänderung). https://clinicaltrials.gov/study/NCT07446998
 - Behörde/Recht (Weitere Quellen): QUALITY, Enobosarm, Mitteilung der Firma Veru. https://ir.verupharma.com/news-events/press-releases/detail/225/veru-announces-positive-topline-data-from-phase-2b-quality
 
+## Frage: Muskelkater (https://biohackingkompakt.de/problem/muskelkater.html)
+12 Studien: 8 Meta-Analyse / Übersicht, 2 Randomisierte Studie, 2 Übersichtsartikel.
+- Meta-Analyse / Übersicht, 2026: Effects of Tart Cherry Juice Supplementation on Recovery from Exercise-Induced Muscle Damage in Athletes: A Systematic Review and Meta-Analysis (Daab W et al., Sports Med Open). https://pubmed.ncbi.nlm.nih.gov/41945263/
+- Meta-Analyse / Übersicht, 2024: Nutritional interventions for exercise-induced muscle damage: an umbrella review of systematic reviews and meta-analyses of randomized trials (Talebi S et al., Nutr Rev). https://pubmed.ncbi.nlm.nih.gov/37460208/
+- Meta-Analyse / Übersicht, 2021: The Effect of Creatine Supplementation on Markers of Exercise-Induced Muscle Damage: A Systematic Review and Meta-Analysis of Human Intervention Trials (Northeast B et al., Int J Sport Nutr Exerc Metab). https://pubmed.ncbi.nlm.nih.gov/33631721/
+- Meta-Analyse / Übersicht, 2020: Omega-3 Polyunsaturated Fatty Acid Supplementation for Reducing Muscle Soreness after Eccentric Exercise: A Systematic Review and Meta-Analysis of Randomized Controlled Trials (Lv ZT et al., Biomed Res Int). https://pubmed.ncbi.nlm.nih.gov/32382573/
+- Meta-Analyse / Übersicht, 2018: An Evidence-Based Approach for Choosing Post-exercise Recovery Techniques to Reduce Markers of Muscle Damage, Soreness, Fatigue, and Inflammation: A Systematic Review With Meta-Analysis (Dupuy O et al., Front Physiol). https://pubmed.ncbi.nlm.nih.gov/29755363/
+- Meta-Analyse / Übersicht, 2017: Antioxidants for preventing and reducing muscle soreness after exercise (Ranchordas MK et al., Cochrane Database Syst Rev). https://pubmed.ncbi.nlm.nih.gov/29238948/
+- Meta-Analyse / Übersicht, 2012: Cold-water immersion (cryotherapy) for preventing and treating muscle soreness after exercise (Bleakley C et al., Cochrane Database Syst Rev). https://pubmed.ncbi.nlm.nih.gov/22336838/
+- Meta-Analyse / Übersicht, 2011: Stretching to prevent or reduce muscle soreness after exercise (Herbert RD et al., Cochrane Database Syst Rev). https://pubmed.ncbi.nlm.nih.gov/21735398/
+- Randomisierte Studie, 2018: High doses of anti-inflammatory drugs compromise muscle strength and hypertrophic adaptations to resistance training in young adults (Lilja M et al., Acta Physiol (Oxf)). https://pubmed.ncbi.nlm.nih.gov/28834248/
+- Randomisierte Studie, 2015: Post-exercise cold water immersion attenuates acute anabolic signalling and long-term adaptations in muscle to strength training (Roberts LA et al., J Physiol). https://pubmed.ncbi.nlm.nih.gov/26174323/
+- Übersichtsartikel, 2017: Mechanisms and Mediators of the Skeletal Muscle Repeated Bout Effect (Hyldahl RD et al., Exerc Sport Sci Rev). https://pubmed.ncbi.nlm.nih.gov/27782911/
+- Übersichtsartikel, 2003: Delayed onset muscle soreness : treatment strategies and performance factors (Cheung K et al., Sports Med). https://pubmed.ncbi.nlm.nih.gov/12617692/
+
 ## Frage: Muskeln aufbauen und halten ab 40 (https://biohackingkompakt.de/problem/muskelaufbau-ab-40.html)
 7 Studien: 3 Meta-Analyse / Übersicht, 2 Leitlinie / Konsens, 1 Randomisierte Studie, 1 Beobachtungsstudie.
 - Meta-Analyse / Übersicht, 2026: Effects of resistance training combined with creatine supplementation on muscle strength, physical function, and muscle mass in older adults: a systematic review and three-level meta-analysis (Yao L et al., Front Nutr). https://pubmed.ncbi.nlm.nih.gov/42712402/
@@ -7458,6 +7517,21 @@ Stand: 30.11.2026. Alle Studien und Behördenquellen, auf die sich die Seiten vo
 - Leitlinie / Konsens, 2020: World Health Organization 2020 guidelines on physical activity and sedentary behaviour (Bull FC et al., Br J Sports Med). https://pubmed.ncbi.nlm.nih.gov/33239350/
 - Leitlinie / Konsens, 2013: Evidence-based recommendations for optimal dietary protein intake in older people: a position paper from the PROT-AGE Study Group (Bauer J et al., J Am Med Dir Assoc). https://pubmed.ncbi.nlm.nih.gov/23867520/
 - Behörde/Recht (Europäische Behörde für Lebensmittelsicherheit (EFSA)): EFSA 2016, Kreatin und Muskelkraft. https://www.efsa.europa.eu/en/efsajournal/pub/4400
+
+## Frage: Nackenschmerzen und verspannter Nacken (https://biohackingkompakt.de/problem/nackenschmerzen.html)
+12 Studien: 5 Meta-Analyse / Übersicht, 4 Beobachtungsstudie, 2 Randomisierte Studie, 1 Leitlinie / Konsens.
+- Meta-Analyse / Übersicht, 2026: Ergonomic interventions for treating work-related complaints of the arm, neck or shoulder in adults (Mehta P et al., Cochrane Database Syst Rev). https://pubmed.ncbi.nlm.nih.gov/42946017/
+- Meta-Analyse / Übersicht, 2026: Use of Heat for the Self-Management of Non-Specific Neck Pain: A Systematic Review (Wilfling D et al., J Pain Res). https://pubmed.ncbi.nlm.nih.gov/42311469/
+- Meta-Analyse / Übersicht, 2024: Massage for neck pain (Gross AR et al., Cochrane Database Syst Rev). https://pubmed.ncbi.nlm.nih.gov/38415786/
+- Meta-Analyse / Übersicht, 2020: Magnesium for skeletal muscle cramps (Garrison SR et al., Cochrane Database Syst Rev). https://pubmed.ncbi.nlm.nih.gov/32956536/
+- Meta-Analyse / Übersicht, 2015: Exercises for mechanical neck disorders (Gross A et al., Cochrane Database Syst Rev). https://pubmed.ncbi.nlm.nih.gov/25629215/
+- Randomisierte Studie, 2011: Effectiveness of small daily amounts of progressive resistance training for frequent neck/shoulder pain: randomised controlled trial (Andersen LL et al., Pain). https://pubmed.ncbi.nlm.nih.gov/21177034/
+- Randomisierte Studie, 2008: Effect of two contrasting types of physical exercise on chronic neck muscle pain (Andersen LL et al., Arthritis Rheum). https://pubmed.ncbi.nlm.nih.gov/18163419/
+- Beobachtungsstudie, 2018: Text neck and neck pain in 18-21-year-old young adults (Damasceno GM et al., Eur Spine J). https://pubmed.ncbi.nlm.nih.gov/29306972/
+- Beobachtungsstudie, 2014: Sleep problems, exercise and obesity and risk of chronic musculoskeletal pain: the Norwegian HUNT study (Mork PJ et al., Eur J Public Health). https://pubmed.ncbi.nlm.nih.gov/24293504/
+- Beobachtungsstudie, 2013: Natural course of acute neck and low back pain in the general population: the HUNT study (Vasseljen O et al., Pain). https://pubmed.ncbi.nlm.nih.gov/23664654/
+- Beobachtungsstudie, 2009: Course and prognostic factors for neck pain in the general population: results of the Bone and Joint Decade 2000-2010 Task Force on Neck Pain and Its Associated Disorders (Carroll LJ et al., J Manipulative Physiol Ther). https://pubmed.ncbi.nlm.nih.gov/19251079/
+- Leitlinie / Konsens, 2025: Clinical Practice Guideline: Nonspecific Neck Pain (El-Allawy A et al., Dtsch Arztebl Int). https://pubmed.ncbi.nlm.nih.gov/40665902/
 
 ## Tipp: Nootropika-Starter-Stack (https://biohackingkompakt.de/tipp/nootropic-stack.html)
 9 Studien: 4 Sonstige Studie, 3 Meta-Analyse / Übersicht, 1 Klinische Studie, 1 Randomisierte Studie.
@@ -7497,6 +7571,21 @@ Stand: 30.11.2026. Alle Studien und Behördenquellen, auf die sich die Seiten vo
 - Sonstige Studie, 2022: The Impact of Mouth-Taping in Mouth-Breathers with Mild Obstructive Sleep Apnea: A Preliminary Study (Lee YC et al., Healthcare (Basel)). https://pubmed.ncbi.nlm.nih.gov/36141367/
 - Sonstige Studie, 1996: Inhalation of nasally derived nitric oxide modulates pulmonary function in humans (Lundberg JO et al., Acta Physiol Scand). https://pubmed.ncbi.nlm.nih.gov/8971255/
 - Sonstige Studie, 1994: Primarily nasal origin of exhaled nitric oxide and absence in Kartagener's syndrome (Lundberg JO et al., Eur Respir J). https://pubmed.ncbi.nlm.nih.gov/7957837/
+
+## Frage: Nächtliche Wadenkrämpfe (https://biohackingkompakt.de/problem/wadenkraempfe.html)
+9 Studien: 3 Sonstige Studie, 3 Meta-Analyse / Übersicht, 2 Randomisierte Studie, 1 Beobachtungsstudie.
+- Meta-Analyse / Übersicht, 2020: Interventions for leg cramps in pregnancy (Luo L et al., Cochrane Database Syst Rev). https://pubmed.ncbi.nlm.nih.gov/33275278/
+- Meta-Analyse / Übersicht, 2020: Magnesium for skeletal muscle cramps (Garrison SR et al., Cochrane Database Syst Rev). https://pubmed.ncbi.nlm.nih.gov/32956536/
+- Meta-Analyse / Übersicht, 2015: Quinine for muscle cramps (El-Tawil S et al., Cochrane Database Syst Rev). https://pubmed.ncbi.nlm.nih.gov/25842375/
+- Randomisierte Studie, 2024: Vitamin K2 in Managing Nocturnal Leg Cramps: A Randomized Clinical Trial (Tan J et al., JAMA Intern Med). https://pubmed.ncbi.nlm.nih.gov/39466236/
+- Randomisierte Studie, 2012: Stretching before sleep reduces the frequency and severity of nocturnal leg cramps in older adults: a randomised trial (Hallegraeff JM et al., J Physiother). https://pubmed.ncbi.nlm.nih.gov/22341378/
+- Beobachtungsstudie, 2011: Increased running speed and previous cramps rather than dehydration or serum sodium changes predict exercise-associated muscle cramping: a prospective cohort study in 210 Ironman triathletes (Schwellnus MP et al., Br J Sports Med). https://pubmed.ncbi.nlm.nih.gov/21148567/
+- Sonstige Studie, 2021: Effect of oral rehydration solution versus spring water intake during exercise in the heat on muscle cramp susceptibility of young men (Lau WY et al., J Int Soc Sports Nutr). https://pubmed.ncbi.nlm.nih.gov/33722257/
+- Sonstige Studie, 2012: Nocturnal leg cramps and prescription use that precedes them: a sequence symmetry analysis (Garrison SR et al., Arch Intern Med). https://pubmed.ncbi.nlm.nih.gov/22157068/
+- Sonstige Studie, 2010: Reflex inhibition of electrically induced muscle cramps in hypohydrated humans (Miller KC et al., Med Sci Sports Exerc). https://pubmed.ncbi.nlm.nih.gov/19997012/
+- Behörde/Recht (AWMF-Leitlinien): DGN: S1-Leitlinie Crampi/Muskelkrampf, AWMF 030-037, 2024. https://register.awmf.org/assets/guidelines/030-037l_S1_Crampi-Muskelkrampf_2024-02.pdf
+- Behörde/Recht (US-Arzneimittelbehörde (FDA)): FDA: Drug Safety Communication Qualaquin (Chinin), 2010. https://www.fda.gov/drugs/postmarket-drug-safety-information-patients-and-providers/fda-drug-safety-communication-new-risk-management-plan-and-patient-medication-guide-qualaquin
+- Behörde/Recht (Weitere Quellen): Pharmazeutische Zeitung: Neue Warnhinweise für Chininsulfat (BfArM), 2015. https://www.pharmazeutische-zeitung.de/2015-04/wadenkraempfe-neue-warnhinweise-fuer-chininsulfat/
 
 ## Tipp: OMAD (https://biohackingkompakt.de/tipp/fasten-omad.html)
 7 Studien: 2 Meta-Analyse / Übersicht, 2 Randomisierte Studie, 1 Übersichtsartikel, 1 Fallbericht, 1 Sonstige Studie.
@@ -7560,6 +7649,21 @@ Stand: 30.11.2026. Alle Studien und Behördenquellen, auf die sich die Seiten vo
 - Übersichtsartikel, 2026: Repeated low-level red-light therapy for childhood myopia: Efficacy, mechanisms, rebound effects, safety boundaries, and clinical standardization (Wu X et al., Photodiagnosis Photodyn Ther). https://doi.org/10.1016/j.pdpdt.2026.105554
 - Sonstige Studie, 2026: Three-year Comparative Efficacy and Safety of Repeated Low-level Red-light Therapy and Orthokeratology for Myopia Control in Children (Nie A et al., Ophthalmol Ther). https://doi.org/10.1007/s40123-026-01494-y
 
+## Frage: Rückenschmerzen und Hexenschuss (https://biohackingkompakt.de/problem/rueckenschmerzen.html)
+10 Studien: 7 Meta-Analyse / Übersicht, 1 Leitlinie / Konsens, 1 Randomisierte Studie, 1 Klinische Studie.
+- Meta-Analyse / Übersicht, 2024: Updated Meta-analysis Reveals Limited Efficacy of Vitamin D Supplementation in Chronic Low Back Pain (Lee TJ et al., In Vivo). https://pubmed.ncbi.nlm.nih.gov/39477425/
+- Meta-Analyse / Übersicht, 2021: Exercise therapy for chronic low back pain (Hayden JA et al., Cochrane Database Syst Rev). https://pubmed.ncbi.nlm.nih.gov/34580864/
+- Meta-Analyse / Übersicht, 2016: Prevention of Low Back Pain: A Systematic Review and Meta-analysis (Steffens D et al., JAMA Intern Med). https://pubmed.ncbi.nlm.nih.gov/26752509/
+- Meta-Analyse / Übersicht, 2014: Herbal medicine for low-back pain (Oltean H et al., Cochrane Database Syst Rev). https://pubmed.ncbi.nlm.nih.gov/25536022/
+- Meta-Analyse / Übersicht, 2012: The prognosis of acute and persistent low-back pain: a meta-analysis (da C Menezes Costa L et al., CMAJ). https://pubmed.ncbi.nlm.nih.gov/22586331/
+- Meta-Analyse / Übersicht, 2010: Advice to rest in bed versus advice to stay active for acute low-back pain and sciatica (Dahm KT et al., Cochrane Database Syst Rev). https://pubmed.ncbi.nlm.nih.gov/20556780/
+- Meta-Analyse / Übersicht, 2006: Superficial heat or cold for low back pain (French SD et al., Cochrane Database Syst Rev). https://pubmed.ncbi.nlm.nih.gov/16437495/
+- Randomisierte Studie, 2013: A double-blinded randomised controlled study of the value of sequential intravenous and oral magnesium therapy in patients with chronic low back pain with a neuropathic component (Yousef AA et al., Anaesthesia). https://pubmed.ncbi.nlm.nih.gov/23384256/
+- Klinische Studie, 2006: Omega-3 fatty acids (fish oil) as an anti-inflammatory: an alternative to nonsteroidal anti-inflammatory drugs for discogenic pain (Maroon JC et al., Surg Neurol). https://pubmed.ncbi.nlm.nih.gov/16531187/
+- Leitlinie / Konsens, 2017: Noninvasive Treatments for Acute, Subacute, and Chronic Low Back Pain: A Clinical Practice Guideline From the American College of Physicians (Qaseem A et al., Ann Intern Med). https://pubmed.ncbi.nlm.nih.gov/28192789/
+- Behörde/Recht (Weitere Quellen): BÄK, KBV, AWMF: Nationale VersorgungsLeitlinie Nicht-spezifischer Kreuzschmerz, 2. Auflage 2017. https://repository.publisso.de/resource/frl:6402103/data
+- Behörde/Recht (Weitere Quellen): NICE: Low back pain and sciatica in over 16s (NG59), 2016, aktualisiert 2026. https://www.nice.org.uk/guidance/ng59/chapter/Recommendations
+
 ## Tipp: Sauna 20 min, 4× pro Woche (https://biohackingkompakt.de/tipp/sauna.html)
 9 Studien: 4 Sonstige Studie, 2 Meta-Analyse / Übersicht, 2 Beobachtungsstudie, 1 Randomisierte Studie.
 - Meta-Analyse / Übersicht, 2025: Heat thermotherapy to improve cardiovascular function and cardiometabolic health: A systematic review and meta-analysis (Price BS et al., Exp Physiol). https://doi.org/10.1113/EP092404
@@ -7608,6 +7712,21 @@ Stand: 30.11.2026. Alle Studien und Behördenquellen, auf die sich die Seiten vo
 - Randomisierte Studie, 2015: Post-exercise cold water immersion attenuates acute anabolic signalling and long-term adaptations in muscle to strength training (Roberts LA et al., J Physiol). https://pubmed.ncbi.nlm.nih.gov/26174323/
 - Leitlinie / Konsens, 2023: 2023 International Olympic Committee's (IOC) consensus statement on Relative Energy Deficiency in Sport (REDs) (Mountjoy M et al., Br J Sports Med). https://pubmed.ncbi.nlm.nih.gov/37752011/
 - Sonstige Studie, 2011: The effects of sleep extension on the athletic performance of collegiate basketball players (Mah CD et al., Sleep). https://pubmed.ncbi.nlm.nih.gov/21731144/
+
+## Frage: Sodbrennen und Reflux (https://biohackingkompakt.de/problem/sodbrennen.html)
+11 Studien: 5 Beobachtungsstudie, 2 Leitlinie / Konsens, 2 Meta-Analyse / Übersicht, 1 Klinische Studie, 1 Randomisierte Studie.
+- Meta-Analyse / Übersicht, 2021: Head of bed elevation to relieve gastroesophageal reflux symptoms: a systematic review (Albarqouni L et al., BMC Fam Pract). https://pubmed.ncbi.nlm.nih.gov/33468060/
+- Meta-Analyse / Übersicht, 2017: Alginate therapy is effective treatment for GERD symptoms: a systematic review and meta-analysis (Leiman DA et al., Dis Esophagus). https://pubmed.ncbi.nlm.nih.gov/28375448/
+- Randomisierte Studie, 2009: Proton-pump inhibitor therapy induces acid-related symptoms in healthy volunteers after withdrawal of therapy (Reimer C et al., Gastroenterology). https://pubmed.ncbi.nlm.nih.gov/19362552/
+- Klinische Studie, 2013: Weight loss can lead to resolution of gastroesophageal reflux disease symptoms: a prospective intervention trial (Singh M et al., Obesity (Silver Spring)). https://pubmed.ncbi.nlm.nih.gov/23532991/
+- Beobachtungsstudie, 2023: The effect of sleep positional therapy on nocturnal gastroesophageal reflux measured by esophageal pH-impedance monitoring (Schuitenmaker JM et al., Neurogastroenterol Motil). https://pubmed.ncbi.nlm.nih.gov/37246930/
+- Beobachtungsstudie, 2021: Association of Diet and Lifestyle With the Risk of Gastroesophageal Reflux Disease Symptoms in US Women (Mehta RS et al., JAMA Intern Med). https://pubmed.ncbi.nlm.nih.gov/33393976/
+- Beobachtungsstudie, 2020: Association Between Beverage Intake and Incidence of Gastroesophageal Reflux Symptoms (Mehta RS et al., Clin Gastroenterol Hepatol). https://pubmed.ncbi.nlm.nih.gov/31786327/
+- Beobachtungsstudie, 2013: Weight loss and reduction in gastroesophageal reflux. A prospective population-based cohort study: the HUNT study (Ness-Jensen E et al., Am J Gastroenterol). https://pubmed.ncbi.nlm.nih.gov/23358462/
+- Beobachtungsstudie, 2005: Association between dinner-to-bed time and gastro-esophageal reflux disease (Fujiwara Y et al., Am J Gastroenterol). https://pubmed.ncbi.nlm.nih.gov/16393212/
+- Leitlinie / Konsens, 2024: S2k guideline Gastroesophageal reflux disease and eosinophilic esophagitis of the German Society of Gastroenterology, Digestive and Metabolic Diseases (DGVS) (Authors et al., Z Gastroenterol). https://pubmed.ncbi.nlm.nih.gov/39389106/
+- Leitlinie / Konsens, 2022: ACG Clinical Guideline for the Diagnosis and Management of Gastroesophageal Reflux Disease (Katz PO et al., Am J Gastroenterol). https://pubmed.ncbi.nlm.nih.gov/34807007/
+- Behörde/Recht (Weitere Quellen): NICE: Suspected cancer – recognition and referral (NG12). https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer
 
 ## Tipp: Stehschreibtisch (https://biohackingkompakt.de/tipp/stehschreibtisch.html)
 11 Studien: 6 Randomisierte Studie, 2 Meta-Analyse / Übersicht, 2 Sonstige Studie, 1 Beobachtungsstudie.
@@ -7675,6 +7794,21 @@ Stand: 30.11.2026. Alle Studien und Behördenquellen, auf die sich die Seiten vo
 - Beobachtungsstudie, 2010: Efficacy of nondrug lifestyle measures for the treatment of nocturia (Soda T et al., J Urol). https://pubmed.ncbi.nlm.nih.gov/20643422/
 - Behörde/Recht (AWMF-Leitlinien): DGU, S2e-Leitlinie Diagnostik und Therapie des Benignen Prostatasyndroms 2023. https://register.awmf.org/assets/guidelines/043-034l_S2e_Diagnostik_Therapie_benignes_Prostatasyndrom_2023-04.pdf
 
+## Frage: Verstopfung (https://biohackingkompakt.de/problem/verstopfung.html)
+12 Studien: 5 Randomisierte Studie, 3 Meta-Analyse / Übersicht, 1 Leitlinie / Konsens, 1 Sonstige Studie, 1 Beobachtungsstudie, 1 Übersichtsartikel.
+- Meta-Analyse / Übersicht, 2022: Probiotics and synbiotics in chronic constipation in adults: A systematic review and meta-analysis of randomized controlled trials (van der Schoot A et al., Clin Nutr). https://pubmed.ncbi.nlm.nih.gov/36372047/
+- Meta-Analyse / Übersicht, 2022: The Effect of Fiber Supplementation on Chronic Constipation in Adults: An Updated Systematic Review and Meta-Analysis of Randomized Controlled Trials (van der Schoot A et al., Am J Clin Nutr). https://pubmed.ncbi.nlm.nih.gov/35816465/
+- Meta-Analyse / Übersicht, 2019: Exercise therapy in patients with constipation: a systematic review and meta-analysis of randomized controlled trials (Gao R et al., Scand J Gastroenterol). https://pubmed.ncbi.nlm.nih.gov/30843436/
+- Randomisierte Studie, 2023: Consumption of 2 Green Kiwifruits Daily Improves Constipation and Abdominal Comfort-Results of an International Multicenter Randomized Controlled Trial (Gearry R et al., Am J Gastroenterol). https://pubmed.ncbi.nlm.nih.gov/36537785/
+- Randomisierte Studie, 2021: Exploratory Comparative Effectiveness Trial of Green Kiwifruit, Psyllium, or Prunes in US Patients With Chronic Constipation (Chey SW et al., Am J Gastroenterol). https://pubmed.ncbi.nlm.nih.gov/34074830/
+- Randomisierte Studie, 2021: Senna Versus Magnesium Oxide for the Treatment of Chronic Constipation: A Randomized, Placebo-Controlled Trial (Morishita D et al., Am J Gastroenterol). https://pubmed.ncbi.nlm.nih.gov/32969946/
+- Randomisierte Studie, 2019: A Randomized Double-blind Placebo-controlled Trial on the Effect of Magnesium Oxide in Patients With Chronic Constipation (Mori S et al., J Neurogastroenterol Motil). https://pubmed.ncbi.nlm.nih.gov/31587548/
+- Randomisierte Studie, 1998: Water supplementation enhances the effect of high-fiber diet on stool frequency and laxative consumption in adult patients with functional constipation (Anti M et al., Hepatogastroenterology). https://pubmed.ncbi.nlm.nih.gov/9684123/
+- Beobachtungsstudie, 2019: Implementation of a Defecation Posture Modification Device: Impact on Bowel Movement Patterns in Healthy Subjects (Modi RM et al., J Clin Gastroenterol). https://pubmed.ncbi.nlm.nih.gov/30346317/
+- Übersichtsartikel, 2005: Myths and misconceptions about chronic constipation (Müller-Lissner SA et al., Am J Gastroenterol). https://pubmed.ncbi.nlm.nih.gov/15654804/
+- Leitlinie / Konsens, 2023: American Gastroenterological Association-American College of Gastroenterology Clinical Practice Guideline: Pharmacological Management of Chronic Idiopathic Constipation (Chang L et al., Gastroenterology). https://pubmed.ncbi.nlm.nih.gov/37211380/
+- Sonstige Studie, 2022: Aktualisierte S2k-Leitlinie chronische Obstipation der Deutschen Gesellschaft für Gastroenterologie, Verdauungs- und Stoffwechselkrankheiten (DGVS) und der Deutschen Gesellschaft für Neurogastroenterologie & Motilität (DGNM) – April 2022 – AWMF-Registriernummer: 021–019 (Andresen V et al., Z Gastroenterol). https://pubmed.ncbi.nlm.nih.gov/36223785/
+
 ## Tipp: Waldbaden (Shinrin-Yoku) (https://biohackingkompakt.de/tipp/natur.html)
 12 Studien: 5 Meta-Analyse / Übersicht, 2 Randomisierte Studie, 2 Sonstige Studie, 2 Klinische Studie, 1 Beobachtungsstudie.
 - Meta-Analyse / Übersicht, 2026: Acute autonomic and cardiovascular responses to walking in natural versus urban environments: A systematic review and three-level meta-analysis (Li C et al., Environ Res). https://pubmed.ncbi.nlm.nih.gov/42951167/
@@ -7726,6 +7860,21 @@ Stand: 30.11.2026. Alle Studien und Behördenquellen, auf die sich die Seiten vo
 - Behörde/Recht (CDC): Boyd et al., MMWR 2015 (CDC). https://www.cdc.gov/mmwr/preview/mmwrhtml/mm6419a3.htm
 - Behörde/Recht (NCBI-Nachschlagewerke (z. B. LiverTox)): Bart, Murray und Lau, Shallow Water Blackout, StatPearls. https://www.ncbi.nlm.nih.gov/books/NBK554620/
 - Behörde/Recht (Weitere Quellen): American Red Cross Scientific Advisory Council, Scientific Review 2018/2021. https://www.redcross.org/content/dam/redcross/training-services/scientific-advisory-council/2021%20Voluntary%20Hyperventilation%20Preceding%20Underwater%20Swim%E2%80%94SCIENTIFIC%20REVIEW.pdf
+
+## Frage: Winterblues (https://biohackingkompakt.de/problem/winterblues.html)
+11 Studien: 7 Meta-Analyse / Übersicht, 4 Randomisierte Studie.
+- Meta-Analyse / Übersicht, 2024: Effect of exercise for depression: systematic review and network meta-analysis of randomised controlled trials (Noetel M et al., BMJ). https://pubmed.ncbi.nlm.nih.gov/38355154/
+- Meta-Analyse / Übersicht, 2020: The Efficacy of Light Therapy in the Treatment of Seasonal Affective Disorder: A Meta-Analysis of Randomized Controlled Trials (Pjrek E et al., Psychother Psychosom). https://pubmed.ncbi.nlm.nih.gov/31574513/
+- Meta-Analyse / Übersicht, 2019: Effect of saffron supplementation on symptoms of depression and anxiety: a systematic review and meta-analysis (Marx W et al., Nutr Rev). https://pubmed.ncbi.nlm.nih.gov/31135916/
+- Meta-Analyse / Übersicht, 2019: Efficacy of omega-3 PUFAs in depression: A meta-analysis (Liao Y et al., Transl Psychiatry). https://pubmed.ncbi.nlm.nih.gov/31383846/
+- Meta-Analyse / Übersicht, 2019: Light therapy for preventing seasonal affective disorder (Nussbaumer-Streit B et al., Cochrane Database Syst Rev). https://pubmed.ncbi.nlm.nih.gov/30883670/
+- Meta-Analyse / Übersicht, 2008: St John's wort for major depression (Linde K et al., Cochrane Database Syst Rev). https://pubmed.ncbi.nlm.nih.gov/18843608/
+- Meta-Analyse / Übersicht, 2005: The efficacy of light therapy in the treatment of mood disorders: a review and meta-analysis of the evidence (Golden RN et al., Am J Psychiatry). https://pubmed.ncbi.nlm.nih.gov/15800134/
+- Randomisierte Studie, 2020: Effect of Long-term Vitamin D3 Supplementation vs Placebo on Risk of Depression or Clinically Relevant Depressive Symptoms and on Change in Mood Scores: A Randomized Clinical Trial (Okereke OI et al., JAMA). https://pubmed.ncbi.nlm.nih.gov/32749491/
+- Randomisierte Studie, 2016: Outcomes One and Two Winters Following Cognitive-Behavioral Therapy or Light Therapy for Seasonal Affective Disorder (Rohan KJ et al., Am J Psychiatry). https://pubmed.ncbi.nlm.nih.gov/26539881/
+- Randomisierte Studie, 2015: Randomized Trial of Cognitive-Behavioral Therapy Versus Light Therapy for Seasonal Affective Disorder: Acute Outcomes (Rohan KJ et al., Am J Psychiatry). https://pubmed.ncbi.nlm.nih.gov/25859764/
+- Randomisierte Studie, 2006: The Can-SAD study: a randomized controlled trial of the effectiveness of light therapy and fluoxetine in patients with winter seasonal affective disorder (Lam RW et al., Am J Psychiatry). https://pubmed.ncbi.nlm.nih.gov/16648320/
+- Behörde/Recht (Weitere Quellen): NVL Unipolare Depression, Langfassung Version 3.2, 2022. https://www.leitlinien.de/themen/depression/pdf/depression-vers3-1-lang.pdf
 
 ## Tipp: Zone-2-Cardio 2–4× pro Woche (https://biohackingkompakt.de/tipp/zone-2.html)
 11 Studien: 3 Meta-Analyse / Übersicht, 3 Übersichtsartikel, 3 Sonstige Studie, 1 Randomisierte Studie, 1 Beobachtungsstudie.
