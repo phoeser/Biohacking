@@ -2,7 +2,8 @@
  *
  * Meldet über die WebMCP-Schnittstelle (document.modelContext, früher navigator.modelContext)
  * nur lesende Werkzeuge an: Themen suchen, BK-Score abrufen, zwei Themen vergleichen,
- * Fragen & Beschwerden finden, Studien suchen. Browser ohne WebMCP ignorieren die Datei.
+ * Fragen & Beschwerden finden, Studien suchen; auf /check/ zusätzlich den BK Energy Check auswerten
+ * (Rechnung aus js/check.js, Antworten bleiben im Browser). Browser ohne WebMCP ignorieren die Datei.
  * Daten kommen aus denselben öffentlichen Dateien wie die Seite (scores.json, studien.json,
  * /problem/), werden erst beim ersten Aufruf geladen und nicht verändert.
  * Keine Dosierungen, keine Bezugsquellen, keine personenbezogenen Daten.
@@ -177,7 +178,7 @@
     },
     {
       name: 'bk_studien_suchen',
-      description: 'Durchsucht die Studien-Datenbank von Biohacking Kompakt (rund 3.500 Studien aus den Quellenangaben der Seite, mit Studientyp, Journal, Jahr und PubMed-Link) nach Thema oder Stichwort im Titel.',
+      description: 'Durchsucht die Studien-Datenbank von Biohacking Kompakt (über 4.400 Studien aus den Quellenangaben der Seite, mit Studientyp, Journal, Jahr und PubMed-Link) nach Thema oder Stichwort im Titel.',
       inputSchema: { type: 'object', properties: {
         suchbegriff: { type: 'string', description: 'Thema oder Stichwort, z. B. „Kreatin“ oder „sleep“' },
         anzahl: { type: 'integer', description: 'Höchstzahl der Treffer (1–25, Standard 10)' }
@@ -202,6 +203,31 @@
       }
     }
   ];
+
+  // BK Energy Check: nur auf /check/, wo js/check.js die Auswertung bereitstellt.
+  if (window.BKCheck) {
+    tools.push({
+      name: 'bk_energy_check',
+      description: 'BK Energy Check von Biohacking Kompakt: Ohne Antworten liefert das Werkzeug den Fragebogen (Eckdaten plus rund 20 Fragen zu Schlaf, Energie, Stimmung, Bewegung, Schmerz, Stoffwechsel, Hormonen; Antworten als Index der Option). Mit Profil und Antworten liefert es Energy-Score 0–100, Teilwerte, Warnsignale (zuerst nennen) und die drei größten Hebel mit Links. Läuft komplett im Browser, nichts wird übertragen. Keine Diagnose.',
+      inputSchema: { type: 'object', properties: {
+        profil: { type: 'object', description: '{ geschlecht: "w"|"m"|"d", alter, groesse_cm, gewicht_kg, taille_cm (freiwillig) }' },
+        antworten: { type: 'object', description: 'Frage-id → Index der gewählten Option' }
+      } },
+      annotations: { readOnlyHint: true },
+      execute: function (a) {
+        return window.BKCheck.regeln().then(function (R) {
+          var fr = function (f) { return { id: f.id, frage: f.t, optionen: f.o, nur_fuer: f.nur || null, ab_alter: f.ab || null }; };
+          if (!a || !a.profil || !a.antworten) {
+            return antwort({ fragebogen: R.bereiche.map(function (b) { return { bereich: b.name, fragen: b.fragen.map(fr) }; }),
+              zusatz: R.zusatz.map(fr), eckdaten: ['geschlecht', 'alter', 'groesse_cm', 'gewicht_kg', 'taille_cm (freiwillig)'], disclaimer: R.disclaimer });
+          }
+          var p = a.profil;
+          var e = window.BKCheck.auswerten(R, { geschlecht: p.geschlecht, alter: +p.alter, groesse: +p.groesse_cm, gewicht: +p.gewicht_kg, taille: p.taille_cm ? +p.taille_cm : null }, a.antworten);
+          return antwort(e);
+        });
+      }
+    });
+  }
 
   try {
     if (typeof mc.registerTool === 'function') {
