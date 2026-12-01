@@ -5,8 +5,8 @@
 > BK-Score, der den WISSENSSTAND bewertet (nicht die Substanz).
 > Betrieben von Paul Hoeser. Begleitender Podcast "Biohacking Kompakt" mit den
 > KI-Stimmen Paul & Paula, vollstaendig KI-produziert, redaktionell verantwortet.
-> Grundlage: ueber 4.500 ausgewertete Studien (rund 1.500 randomisierte Studien, ueber
-> 1.000 Meta-Analysen) und ueber 900 Leitlinien, Behoerden- und Rechtsquellen (Stand 30.11.2026).
+> Grundlage: ueber 4.600 ausgewertete Studien (rund 1.500 randomisierte Studien, ueber
+> 1.100 Meta-Analysen) und ueber 900 Leitlinien, Behoerden- und Rechtsquellen (Stand 30.11.2026).
 
 ## Über die Seite
 
@@ -192,6 +192,14 @@ Inhalte sind Information, kein medizinischer Rat.
 - [Erkältung – was hilft?](https://biohackingkompakt.de/problem/erkaeltung.html): Erkältung: was die Dauer laut Studien verkürzt, von Salzwasser-Nasenspray über Honig bis Zink, was Vitamin C und D bringen und wann du zum Arzt solltest.
 - [Winterblues – was hilft?](https://biohackingkompakt.de/problem/winterblues.html): Winterblues oder Winterdepression: was Licht am Morgen, Lichttherapie, Bewegung und ein fester Schlafrhythmus bringen und was Vitamin D wirklich kann.
 - [Eisenmangel erkennen – was hilft?](https://biohackingkompakt.de/problem/eisenmangel.html): Eisenmangel: welche Symptome typisch sind, wie du Ferritin und Transferrinsättigung liest, warum die Ursache zählt und was Ernährung und Eisen leisten.
+- [Schnarchen – harmlos oder Schlafapnoe, und was hilft?](https://biohackingkompakt.de/problem/schnarchen.html): Schnarchen: Was Abnehmen, Seitenlage, weniger Alkohol am Abend und Mundmuskeltraining bringen, und welche Zeichen auf eine Schlafapnoe deuten.
+- [Jetlag und Schichtarbeit – was der inneren Uhr hilft](https://biohackingkompakt.de/problem/jetlag-schichtarbeit.html): Jetlag und Schichtarbeit: Warum Licht zur richtigen Zeit, früh angepasste Schlafzeiten, Nickerchen und Melatonin helfen und welche Schichtpläne schonen.
+- [Unruhige Beine am Abend (Restless Legs) – was hilft?](https://biohackingkompakt.de/problem/restless-legs.html): Restless Legs: Warum Ferritin messen der wichtigste Schritt ist, was Bewegung und Kompression leisten, welche Mittel verschlimmern und was Magnesium bringt.
+- [Innere Unruhe und Nervosität – was beruhigt nachweislich?](https://biohackingkompakt.de/problem/innere-unruhe.html): Innere Unruhe: Warum weniger Koffein, Bewegung und langsames Atmen beruhigen, was Lavendelöl und andere Pflanzen leisten und wann du zum Arzt solltest.
+- [Tinnitus – was hilft gegen das Ohrgeräusch?](https://biohackingkompakt.de/problem/tinnitus.html): Tinnitus: Warum Verhaltenstherapie, Hörgeräte bei Hörverlust und guter Schlaf die Belastung senken und Ginkgo, Zink und Magnesium kaum helfen.
+- [Vergesslichkeit und Gedächtnis ab 40 – was hilft?](https://biohackingkompakt.de/problem/vergesslichkeit.html): Vergesslichkeit ab 40: was normal ist, welche Ursachen behebbar sind und was das Gehirn schützt – Blutdruck, Hören, Bewegung und ehrlich zu Supplements.
+- [Herzstolpern – harmlos oder ein Warnzeichen?](https://biohackingkompakt.de/problem/herzstolpern.html): Herzstolpern ist meist harmlos. Was Extrasystolen sind, welche Rolle Alkohol, Schlaf und Kaffee spielen, was Magnesium bringt und wann du zum Arzt solltest.
+- [Kater nach Alkohol – was hilft wirklich?](https://biohackingkompakt.de/problem/kater.html): Kater: Warum Wasser den Durst löscht, aber nicht den Kater, was Schlaf, Essen und Schmerzmittel leisten und warum kein Anti-Kater-Mittel überzeugt.
 
 ## Themen (Supplements, Peptide, Behandlungen)
 

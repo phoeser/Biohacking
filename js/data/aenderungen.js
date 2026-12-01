@@ -18,6 +18,14 @@
  */
 const AENDERUNGEN = [
   {
+    datum: '2026-12-01',
+    typ: 'Korrektur',
+    titel: 'PRP bei Kniearthrose: Die deutsche Leitlinie lässt es seit 2024 als Option zu',
+    ziel: { view: 'behandlungen', id: 'prp' },
+    text: 'Im Eintrag stand, die deutsche Orthopädie-Fachgesellschaft empfehle PRP bei Kniearthrose nicht. Die S3-Leitlinie Gonarthrose von Juli 2024 enthält dazu eine neue, offene Empfehlung: PRP kann erwogen werden, wenn andere schmerzlindernde und funktionsverbessernde Maßnahmen nicht geeignet oder nicht wirksam sind. Die Zahlen des BK-Scores ändern sich nicht, die größte verblindete Studie (RESTORE) bleibt negativ.',
+    quelle: { titel: 'S3-Leitlinie Gonarthrose, AWMF 187-050, Stand 07/2024', url: 'https://register.awmf.org/de/leitlinien/detail/187-050' }
+  },
+  {
     datum: '2026-11-27',
     typ: 'Evidenz',
     titel: 'Nicotinamid-Ribosid: große Parkinson-Studie negativ, Einstufung jetzt „Gut untersucht – Wirkung nicht bestätigt“',
