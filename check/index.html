@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BK Energy Check: Wie fit bist du wirklich? Kostenloser Selbsttest</title>
+<meta name="description" content="Der BK Energy Check: 20 Fragen zu Schlaf, Energie, Stimmung, Bewegung, Schmerz, Stoffwechsel und Hormonen, dein Energy-Score und deine drei größten Hebel.">
+<link rel="canonical" href="https://biohackingkompakt.de/check/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="BK Energy Check: Wie fit bist du wirklich? Kostenloser Selbsttest">
+<meta property="og:description" content="Der BK Energy Check: 20 Fragen zu Schlaf, Energie, Stimmung, Bewegung, Schmerz, Stoffwechsel und Hormonen, dein Energy-Score und deine drei größten Hebel.">
+<meta property="og:url" content="https://biohackingkompakt.de/check/">
+<meta property="og:site_name" content="Biohacking Kompakt">
+<!-- og:start -->
+<meta property="og:image" content="https://biohackingkompakt.de/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<!-- og:end -->
+<meta name="theme-color" content="#2f8b6a">
+<link rel="icon" type="image/svg+xml" href="/icons/icon.svg">
+<link rel="stylesheet" href="/css/thema.css?v=8366affb">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://biohackingkompakt.de/#organisation","name":"Biohacking Kompakt","url":"https://biohackingkompakt.de"},{"@type":"WebApplication","@id":"https://biohackingkompakt.de/check/#app","name":"BK Energy Check","url":"https://biohackingkompakt.de/check/","applicationCategory":"HealthApplication","operatingSystem":"Web","inLanguage":"de","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"description":"Der BK Energy Check: 20 Fragen zu Schlaf, Energie, Stimmung, Bewegung, Schmerz, Stoffwechsel und Hormonen, dein Energy-Score und deine drei größten Hebel.","publisher":{"@id":"https://biohackingkompakt.de/#organisation"},"datePublished":"2026-12-01","dateModified":"2026-12-01"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Was ist der BK Energy Check?","acceptedAnswer":{"@type":"Answer","text":"Ein kostenloser Selbsttest von Biohacking Kompakt. Rund 20 Fragen zu sieben Lebensbereichen ergeben einen Energy-Score von 0 bis 100, eine Übersicht über alle Bereiche und deine drei größten Hebel – jeweils mit Alltagstipps, Supplements mit guter Datenlage, sinnvollen Checks und der Frage, wen du ansprechen kannst."}},{"@type":"Question","name":"Was passiert mit meinen Antworten?","acceptedAnswer":{"@type":"Answer","text":"Nichts. Die Auswertung läuft vollständig in deinem Browser. Keine Antwort wird an uns oder an Dritte geschickt, es gibt kein Konto und keine KI im Hintergrund. Nur wenn du auf „Ergebnis speichern“ tippst, legt dein Browser Datum und Score lokal ab, damit du später vergleichen kannst."}},{"@type":"Question","name":"Ist der Energy-Score eine Diagnose?","acceptedAnswer":{"@type":"Answer","text":"Nein. Der Check ist eine Orientierung für deinen Alltag. Er nennt keine Krankheiten und ersetzt keine ärztliche Untersuchung. Bei Warnsignalen wie Atemaussetzern im Schlaf, Brustdruck bei Belastung oder anhaltender Niedergeschlagenheit zeigt er zuerst den Hinweis, das ärztlich abklären zu lassen."}},{"@type":"Question","name":"Auf welchen Fragebögen beruht der Check?","acceptedAnswer":{"@type":"Answer","text":"Die Fragen zur Stimmung stammen aus dem PHQ-2, einem etablierten Kurz-Screening. Zwei Fragen zum Wohlbefinden kommen aus dem WHO-5-Fragebogen der Weltgesundheitsorganisation. Die übrigen Fragen sind an gängige Empfehlungen angelehnt, etwa an die Bewegungsempfehlung der WHO. Schlaf und Bewegung zählen am stärksten, weil dort die Datenlage zu Gesundheit im Alter am besten ist."}},{"@type":"Question","name":"Woher kommen die Empfehlungen?","acceptedAnswer":{"@type":"Answer","text":"Aus unseren eigenen Seiten. Supplements erscheinen nur, wenn sie im BK-Score mindestens als belegt gelten, immer mit Link auf die Themenseite samt Studien. Es gibt im Ergebnis keine Partnerlinks und keine Werbung."}},{"@type":"Question","name":"Kann ich den Check auch mit einem KI-Assistenten machen?","acceptedAnswer":{"@type":"Answer","text":"Ja. Der BK Energy Check steht auch im MCP-Server von Biohacking Kompakt (mcp.biohackingkompakt.de) bereit. Assistenten wie Claude oder ChatGPT können dir damit die Fragen stellen und das Ergebnis mit derselben Rechnung auswerten. Die Antworten werden dort nur berechnet, nicht gespeichert."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://biohackingkompakt.de/"},{"@type":"ListItem","position":2,"name":"BK Energy Check","item":"https://biohackingkompakt.de/check/"}]}]}</script>
+<style>
+.ec-bereiche{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:8px;margin:12px 0 18px}
+.ec-bereiche li{border:1px solid var(--rand,rgba(45,90,70,.15));border-radius:12px;padding:10px 12px;background:var(--flaeche,#fff)}
+.ec-bereiche small{opacity:.75}
+.ec-schutz{padding:12px 14px;border-radius:12px;background:var(--akzent-soft,#d8ece2)}
+button.btn{border:0;cursor:pointer;font-family:inherit}
+button.btn:disabled{opacity:.6}
+.ec-los{font-size:1.1rem;padding:.75em 1.6em}
+.ec-fort{height:6px;border-radius:3px;background:var(--rand,rgba(45,90,70,.15));overflow:hidden;margin-top:8px}
+.ec-fort span{display:block;height:100%;background:var(--akzent,#2f8b6a);transition:width .3s}
+.ec-schritt{font-size:.85rem;opacity:.7;margin:.4em 0 1em}
+.ec-frage{border:0;padding:0;margin:0 0 22px}
+.ec-frage legend{font-weight:600;margin-bottom:8px;padding:0}
+.ec-opt{display:flex;flex-wrap:wrap;gap:8px}
+.ec-opt label{cursor:pointer;border:1px solid var(--rand,rgba(45,90,70,.25));border-radius:999px;padding:8px 14px;min-height:44px;display:flex;align-items:center;gap:6px;background:var(--flaeche,#fff)}
+.ec-opt label.an{border-color:var(--akzent,#2f8b6a);background:var(--akzent-soft,#d8ece2);font-weight:600}
+.ec-opt input{position:absolute;opacity:0;pointer-events:none}
+.ec-opt label:focus-within{outline:2px solid var(--akzent,#2f8b6a);outline-offset:2px}
+.ec-zahlen{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin-bottom:12px}
+.ec-zahlen label{display:flex;flex-direction:column;font-weight:600;gap:4px}
+.ec-zahlen input{font:inherit;padding:10px;border-radius:10px;border:1px solid var(--rand,rgba(45,90,70,.3));min-height:44px;background:var(--flaeche,#fff);color:inherit}
+.ec-nav{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}
+.ec-nav .sek,.btn.sek{background:transparent;color:var(--akzent,#2f8b6a);border:1px solid var(--akzent,#2f8b6a)}
+.ec-fehler{color:#b3261e;min-height:1em;margin:0}
+.ec-hinweis{font-size:.92rem;opacity:.85}
+.ec-flags{border:2px solid #b3261e;border-radius:14px;padding:14px 18px;margin:10px 0 24px;background:rgba(179,38,30,.06)}
+.ec-flags h2{margin-top:0;color:#b3261e;font-size:1.2rem}
+.ec-krise{font-weight:600}
+.ec-kopf{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.ec-zahl{font-size:3.4rem;font-weight:700;line-height:1;color:var(--akzent,#2f8b6a)}
+.ec-zahl span{font-size:1.1rem;opacity:.6;font-weight:400}
+.ec-kopf h2{margin:0 0 4px}
+.ec-typ{font-size:.85rem;opacity:.7;margin-bottom:6px}
+.ec-radar{display:block;width:100%;max-width:360px;margin:14px auto}
+.ec-radar .ring{fill:none;stroke:currentColor;opacity:.15}
+.ec-radar .wert{fill:var(--akzent,#2f8b6a);fill-opacity:.25;stroke:var(--akzent,#2f8b6a);stroke-width:2}
+.ec-radar text{font-size:12px;fill:currentColor}
+.ec-verlauf{text-align:center;font-size:.9rem}
+.ec-hebel{border:1px solid var(--rand,rgba(45,90,70,.15));border-radius:14px;padding:14px 18px;margin:14px 0;background:var(--flaeche,#fff)}
+.ec-hebel h3{margin-top:0}
+.ec-wert{font-weight:400;opacity:.65;font-size:.9rem}
+.ec-extra{font-weight:600}
+.ec-spalten{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.ec-spalten h4{margin:.4em 0;font-size:.95rem}
+.ec-spalten ul{padding-left:1.1em;margin:0}
+.ec-label{display:inline-block;font-size:.78rem;opacity:.75}
+.ec-methodik{margin:14px 0}
+.ec-tagescheck{margin-top:30px;padding-top:12px;border-top:1px solid var(--rand,rgba(45,90,70,.15))}
+.ec-faq{margin-top:40px}
+</style>
+<script defer src="/js/check.js?v=a78343f1"></script>
+</head>
+<body>
+<header class="kopf">
+  <a class="marke" href="/">Biohacking&nbsp;Kompakt</a>
+  <nav><a href="/thema/">Alle Themen</a> <a href="/glossar/">Glossar</a> <a href="/studien/">Studien</a> <a href="/vergleich/">Vergleiche</a> <a href="/#aenderungen">Änderungen</a></nav>
+</header>
+<main>
+  <article class="ec-seite">
+    <p class="typ">Selbsttest</p>
+    <h1>BK Energy Check: Wie fit bist du wirklich?</h1>
+    <p class="lead">Rund 20 Fragen, drei bis vier Minuten. Du bekommst deinen Energy-Score von 0 bis 100, siehst auf einen Blick, wo du stark bist, und bekommst deine drei größten Hebel mit konkreten nächsten Schritten.</p>
+    <div id="ec-start"></div>
+    <section id="ec-intro" class="ec-intro">
+      <p class="ec-schutz"><strong>Deine Antworten bleiben bei dir.</strong> Die Auswertung läuft komplett in deinem Browser: kein Konto, keine Übertragung, keine KI.</p>
+      <p><button class="btn ec-los" id="ec-los" type="button">Check starten</button></p>
+      <h2>Diese sieben Bereiche schauen wir uns an</h2>
+      <ul class="ec-bereiche"><li><span aria-hidden="true">🌙</span> <strong>Schlaf</strong><br><small>Wie gut du schläfst und ob du erholt aufwachst</small></li><li><span aria-hidden="true">⚡</span> <strong>Energie</strong><br><small>Wie fit und aktiv du dich tagsüber fühlst</small></li><li><span aria-hidden="true">🙂</span> <strong>Stimmung</strong><br><small>Freude, Interesse und Niedergeschlagenheit</small></li><li><span aria-hidden="true">🏃</span> <strong>Bewegung &amp; Fitness</strong><br><small>Ausdauer, Krafttraining, Treppensteigen</small></li><li><span aria-hidden="true">🦴</span> <strong>Körper &amp; Schmerz</strong><br><small>Kopf, Nacken, Rücken, Gelenke</small></li><li><span aria-hidden="true">🥗</span> <strong>Stoffwechsel &amp; Ernährung</strong><br><small>Heißhunger, Gemüse, BMI und Bauchumfang</small></li><li><span aria-hidden="true">💞</span> <strong>Hormone &amp; Libido</strong><br><small>Lust, Zyklus und Wechseljahre</small></li></ul>
+      <noscript><p>Für den Check brauchst du JavaScript.</p></noscript>
+    </section>
+    <div id="ec-app" class="ec-app" hidden aria-live="polite"></div>
+
+    <section class="ec-faq">
+      <h2>Häufige Fragen zum BK Energy Check</h2>
+      <h3>Was ist der BK Energy Check?</h3><p>Ein kostenloser Selbsttest von Biohacking Kompakt. Rund 20 Fragen zu sieben Lebensbereichen ergeben einen Energy-Score von 0 bis 100, eine Übersicht über alle Bereiche und deine drei größten Hebel – jeweils mit Alltagstipps, Supplements mit guter Datenlage, sinnvollen Checks und der Frage, wen du ansprechen kannst.</p><h3>Was passiert mit meinen Antworten?</h3><p>Nichts. Die Auswertung läuft vollständig in deinem Browser. Keine Antwort wird an uns oder an Dritte geschickt, es gibt kein Konto und keine KI im Hintergrund. Nur wenn du auf „Ergebnis speichern“ tippst, legt dein Browser Datum und Score lokal ab, damit du später vergleichen kannst.</p><h3>Ist der Energy-Score eine Diagnose?</h3><p>Nein. Der Check ist eine Orientierung für deinen Alltag. Er nennt keine Krankheiten und ersetzt keine ärztliche Untersuchung. Bei Warnsignalen wie Atemaussetzern im Schlaf, Brustdruck bei Belastung oder anhaltender Niedergeschlagenheit zeigt er zuerst den Hinweis, das ärztlich abklären zu lassen.</p><h3>Auf welchen Fragebögen beruht der Check?</h3><p>Die Fragen zur Stimmung stammen aus dem PHQ-2, einem etablierten Kurz-Screening. Zwei Fragen zum Wohlbefinden kommen aus dem WHO-5-Fragebogen der Weltgesundheitsorganisation. Die übrigen Fragen sind an gängige Empfehlungen angelehnt, etwa an die Bewegungsempfehlung der WHO. Schlaf und Bewegung zählen am stärksten, weil dort die Datenlage zu Gesundheit im Alter am besten ist.</p><h3>Woher kommen die Empfehlungen?</h3><p>Aus unseren eigenen Seiten. Supplements erscheinen nur, wenn sie im BK-Score mindestens als belegt gelten, immer mit Link auf die Themenseite samt Studien. Es gibt im Ergebnis keine Partnerlinks und keine Werbung.</p><h3>Kann ich den Check auch mit einem KI-Assistenten machen?</h3><p>Ja. Der BK Energy Check steht auch im MCP-Server von Biohacking Kompakt (mcp.biohackingkompakt.de) bereit. Assistenten wie Claude oder ChatGPT können dir damit die Fragen stellen und das Ergebnis mit derselben Rechnung auswerten. Die Antworten werden dort nur berechnet, nicht gespeichert.</p>
+    </section>
+    <p class="disc">Selbsttest zur Orientierung, keine medizinische Beratung, keine Diagnose und keine Anwendungs- oder Dosierempfehlung. Bei anhaltenden oder starken Beschwerden gehört die Abklärung in ärztliche Hände. Stand: 2026-12-01.</p>
+  </article>
+<!-- newsletter:start -->
+<style>.nl-box{margin:40px 0 8px;padding:22px 22px 18px;border:1px solid var(--rand,rgba(45,90,70,.12));border-radius:14px;background:var(--akzent-soft,#d8ece2)}.nl-box h2{margin:0 0 6px;font-size:1.2rem}.nl-box p{margin:0 0 12px}.nl-zeile{display:flex;flex-wrap:wrap;gap:8px}.nl-zeile input[type=email]{flex:1 1 220px;min-width:0;font:inherit;padding:10px 14px;border:1px solid rgba(45,90,70,.3);border-radius:99px;background:#fff;color:#1d2420}.nl-zeile button{font:inherit;font-weight:600;border:0;border-radius:99px;padding:10px 20px;background:#2f8b6a;color:#fff;cursor:pointer}.nl-zeile button:disabled{opacity:.6;cursor:default}.nl-meldung{margin:10px 0 0;font-weight:600}.nl-meldung:empty{display:none}.nl-ok{color:#22684e}.nl-fehler{color:#a23b2a}.nl-klein{font-size:.82rem;color:#5a6560;margin:10px 0 0}.nl-falle{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}.nl-label{position:absolute;left:-9999px}</style>
+<section class="nl-box" aria-label="Newsletter">
+  <h2>Newsletter: einmal pro Woche das Wichtigste</h2>
+  <p>Neue Podcastfolgen, neue Studien und was sich auf Biohacking Kompakt getan hat. Jede Woche kurz zusammengefasst, alle Ausgaben auch im <a href="/newsletter/">Archiv</a>.</p>
+<form class="nl-form" action="https://nl.biohackingkompakt.de/anmelden" method="post">
+  <div class="nl-zeile"><label class="nl-label" for="nl-mail">E-Mail-Adresse</label><input id="nl-mail" type="email" name="email" required placeholder="deine@mail.de" autocomplete="email"><button type="submit">Anmelden</button></div>
+  <input type="hidden" name="quelle" value="check">
+  <div class="nl-falle" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+  <p class="nl-meldung" role="status" aria-live="polite"></p>
+  <p class="nl-klein">Kostenlos und jederzeit abbestellbar. Du bekommst zuerst eine Mail mit Bestätigungslink. Details in der <a href="/datenschutz.html#newsletter">Datenschutzerklärung</a>.</p>
+</form>
+</section>
+<script defer src="/js/newsletter.js?v=9eebcd96"></script>
+<!-- newsletter:end -->
+</main>
+<footer class="fuss">
+  <a href="/">Startseite</a> · <a href="/thema/">Alle Themen</a> · <a href="/problem/">Fragen &amp; Beschwerden</a> · <a href="/folge/">Podcast-Folgen</a> · <a href="/glossar/">Glossar</a> · <a href="/ueber-uns.html">Über uns</a> · <a href="/methodik.html">Methodik</a> · <a href="/impressum.html">Impressum</a> · <a href="/presse/">Presse</a> · <a href="/datenschutz.html">Datenschutz</a>
+<!-- konten:start -->
+<p class="konten" style="font-size:.82em;opacity:.8;margin:.5em 0 0">Biohacking Kompakt folgen: <a href="https://open.spotify.com/show/033JO82L47Sg4YSmPYas0z" target="_blank" rel="noopener">Spotify</a> · <a href="https://podcasts.apple.com/de/podcast/biohacking-kompakt/id6804214652" target="_blank" rel="noopener">Apple Podcasts</a> · <a href="https://music.amazon.de/podcasts/63f68fc2-9797-4049-8b8e-b255810f029e/biohacking-kompakt" target="_blank" rel="noopener">Amazon Music</a> · <a href="https://www.youtube.com/@biohackingkompakt" target="_blank" rel="noopener">YouTube</a> · <a href="https://www.tiktok.com/@biohackingkompakt" target="_blank" rel="noopener">TikTok</a> · <a href="https://discord.gg/pa3YNFfNSn" target="_blank" rel="noopener">Discord</a></p>
+<!-- konten:end -->
+</footer>
+<!-- webmcp:start -->
+<script defer src="/js/webmcp.js?v=359ee71f"></script>
+<!-- webmcp:end -->
+<!-- beacon:start -->
+<!-- Cloudflare Web Analytics: cookielos, einwilligungsfrei, siehe /datenschutz.html Abschnitt 2a. -->
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "eb65c23d21004115bff539ec16445165"}'></script>
+<!-- beacon:end -->
+</body>
+</html>

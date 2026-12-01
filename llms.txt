@@ -5,6 +5,8 @@
 > BK-Score, der den WISSENSSTAND bewertet (nicht die Substanz).
 > Betrieben von Paul Hoeser. Begleitender Podcast "Biohacking Kompakt" mit den
 > KI-Stimmen Paul & Paula, vollstaendig KI-produziert, redaktionell verantwortet.
+> Grundlage: ueber 4.400 ausgewertete Studien (rund 1.500 randomisierte Studien, ueber
+> 1.000 Meta-Analysen) und ueber 900 Leitlinien, Behoerden- und Rechtsquellen (Stand 30.11.2026).
 
 ## Über die Seite
 
@@ -153,6 +155,7 @@ Inhalte sind Information, kein medizinischer Rat.
 - [Vergleiche](https://biohackingkompakt.de/vergleich/): direkte X-gegen-Y-Seiten mit kurzer Antwort und Score-Tabelle
 - [Podcast-Folgen zum Nachlesen](https://biohackingkompakt.de/folge/): jede Folge mit Kernaussagen und Grenzen der Daten
 - [Glossar](https://biohackingkompakt.de/glossar/): Methodenbegriffe (primärer Endpunkt, Surrogatmarker, relative/absolute Wirkung)
+- [BK Energy Check](https://biohackingkompakt.de/check/): Selbsttest mit rund 20 Fragen zu Schlaf, Energie, Stimmung, Bewegung, Schmerz, Stoffwechsel und Hormonen; Energy-Score 0-100 und die drei groessten Hebel mit Links. Laeuft im Browser, auch per MCP (bk_energy_check_fragen, bk_energy_check)
 - [Studien-Datenbank](https://biohackingkompakt.de/studien/): alle zitierten Studien (Originaltitel, Jahr, Studientyp) und Behördenquellen mit Verweis auf die Themenseiten
 - [Vergaberegeln](https://biohackingkompakt.de/#score)
 - [Änderungsprotokoll](https://biohackingkompakt.de/#aenderungen)
