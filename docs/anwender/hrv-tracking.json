@@ -1,0 +1,27 @@
+{
+ "id": "hrv-tracking",
+ "absaetze": [
+  "Wer seine HRV regelmäßig misst, beschreibt vor allem Bestätigung und Neugier. In einer Interviewstudie mit 17 regelmäßig Trainierenden, die seit mindestens drei Monaten einen Fitnessring oder ein Sensorarmband nutzten, schauten viele morgens auf ihren Erholungswert, manche glichen ihn mit eigenen Notizen etwa zu Schlaf und Koffein ab. Viele empfanden die Zahl als Bestätigung ihrer Gewohnheiten, als Sicherung gegen Übertreibung und als Anstoß für Selbstversuche, etwa einen Monat ohne Alkohol, Koffein und Zucker, nach dem der Schlaf besser aussah. In Ausdauerforen wie Slowtwitch und dem TrainerRoad-Forum nennen mehrere Sportler einen ganz konkreten Nutzen: Die HRV sei vor einer Erkältung oder Grippe deutlich gefallen, bevor sie selbst etwas gemerkt hätten.",
+  "Die Kehrseite ist überwiegend psychologisch. In der Interviewstudie beschrieben Teilnehmende, dass ein niedriger Morgenwert die Stimmung für den ganzen Tag drückte, dass sie sich unterhalb einer runden Schwelle als gescheitert fühlten oder ein schlechtes Gewissen hatten, einen guten Wert ungenutzt zu lassen; einer ging dazu über, nicht mehr gleich nach dem Aufstehen nachzusehen. In den Foren überwiegt dagegen Skepsis an der Aussagekraft: In einem Slowtwitch-Thread mit elf Teilnehmern ignorierte knapp die Hälfte die Werte oder hielt sie für wenig aussagekräftig, einer sprach von einem Zufallsgenerator. Mehrere beschreiben, dass die HRV nach harten oder langen Einheiten sogar stieg und die App dann zu hartem Training riet.",
+  "Brauchbar wird die Zahl nach den Berichten erst über mehrere Tage. Im TrainerRoad-Forum sagten fünf von acht Schreibenden, sie nutzten die HRV allenfalls als Trend oder Kontrollwert, nicht als Trainingsplan, und einer betonte, ein einzelner niedriger Wert sage wenig, erst mehrere Tage in Folge. Häufig heißt es, die Messung bestätige nur, was man ohnehin spüre. Als praktische Hürden nennen Läufer im RunningAhead-Forum die tägliche Morgenmessung mit Kindern und Haustieren im Haus; mehrere Sportler schwören auf den Brustgurt, andere auf Nachtmittelwerte der Uhr. Ein Teilnehmer der TrainerRoad-Runde hörte nach einigen Jahren ganz auf, weil ihm der Aufwand den Nutzen nicht wert war.",
+  "Wo sich Erfahrung und Studienlage decken: Dass erst ein Mittel über mehrere Tage etwas taugt und die Steuerung vor allem harte Einheiten an schlechten Tagen verhindert, statt schneller zu machen, sagen Forenschreiber wie Studien. Auch der Streit um Brustgurt gegen Handgelenk spiegelt die bekannten Messfehler der Uhren. Wo sie auseinandergehen: Viele Anwender erwarten von der Zahl eine Tagesansage, die ein einzelner Morgenwert nach den Studien nicht tragen kann, und die Erkältungswarnungen sind Einzelberichte, denn zu Infektraten gibt es keine Studie. HRV ist kein Diagnosewerkzeug: Wer unregelmäßigen Puls, Herzstolpern, Atemnot oder Brustschmerz bemerkt, lässt das ärztlich abklären, statt sich auf die App zu verlassen."
+ ],
+ "quellen": [
+  [
+   "Wie regelmäßig Trainierende mit Erholungswerten ihrer Wearables umgehen: Interviewstudie mit 17 Nutzern (Research Square, Preprint 2025; 2026 in einer Springer-Fachzeitschrift erschienen)",
+   "https://www.researchsquare.com/article/rs-6255460/v1"
+  ],
+  [
+   "Trainingsplan nach Erholungswerten wie HRV anpassen? Diskussion mit elf Triathleten (Slowtwitch-Forum, 2023)",
+   "https://forum.slowtwitch.com/t/adjusting-training-plan-based-on-recovery-metrics-hrv-training-readiness-recovery-time-etc/827209"
+  ],
+  [
+   "HRV Mitte 2026, noch wichtig? Diskussion mit acht Ausdauersportlern (TrainerRoad-Forum, 2026)",
+   "https://www.trainerroad.com/forum/t/hrv-in-mid-2026-still-a-big-deal/114320"
+  ],
+  [
+   "Erfahrungen mit HRV-gesteuertem Training (RunningAhead-Forum, ohne Datum)",
+   "https://www.runningahead.com/forums/topic/70d61840ef814bcbb631691b33f98f62"
+  ]
+ ]
+}

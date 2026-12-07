@@ -1,0 +1,23 @@
+{
+ "id": "blutdruck-zielwert",
+ "absaetze": [
+  "Wer zu Hause selbst Blutdruck misst, beschreibt vor allem ein Gefühl von Sicherheit. Eine systematische Auswertung von 35 qualitativen Studien mit 872 Menschen mit Bluthochdruck aus zwölf Ländern fand dieses Thema in knapp der Hälfte der Studien: Die eigenen Werte zu kennen beruhigt, und viele halten die Messung zu Hause für aussagekräftiger als die in der Praxis, weil sie dort entspannter seien. In gut einem Viertel der Studien beschreiben Betroffene, dass sie nach hohen Werten ihre Tabletten gewissenhafter nahmen, in knapp einem Viertel, dass sie ihren Lebensstil änderten. In einer britischen Befragung von 183 Hausarztpatienten, die vier Wochen lang zu Hause maßen, wurde die Heimmessung als deutlich angenehmer erlebt als ein 24-Stunden-Gerät, und die meisten fanden den Aufwand für genaue Werte gerechtfertigt.",
+  "Die Kehrseite ist die Unruhe. In derselben britischen Befragung gaben 26 Prozent an, die Heimmessung habe sie ängstlich gemacht; in der internationalen Auswertung berichteten Betroffene in knapp einem Viertel der Studien von Sorge oder Panik bei schlechten Zahlen, manche empfanden das Messen als aufdringlich. Ähnlich häufig ist die Unsicherheit, was ein Wert bedeutet und wie man darauf reagieren soll, und eine Reihe von Studien hält Zweifel fest, ob man überhaupt richtig misst oder ob das Gerät verlässlich ist. Einzelne Befragte konnten Fehlermeldungen ihres Geräts nicht deuten.",
+  "Wie berechtigt die Zweifel an der eigenen Technik sind, zeigt eine polnische Studie mit 100 Bluthochdruckpatienten, die mit ihrem eigenen Gerät maßen und dabei gefilmt wurden. Im Median machten sie drei Fehler pro Messung: Bei drei Vierteln saß die Manschette falsch, bei 70 Prozent fehlte die Rückenlehne, bei mehr als der Hälfte lag der Arm falsch. Ihre oberen Werte lagen im Mittel gut 8 Millimeter Quecksilbersäule über denen der geschulten Untersucher. In den qualitativen Studien wiederum fragten sich Betroffene immer wieder, wo ihr Wert eigentlich liegen sollte und wie oft sie messen sollen. Eine Zahl, an der sie den Erfolg festmachen, haben viele, eine klare Einordnung oft nicht.",
+  "Wo sich Erfahrung und Studienlage decken: Betroffene vertrauen der ruhigen Messung zu Hause mehr als der hektischen Praxismessung, und auch die großen Zielwertstudien haben nach Ruhe, mehrfach und mit passender Manschette gemessen. Wo sie auseinandergehen: Die Werte, die im Alltag entstehen, sind oft nicht nach dieser Vorschrift gemessen, sodass derselbe Zahlenwert etwas anderes bedeutet als die 120 aus den Studien; und die verbreitete Unsicherheit über den eigenen Zielwert lässt sich nicht mit einer Zahl aus einer Studie lösen. Blutdruckmittel ändert man nicht auf eigene Faust, und ein strengeres Ziel gehört wegen möglicher Nebenwirkungen wie Ohnmachten in ärztliche Hand."
+ ],
+ "quellen": [
+  [
+   "Perspectives and experiences of self-monitoring of blood pressure: systematische Auswertung von 35 qualitativen Studien mit 872 Betroffenen (American Journal of Hypertension, 2023)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10267641/"
+  ],
+  [
+   "Acceptability and psychological impact of out-of-office monitoring: Befragung von Hausarztpatienten (British Journal of General Practice, 2019)",
+   "https://bjgp.org/content/69/683/e389"
+  ],
+  [
+   "The reliability of patient blood pressure self-assessments: 100 Patienten beim eigenen Messen beobachtet (BMC Primary Care, 2023)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9811785"
+  ]
+ ]
+}
