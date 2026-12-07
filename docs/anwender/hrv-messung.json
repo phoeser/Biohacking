@@ -1,0 +1,27 @@
+{
+ "id": "hrv-messung",
+ "absaetze": [
+  "Wer seine Herzratenvariabilität mit einem Fitnessring oder Armband verfolgt, nutzt sie nach den veröffentlichten Befragungen vor allem als Steuerungshilfe. In einer qualitativen Interviewstudie mit 17 regelmäßig Trainierenden, die solche Geräte seit mindestens drei Monaten trugen, beschrieben die Teilnehmer, dass sie anhand des morgendlichen Erholungswerts ihr Training anpassen, etwa an einem schwachen Tag einen langen Lauf durch lockeres Radfahren ersetzen, statt das Training ganz ausfallen zu lassen. Gute Werte bestätigten ihr Gefühl, auf dem richtigen Weg zu sein, und motivierten. Viele änderten auch ihren Alltag: weniger Alkohol, weil sie dessen Spur in den Werten sahen, kein Kaffee am Nachmittag, feste Schlafenszeiten, kühlere Schlafzimmer und mehr Regenerationsrituale.",
+  "Die Kehrseite liegt in der Deutung. Dieselben Teilnehmer beschrieben, dass ein niedriger Wert schon ihre Erwartungen an das Training des Tages prägt und dass es manchen schwerfällt, an Tagen mit niedrigem Wert tatsächlich langsamer zu machen. In einer belgischen Interviewstudie mit 19 Erwachsenen berichteten Nutzer von Wearables, dass ungewöhnliche oder falsche Werte Sorgen um die eigene Gesundheit auslösten, dass ungenaue Daten das Vertrauen in das Gerät untergruben und dass ständiges Messen in eine Fixierung kippen kann; einige wünschten sich Fachleute, die ihnen beim Interpretieren helfen.",
+  "Am häufigsten beschreiben Anwender, dass Wert und Befinden nicht zusammenpassen: Mal fühlen sie sich trotz guter Zahl erschöpft, etwa nach einem Albtraum, mal fit trotz schlechter. Die Geräte erfassen nach ihrer Erfahrung körperliche, aber nicht seelische Müdigkeit und übersehen Krafttraining. Eine dreimonatige Studie mit 39 Trägern eines Armbands, die täglich ihr Befinden angaben, fand genau das systematisch: Die nächtliche HRV und das selbst berichtete Wohlbefinden liefen weitgehend aneinander vorbei. Mit der Zeit verlagerten viele Interviewte den Schwerpunkt von der Zahl auf ihr eigenes Urteil und nutzten den Wert als einen Hinweis unter mehreren; sie beschrieben dabei weniger Schuldgefühl an Ruhetagen.",
+  "Wo sich Erfahrung und Studienlage decken: Dass der eigene Verlauf aussagekräftiger ist als eine Einzelzahl und der Nachtwert vor allem wegen gleichbleibender Messbedingungen taugt, entspricht dem Wissensstand; auch das Gefühl, dass Wert und Befinden auseinanderlaufen, wird durch Messstudien gestützt, in denen HRV nur einen kleinen Teil des empfundenen Stresses abbildete. Wo sie auseinandergehen: Viele Anwender behandeln den Erholungswert als Entscheidungshilfe fürs Training, validiert ist aber vor allem die Messung, nicht die Entscheidung, und angezeigte Stresswerte beruhen oft auf bloßen Herstellerkonventionen. Die Messung selbst ist risikofrei, die Zahl aber kein Befund; wer unregelmäßigen Puls, Herzstolpern, Atemnot oder Brustschmerz bemerkt, lässt das ärztlich abklären."
+ ],
+ "quellen": [
+  [
+   "Exploring Regular Exercisers' Experiences with Readiness/Recovery Scores Produced by Wearable Devices: Interviews mit 17 Nutzern (Research Square, Preprint, 2024)",
+   "https://researchsquare.com/article/rs-3888994/v1"
+  ],
+  [
+   "Exploring digital health: Interviews mit 19 Erwachsenen zu Gesundheits-Apps und Wearables (International Journal of Qualitative Studies on Health and Well-being, 2024)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11703456/"
+  ],
+  [
+   "Disconnection Between Self-Reported Wellbeing and Heart Rate Variability from Wearables: 39 Teilnehmer über drei Monate (Sensors, 2026)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12944331"
+  ],
+  [
+   "Alignment Between Heart Rate Variability From Fitness Trackers and Perceived Stress: 657 Teilnehmer (JMIR Human Factors, 2022)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9389384"
+  ]
+ ]
+}
