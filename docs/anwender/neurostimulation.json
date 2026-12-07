@@ -1,0 +1,23 @@
+{
+ "id": "neurostimulation",
+ "absaetze": [
+  "Die meisten öffentlich auswertbaren Berichte stammen von Menschen, die tDCS-Geräte zu Hause verwenden. In einer Befragung von 121 Heimanwendern aus dem Jahr 2015, ergänzt um eine Auswertung von 825 Beiträgen aus dem tDCS-Forum auf Reddit, nutzten 59 Prozent die Stimulation zur geistigen Leistungssteigerung, 11 Prozent zur Behandlung von Beschwerden und 24 Prozent für beides. 44 Prozent bewerteten die Wirkung mit vier oder fünf von fünf Punkten, und 92 Prozent wollten weitermachen. Eine größere Befragung von 339 Käufern solcher Geräte von 2017 ergab, dass etwa ein Drittel damit eine Depression selbst behandelte; wer das Gerät zur Behandlung einsetzte, hielt es überwiegend für wirksam. Zur Magnetstimulation in der Klinik zeichnen Interviews mit Teilnehmenden einer britischen Depressionsstudie vor allem Hoffnung: Viele kamen, nachdem Medikamente nicht geholfen hatten oder schlecht vertragen wurden, und empfanden die Nebenwirkungen im Vergleich zu Antidepressiva als gering.",
+  "Die Kehrseite: 46 Prozent der 121 Heimanwender nannten mindestens eine Nebenwirkung, darunter Kopfschmerzen, Kribbeln, Jucken oder Brennen unter den Elektroden, Müdigkeit, Nervosität, veränderte Seheindrücke, plötzliche Stimmungsschwankungen, Konzentrationsprobleme, Übelkeit und Schlafstörungen. Die meisten stuften diese als sehr leicht ein, die Hautempfindungen etwas stärker. In der Befragung der 339 Käufer berichteten zehn Personen von ernsthaften Hautverbrennungen. Rund 40 Prozent hatten aufgehört oder das Gerät nie benutzt, meist mangels Wirkung beziehungsweise mangels Anleitung. Bei der Magnetstimulation fürchteten die Interviewten vorab vor allem Gedächtnisverlust und Krampfanfälle, oft in Anlehnung an die Elektrokrampftherapie; als größte Hürde beschrieben sie den Aufwand täglicher Termine zu Bürozeiten über mehrere Wochen, für die manche Urlaub oder Krankheitstage nahmen.",
+  "Der wichtigste Unterschied in den Berichten ist der Zweck: Wer tDCS nur zur Leistungssteigerung oder zur Wiederherstellung geistiger Fähigkeiten einsetzte, fand es in der Befragung von 2017 meist wirkungslos, während die Behandlungsnutzer zufriedener waren. Langzeiteindrücke sind selten, denn unter den regelmäßigen Nutzern der Befragung von 2015 hatte die Mehrheit weniger als sechs Monate Erfahrung. Typisch für die Heimanwender war nach den Daten von 2017 ein gut gebildeter, technikbegeisterter Mann um die vierzig, der Neues früh ausprobiert, also eine sehr spezielle Gruppe, die sich zudem selbst zur Befragung meldete. Bei der Magnetstimulation umfasst eine Behandlung in den Berichten rund 20 Sitzungen über vier bis sechs Wochen; wie es den Patienten danach ging, erfassen die Interviews nicht, sie handeln vom Erleben und vom Aufwand.",
+  "Wo sich Erfahrung und Studienlage decken: Die Enttäuschung vieler Heimanwender bei der Leistungssteigerung passt zur größten Auswertung bei Gesunden, die in 59 Analysen keinen Effekt fand, und Kribbeln, Hautreizungen und gelegentliche Verbrennungen sind genau die Nebenwirkungen, die auch die Leitlinie nennt. Dass die Magnetstimulation als gut verträglich erlebt wird, entspricht den Studien, in denen vorübergehende Kopfschmerzen und Missempfindungen an der Kopfhaut im Vordergrund stehen. Wo sie auseinandergehen: Die zufriedenen Berichte zur Selbstbehandlung der Depression mit tDCS stehen einem in Studien nur kleinen Effekt gegenüber, und eine große deutsche Studie verfehlte ihr Hauptziel; zudem besserte sich in Depressionsstudien auch die Scheinbehandlung deutlich. Die Magnetstimulation ist in Deutschland ein ärztliches Verfahren zur Behandlung der Depression, ein tDCS-Heimgerät ist als Medizinprodukt für Depression zertifiziert, und Heimgeräte zur Leistungssteigerung haben keine medizinische Zweckbestimmung."
+ ],
+ "quellen": [
+  [
+   "Early adopters of the magical thinking cap: Befragung von 121 Heimanwendern von tDCS und Auswertung von 825 Forenbeiträgen (Journal of Law and the Biosciences, 2015)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5034380"
+  ],
+  [
+   "Who Uses Direct-to-Consumer Brain Stimulation Products, and Why? Befragung von 339 Käufern von tDCS-Heimgeräten (Journal of Cognitive Enhancement, 2017)",
+   "https://link.springer.com/10.1007/s41465-017-0062-z"
+  ],
+  [
+   "Facilitators and barriers to participation in the BRIGhTMIND trial: Interviews mit 19 Patienten mit therapieresistenter Depression zur Magnetstimulation (BMC Psychiatry, 2025)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12297856"
+  ]
+ ]
+}

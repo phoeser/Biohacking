@@ -1,0 +1,31 @@
+{
+ "id": "prp",
+ "absaetze": [
+  "Die zugänglichen Berichte zu PRP drehen sich vor allem um zwei Anwendungen: Haarausfall und Knie. In einer rückblickenden Auswertung von 56 Patientinnen und Patienten mit erblich bedingtem Haarausfall (Cureus, 2022) lag die Zufriedenheit im Mittel bei 7,3 von 10, die Bereitschaft zur Weiterempfehlung bei 8 von 10; 64 Prozent sahen dichteres Haar, 57 Prozent neues Wachstum und 48 Prozent weniger Haarausfall. In einer weiteren Studie mit 92 Behandelten (Aesthetic Plastic Surgery, 2023) besserte sich ein Fragebogenwert zur haarbezogenen Lebensqualität innerhalb von drei bis fünf Monaten deutlich, allerdings füllte nur ein Drittel die Bögen vorher und nachher aus. Im Patientenforum Mayo Clinic Connect schildern in zwei Diskussionen mehrere Mitglieder am Knie eine deutliche Linderung, manche wiederholen die Behandlung deshalb regelmäßig, und eine Person beschreibt ihr Knie als so gut wie seit Jahren nicht.",
+  "Im selben Forum gibt es ebenso klare Fehlanzeigen: Mehrere Mitglieder berichten, PRP habe an ihrem Knie gar nichts verändert, und bei fortgeschrittener Arthrose folgte bei einigen später doch ein künstliches Gelenk. Wiederkehrend ist der Ärger über hohe Kosten, die keine Kasse übernimmt, weil das Verfahren als experimentell gilt, zumal meist mehrere Spritzen vorgesehen sind. Die berichteten Nebenwirkungen betreffen vor allem den Eingriff selbst: In einer kleinen verblindeten Studie mit 30 Männern mit Haarausfall (Acta Dermato-Venereologica, 2020) empfand knapp die Hälfte der PRP-Gruppe die Injektionen in die Kopfhaut als leicht, die übrigen als mittelschwer schmerzhaft; Schwellung, Rötung, kleine Blutungen und Blutergüsse traten auf und gingen vollständig zurück. Schwere Nebenwirkungen meldete keine der Studien.",
+  "Beim Zeitrahmen reicht die Spanne im Forum von Erleichterung innerhalb eines Tages bis zu etwa zwei Wochen; ein Mitglied betont, die Wirkung komme nicht sofort und nicht bei jedem. Gemessen wird sie am Schmerz im Alltag und an der Belastbarkeit beim Sport, beim Haar am Blick in den Spiegel. Wie trügerisch dieser Eindruck sein kann, zeigt die Haarstudie von 2020: 68 Prozent der PRP-Gruppe sahen sich etwas oder deutlich verbessert und 84 Prozent würden PRP weiterempfehlen, doch auch 44 Prozent der Kochsalz-Gruppe fühlten sich etwas besser, und die gemessene Haarzahl nahm in beiden Gruppen gleichermaßen ab. Die Autoren deuten die Zufriedenheit als Placeboeffekt. Die Cureus-Auswertung beruht auf unverblindeten Einschätzungen einen Monat nach der letzten Behandlung, ohne Vergleichsgruppe.",
+  "Wo sich Erfahrung und Studienlage decken: Dass PRP gut vertragen wird und die Beschwerden sich auf Schmerz und Schwellung an der Einstichstelle beschränken, entspricht der Auswertung von 32 randomisierten Studien, und dass Berichte zum Haar freundlicher ausfallen als zum Knie, passt zu der mäßigen Evidenz für mehr Haardichte. Wo sie auseinandergehen: Die zufriedenen Knieberichte stehen einer großen verblindeten Studie gegenüber, in der Kochsalzlösung nach zwölf Monaten genauso gut abschnitt, und selbst beim Haar fühlte sich in der kleinen Placebostudie auch die Vergleichsgruppe besser. PRP ist in Deutschland eine ärztliche Leistung, die die gesetzlichen Kassen bei Arthrose nicht bezahlen und die als individuelle Gesundheitsleistung angeboten wird."
+ ],
+ "quellen": [
+  [
+   "Patient Satisfaction and Clinical Effects of Platelet-Rich Plasma on Pattern Hair Loss: Auswertung von 56 Behandelten (Cureus, 2022)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9534340"
+  ],
+  [
+   "Platelet-rich Plasma for Androgenetic Alopecia: randomisierte, placebokontrollierte Pilotstudie mit 30 Männern und Patientenurteil (Acta Dermato-Venereologica, 2020)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9207632"
+  ],
+  [
+   "Platelet-Rich Plasma for Treatment of Hair Loss Improves Patient-Reported Quality of Life: Studie mit 92 Behandelten (Aesthetic Plastic Surgery, 2023)",
+   "https://link.springer.com/article/10.1007/s00266-022-03224-8"
+  ],
+  [
+   "PRP (platelet rich plasma) injection? Erfahrungsthread (Mayo Clinic Connect, 2021–2023)",
+   "https://connect.mayoclinic.org/discussion/prp-platelet-rich-plasma-injection/"
+  ],
+  [
+   "Anyone have success with PRP or stem cell injections for knees? Erfahrungsthread (Mayo Clinic Connect, 2019–2022)",
+   "https://connect.mayoclinic.org/comment/1516623"
+  ]
+ ]
+}
