@@ -1,0 +1,31 @@
+{
+ "id": "elektrolyte",
+ "absaetze": [
+  "Zwei Gruppen prägen die Erfahrungsberichte zu Elektrolyten: Menschen beim Einstieg in die ketogene Ernährung und Ausdauersportler. Eine Auswertung von 448 Beiträgen von 300 Nutzern aus 43 Onlineforen zur sogenannten Keto-Grippe, erschienen 2020 in Frontiers in Nutrition, zeigt, wie fest das Thema in der Szene verankert ist: Unter den 18 vorgeschlagenen Gegenmitteln stand mehr Salz mit 58 Nennungen an erster Stelle, gefolgt von Elektrolytpräparaten, Brühe, mehr Magnesium und mehr Kalium. In Threads auf Mumsnet und im britischen Diabetes-Forum beschreiben Mitglieder, dass eine Tasse Brühe, ein aufgelöster Brühwürfel oder zuckerfreie Elektrolyttabletten Kopfschmerzen, Wadenkrämpfe und das Gefühl, wackelig und neben sich zu sein, rasch vertrieben hätten. Im Ausdauersport gehören Salzkapseln fast zur Grundausstattung: Beim 161-Kilometer-Lauf Western States nutzten 94 Prozent von 280 befragten Läufern Natriumpräparate.",
+  "Die Kehrseite liegt weniger bei Nebenwirkungen als bei der Frage, ob die Mittel tun, was man von ihnen erwartet. In der Western-States-Befragung krampften oder krampften beinahe 41 Prozent der Läufer, und die Krampfgruppe hatte genauso häufig und in gleicher Menge Natrium genommen wie die übrigen. In einer zweiten Untersuchung beim selben Rennen berichtete mehr als die Hälfte der Befragten von Übelkeit oder Erbrechen, unabhängig davon, wie viel Natrium sie aufgenommen hatten. Im Diabetes-Forum warnt ein Mitglied, dass zu viele Elektrolyte den Herzrhythmus stören können, gerade bei Herzmedikamenten oder Vorhofflimmern. Auf Mumsnet wird außerdem geschildert, dass schlichtes Wasser bei Keto-Beschwerden eher Übelkeit auslöste als half.",
+  "Wer in den Foren Brühe oder Elektrolyte gegen Keto-Beschwerden nimmt, beschreibt die Besserung meist als rasch. Die Beschwerden selbst gipfeln laut der Forenauswertung in der ersten Woche und klingen im ersten Monat ab; die wenigen Nutzer, die das Ende angaben, nannten im Median viereinhalb Tage. Ob die Besserung am Salz liegt oder an der natürlichen Anpassung, lässt sich aus den Berichten nicht trennen, die Autoren der Auswertung prüften ausdrücklich nicht, ob die Gegenmittel wirken. Bei Krämpfen im Wettkampf liefern die Befragungen keinen Hinweis, dass mehr Salz schützt; die Autoren halten Muskelermüdung für die wahrscheinlichere Ursache.",
+  "Wo sich Erfahrung und Studienlage decken: Dass Salz und Flüssigkeit bei starkem Flüssigkeitsverlust spürbar helfen, ist physiologisch gut belegt, und die Läuferbefragungen bestätigen den Befund großer Beobachtungsstudien, dass Krämpfe im Wettkampf nicht mit der Natriumzufuhr zusammenhängen. Wo sie auseinandergehen: In den Keto-Foren gilt Salz als Standardmittel gegen die Einstiegsbeschwerden, klinische Studien dazu fehlen jedoch, und viele Sportler verlassen sich auf Salzkapseln gegen Krämpfe, obwohl die Daten dagegen sprechen. Auch schützen Salzkapseln nach den Messungen beim selben Rennen nicht zuverlässig vor einem zu niedrigen Natriumspiegel; das größere Risiko ist zu viel Trinken. Elektrolytpulver und Sportgetränke sind in Deutschland Lebensmittel oder Nahrungsergänzungsmittel."
+ ],
+ "quellen": [
+  [
+   "Consumer Reports of Keto Flu: Auswertung von 448 Forenbeiträgen (Frontiers in Nutrition, 2020)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7082414/"
+  ],
+  [
+   "Muscle Cramping During a 161-km Ultramarathon: Befragung von 280 Läufern (Sports Medicine – Open, 2015)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4532703"
+  ],
+  [
+   "Sodium Intake During an Ultramarathon Does Not Prevent Muscle Cramping, Dehydration, Hyponatremia, or Nausea (Sports Medicine – Open, 2015)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4688305/"
+  ],
+  [
+   "Keto flu (Mumsnet-Forum, 2023)",
+   "https://www.mumsnet.com/talk/low_carb_diets/4866460-keto-flu"
+  ],
+  [
+   "Electrolytes & Keto (Diabetes Forum, diabetes.co.uk, 2023)",
+   "https://www.diabetes.co.uk/forum/threads/electrolytes-keto.201102/"
+  ]
+ ]
+}
