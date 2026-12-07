@@ -1,0 +1,23 @@
+{
+ "id": "luftqualitaet",
+ "absaetze": [
+  "Wer zu Hause einen Luftreiniger aufstellt, tut das meist wegen Allergenen. In einer repräsentativen Erhebung der US-Gesundheitsstatistikbehörde vom August 2023 mit 7.599 Erwachsenen nannten knapp 89 Prozent der Nutzer tragbarer Geräte Staub, Pollen und Schimmel als Grund, gut die Hälfte Viruspartikel und knapp 40 Prozent Rauch. In einer Studie mit 150 Haushalten nahe einer Autobahn bei Boston äußerten sich die meisten Teilnehmer positiv über die Geräte, viele wollten sie nach Studienende behalten, und manche schätzten das Lüftergeräusch sogar als Einschlafhilfe. In einem Pilotprojekt in ländlichen Haushalten Alaskas mit lungenkranken Kindern beschrieben alle elf befragten Familien, dass sich die Gesundheit ihres Kindes gebessert habe; die Geräte galten dort als leicht zu bedienen und leise.",
+  "Die Kehrseite sind vor allem Geräusch, Platz und laufende Kosten. Unter den Nichtnutzern der US-Erhebung hielten zwei Drittel ein Gerät für unnötig, knapp 60 Prozent für zu teuer und rund 30 Prozent für zu laut. In der Autobahn-Studie störte das Geräusch im Wohnzimmer nach einem Monat etwa jeden zehnten Teilnehmer; genannt wurden außerdem kalte Zugluft im Winter, sperrige Geräte und Sorgen um die Stromkosten. In Alaska liefen drei Jahre nach der Ausgabe nur noch in fünf von elf Haushalten Geräte, meist wegen eines Defekts oder fehlender Ersatzfilter.",
+  "An das Geräusch gewöhnen sich viele: In der Autobahn-Studie fühlte sich nach einem Monat etwa die Hälfte nicht vom Lärm im Wohnzimmer gestört, nach drei Monaten rund zwei Drittel, und die Messungen zeigten, dass die Geräte fast rund um die Uhr liefen, überwiegend auf mittlerer Stufe. Konkrete gesundheitliche Wirkungen erfasste diese Studie nicht. Woran Anwender eine Besserung festmachen, ist ihr eigenes Empfinden, etwa frischere Luft oder weniger Beschwerden bei Kindern, ohne Vergleich mit einer Zeit ohne Gerät. Die Befragung in Alaska umfasste nur elf Familien, die ein kostenloses Programm erhalten hatten.",
+  "Wo sich Erfahrung und Studienlage decken: Die Geräte filtern die Luft spürbar, und dass sie den Feinstaub zuverlässig senken, ist in randomisierten Studien gut belegt; auch das Lärmproblem auf hoher Stufe taucht in beiden auf. Wo sie auseinandergehen: Anwender beschreiben häufig gesundheitliche Verbesserungen, während die Studien nur kleine Effekte auf Blutdruck und Entzündungsmarker messen und für Herzinfarkte, Schlaganfälle oder Sterblichkeit keine Daten vorliegen; zudem nennen viele Viren und Rauch als Motiv, obwohl ein Partikelfilter Gase wie Stickstoffdioxid oder Kohlendioxid nicht entfernt. Geräte, die Ozon erzeugen, also Ionisatoren, Plasmageräte und manche UV-Geräte, sind wegen der Lungenreizung zu meiden."
+ ],
+ "quellen": [
+  [
+   "Rapid Surveys System Round 1: Air Cleaners and Purifiers, Befragung von 7.599 Erwachsenen (National Center for Health Statistics, 2023)",
+   "https://www.cdc.gov/nchs/rss/round1/air-purifiers.html"
+  ],
+  [
+   "Reaction to at-home air purifiers installed to reduce traffic-related air pollution in near-highway residences: 150 Haushalte (Trials, 2024)",
+   "https://link.springer.com/10.1186/s13063-024-08388-z"
+  ],
+  [
+   "You can feel the fresh air: Rural Alaska Native household perceptions of home air purifiers and health (International Journal of Circumpolar Health, 2024)",
+   "https://doaj.org/article/99f59162544147c6a13edb51d452a158"
+  ]
+ ]
+}
