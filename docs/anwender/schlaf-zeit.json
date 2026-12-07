@@ -1,0 +1,27 @@
+{
+ "id": "schlaf-zeit",
+ "absaetze": [
+  "Wer jeden Tag zur gleichen Zeit aufsteht, beschreibt vor allem leichtere Morgen. In einer Diskussion auf Ask MetaFilter von 2019 zur Frage, ob ein fester Weckzeitpunkt wirklich etwas bringt, berichten rund 15 der 21 Antwortenden Positives: Das Aufstehen fällt leichter, die Müdigkeit am Abend kommt verlässlicher, und eine Person schreibt, dass ihre wiederkehrende Schlaflosigkeit in der Nacht auf Montag damit verschwand. Im US-Forum Straight Dope Message Board erzählen regelmäßige Frühaufsteher in einem Faden von 2011, dass sie kaum noch einen Wecker brauchen; in einem älteren Faden von 2005 über das Ausschlafen am Wochenende hält gut die Hälfte der 19 Antwortenden auch samstags und sonntags ähnliche Zeiten ein, manche genießen ausdrücklich die ruhigen frühen Morgenstunden.",
+  "Nicht alle kommen damit zurecht. Ausgeprägte Nachtmenschen beschreiben im Straight-Dope-Faden von 2011, dass frühe feste Zeiten sie unglücklich machen und unter der Woche auf kaum fünf Stunden Schlaf hinauslaufen; andere holen am Wochenende bewusst Schlaf nach und fühlen sich damit für die Woche erholt. Auf MetaFilter halten zwei Antwortende feste Zeiten für nichts für sich, einer schläft lieber nach Müdigkeit, ein anderer findet es im Großstadtleben nicht durchzuhalten. Wer dagegen sehr lange ausschläft, beschreibt mitunter einen verkaterten Tag mit Kopfschmerz und Benommenheit, andere haben das Gefühl, den Tag zu verschwenden. Mehrere sehen im Ausschlafen eher ein Zeichen für Schlafmangel unter der Woche als ein eigenes Problem.",
+  "Zum Zeitrahmen sind die Berichte vage: Auf MetaFilter wird geraten, dem Ganzen ein paar Monate zu geben, und einer schlägt vor, zuerst etwa zwei Wochen lang Schlafschulden abzubauen. Viele lassen am Wochenende eine Abweichung von ein bis zwei Stunden zu und kommen damit gut zurecht. Die häufigste Einschränkung lautet, dass eine feste Weckzeit nur trägt, wenn man abends früh genug ins Bett geht; sonst wird aus Regelmäßigkeit schlicht zu wenig Schlaf. Eine Befragung mit zweiwöchigem Schlaftagebuch unter 160 Studierenden in Taiwan von 2009 zeigt dieses Muster in Zahlen: Fast drei Viertel hatten mindestens eine Nacht pro Woche unregelmäßige Bettzeiten, in der unregelmäßigsten Gruppe schliefen fast zwei Drittel weniger als sieben Stunden, und die Schlafqualität war auch nach Berücksichtigung der Schlafdauer schlechter, bei der Erschöpfung zeigte sich dagegen kein klarer Unterschied.",
+  "Wo sich Erfahrung und Studienlage decken: Die leichteren Morgen fügen sich zur Rolle des Lichts, das bei festen Aufstehzeiten jeden Tag zur gleichen inneren Uhrzeit kommt, und die Erfahrung, dass vor allem sehr unregelmäßiger Schlaf stört, entspricht dem nichtlinearen Zusammenhang in den großen Kohorten. Auch die Warnung, Regelmäßigkeit nicht mit zu wenig Schlaf zu bezahlen, findet sich so in der Forschung. Wo sie auseinandergehen: Anwender berichten von leichterem Aufstehen und mehr Wachheit, die Kohorten zeigen Zusammenhänge mit Sterblichkeit und Herzrisiko, aber keinen kausalen Nachweis, und die oft genannte Toleranz von plus/minus 30 Minuten stammt aus keiner Studie. Ein starres Zeitregime hilft bei Schlaflosigkeit nicht, wenn es zu langem Wachliegen im Bett führt; wer über Wochen nicht einschlafen kann oder mit Atemaussetzern schnarcht, lässt das ärztlich abklären."
+ ],
+ "quellen": [
+  [
+   "Does waking up at the same time every day actually work? Diskussion (Ask MetaFilter, 2019)",
+   "https://ask.metafilter.com/337863/Does-waking-up-at-the-same-time-every-day-actually-work"
+  ],
+  [
+   "Your sleep schedule: waking up in the mornings, Forendiskussion (Straight Dope Message Board, 2011)",
+   "https://boards.straightdope.com/t/your-sleep-schedule-waking-up-in-the-mornings/584538"
+  ],
+  [
+   "How late do you sleep on the weekend? Forendiskussion (Straight Dope Message Board, 2005)",
+   "https://boards.straightdope.com/t/how-late-do-you-sleep-on-the-weekend/327601"
+  ],
+  [
+   "Effects of an irregular bedtime schedule on sleep quality, daytime sleepiness, and fatigue among university students in Taiwan: Befragung mit Schlaftagebuch (BMC Public Health, 2009)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC2718885"
+  ]
+ ]
+}

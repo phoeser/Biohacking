@@ -1,0 +1,27 @@
+{
+ "id": "schlaf-koffein",
+ "absaetze": [
+  "Wer Kaffee am Nachmittag streicht oder insgesamt weniger Koffein nimmt, beschreibt in Foren vor allem zweierlei: leichteres Einschlafen und ruhigere Nächte. In einem Faden des US-Forums Straight Dope Message Board von 2011 mit rund 17 Antworten berichtet ungefähr die Hälfte, dass der Schlaf nach dem Reduzieren oder Weglassen besser wurde, mit schnellerem Einschlafen, seltenerem Aufwachen oder wieder durchgehenden Nächten; mehrere machen das ausdrücklich an einer frühen Grenze am späten Nachmittag oder schon am Vormittag fest. In einem Mumsnet-Faden von 2026 mit 21 Beteiligten auf der ersten Seite beschreibt gut ein Drittel spürbare Vorteile, darunter besseren Schlaf, seltenere nächtliche Toilettengänge, einen ruhigeren Puls und weniger Unruhe. Auf LessWrong schildert ein vielkommentierter Beitrag von 2022 nach dem Umstieg von Kaffee auf wenig Tee mehr Energie über den Tag und das Ausbleiben des gewohnten Tiefs am späten Nachmittag; mehrere der rund 19 Kommentatoren bestätigen mehr Energie oder besseren Schlaf.",
+  "Die Kehrseite ist vor allem der Übergang. Genannt werden Kopfschmerzen über etwa eine Woche, morgendliche Benommenheit, ein zäher Nachmittag und bei manchen wochenlange Müdigkeit; einzelne schliefen zunächst sogar schlechter, bevor es besser wurde, und vermissten den Kaffee noch Monate später. Im Mumsnet-Faden merken etwa ebenso viele Beteiligte gar keinen Unterschied bei Schlaf oder Energie, wie Vorteile beschreiben, und einige kehrten zur Morgentasse zurück, weil sie ihnen durch den Tag half. Im Straight-Dope-Faden sagen einige, ein später Kaffee störe sie überhaupt nicht oder entspanne sie sogar, und unter dem LessWrong-Beitrag berichtet ein Kommentator, trotz mehrerer Anläufe kaum einen Unterschied bemerkt zu haben.",
+  "Wo sich etwas bessert, liegt der Zeitraum nach den Berichten bei wenigen Tagen bis etwa zwei Wochen, bei manchen dauert es einen Monat. Woran Anwender es festmachen, ist fast immer das Einschlafen und das Gefühl am Morgen, seltener das Durchschlafen. Viele gehen schrittweise vor, mischen mit entkoffeiniertem Kaffee oder streichen zuerst das letzte Getränk des Tages, um Entzugskopfschmerz zu vermeiden. Die genannten Grenzen streuen von zehn Uhr über Mittag bis in den späten Nachmittag; eine feste Uhrzeit setzt sich in den Fäden nicht durch. Im Mumsnet-Faden verweisen mehrere darauf, dass andere Einflüsse wie die Wechseljahre ihren Schlaf stärker prägten als das Koffein.",
+  "Wo sich Erfahrung und Studienlage decken: Dass Koffein den Schlaf verschlechtert und die Empfindlichkeit von Mensch zu Mensch stark schwankt, passt zu den Meta-Analysen und zur weiten Spanne der Halbwertszeit; auch die geschilderten Entzugsbeschwerden sind bekannt. Wo sie auseinandergehen: Wer nach einem späten Kaffee nichts merkt, schließt daraus oft, unempfindlich zu sein. In einer randomisierten Crossover-Studie von 2024 mit 23 jungen Männern erkannte aber nur gut jeder Fünfte zugleich Menge und Zeitpunkt der Einnahme, und die gemessene zusätzliche Wachzeit in der Nacht bei Koffein vier und acht Stunden vor dem Schlafen nahmen die Teilnehmer nicht wahr; deutlich gespürt wurde vor allem eine hohe Menge vier Stunden vor dem Zubettgehen. Wer viel Koffein gewohnt ist, setzt es besser nicht abrupt ab, und bei Herzrhythmusstörungen, Angststörung, Bluthochdruck oder Reflux gehört die Koffeinmenge ins ärztliche Gespräch."
+ ],
+ "quellen": [
+  [
+   "Did giving up caffeine improve your sleep? Forendiskussion (Straight Dope Message Board, 2011)",
+   "https://boards.straightdope.com/t/did-giving-up-caffeine-improve-your-sleep/592634"
+  ],
+  [
+   "Has anyone gone from moderate caffeine intake to caffeine free? Forendiskussion (Mumsnet, 2026)",
+   "https://www.mumsnet.com/talk/_chat/5488886-has-anyone-gone-from-moderate-caffeine-intake-to-caffeine-free-what-were-the-benefits-for-you"
+  ],
+  [
+   "The glorious energy boost I've gotten by abstaining from coffee: Erfahrungsbeitrag mit Kommentaren (LessWrong, 2022)",
+   "https://lesswrong.com/posts/Nf3HQgb7f7iEfC85D/the-glorious-energy-boost-i-ve-gotten-by-abstaining-from"
+  ],
+  [
+   "Dose and timing effects of caffeine on subsequent sleep: randomisierte Crossover-Studie mit Angaben zur Wahrnehmung (Sleep, 2024)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11985402/"
+  ]
+ ]
+}
