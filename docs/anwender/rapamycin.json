@@ -1,0 +1,27 @@
+{
+ "id": "rapamycin",
+ "absaetze": [
+  "Die wichtigste Quelle zu Erfahrungen mit Rapamycin außerhalb der Transplantationsmedizin ist eine Online-Befragung aus dem Jahr 2022, veröffentlicht 2023 in der Fachzeitschrift GeroScience: 333 Erwachsene, die es zur Gesunderhaltung im Alter nahmen, im Schnitt um die 60 Jahre alt und zu knapp vier Fünfteln Männer, dazu 172 Nichtanwender als Vergleich. Die Anwender beschreiben vor allem ein allgemein besseres Befinden. 44,7 Prozent stimmten zu, dass sich ihre Gesundheit verbessert habe, 35,4 Prozent nannten weniger Schmerzen und Wehwehchen, 34,8 Prozent fühlten sich glücklicher, rund ein Viertel ruhiger und weniger ängstlich. Bauchkrämpfe, Bauchschmerzen, gedrückte Stimmung, Muskelverspannungen und Angst gaben die Anwender sogar seltener an als die Vergleichsgruppe. Gut drei Viertel nahmen das Mittel unter ärztlicher Aufsicht. Ein bekannter Alternsforscher, der es selbst nimmt, schildert in National Geographic, eine altersbedingte Entzündung in der Schulter sei weitgehend verschwunden.",
+  "Die Kehrseite: Die einzige Beschwerde, die Anwender in der Befragung deutlich häufiger angaben als Nichtanwender, waren Mundgeschwüre. Eine Folgeauswertung derselben Daten (GeroScience, 2024) beziffert den Anteil der Anwender mit Veränderungen im Mund auf rund 26 Prozent; meist handelte es sich um harmlose, vorübergehende Aphthen, schwere Geschwüre waren selten. Infektionen der Atemwege, Haut und Harnwege traten bei Anwendern tendenziell häufiger auf, der Unterschied war aber statistisch nicht gesichert. Bei längerer Einnahme nennt National Geographic außerdem steigende Cholesterin- und Blutzuckerwerte. Ein Teil der Anwender bezog das Mittel ohne ärztliche Begleitung.",
+  "Woran Anwender eine Wirkung festmachen, ist fast immer das Befinden, also Energie, Stimmung und Schmerzen, und nicht ein messbarer Alterungsmarker. Die Erfahrungen verändern sich mit der Zeit: Derselbe Forscher beschreibt den ersten Effekt als eindrucksvoll, spätere Einnahmephasen als weniger deutlich. Eine Forscherin, die selbst kleine Studien zu diesem Wirkprinzip geleitet hat, weist darauf hin, dass sich Menschen, die glauben, ein Anti-Aging-Mittel zu bekommen, schon deshalb besser fühlen. Bei den meisten Punkten der Befragung antwortete eine Mehrheit zudem neutral, also weder besser noch schlechter.",
+  "Wo sich Erfahrung und Studienlage decken: Mundgeschwüre, ein Hang zu Infektionen sowie steigende Blutfett- und Zuckerwerte sind bekannte Folgen der mTOR-Hemmung und stehen auch in den Studien. Wo sie auseinandergehen: Dem guten Gefühl der Befragten stehen kontrollierte Studien gegenüber, die wenig zeigen. In der placebokontrollierten PEARL-Studie mit gesunden Erwachsenen wurde das Hauptziel verfehlt, und in einer kleinen Trainingsstudie mit älteren Menschen schnitt die Placebogruppe sogar besser ab. Die Befragung selbst ist freiwillig und dürfte Menschen untererfassen, die wegen Nebenwirkungen aufgehört haben. Rapamycin ist als Sirolimus verschreibungspflichtig und nur für die Transplantationsmedizin zugelassen; die Einnahme zur Gesunderhaltung im Alter ist off-label."
+ ],
+ "quellen": [
+  [
+   "Evaluation of off-label rapamycin use to promote healthspan in 333 adults (GeroScience, 2023)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10187519/"
+  ],
+  [
+   "Evaluation of off-label rapamycin use on oral health (GeroScience, 2024)",
+   "https://pubmed.ncbi.nlm.nih.gov/38839644/"
+  ],
+  [
+   "Rapamycin Users Report Positive Effects in Survey – Bericht zur Befragung von 2023 (Lifespan.io)",
+   "https://www.lifespan.io/news/rapamycin-users-report-positive-effects-in-survey/"
+  ],
+  [
+   "Artikel über Rapamycin als Anti-Aging-Mittel mit Stimmen von Forschern und Anwendern (National Geographic, o. J.)",
+   "https://www.nationalgeographic.com/science/article/rapamycin-anti-aging-longevity"
+  ]
+ ]
+}
