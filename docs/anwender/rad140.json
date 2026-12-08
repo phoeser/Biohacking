@@ -1,0 +1,23 @@
+{
+ "id": "rad140",
+ "absaetze": [
+  "Anwender setzen RAD140 vor allem für Muskelaufbau und Kraft ein, und die Zufriedenheit der Berichtenden ist hoch. In einer Querschnittsumfrage unter SARM-Anwendern, veröffentlicht im International Journal of Impotence Research, machten 343 Personen Angaben zur eigenen Anwendung; über 90 Prozent von ihnen berichteten mehr Muskelmasse und waren mit dem Ergebnis zufrieden. Fast alle waren junge Männer, und über 90 Prozent hatten die Mittel im Internet ohne ärztlichen Rat besorgt. Wie breit das Thema in den Foren besprochen wird, zeigt eine Auswertung von 3.877 Beiträgen aus SARM-Foren auf Reddit im Journal of Medical Internet Research: RAD140 war mit 1.389 Beiträgen die am häufigsten genannte Substanz.",
+  "Die Kehrseite fällt in denselben Quellen deutlich aus. In der Umfrage berichtete mehr als die Hälfte der Anwender Nebenwirkungen, am häufigsten Stimmungsschwankungen, kleinere Hoden und Akne. Die Reddit-Auswertung ist noch konkreter, weil Nutzer dort freiwillig Laborwerte veröffentlichten: Der mittlere AST-Wert stieg von 27,7 vor der Anwendung auf 74,3 U/L während der Anwendung und lag danach bei 83,5, der ALT-Wert von 29,5 auf 125,6 U/L. Das mittlere Gesamttestosteron fiel von 585,5 auf 358,6 ng/dl und lag auch nach dem Absetzen mit 457,7 noch unter dem Ausgangswert, das HDL-Cholesterin sank ebenfalls deutlich. Ein Teil der Anwender nahm begleitend verschreibungspflichtige Mittel gegen die Hormonunterdrückung (17,5 Prozent) oder Präparate zum Leberschutz (7,8 Prozent). Dass die Ware ohne Arzneimittelkontrolle über das Internet bezogen wird, hält die Auswertung ausdrücklich fest; was tatsächlich enthalten ist, prüft dabei niemand.",
+  "Beim Zeitrahmen beschreiben die Berichte eine Wirkung über Wochen: Kraft und Gewicht gehen im Verlauf der Anwendung nach oben, während die eigene Hormonproduktion im selben Zeitraum nachlässt, was Anwender an nachlassender Libido und an Blutwerten festmachen. Festgemacht wird der Nutzen fast immer an Gewichten im Training und an der Waage, nicht an gemessener Muskelmasse. Die Reddit-Daten zeigen zugleich, wo die Erwartung nicht aufgeht: Leber- und Hormonwerte waren nach dem Absetzen nicht einfach wieder normal, sondern lagen im Mittel weiter abseits des Ausgangswerts. Die Autoren der Auswertung weisen darauf hin, dass ihre Stichprobe fast nur junge Männer umfasst, das Durchschnittsalter lag bei 27 Jahren. Wie es ausgeht, wenn die Leber wirklich Schaden nimmt, zeigt eine Übersichtsarbeit in der Fachzeitschrift Cureus, die einen eigenen Fall und sechs zuvor veröffentlichte Krankheitsfälle nach SARM-Gebrauch zusammenstellt, zwei der sieben nach RAD140: Alle Betroffenen kamen mit Gelbsucht in die Behandlung, einzelne zusätzlich mit Juckreiz, Müdigkeit und Gewichtsverlust, und bis sich die Leberwerte wieder normalisiert hatten, dauerte es drei bis zwölf Monate.",
+  "Wo sich Erfahrung und Studienlage decken: Die erhöhten Leberwerte sind in beidem das auffälligste Signal, denn in der einzigen Humanstudie, einer offenen Phase-1-Prüfung an 22 Frauen, war der AST-Anstieg mit 59,1 Prozent die häufigste Nebenwirkung, und die online geteilten Werte zeigen dasselbe Muster. Auch die unterdrückte eigene Testosteronbildung passt zur bekannten Wirkung am Androgenrezeptor. Wo sie auseinandergehen: Für den berichteten Muskel- und Kraftaufbau gibt es keine kontrollierte Studie am Menschen, in der Phase-1-Studie wurde Muskelmasse nicht einmal gemessen. Die Berichte beruhen auf Selbstauskunft ohne Kontrolle, meist neben Training, Ernährung und weiteren Substanzen, und was in den Fläschchen steckt, ist unklar. RAD140 ist nirgends als Arzneimittel zugelassen, nach Einschätzung der US-Arzneimittelbehörde sind SARMs keine Nahrungsergänzungsmittel, sondern nicht zugelassene Arzneimittel, und im Sport ist der Stoff jederzeit verboten."
+ ],
+ "quellen": [
+  [
+   "Self-Reported Side Effects Associated With Selective Androgen Receptor Modulators: Social Media Data Analysis (Journal of Medical Internet Research, 2025)",
+   "https://www.jmir.org/2025/1/e65031"
+  ],
+  [
+   "Adverse effects and potential benefits among selective androgen receptor modulators users: a cross-sectional survey (International Journal of Impotence Research, 2022, PubMed)",
+   "https://pubmed.ncbi.nlm.nih.gov/34471228/"
+  ],
+  [
+   "Leberschäden nach SARM-Gebrauch: Fallbericht und Übersicht über sechs weitere veröffentlichte Fälle (Cureus, 2023)",
+   "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10024817/"
+  ]
+ ]
+}
