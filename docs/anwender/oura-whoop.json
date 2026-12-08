@@ -1,0 +1,27 @@
+{
+ "id": "oura-whoop",
+ "absaetze": [
+  "Die meisten Nutzer von Ring und Band beschreiben vor allem mehr Aufmerksamkeit für den eigenen Schlaf. In einer repräsentativen Befragung von 1.200 Kanadiern aus dem Jahr 2021 nutzten 231 einen Schlaftracker; davon sagten gut 44 Prozent, das Gerät wirke sich positiv auf ihren Schlaf aus, und fast genauso viele sahen einen positiven Effekt auf ihren Stress. Eine Doktorarbeit der Universität Turku, die 38 ausführliche Interviews mit Nutzern eines Schlafrings und eine Befragung von 324 Schlaftracker-Nutzern auswertet, kommt zu einem ähnlichen Bild: Die Geräte schärfen das Bewusstsein für den Schlaf, geben Hinweise und stoßen Verhaltensänderungen an. Besonders wichtig ist den Nutzern das Gefühl, selbst zu entscheiden und die eigenen Daten zu verstehen.",
+  "Die Kehrseite ist psychologisch. Dieselbe Arbeit benennt acht Belastungsfaktoren, darunter das Gefühl, überwacht zu werden, unzuverlässige Werte, das Streben nach perfekten Daten und vage Ratschläge; sie verstärken nach der Auswertung direkt die Gesundheitsangst. Ein häufiger Reibungspunkt ist die Lücke zwischen Messwert und Befinden. Eine Forscherin, die ihren Schlaf einen Monat lang mit einem Ring dokumentierte, beschreibt Morgen mit hohen Werten, an denen sie sich trotzdem nicht frisch fühlte, und widersprüchliche App-Hinweise, die sie verwirrten. Interviews mit Langzeitnutzern zeigen, dass manche das Gefühl hatten, die Daten sagten ihnen nichts Neues oder widersprächen ihrer eigenen Einschätzung, und sich am Ende abwandten. In der kanadischen Befragung meldeten allerdings nur gut vier Prozent eine negative Wirkung auf Schlaf oder Stress.",
+  "Fast die Hälfte der kanadischen Nutzer, gut 48 Prozent, bemerkte keinerlei Einfluss auf ihren Schlaf. Nach den Berichten entsteht der Nutzen weniger aus einer einzelnen Nacht als aus Mustern über Wochen, und erfahrene Nutzer lernen, die Werte neben dem eigenen Gefühl zu lesen statt an seiner Stelle. In einer Interviewstudie glaubten manche Nutzer, ihr Schlaf habe sich verbessert, obwohl ihre Gerätedaten über die Zeit gleich blieben. Wer bereits ängstlich ist, scheint nach der kanadischen Auswertung anfälliger: Bei Nutzern hing höhere Ängstlichkeit stärker mit kürzerem Schlaf zusammen als bei Nichtnutzern, was die Autoren als möglichen Weg in eine Fixierung auf perfekten Schlaf deuten.",
+  "Wo sich Erfahrung und Studienlage decken: Nutzer erleben die Geräte als brauchbar, um Schlafdauer und längerfristige Trends zu verfolgen, und genau das erkennen Ring und Band im Abgleich mit dem Schlaflabor gut. Wo sie auseinandergehen: Den Tiefschlaf-, REM- und Erholungswerten vertrauen viele, obwohl gerade die Phasenzuordnung der schwächste Teil der Messung ist und Tagesscores ohne veröffentlichte Validierung errechnet werden. Körperlich sind die Geräte harmlos; das reale Risiko ist, dass die Beschäftigung mit dem perfekten Schlaf selbst zur Belastung wird."
+ ],
+ "quellen": [
+  [
+   "Sleep, Health Care–Seeking Behaviors, and Perceptions Associated With the Use of Sleep Wearables in Canada: repräsentative Befragung von 1.200 Personen (Journal of Medical Internet Research, 2025)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12187025/"
+  ],
+  [
+   "Sleep Tracking: Health Advisor, Stressor, or Both? Doktorarbeit mit 38 Interviews und 324 Befragten (Universität Turku, 2026)",
+   "https://www.utupub.fi/bitstreams/d67062fa-01f5-4431-8318-0063d57589d5/download"
+  ],
+  [
+   "The sleep data looks way better than I feel: autoethnografische Studie mit einem Schlafring (Frontiers in Computer Science, 2024)",
+   "https://cronfa.swansea.ac.uk/Record/cronfa65923/Download/65923__29864__ff0be4f9a39144f3b73a58e20595247f.pdf"
+  ],
+  [
+   "AI Solutionism and Digital Self-Tracking with Wearables: Interviews mit Langzeitnutzern eines Schlafrings (arXiv, 2025)",
+   "https://arxiv.org/html/2505.15162v1"
+  ]
+ ]
+}
