@@ -1,0 +1,27 @@
+{
+ "id": "oura-whoop",
+ "absaetze": [
+  "Most users of rings and bands mainly describe paying more attention to their own sleep. In a representative survey of 1,200 Canadians from 2021, 231 used a sleep tracker; of these, just over 44 percent said the device had a positive effect on their sleep, and almost as many saw a positive effect on their stress. A doctoral thesis from the University of Turku, which analyzes 38 in-depth interviews with users of a sleep ring and a survey of 324 sleep tracker users, arrives at a similar picture: the devices sharpen awareness of sleep, give prompts and trigger changes in behavior. Particularly important to users is the feeling of deciding for themselves and understanding their own data.",
+  "The downside is psychological. The same thesis identifies eight stress factors, including the feeling of being monitored, unreliable values, the pursuit of perfect data and vague advice; according to the analysis, these directly increase health anxiety. A frequent point of friction is the gap between the measured value and how people feel. A researcher who documented her sleep with a ring for a month describes mornings with high scores on which she nevertheless did not feel refreshed, and contradictory app prompts that confused her. Interviews with long-term users show that some felt the data told them nothing new or contradicted their own assessment, and eventually turned away. In the Canadian survey, however, only just over four percent reported a negative effect on sleep or stress.",
+  "Almost half of the Canadian users, just over 48 percent, noticed no influence at all on their sleep. According to the reports, the benefit arises less from a single night than from patterns over weeks, and experienced users learn to read the scores alongside their own feeling rather than in place of it. In one interview study, some users believed their sleep had improved, although their device data remained the same over time. According to the Canadian analysis, people who are already anxious seem more susceptible: among users, higher anxiety was more strongly associated with shorter sleep than among non-users, which the authors interpret as a possible path into a fixation on perfect sleep.",
+  "Where experience and the study evidence agree: Users find the devices useful for tracking sleep duration and longer-term trends, and that is exactly what rings and bands detect well when compared with the sleep laboratory. Where they diverge: Many trust the deep sleep, REM and recovery scores, although stage classification in particular is the weakest part of the measurement and daily scores are calculated without published validation. Physically, the devices are harmless; the real risk is that preoccupation with perfect sleep itself becomes a burden."
+ ],
+ "quellen": [
+  [
+   "Sleep, Health Care–Seeking Behaviors, and Perceptions Associated With the Use of Sleep Wearables in Canada: representative survey of 1,200 people (Journal of Medical Internet Research, 2025)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12187025/"
+  ],
+  [
+   "Sleep Tracking: Health Advisor, Stressor, or Both? Doctoral thesis with 38 interviews and 324 respondents (University of Turku, 2026)",
+   "https://www.utupub.fi/bitstreams/d67062fa-01f5-4431-8318-0063d57589d5/download"
+  ],
+  [
+   "The sleep data looks way better than I feel: autoethnographic study with a sleep ring (Frontiers in Computer Science, 2024)",
+   "https://cronfa.swansea.ac.uk/Record/cronfa65923/Download/65923__29864__ff0be4f9a39144f3b73a58e20595247f.pdf"
+  ],
+  [
+   "AI Solutionism and Digital Self-Tracking with Wearables: interviews with long-term users of a sleep ring (arXiv, 2025)",
+   "https://arxiv.org/html/2505.15162v1"
+  ]
+ ]
+}

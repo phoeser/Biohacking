@@ -1,0 +1,31 @@
+{
+ "id": "blutwerte",
+ "absaetze": [
+  "People who have a broad blood panel done regularly mainly describe a sense of overview. In a Dutch survey of 1,345 people, 75 had at some point taken a health test on their own initiative, usually a check with blood values such as cholesterol and blood sugar; 42.7 percent of them afterwards named better insight into their health risks, 36 percent changed something in their lifestyle, and a good quarter felt reassured. In sports forums such as TrainerRoad and Slowtwitch, endurance athletes describe how annual or six-monthly values actually showed them something: in one case a hereditary iron overload that would probably otherwise have gone undetected, in another vitamin or mineral levels that were too low and could be addressed early. Regular testers see the greatest value in comparing results over the years and retesting after a change.",
+  "The downside is false alarms and uncertainty. In the same TrainerRoad thread, one participant reports raised liver values that turned out to be the result of a triathlon the day before, and several warn that tests without symptoms flag things that are not real and lead to unnecessary follow-up investigations. In a British interview study with 28 participants in the national cardiovascular health check, some felt worried after unexpected results or while waiting for follow-up tests, others did not understand what their cholesterol or risk score meant, and some at high risk still considered themselves healthy. In a Canadian survey of just over 2,000 people who viewed their lab results online, just under 14 percent reported noticeable worry, more so when it remained unclear whether a follow-up was needed. In the forums, some also complain that family doctors only pay attention to values outside the reference range and that cut-offs vary between laboratories.",
+  "Users judge whether measuring is worthwhile by whether a value had a clear consequence. In the TrainerRoad thread, of four participants with their own results, two described a genuine finding, one a false alarm and one an unexplained value. Several athletes stress that lab values do not improve performance unless there is a specific deficiency, and in the Dutch survey only 28 percent sought medical advice after the test, mostly for further investigation or reassurance. In the view of experienced testers, how much a blood panel achieves depends heavily on how well someone can interpret the results.",
+  "Where experience and the study evidence agree: the reported hits concern exactly the markers with clear consequences, such as iron levels, and the false alarms and chains of follow-up tests described correspond to what the reviews record as the downside of screening. Where they diverge: many users experience the annual blood test as a gain in control and security, whereas the randomized trials of general health checks found no reduction in mortality. Anyone who notices persistent fatigue, unintended weight loss, shortness of breath or blood in the stool needs a medical assessment, not a self-ordered panel."
+ ],
+ "quellen": [
+  [
+   "Direct-to-Consumer-Tests and the Patient-Doctor Relationship: survey of users, non-users and physicians in the Netherlands (Preventive Medicine, Epidemiology and Public Health, 2021)",
+   "https://researchopenworld.com/direct-to-consumer-tests-and-the-patient-doctor-relationship-a-survey-amongst-users-non-users-and-physicians/"
+  ],
+  [
+   "Experiences of patients and healthcare professionals of NHS cardiovascular health checks: interview study (Journal of Public Health, 2016)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5072162"
+  ],
+  [
+   "The Effects of Web-Based Patient Access to Laboratory Results in British Columbia: survey on understanding and worry (Journal of Medical Internet Research, 2015)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4705365"
+  ],
+  [
+   "Good idea to get blood work done occasionally? (TrainerRoad forum, 2020)",
+   "https://www.trainerroad.com/forum/t/good-idea-to-get-blood-work-done-occasionally/41615"
+  ],
+  [
+   "Online Blood Testing (Slowtwitch forum, 2019)",
+   "https://forum.slowtwitch.com/t/online-blood-testing/783193"
+  ]
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "id": "evening-routine",
+ "absaetze": [
+  "An evening ritual is widespread. In a survey of 2,005 adults by the American professional society for sleep medicine, showering or bathing was part of the pre-sleep routine for 39 percent, 30 percent switched off electronic devices, 29 percent read, just over a fifth drank tea or another non-alcoholic drink, and about as many meditated or did breathing exercises. In experience discussions, users describe fixed sequences of brushing their teeth, reading on a device without backlighting and a lamp that slowly dims like a sunset; others swear by audiobooks, podcasts or relaxation recordings. In the Mayo Clinic Connect patient forum, one member reports that sleep hygiene worked wonders for him, with fixed wake-up times and getting out of bed when lying awake making the biggest difference.",
+  "The downside lies less in side effects than in disappointment and pressure. In a collection of falling-asleep habits on MetaFilter, one person writes that breathing and mindfulness exercises never worked for her, another felt more stressed than sleepy from a mental word game, and another became unsure whether reading in bed was even in line with the rules, which worried her further. In the Mayo Clinic Connect forum, one member reports that despite consistently following the rule of going to bed only when tired, he still has sleep problems and depends on medication. People who sleep poorly despite a routine sometimes describe the evening routine as one more obligation rather than a relief.",
+  "Screens are the component where self-assessment is clearest: in another survey by the same professional society of 2,007 adults, 38 percent said that reading the news on a phone or tablet before sleep worsened their sleep, 46 percent among 18- to 24-year-olds, and 26 percent put screen time ahead of sufficient sleep. In an analysis of self-reports from more than 122,000 adults, people who used a screen daily in the hour before sleep went to bed on average about 19 minutes later, slept a few minutes less and more often reported poor sleep. Finally, several voices on MetaFilter describe that it was precisely accepting periods of wakefulness, without getting annoyed, that made falling asleep easier.",
+  "Where experience and the study evidence agree: Many experience screens in the evening as a sleep thief themselves, and the laboratory findings on light and the large surveys also show later bedtimes; those in the forum who report the greatest progress name elements of behavioral therapy such as fixed wake-up times, and this also performs considerably better in the studies than sleep hygiene alone. Where they diverge: Fixed sequences and an exact screen break of one hour are seen by many as the core of the ritual but have not been tested, and some individuals experience breathing exercises as ineffective, although they produce measurable acute relaxation. Dimming the lights, tea, a book and a warm shower are considered low-risk; in cardiovascular disease, low blood pressure or pregnancy, a warm bath should be agreed with a doctor, and persistent sleep problems call for medical evaluation."
+ ],
+ "quellen": [
+  [
+   "Sleep Prioritization Survey 2023: Bedtime Routines, survey of 2,005 adults (American Academy of Sleep Medicine, 2024)",
+   "https://aasm.org/wp-content/uploads/2024/01/sleep-prioritization-survey-2023-bedtime-routines.pdf"
+  ],
+  [
+   "Americans are doomscrolling at bedtime: survey of 2,007 adults (American Academy of Sleep Medicine, 2025)",
+   "https://aasm.org/americans-are-doomscrolling-at-bedtime-prioritizing-screen-time-over-sleep/"
+  ],
+  [
+   "Electronic Screen Use and Sleep Duration and Timing in Adults: self-reports from 122,058 adults (JAMA Network Open, 2025)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11950897/"
+  ],
+  [
+   "Lengthy how-I-get-to-sleep notes: collection of falling-asleep habits (MetaFilter, 2024)",
+   "https://metafilter.com/203295/Lengthy-how-I-get-to-sleep-notes"
+  ],
+  [
+   "How is your Sleep Hygiene? (Mayo Clinic Connect, patient forum, 2021)",
+   "https://connect.mayoclinic.org/comment/141506/replies/"
+  ]
+ ]
+}

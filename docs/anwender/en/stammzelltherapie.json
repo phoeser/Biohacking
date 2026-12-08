@@ -1,0 +1,23 @@
+{
+ "id": "stammzelltherapie",
+ "absaetze": [
+  "According to the available surveys, people who have cells injected mostly do so because of musculoskeletal complaints. In an anonymous online survey of 181 treated people from the US and Canada, conducted in 2023 and published in 2024 in F1000Research, 47 percent were treated for a sports injury, 37 percent for osteoarthritis and 12 percent for cosmetic concerns; just under 14 percent had received mesenchymal stem cells, the others their own fat tissue, connective tissue cells, autologous serum or platelet concentrate. As their reason, 41 percent cited a recommendation from a practitioner, 32 percent unsuccessful prior treatments, and 15 percent that it was the only option. 78 percent of respondents would recommend the treatment. The picture is similar in an analysis of the consultation service of a large American clinic: of 13 people seeking advice who had already undergone an unproven cell treatment, 7 described mostly good experiences.",
+  "The downside is clear in the same survey: 40 percent reported side effects, without their nature being recorded. In the clinic analysis, 3 of the 13 previously treated people described a mixed result and 3 a mostly poor one. The state of informed consent is striking. 87 percent said that possible side effects had been discussed with them, 4 percent said they had not, and 9 percent did not remember. As evidence for the treatment, respondents mainly cited the clinical experience of the practitioners (28 percent), specialist literature (25 percent) and reports from other patients (22 percent), and randomized trials only 15 percent. 86 percent said it would change their assessment if they knew that the treatment had not gone through trials and approval. 93 percent paid for the treatment, 44 percent of those paying entirely out of their own pocket; of those who believed they were part of a study, 91 percent paid to participate.",
+  "On the course over time, there is almost nothing in either analysis, and that is a finding in itself: what was recorded was satisfaction, not measured improvement. What those reporting base their judgment on remains open. What can be seen is the concerns for which people seek treatment: in the clinic analysis, the inquiries were predominantly about osteoarthritis, 82 percent at the second site, plus heart failure, COPD, disc degeneration and Parkinson's disease, that is, complaints for which the usual treatments have been exhausted. Providers in California, Arizona and Florida were the main destinations, and abroad most often Mexico. The authors of the survey stress that their sample was recruited through social networks and is not representative.",
+  "Where experience and the study evidence agree: That treated people with knee and sports complaints are mostly satisfied fits studies in which cell injections relieved pain. Where they diverge: In the largest study, the relief was no better than with cortisone, and compared with placebo the context effect explains most of it; for use against aging in healthy people there is no controlled study. Those reporting rely mainly on experiential knowledge and other people's stories, and the documented serious harms, up to blindness, hardly appear in such surveys, because side effects are not systematically recorded there. In Germany, processed stem cell preparations are as a rule considered advanced therapy medicinal products and may only be used as an approved medicine, in an authorized clinical trial or under the hospital exemption; commercial offers often work with untested preparations."
+ ],
+ "quellen": [
+  [
+   "Patient experiences and perceptions of autologous cell-based therapies: survey of 181 treated people (F1000Research, 2024)",
+   "https://f1000research.com/articles/12-1165/v2"
+  ],
+  [
+   "Challenging misinformation and engaging patients: characterizing a regenerative medicine consult service (PMC, 2020)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7466910"
+  ],
+  [
+   "What do patients who go to stem cell clinics really think of their experiences? Commentary on the survey (ipscell.com, 2024)",
+   "https://ipscell.com/?p=26648"
+  ]
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "mikronaehrstoff-konzentrate",
+ "absaetze": [
+  "There are no dedicated systematic analyses of user reports on the liquid concentrates themselves; the available surveys concern multivitamins in general, whose vitamin content the concentrates essentially share. There the picture is clear: those who take them mostly feel good about it. In a manufacturer-funded online survey of 400 regular multivitamin users aged 35 to 60 in Taiwan, 67 percent said their immune defenses had improved, 59 percent felt more productive in everyday life, and just under 58 percent felt they woke up more refreshed. Three quarters were satisfied, and 79 percent wanted to buy again. In Germany too, according to the BfR Consumer Monitor of the German Federal Institute for Risk Assessment, about half of the people who take vitamins as supplements see a high health benefit in them, compared with only about one in ten among non-users.",
+  "The downside shows less in complaints than in the question of what lies behind the good feeling. The surveys did not record side effects; in the Taiwanese survey, despite regular use, 35 percent described themselves as tired and just under 29 percent as exhausted. An analysis of the US national health survey with 21,603 adults found that the 4,933 multivitamin users rated their health as good to excellent more often, 88 versus 85 percent, but did not differ from non-users in chronic diseases, need for help in daily life or psychological distress. The authors consider positive expectations or a self-selection of people who are health-conscious anyway to be the obvious explanation. On the subject of overdosing, users are more relaxed: 42 percent of them considered the risk high, compared with 59 percent of non-users.",
+  "The analyses hardly record when the good impression sets in; the Taiwanese survey included only people who had been taking the product regularly for at least three months and did not ask about timing. What users base the benefit on usually remains general. In the large US nutrition survey with 11,956 adults, 45 percent gave improving their overall health as a reason and 33 percent maintaining it; only 23 percent of products were taken on medical advice. The users also smoked less, exercised more and rated their health as better anyway, which makes it difficult to attribute the well-being to the product. None of these surveys distinguishes between juice concentrate and tablet.",
+  "Where experience and the study evidence agree: that users do not differ clinically from non-users in surveys fits with the large randomized trial that missed its primary endpoint and with the cohort data showing no survival advantage. Where they diverge: many users feel more energy and better immune defenses, whereas controlled studies show only small effects, for example on memory, and demonstrate neither protection against cancer or cardiovascular disease nor any superiority of the concentrates over other multivitamins. Anyone taking coumarin-type anticoagulants clears their use with a doctor because of the vitamin K content. Micronutrient concentrates are food supplements, not medicines."
+ ],
+ "quellen": [
+  [
+   "Self-reported health without clinically measurable benefits among adult users of multivitamin and multimineral supplements: analysis of 21,603 adults (BMJ Open, 2020)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7643504"
+  ],
+  [
+   "The role of multivitamin and mineral supplements in supporting health and well-being: manufacturer-funded survey of 400 users in Taiwan (Journal of Health, Population and Nutrition, 2025)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12729314"
+  ],
+  [
+   "Why US adults use dietary supplements: reasons given by 11,956 adults (JAMA Internal Medicine, 2013)",
+   "https://pubmed.ncbi.nlm.nih.gov/23381623/"
+  ],
+  [
+   "Pills and powders: BfR Consumer Monitor Special on vitamins as food supplements (German Federal Institute for Risk Assessment, 2022)",
+   "https://www.bfr.bund.de/presseinformation/pillen-und-pulver-rund-ein-drittel-der-bevoelkerung-nimmt-jede-woche-vitamine-ueber-nahrungsergaenzungsmittel-ein/"
+  ]
+ ]
+}

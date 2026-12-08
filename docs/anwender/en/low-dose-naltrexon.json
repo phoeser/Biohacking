@@ -1,0 +1,27 @@
+{
+ "id": "low-dose-naltrexon",
+ "absaetze": [
+  "For low-dose naltrexone, there are now several analyses in which patients themselves state whether it helps them. In a Canadian pain practice that evaluated prescriptions for 93 patients over almost three years, 53.8 percent reported some benefit, most often less pain, second most often less exhaustion, and in isolated cases also clearer thinking. In an analysis of patient records from a large US clinic over 14 years, mostly in fibromyalgia, 65 percent of those for whom feedback was available reported an improvement in their pain. In long COVID, the self-rated symptom score improved in 32 of 59 patients treated at a US clinic, and in a small Irish study in which LDN was combined with NAD patches, reported exhaustion fell markedly.",
+  "According to these reports, however, it is not a sure thing. In the Canadian practice, around half reported side effects, mostly mild and temporary: nausea, tiredness, vivid dreams and sleep disturbances. In the US clinic, it was 11 percent, mainly nausea, headache and restlessness. In the long COVID clinic, the symptom score worsened in almost a third. Discontinuation is common: in the Canadian analysis, 21 patients stopped because it did not work and 25 because of side effects; in the US clinic, 37 percent ended treatment, on average after about half a year.",
+  "There is little hard data on the time frame. In the long COVID study with NAD patches, questionnaire scores improved after just two weeks and continued to improve until week twelve, and side effects occurred mainly in the first weeks. The 14-year analysis shows that many persevere for several months before judging. Patients almost always judge success by their own perception of pain, exhaustion and ability to cope with everyday life. None of these analyses has a control group, and feedback is missing for many patients, so it remains open how much of this is due to expectation or natural improvement.",
+  "Where experience and the study evidence agree: the good tolerability, with mainly vivid dreams and nausea, appears in the practice analyses as well as in the controlled studies, and there too a small average effect on pain was seen in fibromyalgia. Where they diverge: around half to two thirds of patients in the practice data report a benefit, while the two largest placebo-controlled fibromyalgia trials found no difference from placebo for pain, and a randomized trial for long COVID is still lacking. In Germany, naltrexone is prescription-only; the low dose is not available as a ready-made medicinal product and is prepared as a compounded medicine on a doctor's prescription."
+ ],
+ "quellen": [
+  [
+   "Real-world effectiveness and tolerability of low-dose naltrexone, analysis of 93 pain patients (Journal of Pain Research, 2025)",
+   "https://www.dovepress.com/real-world-effectiveness-and-tolerability-of-low-dose-naltrexone-to-tr-peer-reviewed-fulltext-article-JPR"
+  ],
+  [
+   "Low-dose naltrexone in fibromyalgia and chronic pain: 14-year chart review at a US clinic (Biomedicines, 2023)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10135963"
+  ],
+  [
+   "Low-dose naltrexone in long COVID: retrospective analysis with patient questionnaires (International Immunopharmacology, 2023)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11028858"
+  ],
+  [
+   "Low-dose naltrexone and NAD+ for persistent fatigue after COVID-19 (Brain, Behavior, & Immunity – Health, 2024)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10862402/"
+  ]
+ ]
+}

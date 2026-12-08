@@ -1,0 +1,27 @@
+{
+ "id": "hrv-tracking",
+ "absaetze": [
+  "People who measure their HRV regularly describe above all confirmation and curiosity. In an interview study with 17 regular exercisers who had been using a fitness ring or a sensor band for at least three months, many looked at their recovery score in the morning, and some compared it with their own notes on sleep and caffeine, for example. Many perceived the number as confirmation of their habits, as a safeguard against overdoing it and as a prompt for self-experiments, such as a month without alcohol, caffeine and sugar, after which sleep looked better. In endurance forums such as Slowtwitch and the TrainerRoad forum, several athletes name a very concrete benefit: their HRV dropped markedly before a cold or flu, before they noticed anything themselves.",
+  "The downside is predominantly psychological. In the interview study, participants described a low morning value dampening their mood for the whole day, feeling like a failure below a round threshold, or having a guilty conscience about leaving a good value unused; one switched to no longer checking right after getting up. In the forums, by contrast, skepticism about the informative value prevails: in a Slowtwitch thread with eleven participants, just under half ignored the values or considered them of little significance, and one spoke of a random number generator. Several describe HRV even rising after hard or long sessions, with the app then recommending hard training.",
+  "According to the reports, the number only becomes useful over several days. In the TrainerRoad forum, five of eight posters said they used HRV at most as a trend or check value, not as a training plan, and one stressed that a single low value says little, only several days in a row do. It is often said that the measurement merely confirms what one already feels. As practical hurdles, runners in the RunningAhead forum name the daily morning measurement with children and pets in the house; several athletes swear by the chest strap, others by the watch's overnight averages. One participant in the TrainerRoad discussion stopped altogether after a few years because the effort was not worth the benefit to him.",
+  "Where experience and the study evidence agree: forum posters and studies alike say that only an average over several days is of any use and that guided training mainly prevents hard sessions on bad days rather than making people faster. The dispute over chest strap versus wrist also reflects the known measurement errors of watches. Where they diverge: many users expect a daily verdict from the number that, according to the studies, a single morning value cannot support, and the cold warnings are individual reports, as there is no study on infection rates. HRV is not a diagnostic tool: anyone who notices an irregular pulse, palpitations, shortness of breath or chest pain should have it checked by a doctor rather than relying on the app."
+ ],
+ "quellen": [
+  [
+   "How regular exercisers deal with the recovery scores of their wearables: interview study with 17 users (Research Square, preprint 2025; published in a Springer journal in 2026)",
+   "https://www.researchsquare.com/article/rs-6255460/v1"
+  ],
+  [
+   "Adjusting the training plan based on recovery metrics such as HRV? Discussion with eleven triathletes (Slowtwitch forum, 2023)",
+   "https://forum.slowtwitch.com/t/adjusting-training-plan-based-on-recovery-metrics-hrv-training-readiness-recovery-time-etc/827209"
+  ],
+  [
+   "HRV in mid-2026, still important? Discussion with eight endurance athletes (TrainerRoad forum, 2026)",
+   "https://www.trainerroad.com/forum/t/hrv-in-mid-2026-still-a-big-deal/114320"
+  ],
+  [
+   "Experiences with HRV-guided training (RunningAhead forum, undated)",
+   "https://www.runningahead.com/forums/topic/70d61840ef814bcbb631691b33f98f62"
+  ]
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": "schlaf-temperatur",
+ "absaetze": [
+  "A cool bedroom has many supporters in everyday forums. In a Mumsnet thread from December 2025, prompted by the question of whether 14 °C in the bedroom is too cold, just over half of the 23 participants on the first page cope well with 14 °C or less or explicitly prefer it cool; some sleep at 10 to 14 °C. Several describe falling asleep less easily in warmer rooms, overheating under the duvet or waking up with a blocked nose and a headache, and some find hotel rooms stuffy after just one night. In a smaller thread of a self-help forum on sleep problems from 2015, the person asking slept better after turning off the heating, opening the window a crack and dressing warmly in a T-shirt and socks, though not perfectly.",
+  "The dissenting voices are clear. Around a third in the Mumsnet thread find 14 °C too cold and want 15 to 22 °C; they mention a cold nose that makes them sneeze, cold hands and a cold face, and one person is woken by cold air. Those with a baby in the house keep the room warmer. In the self-help forum, the person asking initially describes a cold forehead and temples as the suspected reason for restless sleep, and another person is bothered by a draft along the wall next to the bed. The clearest evidence is a Japanese questionnaire survey from 2021 with 2,193 participants analyzed: two thirds stated that they felt cold in the bedroom at least sometimes, and the more often this was the case, the worse their self-rated sleep quality; those who always felt cold were on average above the threshold for poor sleep. Just over four fifths also reported a dry nose or dry throat in the bedroom.",
+  "The reports hardly mention a time frame; the effect is described for the night itself. What users judge it by is falling asleep and whether they wake up overheated or freezing. What stands out is how strongly bedding and clothing shape the experience: several who sleep cool point to a warm duvet, the self-help forum recommends a nightcap, socks and a down duvet, the Mumsnet thread an electric blanket, and one person can only sleep with a heavy duvet even in summer. A number that suits everyone does not emerge from the reports; the comfort values mentioned range from about 10 to 22 °C.",
+  "Where experience and the study evidence agree: The most common complaint about rooms that are too warm fits the research, according to which it is mainly heat that increases wake time and reduces deep and REM sleep, and the importance of bedding matches the finding that cold under everyday conditions with bedding does not change sleep stages. Where they diverge: Many forum participants swear by values well below 16 °C, whereas the only study with measurements in real bedrooms found the most efficient sleep between 20 and 25 °C, and the Japanese survey links frequently feeling cold with poorer sleep. The WHO names 18 °C as a safe indoor temperature during the cold season; older people, children and the chronically ill may need more warmth, and in circulatory disorders such as Raynaud's syndrome more bedding is the better answer than a colder room."
+ ],
+ "quellen": [
+  [
+   "Is 14 degrees in the bedroom cold? Forum discussion (Mumsnet, 2025)",
+   "https://www.mumsnet.com/talk/_chat/5466801-is-14-degrees-in-the-bedroom-cold"
+  ],
+  [
+   "Bedroom temperature: discussion in the sleep issues section (MySupportForums, 2015)",
+   "https://mysupportforums.org/sleep-issues-and-dream-interpretation/395939-bedroom-temperature.html"
+  ],
+  [
+   "Perception of feeling cold in the bedroom and sleep quality: questionnaire survey with 2,193 participants (Nagoya Journal of Medical Science, 2021)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8648527"
+  ]
+ ]
+}

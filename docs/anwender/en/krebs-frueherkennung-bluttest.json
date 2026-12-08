@@ -1,0 +1,27 @@
+{
+ "id": "krebs-frueherkennung-bluttest",
+ "absaetze": [
+  "The largest evaluation of experiences with a multi-cancer blood test comes from the US PATHFINDER study with just over 6,600 adults aged 50 and over. Of 5,920 respondents, 97 percent were satisfied with the test, almost half even extremely satisfied, and just over 95 percent intended to follow future screening recommendations. Even those who received a cancer signal in the British NHS study often describe positive things in interviews: many were impressed by how quickly the diagnostic workup got under way, valued having a fixed contact number and felt well prepared for familiar examinations.",
+  "The downside concerns almost exclusively people with an abnormal result. In PATHFINDER, they reported considerably more distress and uncertainty than those with unremarkable results; after a false alarm, 82 percent were still satisfied, 28 of 34. In the interviews with 41 participants in the NHS study, most initially describe shock, because they felt healthy. The waiting was particularly stressful, especially for those in whom nothing was found in the end: weeks sometimes passed between examinations, and one person waited around twelve weeks for the final all-clear. Some felt left in limbo when incidental findings or a scheduled follow-up did not bring a clear end, others felt left alone after discharge, and some had to chase appointments and results themselves.",
+  "According to the measurements in PATHFINDER, anxiety rises when a cancer signal is communicated and is close to the baseline value again after one year. According to the interviews, how much someone worried was closely tied to their own expectations: if the predicted organ matched their family history or symptoms, the signal made sense to those affected; if the organ had already been removed or a screening had just been unremarkable, it remained a puzzle. Those discharged without a finding were mostly relieved, but some were left with the question of where the signal came from and what it means for their future risk. According to the authors, the interviewees were also not representative.",
+  "Where experience and the study evidence agree: the blood draw itself plays no role in the reports, and the fact that distress arises mainly after a positive result and then subsides again matches the safety data. Where they diverge: the very high satisfaction stands alongside a large randomized trial that missed its primary goal, fewer cancers at late stages, and alongside a detection rate of about three in ten cancers, so the reassurance after an unremarkable result cannot be derived from the data. The test has so far not been approved by the US Food and Drug Administration (FDA), no country has included it in a national screening program, and it does not replace established early detection."
+ ],
+ "quellen": [
+  [
+   "Evaluation of anxiety, distress, and satisfaction with a multi-cancer early detection test: survey in the PATHFINDER study (ESMO Congress, 2022)",
+   "https://oncologypro.esmo.org/meeting-resources/esmo-congress-2022/evaluation-of-anxiety-distress-and-satisfaction-with-a-multi-cancer-early-detection-test"
+  ],
+  [
+   "Multicancer Early Detection Test Showed Clinical Benefit, Minimal Distress: report on the PATHFINDER analysis (CancerNetwork, 2025)",
+   "https://www.cancernetwork.com/view/multicancer-early-detection-test-showed-clinical-benefit-minimal-distress"
+  ],
+  [
+   "Experiences of diagnostic follow-up after a multi-cancer blood test: interviews with 41 participants in the NHS study (eClinicalMedicine, 2026)",
+   "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12818057/"
+  ],
+  [
+   "How expectations shape the response to a cancer signal: interviews with 41 participants in the NHS study (British Journal of Cancer, 2025)",
+   "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12603331/"
+  ]
+ ]
+}

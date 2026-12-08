@@ -1,0 +1,23 @@
+{
+ "id": "cgm-tracking",
+ "absaetze": [
+  "According to the available surveys, people without diabetes who wear a glucose sensor value above all the immediate view of their own values. In a study of 30 metabolically healthy adults who wore a sensor for one week, 93 percent considered it easy to use and useful; the benefit participants named most often was seeing their glucose in real time. A survey of 56 adults with and without diabetes who did not inject insulin and had used a CGM in the past year paints a similar picture: 89 percent reported that the curves had led them to change their diet or their physical activity for the better.",
+  "The downside lies less in the body than in the mind. In the same survey, 68 percent said that seeing high values made them afraid of type 2 diabetes, and the burden caused by the device varied greatly from person to person; younger participants and people with obesity reported more of it, and those who reported more eating disorder symptoms suffered more from the visible sensor. In the Diabetes UK forum, members who themselves depend on a CGM voiced concern that healthy people might change their diet in harmful ways just to \"correct\" their curve; some considered buying one for sport and out of curiosity to be of little value. In the study of 30 healthy people, the sensors of three participants came off early because the adhesive weakened.",
+  "The enthusiasm also has limits in the data. Although almost all the healthy participants found the sensor useful, only just under two thirds found it motivating, and the same number would recommend it. The authors attribute this to the participants simply not being able to interpret their values. Only 40 percent of those asked about it wanted to use such a device privately later on; for a version without a needle it would have been 80 percent. In the diabetes forum, it was said that the sensors show trends reasonably well but can read too high or too low for individual values. Anyone who measures for a week or two therefore mainly sees patterns over time, and the forum members also stress that glucose in healthy people never stays rigidly within one range.",
+  "Where experience and the study evidence agree: That a sensor encourages more physical activity after eating and more conscious eating fits the studies in which activity after a meal is the only measure with a measured effect on the curve, and the complaints about inaccurate individual values correspond to the documented overestimation compared with the finger prick. Where they diverge: Many users experience the curves as personal instructions for action, but in healthy people neither a benefit from avoiding glucose spikes has been shown nor is the response to the same meal reliably reproducible, and the surveys are small and self-selected. The real physical risk is skin reactions to the adhesive; people with a contact allergy to acrylates or with an eating disorder are better off not measuring."
+ ],
+ "quellen": [
+  [
+   "Acceptability of Continuous Glucose Monitoring in Free-Living Healthy Individuals: survey of 30 metabolically healthy adults (JMIR mHealth and uHealth, 2018)",
+   "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6231900/"
+  ],
+  [
+   "Understanding the benefits and psychological burdens of using continuous glucose monitoring for lifestyle change: survey of 56 adults with and without diabetes (Obesity Research and Clinical Practice, 2025; University of Arizona)",
+   "https://experts.arizona.edu/en/publications/understanding-the-benefits-and-psychological-burdens-of-using-con/"
+  ],
+  [
+   "Quick Survey! – discussion of CGM use by people without diabetes (Diabetes UK Forum, 2025)",
+   "https://forum.diabetes.org.uk/boards/goto/post?id=1424200"
+  ]
+ ]
+}

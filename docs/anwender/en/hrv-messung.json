@@ -1,0 +1,27 @@
+{
+ "id": "hrv-messung",
+ "absaetze": [
+  "According to the published surveys, people who track their heart rate variability with a fitness ring or wristband use it mainly as a steering aid. In a qualitative interview study of 17 regular exercisers who had worn such devices for at least three months, participants described adjusting their training on the basis of the morning recovery score, for example replacing a long run with easy cycling on a weak day instead of skipping training altogether. Good scores confirmed their feeling of being on the right track and motivated them. Many also changed their daily lives: less alcohol, because they saw its trace in the scores, no coffee in the afternoon, fixed bedtimes, cooler bedrooms and more recovery rituals.",
+  "The downside lies in interpretation. The same participants described how a low score already shapes their expectations for the day’s training and how some find it hard to actually ease off on days with a low score. In a Belgian interview study of 19 adults, users of wearables reported that unusual or incorrect readings triggered worries about their own health, that inaccurate data undermined their trust in the device and that constant measuring can tip over into fixation; some wished for professionals to help them interpret the data.",
+  "Most often, users describe the score and how they feel not matching: sometimes they feel exhausted despite a good number, for instance after a nightmare, and sometimes fit despite a bad one. In their experience, the devices capture physical but not mental fatigue and overlook strength training. A three-month study of 39 wearers of a wristband who reported their well-being daily found exactly this systematically: nighttime HRV and self-reported well-being largely failed to line up. Over time, many interviewees shifted their focus from the number to their own judgment and used the score as one signal among several; in doing so, they described feeling less guilty on rest days.",
+  "Where experience and the study evidence agree: That one’s own trend is more meaningful than a single number, and that the nighttime value is useful above all because of consistent measurement conditions, corresponds to the state of knowledge; the feeling that score and well-being diverge is also supported by measurement studies in which HRV reflected only a small part of perceived stress. Where they diverge: Many users treat the recovery score as a decision aid for training, but what has been validated is mainly the measurement, not the decision, and displayed stress scores are often based on mere manufacturer conventions. The measurement itself is risk-free, but the number is not a diagnosis; anyone who notices an irregular pulse, palpitations, shortness of breath or chest pain should have it checked by a doctor."
+ ],
+ "quellen": [
+  [
+   "Exploring Regular Exercisers' Experiences with Readiness/Recovery Scores Produced by Wearable Devices: interviews with 17 users (Research Square, preprint, 2024)",
+   "https://researchsquare.com/article/rs-3888994/v1"
+  ],
+  [
+   "Exploring digital health: interviews with 19 adults on health apps and wearables (International Journal of Qualitative Studies on Health and Well-being, 2024)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11703456/"
+  ],
+  [
+   "Disconnection Between Self-Reported Wellbeing and Heart Rate Variability from Wearables: 39 participants over three months (Sensors, 2026)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12944331"
+  ],
+  [
+   "Alignment Between Heart Rate Variability From Fitness Trackers and Perceived Stress: 657 participants (JMIR Human Factors, 2022)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9389384"
+  ]
+ ]
+}

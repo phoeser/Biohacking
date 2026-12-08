@@ -1,0 +1,31 @@
+{
+ "id": "aspirin-praevention",
+ "absaetze": [
+  "For preventive aspirin use, there are fewer experience reports in the narrow sense than large surveys on who takes it and why. The picture from these surveys is clear: in the 2017 US National Health Interview Survey (NHIS), 23.4 percent of people over 40 without heart disease said they took low-dose aspirin daily, and among those over 70 it was almost half. In the University of Michigan's national poll of 2,657 people aged 50 to 80 from 2023, one in seven took aspirin regularly without ever having had a cardiovascular disease. The motives are clear: 82 percent of this group want to prevent a first heart attack or stroke, and among all regular users, 97 percent believe it protects against heart attack, many also that it protects against colorectal cancer or dementia. In patient forums such as Mayo Clinic Connect, members describe taking it for decades without problems, often because their family doctor once recommended it.",
+  "The downside that shows up in the reports is bleeding and the stomach. In the forum discussions, which also include people who have had cardiac events, members describe bleeding more easily and bruising more quickly; others report stomach ulcers, a gastroscopy showing mucosal damage after long-term use, or an intestinal bleed with a hospital stay, after which it was unclear whether they should continue. A recurring theme is uncertainty, because specialists give different advice: one recommends continuing, another questions the use. In the Michigan poll, almost one in three regular users did not know that aspirin increases the risk of bleeding, and only 17 percent of those without heart disease considered it possible that the risks outweigh the benefits.",
+  "A preventive benefit is by nature not something users can feel; they judge it by the expectation that nothing will happen. What they actually notice about taking it are rather the side effects, for example before surgery, when they have to pause aspirin on medical instructions. It is striking how often the decision is not accompanied by a doctor: in the NHIS survey, just over 22 percent of those taking it for prevention did so on their own initiative, and in the Michigan poll a third of those who had started on their own or on the advice of family and friends had never talked to a doctor about it. An older US survey of 2,509 adults from 2012 found that a conversation with a doctor was the strongest reason for regular use.",
+  "Where experience and the study evidence agree: The bleeding, easier bruising and stomach problems that users describe are exactly the harm that ASPREE measured as its only clear effect, with around 38 percent more major bleeding. Where they diverge: Almost all those taking it for prevention expect protection against heart attack, stroke, colorectal cancer or dementia, while ASPREE found no gain on the primary endpoint in healthy people aged 70 and over, and a slightly higher all-cause mortality. Aspirin is approved for secondary prevention after a heart attack or stroke; for prevention in healthy people, guidelines largely advise against it; anyone already taking it does not stop on their own but discusses it with a doctor."
+ ],
+ "quellen": [
+  [
+   "Aspirin use among older adults: National Poll on Healthy Aging, 2,657 respondents (University of Michigan, 2024)",
+   "https://ihpi.umich.edu/national-poll-healthy-aging/national-findings/aspirin-use-among-older-adults"
+  ],
+  [
+   "Prevalence of Aspirin Use for Primary Prevention: analysis of the 2017 National Health Interview Survey, 14,328 respondents (Annals of Internal Medicine, 2019)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7251544"
+  ],
+  [
+   "Aspirin use among adults in the U.S.: results of a national survey, 2,509 respondents (PubMed, 2015)",
+   "https://pubmed.ncbi.nlm.nih.gov/25891049/"
+  ],
+  [
+   "An aspirin a day? Discussion in a patient forum (Mayo Clinic Connect, 2024)",
+   "https://connect.mayoclinic.org/comment/1075555"
+  ],
+  [
+   "Decisions about 81 Aspirin and Bleeding: discussion in a patient forum (Mayo Clinic Connect, as of 2026)",
+   "https://connect.mayoclinic.org/discussion/decisions-about-81-aspirin-and-bleeding"
+  ]
+ ]
+}

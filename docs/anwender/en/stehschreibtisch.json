@@ -1,0 +1,23 @@
+{
+ "id": "stehschreibtisch",
+ "absaetze": [
+  "Those who use a standing desk regularly describe it mostly positively. In an online survey of 1,098 office workers at a European organization where such desks have existed since 1999, 91 percent of daily users considered the desk good for their health, just under 84 percent felt it relieved acute complaints such as lower back pain, and 55 percent felt more energetic with it. By their own account, daily users sat for around 9.3 hours per working day, non-users around 11.1. In group interviews at an Australian government agency three months after the desks were introduced, employees spoke of less back pain, more energy, more alertness, for example when working through emails, and of moving more overall.",
+  "The downside shows mainly among those who hardly use the desk. In the large survey, around a third practically never stood, and of these non-users just over three quarters found standing physically uncomfortable; even among daily users, 36 percent said so. As reasons for sitting down again, respondents named tiredness, physical complaints and switching to another task. At the Australian agency, employees were bothered by desks that could only be adjusted laboriously by hand or did not go high enough, by cables and by a lack of instruction; some found it harder to concentrate while standing, and one person with pre-existing complaints had back and leg pain. In a wellness program at a Californian energy utility with over 10,000 employees, desk users mentioned sore muscles, muscle fatigue and eye strain.",
+  "According to the reports, habit matters more than the desk. Even among daily users, almost half said they often forgot to raise it, and among occasional users it was 88 percent; most stood once or twice a day, usually for a quarter to half an hour. Those who switch regularly judge the benefit by well-being and their back, not by calories. In the Australian group, the share of sitting at work fell from 85 to 60 percent after three months. The authors of the large survey themselves point out that satisfied users are more likely to respond and that cause and effect cannot be separated in a cross-sectional survey.",
+  "Where experience and the study evidence agree: the reports of less sitting time, more energy and somewhat less fatigue fit the randomized desk trials, and the complaints about tiredness and discomfort with prolonged standing fit the finding that standing for long periods at a stretch promotes back pain and, above around two hours a day, venous disorders. Where they diverge: many users expect the desk to lower their disease risk, whereas the studies show no heart protection from standing itself; the benefit lies in replacing sitting time, and there are no counted heart attacks from the desk trials. Anyone who has varicose veins or gets dizzy on standing up should discuss prolonged standing with a doctor."
+ ],
+ "quellen": [
+  [
+   "Long-Term Access to Sit-Stand Workstations in a Large Office Population: survey of 1,098 office workers (International Journal of Environmental Research and Public Health, 2018)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6165205"
+  ],
+  [
+   "Thinking on your feet: qualitative evaluation of sit-stand desks at an Australian government agency (BMC Public Health, 2013)",
+   "https://bmcpublichealth.biomedcentral.com/track/pdf/10.1186/1471-2458-13-365"
+  ],
+  [
+   "Do standing desks provide more than just health benefits? Evaluation among over 10,000 employees (CORDIS, European Commission, 2026)",
+   "https://cordis.europa.eu/article/id/468852-do-standing-desks-provide-more-than-just-health-benefits"
+  ]
+ ]
+}

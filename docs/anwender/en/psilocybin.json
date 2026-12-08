@@ -1,0 +1,31 @@
+{
+ "id": "psilocybin",
+ "absaetze": [
+  "For psilocybin there are unusually large analyses of user reports, and they paint two pictures, depending on whether very small or large amounts are involved. For the very small amounts, microdosing, a survey of 278 users published in the Harm Reduction Journal in 2019 asked openly about benefits and difficulties: the most frequently named were improved mood with 26.6 percent of all coded benefit statements, better focus with 14.8 percent, creativity with 12.9 percent and more energy with 10.5 percent. An app-based survey with 8,703 participants, published in Scientific Reports in 2021 and relating to psilocybin in 85 percent of cases, shows the same pattern of motives: among respondents with mental health complaints, 87 percent wanted to improve their mood and 78 percent to reduce anxiety. In a representative US survey with 4,253 participants (Addiction, 2026), those microdosing named health clearly more often and pleasure less often as a reason, and in an international survey of 1,102 people microdosing (Psychopharmacology, 2020), 44 percent said their mental health had become markedly better.",
+  "The same analyses also record the downside. In the 2019 survey, the most common difficulty was illegality with 29.5 percent, followed by physical discomfort with 18 percent; added to this were declines in focus, energy and mood as well as increasing anxiety, each in the range of 7 to 9 percent. With large amounts the balance is heavier. A survey of 1,993 people published in the Journal of Psychopharmacology in 2016, asking specifically about their most difficult experience with psilocybin mushrooms, reports: 39 percent counted it among the five most distressing experiences of their lives, and 11 percent as the most distressing of all. Among the 1,339 respondents whose experience lay at least a year in the past, 24 percent reported mental health complaints lasting at least a week, around 10 percent for twelve months and longer, and 7.6 percent sought professional help because of it. 11 percent said they had put themselves or others at risk of physical harm. This group was expressly selected for difficult experiences; the figures say nothing about how often this occurs.",
+  "The two worlds also differ in the time frame. The difficult experiences lasted an hour or less in 31 percent of cases and two hours or longer in 40 percent, with longer duration going along with less sense of meaning. It is notable that 34 percent counted the same experience among the five most meaningful of their lives, that 84 percent claim to have benefited from the distressing parts and that 76 percent reported greater well-being. With microdosing, users judge the effect by mood, attention and drive over the course of the day. The app-based survey found lower scores for anxiety, depression and stress among those microdosing who had mental health complaints, for depression around two points on average – a small difference that says nothing about the cause.",
+  "Where experience and the study evidence agree: that a supervised large single dose does something for depression and is often experienced as meaningful fits the study findings, as does the fact that the risks are not harmless – distressing courses and suicidal thoughts also occurred in the clinical trials. Where they diverge: the broad microdosing reports stand against the blinded studies, in which the microdose did no better than the empty capsule, and in each case the respondents knew what they had taken. Conversely, the reports show complaints persisting for at least a week in a quarter of those with a severe experience – without the participant selection and the supervision that are part of studies. In Germany, psilocybin is a controlled substance under Schedule 1 of the Narcotics Act, not legally marketable and not prescribable; the hardship program in place at two centers since July 2025 is an exception in individual cases, not an approval."
+ ],
+ "quellen": [
+  [
+   "Benefits and challenges of psychedelic microdosing: an empirical codebook (Harm Reduction Journal, 2019)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6617883/"
+  ],
+  [
+   "Adults who microdose psychedelics report health-related motivations and lower levels of anxiety and depression (Scientific Reports, 2021)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8602275/"
+  ],
+  [
+   "Perceived outcomes of psychedelic microdosing as self-managed therapy (Psychopharmacology, 2020)",
+   "https://pubmed.ncbi.nlm.nih.gov/32043165/"
+  ],
+  [
+   "Survey of challenging experiences after taking psilocybin mushrooms (Journal of Psychopharmacology, 2016)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5551678"
+  ],
+  [
+   "Psilocybin microdosing in the United States: findings from a representative survey (RAND/Addiction, 2026)",
+   "https://www.rand.org/pubs/external_publications/EP71229.html"
+  ]
+ ]
+}
