@@ -1,0 +1,31 @@
+{
+ "id": "hbot",
+ "absaetze": [
+  "Most of the systematically collected experience with hyperbaric oxygen therapy currently comes from people with long COVID, not from healthy longevity users. In a Dutch registry of 232 long COVID patients from six pressure chambers, around two thirds of respondents reported a noticeable improvement in their quality of life three months after treatment. Most often they mentioned better concentration, word finding and memory and less “brain fog”, less often reduced exhaustion. In a pilot study from Graz with 59 patients, participants reported after just ten sessions more energy, better physical capacity, better well-being and more social participation; almost two thirds wanted to continue afterwards.",
+  "The downside: in the same registry, about one in seven patients said they were worse off after three months, and ten dropped out because exhaustion or other long COVID symptoms intensified during treatment. During the course of sessions, many complained of fatigue, and a good quarter of blurred vision, which usually resolved. The most common mishap involves the ears: problems with pressure equalisation occurred in both studies. In the Mayo Clinic long COVID forums, patients report headaches getting worse after a few sessions, fluid in the inner ear followed by hearing loss, and twelve sessions that simply did nothing. On top of this come costs that no insurance covers.",
+  "On the time frame, the reports differ. Some feel better immediately after a session, but in the forum one family describes how this high did not last for their son after around 30 sessions and his exercise intolerance remained. In the registry, the standard course was considerably longer, and more sessions brought no additional benefit on average. Success is almost always measured by concentration, exhaustion and everyday functioning. A small British-Australian survey also shows that many patients are afraid of the chamber before the first session, a fear that usually subsides after a few sessions. There are hardly any evaluable, independent reports on wellness users in soft home chambers.",
+  "Where experience and the study evidence agree: the patient reports on cognition and concentration fit the studies from Tel Aviv, and ear problems and temporary changes in vision are also listed in the medical literature as the most common side effects. Where they diverge: neither the registry nor the Graz study had a control group, so improvement cannot be separated from expectation and the natural course, and the experiences of sick people in clinical chambers cannot be transferred either to healthy people or to studio and home devices with lower pressure. Whether HBOT lets healthy people live longer in good health has not been studied. HBOT is a medical procedure; German statutory health insurers pay for it only for certain indications such as severe diabetic foot, while longevity and long COVID uses are paid for out of pocket."
+ ],
+ "quellen": [
+  [
+   "Hyperbaric Oxygen Therapy for Long COVID: 3-Month Follow up Results from a Prospective Registry of 232 patients (medRxiv, 2024)",
+   "https://www.medrxiv.org/content/10.1101/2024.09.02.24312948.full.pdf"
+  ],
+  [
+   "Graz pilot study: effects of hyperbaric oxygen therapy in long COVID, patient survey using the SF-36 (PMC, 2023)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10573231/"
+  ],
+  [
+   "Anyone had success with hyperbaric oxygen therapy and long covid?, patient forum (Mayo Clinic Connect, 2022–2024)",
+   "https://connect.mayoclinic.org/comment/830215/"
+  ],
+  [
+   "Has anyone tried hyperbaric oxygen for long covid?, patient forum (Mayo Clinic Connect, 2024)",
+   "https://connect.mayoclinic.org/comment/1184213"
+  ],
+  [
+   "Patient knowledge and experience of hyperbaric oxygen treatment (Diving and Hyperbaric Medicine, 2021)",
+   "https://pubmed.ncbi.nlm.nih.gov/33761544/"
+  ]
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "id": "semaglutide",
+ "absaetze": [
+  "With semaglutide, users describe one thing above all: constant thinking about food becomes quieter. In the collection of user reviews on Drugs.com for its use in overweight, almost 1,100 reviews with an average of 7.3 out of 10 points, this is the most frequently praised point: feeling full sooner, smaller portions, fewer cravings. 62 percent of the reviews are positive. An analysis of 660 posts from a Reddit forum for Wegovy users (Obesity Science & Practice, 2025) found similar themes: less “food noise”, fewer binge-eating episodes and less emotional eating, more self-confidence. Some also report better blood sugar and blood pressure readings.",
+  "The downside mainly concerns the stomach and gut. In an analysis of a little over 410,000 Reddit posts from around 67,000 users of semaglutide and tirzepatide (University of Pennsylvania, 2026), 43.5 percent described at least one side effect, most often nausea, followed by fatigue, vomiting, constipation and diarrhea. In addition, menstrual cycle disturbances and temperature complaints such as chills appeared, which hardly feature in the official prescribing information. In an analysis of 60 Drugs.com reviews of Ozempic (Journal of Medical Internet Research, 2026), 62 percent mentioned nausea or gastrointestinal complaints, and only 13 percent had no burdensome side effects at all. On Drugs.com, heartburn, belching, headaches and occasionally hair loss are added, and some stopped because of persistent nausea. In the Reddit forum, emergency room visits, gallbladder problems and pancreatitis are also mentioned, though without frequencies. A recurring theme is cost, supply shortages and lack of reimbursement.",
+  "Many reviewers on Drugs.com see first results after four to eight weeks; after that, weight loss proceeds fairly steadily over months and later levels off. They describe side effects mainly in the initial period and after each dose increase, often on the day after the injection. The verdicts are strikingly polarized: in the JMIR analysis, just over half gave either the best or the worst rating. Whether someone was satisfied depended on weight and appetite, not on the gastrointestinal complaints, which satisfied and dissatisfied users had about equally often. 18 percent reported little or no weight loss. After stopping, some reviewers describe the weight coming back quickly.",
+  "Where experience and the study evidence agree: the markedly reduced appetite and the weight loss that users describe fit the approval trials with around 15 percent weight loss over 68 weeks, as do the gastrointestinal complaints, because of which twice as many people discontinued in the large SELECT trial as on placebo. Weight regain after stopping is also documented in an extension of the trial. Where they diverge: in the forums, complaints such as menstrual cycle disturbances or chills appear that the studies have hardly recorded; whether the drug causes them is open, and forum users are not representative. Conversely, the loss of muscle mass measured in studies cannot be read off the scale. Semaglutide is prescription-only and approved as Wegovy for weight management and as Ozempic for type 2 diabetes; for the treatment of overweight, German statutory health insurers do not pay for it."
+ ],
+ "quellen": [
+  [
+   "Semaglutide for Weight Loss (Obesity/Overweight) – user reviews (Drugs.com, as of 2026)",
+   "https://www.drugs.com/comments/semaglutide/for-obesity.html"
+  ],
+  [
+   "Armanious et al., Patient Perceptions of Ozempic for Weight Loss: analysis of online reviews (Journal of Medical Internet Research, 2026)",
+   "https://www.jmir.org/2026/1/e78391/PDF"
+  ],
+  [
+   "Plenn et al., A Qualitative Analysis of Patient Experiences Using Semaglutide 2.4 mg for Weight Loss – Reddit analysis (Obesity Science & Practice, 2025)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12327412/"
+  ],
+  [
+   "Sehgal et al., Self-Reported Side Effects of Semaglutide and Tirzepatide in Online Communities (arXiv, 2026)",
+   "https://arxiv.org/abs/2603.12341"
+  ],
+  [
+   "Penn Researchers Use AI to Surface Unreported GLP-1 Side Effects in Reddit Posts (Penn Engineering, 2026)",
+   "https://www.engineering.upenn.edu/stories/penn-researchers-use-ai-to-surface-unreported-glp-1-side-effects-in-reddit-posts/"
+  ]
+ ]
+}
