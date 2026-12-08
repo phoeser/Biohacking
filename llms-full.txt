@@ -19,7 +19,7 @@ medizinische Empfehlung. Drei Achsen werden regelmaessig missverstanden:
 Inhalte sind Information, kein medizinischer Rat.
 
 Diese Datei enthält die Kurzantworten aller Seiten. Zitierfähige Quelle ist jeweils die verlinkte Seite.
-Stand: 2026-12-01
+Stand: 2026-12-08
 
 # Fragen & Beschwerden
 
@@ -848,7 +848,7 @@ Elektrolyte sind gelöste Mineralstoffe, vor allem Natrium, Kalium, Chlorid und 
 ## Eloralintid
 https://biohackingkompakt.de/thema/eloralintid.html
 
-Eloralintid ist ein Amylin-Rezeptor-Agonist, der den Amylin-1-Rezeptor 12-fach stärker aktiviert als den Calcitonin-Rezeptor – anders als Cagrilintid, das beide gleichermaßen trifft. In einer randomisierten, doppelblinden Phase-2-Studie mit 263 Teilnehmern über 48 Wochen sank das Gewicht in allen Dosisgruppen: 9 bis 20 Prozent gegenüber 0,4 Prozent unter Placebo. Eine Spritze pro Woche genügt. Die Verträglichkeit hängt stark von der Aufdosierung ab, Übelkeit reichte je Gruppe von 11 bis 64 Prozent. Zugelassen ist der Wirkstoff nirgends; fünf Phase-3-Studien rekrutieren.
+Eloralintid ist ein Amylin-Rezeptor-Agonist, der den Amylin-1-Rezeptor 12-fach stärker aktiviert als den Calcitonin-Rezeptor – anders als Cagrilintid, das beide gleichermaßen trifft. In einer randomisierten, doppelblinden Phase-2-Studie mit 263 Teilnehmern über 48 Wochen sank das Gewicht in allen Dosisgruppen: 9 bis 20 Prozent gegenüber 0,4 Prozent unter Placebo. Eine Spritze pro Woche genügt. Die Verträglichkeit hängt stark von der Aufdosierung ab, Übelkeit reichte je Gruppe von 11 bis 64 Prozent. Zugelassen ist der Wirkstoff nirgends; sechs Phase-3-Studien laufen.
 
 ## EMS – Elektromuskelstimulation
 https://biohackingkompakt.de/thema/ems.html
