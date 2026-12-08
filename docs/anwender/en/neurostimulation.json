@@ -1,0 +1,23 @@
+{
+ "id": "neurostimulation",
+ "absaetze": [
+  "Most of the reports available for public analysis come from people who use tDCS devices at home. In a 2015 survey of 121 home users, supplemented by an analysis of 825 posts from the tDCS forum on Reddit, 59 percent used stimulation to enhance mental performance, 11 percent to treat complaints and 24 percent for both. 44 percent rated the effect at four or five out of five points, and 92 percent wanted to continue. A larger 2017 survey of 339 buyers of such devices found that about one third used them to self-treat depression; those who used the device for treatment mostly considered it effective. For magnetic stimulation in the clinic, interviews with participants in a British depression study paint a picture mainly of hope: many came after medications had not helped or had been poorly tolerated, and they perceived the side effects as minor compared with antidepressants.",
+  "The downside: 46 percent of the 121 home users named at least one side effect, including headaches, tingling, itching or burning under the electrodes, fatigue, nervousness, altered visual perceptions, sudden mood swings, concentration problems, nausea and sleep disturbances. Most rated these as very mild, the skin sensations somewhat stronger. In the survey of the 339 buyers, ten people reported serious skin burns. Around 40 percent had stopped or never used the device, mostly for lack of effect or lack of instructions, respectively. With magnetic stimulation, the interviewees feared memory loss and seizures above all beforehand, often by association with electroconvulsive therapy; as the biggest hurdle they described the effort of daily appointments during office hours over several weeks, for which some took vacation or sick days.",
+  "The most important difference in the reports is the purpose: those who used tDCS only to enhance performance or to restore mental abilities mostly found it ineffective in the 2017 survey, while those using it for treatment were more satisfied. Long-term impressions are rare, because among the regular users in the 2015 survey, the majority had less than six months of experience. According to the 2017 data, the typical home user was a well-educated, tech-enthusiastic man around forty who tries new things early, that is, a very specific group that moreover volunteered for the survey. With magnetic stimulation, a course of treatment in the reports comprises around 20 sessions over four to six weeks; how patients fared afterwards is not captured by the interviews, which deal with the experience and the effort.",
+  "Where experience and the study evidence agree: the disappointment of many home users regarding performance enhancement fits the largest analysis in healthy people, which found no effect in 59 analyses, and tingling, skin irritation and occasional burns are exactly the side effects that the guideline also names. That magnetic stimulation is experienced as well tolerated corresponds to the studies, in which temporary headaches and abnormal sensations on the scalp predominate. Where they diverge: the satisfied reports on self-treating depression with tDCS contrast with an effect that is only small in studies, and a large German study missed its primary endpoint; moreover, in depression studies the sham treatment also led to marked improvement. In Germany, magnetic stimulation is a medical procedure for the treatment of depression, one tDCS home device is certified as a medical device for depression, and home devices for performance enhancement have no medical intended purpose."
+ ],
+ "quellen": [
+  [
+   "Early adopters of the magical thinking cap: survey of 121 home users of tDCS and analysis of 825 forum posts (Journal of Law and the Biosciences, 2015)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5034380"
+  ],
+  [
+   "Who Uses Direct-to-Consumer Brain Stimulation Products, and Why? Survey of 339 buyers of tDCS home devices (Journal of Cognitive Enhancement, 2017)",
+   "https://link.springer.com/10.1007/s41465-017-0062-z"
+  ],
+  [
+   "Facilitators and barriers to participation in the BRIGhTMIND trial: interviews with 19 patients with treatment-resistant depression on magnetic stimulation (BMC Psychiatry, 2025)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12297856"
+  ]
+ ]
+}

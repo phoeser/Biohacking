@@ -1,0 +1,27 @@
+{
+ "id": "schlaf-koffein",
+ "absaetze": [
+  "People who cut out afternoon coffee or take less caffeine overall describe two things above all in forums: falling asleep more easily and calmer nights. In a 2011 thread on the US forum Straight Dope Message Board with around 17 replies, roughly half report that their sleep improved after reducing or dropping caffeine, with falling asleep faster, waking up less often or sleeping through the night again; several explicitly tie this to an early cutoff in the late afternoon or even in the morning. In a 2026 Mumsnet thread with 21 participants on the first page, just over one third describe noticeable benefits, including better sleep, fewer nighttime trips to the toilet, a calmer pulse and less restlessness. On LessWrong, a much-commented post from 2022 describes, after switching from coffee to a little tea, more energy over the day and the absence of the usual slump in the late afternoon; several of the around 19 commenters confirm more energy or better sleep.",
+  "The downside is mainly the transition. Mentioned are headaches for about a week, morning grogginess, a sluggish afternoon and, for some, weeks of fatigue; individuals even slept worse at first before it got better, and still missed coffee months later. In the Mumsnet thread, about as many participants notice no difference at all in sleep or energy as describe benefits, and some went back to their morning cup because it helped them through the day. In the Straight Dope thread, some say a late coffee does not disturb them at all or even relaxes them, and under the LessWrong post one commenter reports having noticed hardly any difference despite several attempts.",
+  "Where something improves, the time frame according to the reports is a few days to about two weeks, and for some it takes a month. What users base it on is almost always falling asleep and how they feel in the morning, less often sleeping through. Many proceed gradually, mix with decaffeinated coffee or drop the last drink of the day first in order to avoid withdrawal headaches. The cutoffs mentioned range from ten in the morning through midday to the late afternoon; no fixed time of day prevails in the threads. In the Mumsnet thread, several point out that other influences such as menopause shaped their sleep more strongly than caffeine.",
+  "Where experience and the study evidence agree: that caffeine worsens sleep and that sensitivity varies greatly from person to person fits the meta-analyses and the wide range of the half-life; the withdrawal symptoms described are also known. Where they diverge: those who notice nothing after a late coffee often conclude that they are insensitive. In a randomized crossover study from 2024 with 23 young men, however, only just over one in five correctly identified both the amount and the timing of intake, and participants did not perceive the measured additional wake time during the night with caffeine four and eight hours before sleep; what was clearly felt was mainly a high amount four hours before going to bed. Those used to a lot of caffeine are better off not stopping abruptly, and in case of heart rhythm disorders, anxiety disorder, high blood pressure or reflux, the amount of caffeine should be discussed with a doctor."
+ ],
+ "quellen": [
+  [
+   "Did giving up caffeine improve your sleep? Forum discussion (Straight Dope Message Board, 2011)",
+   "https://boards.straightdope.com/t/did-giving-up-caffeine-improve-your-sleep/592634"
+  ],
+  [
+   "Has anyone gone from moderate caffeine intake to caffeine free? Forum discussion (Mumsnet, 2026)",
+   "https://www.mumsnet.com/talk/_chat/5488886-has-anyone-gone-from-moderate-caffeine-intake-to-caffeine-free-what-were-the-benefits-for-you"
+  ],
+  [
+   "The glorious energy boost I've gotten by abstaining from coffee: experience post with comments (LessWrong, 2022)",
+   "https://lesswrong.com/posts/Nf3HQgb7f7iEfC85D/the-glorious-energy-boost-i-ve-gotten-by-abstaining-from"
+  ],
+  [
+   "Dose and timing effects of caffeine on subsequent sleep: randomized crossover study with data on perception (Sleep, 2024)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11985402/"
+  ]
+ ]
+}

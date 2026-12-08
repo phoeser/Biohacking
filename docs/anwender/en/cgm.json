@@ -1,0 +1,27 @@
+{
+ "id": "cgm",
+ "absaetze": [
+  "People without diabetes who try out a glucose sensor mainly report surprises around food. In a mixed quantitative and qualitative survey of 56 adults who did not use insulin and had worn a sensor in the previous twelve months, 89 percent said they had changed their diet or physical activity as a result. In a discussion thread on the fitness forum MyFitnessPal with 15 participants, several wearers describe how oats, whole grains, legumes or brown rice of all things raised their levels more than expected, while meat had hardly any effect. In a 2024 thread on the strength training forum StrongFirst, one participant describes how a couple of eggs with sweetened tea clearly dampened the rise; two users report having used the readings to choose meals and having lost weight in the process. Several wearers describe the sensor itself as comfortable and barely noticeable.",
+  "The downside is predominantly psychological. In the survey of the 56 users, device-related distress varied widely, and 68 percent reported becoming afraid of type 2 diabetes when readings were high, regardless of whether they actually had diabetes. Younger participants and those with severe obesity felt more burdened. A review of use by people without diabetes also mentions stress from constant access to data, rare adhesive allergies and skin irritation, and lower accuracy in the low measuring range. In the forums, skeptics point out that a rise after eating is normal, and one participant writes that a diet strictly geared to blood sugar responses tended to worsen his blood lipid levels. The high costs, which no health insurer covers, are mentioned several times.",
+  "The reports mostly refer to short wearing periods of one to six weeks; many see this as a learning phase and stop afterwards. Users judge the benefit by the curve itself and occasionally by body weight, not by a health marker. Whether the insights gained last longer cannot be read from the reports. The authors of the survey suspect that worry about high readings can both motivate and discourage.",
+  "Where experience and the study evidence agree: users experience the device as a tool that makes the effects of meals visible and prompts dietary changes; this measuring capability is undisputed, and a new review of qualitative studies also describes the curves as prompting different food choices. Where they diverge: many interpret individual spikes as a health risk, although there is no validated normal range for metabolically healthy people and no randomized trial has shown a health benefit in them. The sensors are cleared by regulators as measuring devices, in the USA also over the counter for adults not on insulin therapy, but for people without diabetes they are not a diagnostic device."
+ ],
+ "quellen": [
+  [
+   "Understanding the benefits and psychological burdens of using continuous glucose monitoring for lifestyle change: survey of 56 users (Obesity Research and Clinical Practice, 2025)",
+   "https://experts.arizona.edu/en/publications/understanding-the-benefits-and-psychological-burdens-of-using-con/"
+  ],
+  [
+   "Use of Continuous Glucose Monitors by People Without Diabetes: review (Journal of Diabetes Science and Technology, 2022)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10658694/"
+  ],
+  [
+   "Continuous Glucose Monitoring (CGM) For Health/Wellness: forum discussion (MyFitnessPal Community, year not stated)",
+   "https://community.myfitnesspal.com/en/discussion/comment/46773821"
+  ],
+  [
+   "Discussion of experiences with glucose sensors (StrongFirst Community, 2024)",
+   "https://www.strongfirst.com/community/goto/post?id=547027"
+  ]
+ ]
+}

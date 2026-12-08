@@ -1,0 +1,31 @@
+{
+ "id": "hiit",
+ "absaetze": [
+  "People who try interval training rarely describe it as pleasant, but surprisingly often as motivating. In a Norwegian interview study of 17 young adults who completed either 4×4-minute intervals or long moderate runs on the treadmill for eight weeks, the interval group experienced the sessions as very hard, but often as exciting and engaging; the short duration helped them stick with it, and visible progress in fitness made the effort bearable. In a Swedish study of 28 people aged between 65 and 78 who rode very short sprints on a bike in supervised groups, many described how surprised they were at what they could still achieve; they mentioned easier breathing, stronger legs, better sleep and more drive in everyday life, as well as the group as an important source of support. A meta-analysis of 16 randomized studies with 537 overweight participants found more enjoyment of interval training than of steady endurance training on questionnaires.",
+  "The downside is the hardness itself. In the same meta-analysis, mood during exertion did not differ from calm training, so no advantage in well-being emerged. In the Norwegian study, some feared injuries from the intervals before starting, and where progress stalled, the mood turned negative. Among 80 Welsh pupils in a school interval program, 60 percent of the regular participants saw the strain as an obstacle because it pushed them beyond their limits, and just under half found the sessions monotonous. The older Swedes mainly named travel, winter and the uncertainty of finding the right intensity on their own as obstacles for the time afterwards; some skeptics noticed nothing because they hardly broke a sweat.",
+  "In the studies, users judge the benefit by tangible progress: stairs, inclines, treadmill speed. In the Norwegian study, VO2max rose by 11.3 percent in the interval group compared with 4.7 percent with continuous training, and it was precisely this progress that participants named as their strongest motivation, stronger than enjoyment. In everyday life without supervision, however, the intensity is often not reached: in the training diaries of the Norwegian Generation 100 study of older people, only just under 60 percent of the interval sessions were actually rated as hard, less often among women than among men. Among the Welsh pupils, the picture was correspondingly divided: of the regular participants, 72 percent said they enjoyed the sessions, compared with only 48 percent of those who hardly came; the regular participants named the physical benefit as their most important motivation.",
+  "Where experience and the study evidence agree: The noticeable gain in fitness that participants name as their main motive is also the best-measured effect, especially the rise in maximal oxygen uptake compared with no training. Where they diverge: The reputation as a particularly motivating form of training rests mainly on questionnaires directly after individual sessions and on small interview studies, whereas mood during exertion did not differ from calm training and the enjoyment advantage was no longer significant in the longer studies; without supervision, the intensity often remains below what the studies required. People with known heart disease, high blood pressure treated with medication, or no exertion for a long time should clarify high-intensity training with a doctor beforehand."
+ ],
+ "quellen": [
+  [
+   "Experiencing good results promotes positive feelings to high-intensity exercise among young adults: interview study with 17 participants (Frontiers in Sports and Active Living, 2022)",
+   "https://www.frontiersin.org/articles/10.3389/fspor.2022.959079/full"
+  ],
+  [
+   "Negotiating a physically active life in tune with ageing: focus groups with 28 older adults after interval training (BMC Geriatrics, 2025)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11699672/"
+  ],
+  [
+   "Effects of HIIT and MICT on enjoyment and affective responses in overweight or obese people: meta-analysis of 16 studies (Frontiers in Public Health, 2024)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11638049"
+  ],
+  [
+   "Identifying facilitators and barriers for adolescents participating in a school-based HIIT intervention: focus groups with 80 pupils (BMC Public Health, 2020)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7195754"
+  ],
+  [
+   "Exercise patterns in older adults instructed to follow moderate- or high-intensity exercise protocol – the Generation 100 study (BMC Geriatrics, 2018)",
+   "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6131829/"
+  ]
+ ]
+}

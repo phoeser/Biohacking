@@ -1,0 +1,23 @@
+{
+ "id": "dankbarkeit",
+ "absaetze": [
+  "People who keep a gratitude journal mainly describe a shift in attention. In an analysis of the reflection reports of 53 South Korean nursing students who recorded gratitude for eight weeks during the pandemic, the participants describe noticing small, previously overlooked things in everyday life, viewing other people more calmly and freeing themselves more quickly from negative thought loops; some recommended the exercise to friends. In a user study of gratitude apps with 46 young adults, most reported that their mood lifted after an entry, even on days that had started badly, and several also talked with a partner or friends about what they had written down. A group of 42 adults in Zimbabwe who were interviewed after a 20-day gratitude program named better sleep, less anxiety and low mood, more empathy and strengthened relationships.",
+  "The difficulties lie less in side effects than in keeping it up. At the beginning, many of the nursing students found the writing unfamiliar and laborious, and some saw it as a chore they completed out of a sense of obligation; on days without inspiration some skipped entries and caught up on several at once. In the app study, repetition was the most common complaint: after a while the young adults could not think of anything new, and the entries resembled one another. Others kept dismissing the evening reminder, found the daily logging of their mood overwhelming and described the whole thing as more of a tiresome task. Newcomers in particular were unsure what they should write at all and wondered whether they were doing it correctly.",
+  "As for the time frame, the nursing students describe how after one to two weeks it became easier to find things to be grateful for, and how their thinking and emotional state gradually shifted over the eight weeks. The mood lift after a single entry, by contrast, is noticeable immediately, though in the app study it averaged only a little over half a point on a five-point scale. According to the reports, fixed routines helped people stick with it, mostly in the evening before going to sleep, as did small groups in which members encouraged one another; some later continued the exercise only in their heads. One limitation applies: the students wrote their reports as a graded course assignment, and the respondents in Zimbabwe had previously sought psychological help; both may color the reports more positively.",
+  "Where experience and the study evidence agree: the small but immediate mood lift after writing fits the finding that it is mainly positive affect and the feeling of gratitude itself that increase, and the reports of better sleep fit the mechanism of kinder thoughts before falling asleep. Where they diverge: the participants attribute their changes to gratitude, whereas the studies find no advantage for well-being over a similarly plausible alternative exercise and no established effect on anxiety. The exercise is considered very low-risk, but for depression or an anxiety disorder that requires treatment it is no substitute for treatment."
+ ],
+ "quellen": [
+  [
+   "Nursing Students' Experiences of Gratitude Journaling during the COVID-19 Pandemic: analysis of 53 reflection reports (Healthcare, 2021)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8625791/"
+  ],
+  [
+   "Actually I Can Count My Blessings: user study of gratitude apps with 46 young adults (arXiv, 2024)",
+   "https://arxiv.org/html/2404.17698v1"
+  ],
+  [
+   "Gratitude journaling experiences of adults who participated in a 20-day clinical intervention in Zimbabwe: survey of 42 adults (Global Journal of Community Psychology Practice, 2024)",
+   "https://journals.ku.edu/gjcpp/article/view/22926"
+  ]
+ ]
+}

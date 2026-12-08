@@ -1,0 +1,31 @@
+{
+ "id": "meditation",
+ "absaetze": [
+  "People who meditate mainly cite calm and stress reduction as the gain. In the 2012 US health survey, which covered more than 34,000 adults, around 89 percent of meditators said the practice had reduced their stress or relaxed them; just under 87 percent described better mental well-being, 79 percent better general health and just over two thirds better sleep. Asked about their reasons, mindfulness practitioners in the same survey almost always cited stress reduction and emotional well-being, and just over half also memory and concentration. In a population-representative US survey from 2021, just under 89 percent of people with meditation experience said they were glad to have started.",
+  "The downside appears surprisingly often in the same surveys, mostly without tipping overall satisfaction. In the 2021 survey, half reported at least one unpleasant effect, most often anxiety, the resurfacing of distressing memories and emotional hypersensitivity; just over ten percent reported some impairment in daily life, around one percent for a month or longer. Among 1,232 regular meditators in an international online survey, a quarter described particularly unpleasant experiences such as anxiety, fear or an altered experience of themselves and the world. An interview study with almost a hundred Western Buddhist practitioners and teachers collected 59 types of difficult experiences, from insomnia and sensitivity to light or noise to anxiety and emotional blunting.",
+  "Users tend to describe the relaxation effect as immediate, but the analyses show that the type and amount of practice matter. Those who had attended retreats or practiced exclusively insight meditation reported unpleasant experiences more often in the survey with 1,232 participants, while total experience, frequency and session length showed no clear association. In the interview study, difficult experiences lasted from a few days to months, in individual cases considerably longer, and some things that still felt pleasant during the retreat became disruptive in daily life afterwards. Most respondents in the representative survey, however, had accumulated only little practice time, which is why their statements can hardly be applied to intensive practice. All surveys are based on self-report and memory.",
+  "Where experience and the study evidence agree: Stress reduction, calm and less anxiety are at the top for users, and that is exactly where the meta-analyses find their small to medium effects; the reported unpleasant experiences also fit the review in which anxiety and depressiveness were the most common adverse events. Where they diverge: Just over half of mindfulness practitioners hope for better concentration, for which the studies find no positive evidence, and the perceived gain in healthy people is greater than the comparison with equivalent other measures supports. Anyone with a history of trauma or psychosis or with acute depression should discuss starting beforehand, and anxiety, depersonalization or intrusive memories are a reason to stop and seek advice."
+ ],
+ "quellen": [
+  [
+   "Prevalence, patterns, and predictors of meditation use among US adults: US health survey of 34,525 adults (Scientific Reports, 2016)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5103185"
+  ],
+  [
+   "Prevalence and patterns of use of mantra, mindfulness and spiritual meditation among adults in the United States: reasons for practice (BMC Complementary and Alternative Medicine, 2017)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5472955"
+  ],
+  [
+   "Prevalence of meditation-related adverse effects in a population-based sample in the United States: survey of 434 people with meditation experience (Psychotherapy Research, 2021)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8636531"
+  ],
+  [
+   "Unpleasant meditation-related experiences in regular meditators: online survey of 1,232 regular meditators (PLoS ONE, 2019)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6508707"
+  ],
+  [
+   "Study documents range of challenging meditation experiences: interview study with almost 100 practitioners (Brown University, 2017)",
+   "https://www.brown.edu/news/2017-05-24/experiences"
+  ]
+ ]
+}

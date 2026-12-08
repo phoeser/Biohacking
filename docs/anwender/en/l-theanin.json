@@ -1,0 +1,35 @@
+{
+ "id": "l-theanin",
+ "absaetze": [
+  "L-theanine is the classic for calm concentration, and that is also how users most often describe it: taken together with coffee, it is said to take away the jitters and the trembling without dampening alertness. A well-known self-experimenter counts caffeine with theanine among the most effective substances of all. In the 2017 survey of 380 members of r/Nootropics, L-theanine was among the five substances that, according to the participants, dampened anxiety most effectively.",
+  "The picture, however, is more mixed than its reputation suggests. In larger rating rounds, theanine tends to land in the lower middle: in the Slate Star Codex nootropics survey of 2016 it performed below average, and an analysis of thousands of ratings counts it among the widely used but moderately rated substances. Side effects hardly play a role in the reports read. The more common stumbling block is simply that many notice nothing.",
+  "Those who feel something usually describe it within 30 to 60 minutes. How hard this is to separate from expectation is shown by a remarkable self-experiment: a blogger who had found theanine helpful for ten years tested it blinded against a dummy capsule for 16 months. Stress fell equally after both, and he could hardly guess what he had taken. A second round with coffee showed at most a small effect. For anyone wanting to know whether it works for them, a simple blind test with neutral capsules is more revealing than gut feeling.",
+  "Where experience and the study evidence agree: the combination with caffeine and better attention are the best documented in humans, which fits the most common user report. Where they diverge: users emphasize above all calm and less anxiety, and that is exactly where the data are thinner, with a smaller effect on stress that comes mostly from studies with a high risk of bias. The often-quoted fixed mixing ratio with caffeine has also never been tested against any other."
+ ],
+ "quellen": [
+  [
+   "2017 Nootropics Survey on /r/Nootropics (darktka.github.io, 2017)",
+   "https://darktka.github.io/"
+  ],
+  [
+   "2016 Nootropics Survey Results (Slate Star Codex, 2016)",
+   "https://slatestarcodex.com/2016/03/01/2016-nootropics-survey-results/"
+  ],
+  [
+   "What I learned gathering thousands of nootropic ratings (troof.blog, 2022)",
+   "https://troof.blog/posts/nootropics/"
+  ],
+  [
+   "My 16-month theanine self-experiment (dynomight.net, 2025)",
+   "https://dynomight.net/theanine/"
+  ],
+  [
+   "My more-hardcore theanine self-experiment (dynomight.net, 2025)",
+   "https://dynomight.net/theanine-2/"
+  ],
+  [
+   "Nootropics (gwern.net, ongoing)",
+   "https://gwern.net/nootropic/nootropics"
+  ]
+ ]
+}

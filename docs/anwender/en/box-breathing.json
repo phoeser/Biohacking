@@ -1,0 +1,23 @@
+{
+ "id": "box-breathing",
+ "absaetze": [
+  "Users describe box breathing above all as a tool for tense moments. In a discussion on Hacker News in which about two dozen participants share their own experiences with breathing techniques, several name four-phase breathing as a way to regain composure during sparring, a talk or a difficult meeting when the heart is racing; individual participants report a measurable drop in pulse. This is captured most systematically in an everyday-life study with 50 participants who used the technique via their smartphone during acute tension: box breathing was associated with a markedly greater decrease in self-rated anxiety than the control condition, and in the final survey of 40 participants it was considered easy to carry out and not very burdensome. Compared with cyclic sighing, respondents were more inclined to keep using box breathing.",
+  "It is not entirely without drawbacks. On Hacker News, one participant writes that his heart beat faster when he tried it and that he felt more stressed; two others noticed little or nothing, and another considers fixing rigid phases unnatural. In an older self-help forum for anxiety and panic, the person asking the question reports feeling dizzy at first, and sensations of pressure and dizziness in the head did not subside later either. In the everyday-life study, box breathing was rated as just as helpful as sighing, but not more helpful, and hardly anyone used it outside stressful situations.",
+  "The reports describe the effect as immediate, during the exercise or shortly afterwards. In the panic forum, however, members say it sometimes takes longer than five minutes and that practice improves the result; one member writes that once they had mastered the technique, they hardly needed it any more. Several voices see breathing as a coping aid alongside cognitive work, not as a solution for panic disorders. On Hacker News, participants suspect the effect is partly a trained response or simply deep breathing under a new name; many still consider it useful because the exercise carries hardly any risks. The everyday-life study also revealed a cost: attention was more accurate, but slower.",
+  "Where experience and the study evidence agree: users value box breathing as immediate help shortly before or during a stressful situation, and that is exactly where the controlled studies also show dampened anxiety and heart rate. Where they diverge: the widespread narrative of a technique that permanently resets the nervous system finds support neither in the reports nor in the studies, in which daily practice over four weeks was not superior to meditation of the same length; its origin as a special forces technique is not documented either. It is practiced sitting or lying down, never in water or behind the wheel, and in case of dizziness, tingling or lightheadedness, normal breathing should be resumed."
+ ],
+ "quellen": [
+  [
+   "Simply breathing anxiety away? Everyday-life study with 50 participants on cyclic sighing and box breathing (Anxiety, Stress & Coping, 2026; university repository of KU Eichstätt-Ingolstadt)",
+   "https://edoc.ku.de/id/eprint/36573/1/Simply%20breathing%20anxiety%20away%20A%20pilot%20just-in-time%20ecological%20momentary%20intervention%20study%20of%20one-minute%20cyclic%20sighing%20versus%20box%20breathing%20as%20tool.pdf"
+  ],
+  [
+   "Box breathing techniques and benefits: discussion with around two dozen experience reports (Hacker News, 2022)",
+   "https://news.ycombinator.com/item?id=33586383"
+  ],
+  [
+   "Box breathing: discussion in a self-help forum for anxiety and panic (EvolutionHealth Community, around 2011)",
+   "https://www.evolutionhealth.care/community/show/82535"
+  ]
+ ]
+}

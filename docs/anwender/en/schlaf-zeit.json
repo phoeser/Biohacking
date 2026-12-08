@@ -1,0 +1,27 @@
+{
+ "id": "schlaf-zeit",
+ "absaetze": [
+  "People who get up at the same time every day mainly describe easier mornings. In a 2019 discussion on Ask MetaFilter about whether a fixed wake-up time really helps, around 15 of the 21 respondents report positive experiences: getting up is easier, tiredness in the evening comes more reliably, and one person writes that her recurring insomnia on the night before Monday disappeared as a result. On the US forum Straight Dope Message Board, regular early risers say in a 2011 thread that they hardly need an alarm clock anymore; in an older 2005 thread about sleeping in on weekends, just over half of the 19 respondents keep similar times on Saturdays and Sundays as well, and some explicitly enjoy the quiet early morning hours.",
+  "Not everyone copes with it. In the 2011 Straight Dope thread, pronounced night owls describe how early fixed times make them unhappy and add up to barely five hours of sleep during the week; others deliberately catch up on sleep on weekends and feel rested for the week as a result. On MetaFilter, two respondents consider fixed times not for them; one prefers to sleep according to tiredness, another finds it impossible to sustain with big-city life. Those who sleep in very late, on the other hand, sometimes describe a hungover day with headache and grogginess, and others feel they are wasting the day. Several see sleeping in more as a sign of sleep deprivation during the week than as a problem in itself.",
+  "On the time frame, the reports are vague: on MetaFilter, the advice is to give it a few months, and one person suggests first paying off sleep debt for about two weeks. Many allow a deviation of one to two hours on weekends and get along well with that. The most common caveat is that a fixed wake-up time only works if people go to bed early enough in the evening; otherwise regularity simply turns into too little sleep. A 2009 survey with a two-week sleep diary among 160 university students in Taiwan shows this pattern in numbers: almost three quarters had irregular bedtimes on at least one night a week, almost two thirds in the most irregular group slept less than seven hours, and sleep quality was worse even after accounting for sleep duration, whereas there was no clear difference in fatigue.",
+  "Where experience and the study evidence agree: The easier mornings fit the role of light, which with fixed wake-up times arrives at the same internal clock time every day, and the experience that it is mainly very irregular sleep that is disruptive matches the nonlinear association in the large cohorts. The warning not to pay for regularity with too little sleep is also found in this form in the research. Where they diverge: Users report easier waking and more alertness, the cohorts show associations with mortality and cardiac risk but no causal proof, and the frequently cited tolerance of plus/minus 30 minutes comes from no study. A rigid timetable does not help with insomnia if it leads to lying awake in bed for long periods; anyone who cannot fall asleep for weeks or snores with pauses in breathing should have it checked by a doctor."
+ ],
+ "quellen": [
+  [
+   "Does waking up at the same time every day actually work? Discussion (Ask MetaFilter, 2019)",
+   "https://ask.metafilter.com/337863/Does-waking-up-at-the-same-time-every-day-actually-work"
+  ],
+  [
+   "Your sleep schedule: waking up in the mornings, forum discussion (Straight Dope Message Board, 2011)",
+   "https://boards.straightdope.com/t/your-sleep-schedule-waking-up-in-the-mornings/584538"
+  ],
+  [
+   "How late do you sleep on the weekend? Forum discussion (Straight Dope Message Board, 2005)",
+   "https://boards.straightdope.com/t/how-late-do-you-sleep-on-the-weekend/327601"
+  ],
+  [
+   "Effects of an irregular bedtime schedule on sleep quality, daytime sleepiness, and fatigue among university students in Taiwan: survey with sleep diary (BMC Public Health, 2009)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC2718885"
+  ]
+ ]
+}

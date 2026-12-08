@@ -1,0 +1,23 @@
+{
+ "id": "blutdruck-zielwert",
+ "absaetze": [
+  "People who measure their own blood pressure at home above all describe a feeling of security. A systematic review of 35 qualitative studies with 872 people with high blood pressure from twelve countries found this theme in just under half of the studies: knowing one's own values is reassuring, and many consider home measurement more meaningful than measurement at the doctor's office because they are more relaxed at home. In a good quarter of the studies, those affected describe taking their tablets more conscientiously after high readings, and in just under a quarter, changing their lifestyle. In a British survey of 183 general practice patients who measured at home for four weeks, home measurement was experienced as considerably more pleasant than a 24-hour device, and most found the effort for accurate values justified.",
+  "The downside is unease. In the same British survey, 26 percent said that home measurement had made them anxious; in the international review, those affected reported worry or panic about bad numbers in just under a quarter of the studies, and some found measuring intrusive. Similarly common is uncertainty about what a value means and how to respond to it, and a number of studies record doubts about whether people are measuring correctly at all or whether the device is reliable. Individual respondents could not interpret their device's error messages.",
+  "How justified the doubts about one's own technique are is shown by a Polish study of 100 patients with high blood pressure who measured with their own device while being filmed. The median was three errors per measurement: in three quarters the cuff was positioned incorrectly, in 70 percent there was no back support, and in more than half the arm was positioned incorrectly. Their upper values were on average a good 8 millimetres of mercury higher than those of the trained examiners. In the qualitative studies, in turn, those affected repeatedly wondered where their value should actually be and how often they should measure. Many have a number by which they judge success, but often no clear sense of how to interpret it.",
+  "Where experience and the study evidence agree: Those affected trust the calm measurement at home more than the hectic measurement at the doctor's office, and the large target-value trials also measured after a rest period, several times and with a suitable cuff. Where they diverge: The values obtained in everyday life are often not measured according to this protocol, so the same number means something different from the 120 in the studies; and the widespread uncertainty about one's own target cannot be resolved with a number from a study. Blood pressure medication should not be changed on one's own initiative, and a stricter target belongs in a doctor's hands because of possible side effects such as fainting."
+ ],
+ "quellen": [
+  [
+   "Perspectives and experiences of self-monitoring of blood pressure: systematic review of 35 qualitative studies with 872 patients (American Journal of Hypertension, 2023)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10267641/"
+  ],
+  [
+   "Acceptability and psychological impact of out-of-office monitoring: survey of general practice patients (British Journal of General Practice, 2019)",
+   "https://bjgp.org/content/69/683/e389"
+  ],
+  [
+   "The reliability of patient blood pressure self-assessments: 100 patients observed measuring themselves (BMC Primary Care, 2023)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9811785"
+  ]
+ ]
+}

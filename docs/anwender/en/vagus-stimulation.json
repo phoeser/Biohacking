@@ -1,0 +1,31 @@
+{
+ "id": "vagus-stimulation",
+ "absaetze": [
+  "Most of the reports available for analysis come from people with an implanted stimulator, almost always because of epilepsy. On the patient platform PatientsLikeMe, 277 members state that they use vagus nerve stimulation, just over a hundred of them for epilepsy and a few for depression; the ratings visible there rate the effect as large. In a 2024 questionnaire analysis of 49 patients with hard-to-treat epilepsy, 67 percent described a better quality of life and 61 percent better mood, and patients or relatives rated the seizures as markedly less severe. There is less on ear and neck devices for home use: in a non-peer-reviewed preprint from 2026, 20 healthy women used a neck device for four weeks and reported above all less neck and shoulder tension and tension headache, as well as better digestion and better sleep. Participants in a small study on ear stimulation for nerve pain frequently described the session in exit interviews as calm and peaceful, but some also as unfamiliar.",
+  "With the implant, the downside mainly concerns the voice and throat. In the 2024 analysis, just under 39 percent reported hoarseness after the first operation, just as many reported coughing and around one third a sore throat; hoarseness and abnormal sensations in the throat persisted in some. On PatientsLikeMe, the most frequently mentioned are voice changes, hoarseness, difficulty speaking loudly and neck pain; of 139 assessments of the severity of side effects, 57 say mild, 25 moderate and 9 severe, while 48 see none. Disappointment is not rare: in a small epilepsy outpatient clinic with 24 patients, only a small share were mostly satisfied with the result. With ear stimulation, participants mainly mention tingling and a slight sensation of irritation at the ear.",
+  "With the implant, patience is part of the reports: improvement is judged over months and years by seizure frequency, seizure severity and recovery afterwards, not by a noticeable immediate sensation. According to the outpatient clinic analysis, satisfaction and quality of life depend mainly on whether seizures decline markedly; the side effects themselves hardly lowered satisfaction there. For the home devices, the impressions are based on weeks of use and on questionnaires without a sham group; for concentration and thinking, the women in the preprint found no change. A published analysis of forum or review data on ear devices does not yet exist.",
+  "Where experience and the study evidence agree: that epilepsy patients with an implant frequently report less severe seizures and better mood fits the decades of approved use, and that tingling and mild irritation are mainly named for ear stimulation fits the large safety meta-analysis, which found mostly mild, temporary complaints. Where they diverge: the calming effect that home users describe cannot be demonstrated in HRV in blinded studies, and the impressions come from small, uncontrolled groups. Implanted vagus nerve stimulation is approved as a medical device for epilepsy, depression and other indications and belongs in medical hands; the ear devices for home use are mostly sold as wellness products without approval for any disease."
+ ],
+ "quellen": [
+  [
+   "Vagus nerve stimulation: experiences and ratings from 277 members (PatientsLikeMe, accessed 2026)",
+   "https://patientslikeme.com/treatment/vagus-nerve-stimulation-vns"
+  ],
+  [
+   "Quantifying Vagus Nerve Stimulation Outcomes in Multifocal Refractory Epilepsy: questionnaire analysis of 49 patients (Cureus, 2024)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11398724"
+  ],
+  [
+   "Vagus Nerve Stimulation: Quality of Life and Patient's Satisfaction, 24 epilepsy patients (American Epilepsy Society, conference abstract 2011)",
+   "https://aesnet.org/abstractslisting/vagus-nerve-stimulation--quality-of-life-and-patient's-satisfaction"
+  ],
+  [
+   "Feasibility of transcutaneous auricular vagus nerve stimulation in people with peripheral neuropathy: survey and exit interviews (Frontiers in Pain Research, 2025)",
+   "https://www.frontiersin.org/journals/pain-research/articles/10.3389/fpain.2024.1516196/full"
+  ],
+  [
+   "Systemic Autonomic Stabilization and Biopsychosocial Recovery via Transcutaneous Cervical Vagus Nerve Stimulation: four weeks of home use, 20 female participants (Research Square, preprint 2026)",
+   "https://www.researchsquare.com/article/rs-10266981"
+  ]
+ ]
+}

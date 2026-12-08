@@ -1,0 +1,23 @@
+{
+ "id": "schlaf",
+ "absaetze": [
+  "People who deliberately look after their sleep today often do so with a measuring device, and many draw conclusions from it. In a 2025 online survey of 2,007 adults by the American sleep medicine professional society, just under half had used a sleep tracker at some point, and 55 percent said they adjusted their behavior according to what the device showed. In a population-representative Canadian survey of 1,200 people, just over 44 percent of wearable users attributed a positive effect on their sleep to the device, and a similar number on their perceived stress. Users of a digital sleep program with an online community described, in a survey of 100 participants, the exchange with others as a help in sticking to the rules.",
+  "The downside is worry about sleep itself. In the American survey, 76 percent said they had lost sleep at some point because they were worrying about sleep problems; the professional society speaks of sleep anxiety or orthosomnia. Among the Canadian wearable users, only about four to five percent explicitly described a negative effect on sleep or stress, but compared with non-users they slept worse by their own account, took longer to fall asleep and had more severe insomnia complaints. In the digital sleep program, the restriction of time in bed was considered the most demanding part, which many only managed with the support of the group.",
+  "What users judge an improvement by is usually their own perception or the tracker value, rarely a longer, independent observation. The surveys are snapshots and cannot separate whether poor sleepers are more likely to reach for a tracker or whether measuring worsens sleep; the Canadian authors found that wearable use strengthened the association between anxiety symptoms and short sleep, but explicitly consider the direction unclear. For people with long-standing insomnia, the program reports show that simple rules alone are rarely enough and that it tends to take weeks of structured work.",
+  "Where experience and the study evidence agree: those who deliberately change their behavior frequently experience an improvement, and the studies also show that sleep duration can be extended through counseling in everyday life and that sleep hygiene somewhat reduces insomnia severity, though less than cognitive behavioral therapy. Where they diverge: many users trust the deep sleep and score values of their devices, whose promises go well beyond their measurement accuracy, and worry about good values can itself become a sleep thief. Chronic sleep disorders, snoring with pauses in breathing or leaden daytime sleepiness call for medical evaluation, not self-optimization."
+ ],
+ "quellen": [
+  [
+   "Sleep tracking and sleepmaxxing change bedtime behaviors: survey of 2,007 US adults (American Academy of Sleep Medicine, 2025)",
+   "https://aasm.org/sleep-tracking-and-sleepmaxxing-change-bedtime-behaviors-and-keep-some-americans-awake-at-night/"
+  ],
+  [
+   "Sleep, Health Care–Seeking Behaviors, and Perceptions Associated With the Use of Sleep Wearables in Canada: representative survey of 1,200 people (Journal of Medical Internet Research, 2025)",
+   "https://www.jmir.org/2025/1/e68816/PDF"
+  ],
+  [
+   "The Pros and Cons of Getting Engaged in an Online Social Community Embedded Within Digital CBT for Insomnia: survey of 100 users (Journal of Medical Internet Research, 2016)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4861843"
+  ]
+ ]
+}

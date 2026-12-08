@@ -1,0 +1,27 @@
+{
+ "id": "bewegung-post-meal",
+ "absaetze": [
+  "In diabetes forums, the walk after meals is one of the measures users check for themselves with their meter. On the Diabetes.co.uk forum, a member with type 2 diabetes who by their own account has tested extensively describes a walk soon after eating as the most effective, especially after carbohydrate-rich meals. A participant who has pushed back her diabetes through diet walked for about 20 minutes after the main meal for three days and saw a reading around 0.5 mmol/l lower two hours after eating than in the weeks before. Another member not on medication describes how even light housework after eating keeps the spike smaller than sitting.",
+  "The downside: not everyone sees something on the meter. A member who treats their type 2 diabetes through diet noticed no drop at all after climbing stairs after a meal, and another calls the effect of exercise on their readings unreliable. On the Diabetes UK forum, several participants write that 10 to 15 minutes are not enough for them and that they only see an effect after about 20 to 40 minutes; for one participant, a morning walk did not change the reading at all. According to experiences from both forums, overly strenuous exercise can even raise blood sugar at first, and a member with type 1 diabetes reports nighttime hypoglycemia after long walks. In practice, quite a lot stands in the way of the evening walk in particular: in a New Zealand interview study with 28 people with type 2 diabetes who were prescribed walking for three months, feeling unsafe in the dark and the tendency to stay seated in the evening were the biggest hurdles.",
+  "On timing, the forums largely agree: readings are usually taken one to two hours after eating, and exercise soon after the meal, while blood sugar is still rising, is described as more effective than exercise hours later. Afternoon and evening walks come off better in the reports than morning walks. The reported differences range from about half a mmol/l to around two mmol/l and depend heavily on what was eaten and how high the starting values are; those who hardly have spikes anyway see, by their own account, little reason for the walk. In the interview study, self-rated health rose by 14 percent and daily walking time by eleven minutes, driven mainly by fixed routines, support from the family and visible progress.",
+  "Where experience and the study evidence agree: the reports that exercise soon after eating, and especially after carbohydrate-rich meals, is most likely to dampen the spike fit the studies in which the effect was greatest after the evening meal and light walking was sufficient. Where they diverge: many forum participants consider ten minutes too short and walk considerably longer or faster, whereas the studies worked precisely with short, light sessions; the often-quoted reduction of up to 30 percent is supported neither by the studies nor by the readings that users themselves report. Anyone taking insulin or sulfonylureas should discuss a new exercise routine with their treating practice beforehand, because exercise lowers blood sugar further and can promote hypoglycemia."
+ ],
+ "quellen": [
+  [
+   "Walking to lower sugar after meals: experiences with timing (Diabetes.co.uk forum, 2023)",
+   "https://www.diabetes.co.uk/forum/threads/walking-to-lower-sugar-after-meals.200739"
+  ],
+  [
+   "Quickie on testing and walking: readings after exercise (Diabetes.co.uk forum, 2018)",
+   "https://www.diabetes.co.uk/forum/threads/quickie-on-testing-and-walking.143236"
+  ],
+  [
+   "Walking and morning glucose: experiences with duration and time of day (Diabetes UK forum, 2024)",
+   "https://forum.diabetes.org.uk/boards/threads/walking-and-morning-glucose.111044"
+  ],
+  [
+   "How do we support walking prescriptions for type 2 diabetes management? Interview study with 28 participants (Journal of Primary Health Care, 2020)",
+   "https://publish.csiro.au/hc/HC20023"
+  ]
+ ]
+}

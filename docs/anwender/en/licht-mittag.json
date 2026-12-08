@@ -1,0 +1,27 @@
+{
+ "id": "licht-mittag",
+ "absaetze": [
+  "Most people know that the skin makes vitamin D in the sun, and some adjust their behavior accordingly. In a British survey of 2,024 adults, 78 percent agreed that the skin can produce vitamin D in sunlight, and a good two thirds considered daily or almost daily sun to be important. In an Australian online survey of 4,824 adults with fair or medium skin, 14 percent said they had changed their sun behavior because of vitamin D, women more often than men; almost three quarters of them deliberately spent more time outdoors. In a British menopause forum, one participant describes how her level rose markedly from winter to September, although she was only briefly in the sun with her face and arms, and concludes that not much sun is needed for this; another gardens from February onward and already has some color by mid-March.",
+  "The downside shows up mainly in the Australian survey. 37 percent had had sunburn in the preceding six months, and those who overestimated the sun time needed for vitamin D had one more often. Around a quarter believed that sunscreen prevents vitamin D production, and those who believed this were a good three times as likely to say they applied sunscreen less often; some even said they went sunbathing more often. In a large American discussion forum, on the other hand, several report that their level remained low despite a lot of time outdoors, including people in Florida, in the New England summer and in the tropics, some with fair skin under sunscreen, some with dark skin. Two siblings with many hours of sun per week also stayed in the low range.",
+  "Users almost always judge the effect by the lab value, hardly ever by a feeling. Only a few in the forums describe noticeable changes; in the menopause forum, one participant suspects that her tiredness is due to too little exercise rather than too little vitamin D. Forum users do not expect the summer sun alone to carry them through the winter; in the menopause forum, for example, one participant additionally takes a supplement from September to May. Knowledge of the necessary dose is also patchy: in the British survey, fewer than half could name the usual order of magnitude of daily sun time, and forum users see the reasons for low levels despite sun in sunscreen, skin type, body weight, latitude or predisposition.",
+  "Where experience and the study evidence agree: that even short, regular sun on the face and arms can raise the level, and that the winter months are not enough, corresponds to the consensus recommendation and to physiology. Where they diverge: many rely on more sun than necessary, overestimating sun time goes along with more sunburn in the Australian survey, and the widespread assumption that sunscreen blocks production completely tends to lead to less protection rather than better levels. Sunburn should always be avoided, and anyone with fair skin, many moles or a personal or family history of skin cancer should clarify the trade-off with a doctor."
+ ],
+ "quellen": [
+  [
+   "Vitamin D and Sun Exposure: A Community Survey in Australia, survey of 4,824 adults (Current Oncology, 2023)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9955356"
+  ],
+  [
+   "Public Awareness and Behaviour in Great Britain in the Context of Sunlight Exposure and Vitamin D: representative survey of 2,024 adults (International Journal of Environmental Research and Public Health, 2020)",
+   "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7557888/"
+  ],
+  [
+   "Vitamin D Deficiency. In Summer (Straight Dope Message Board, 2014)",
+   "https://boards.straightdope.com/t/vitamin-d-deficiency-in-summer/696602"
+  ],
+  [
+   "vitamin D (Menopause Matters Forum, 2016)",
+   "https://www.menopausematters.co.uk/forum/index.php/topic,33102.0.html"
+  ]
+ ]
+}

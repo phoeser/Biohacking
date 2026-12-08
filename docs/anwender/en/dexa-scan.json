@@ -1,0 +1,23 @@
+{
+ "id": "dexa-scan",
+ "absaetze": [
+  "There are no published surveys on DEXA as a fitness or longevity scan, but there are user reports in sports and weight-loss forums. There, endurance athletes and people trying to lose weight use the scan mainly to see more precisely than the scale shows what their weight consists of. In the forum of the training platform TrainerRoad, a cyclist describes the appointment as pleasant and learns, besides his body fat, that he has a very high bone density and how much abdominal fat he has around the organs. Several users particularly value repeat measurements: in the Slowtwitch triathlon forum, one athlete reports five scans over several years, in which the changes at the same location matched his dietary changes well.",
+  "The downside is often a surprise about body fat and doubt about the number. In a thread of the MyFitnessPal community with 13 participants, several describe the DEXA value as considerably higher than expected and higher than their body fat scale or calculator estimates; the person who opened the thread expected about a quarter body fat and got a good third. Some therefore consider the scan inaccurate or suspect an influence of hydration, and one person was initially devastated by the result. At TrainerRoad, staff rated one athlete's abdominal fat as high and he became worried, to which others objected that the reference values may not fit very muscular athletes. In the triathlon forum, a scan at a new location showed muscle loss and fat gain, although the athlete felt leaner than ever.",
+  "Users measure progress by the trend over months, not by a single value. In the forums, several advise always measuring on the same device and under similar conditions, and reading trends rather than absolute numbers; a participant with experience of such devices cites a measurement error of a few percentage points for body fat even with well-maintained systems. Other software versions, devices and locations, as well as positioning on the table, are named as sources of error. Several stress that body fat percentage says little about strength and performance, and advise against tying self-esteem to this number.",
+  "Where experience and the study evidence agree: that DXA shows more body fat than many body fat scales matches the comparison studies, according to which the scale measures lower on average and can deviate considerably in individual cases, and the repeatability on the same device is well documented. Where they diverge: users often read abdominal fat and muscle mass as a verdict on their health, whereas in studies these values add little predictive information after adjustment for simple body measurements, and grip strength and gait speed predicted falls and mortality better; what is well supported is above all bone density. In Germany, bone density measurement is covered by statutory health insurance when there is a concrete reason for treatment; the German Commission on Radiological Protection has assessed a pure lifestyle measurement without a medical reason as not permissible."
+ ],
+ "quellen": [
+  [
+   "Unexpected DEXA scan body fat: forum thread with 13 participants (MyFitnessPal Community, around 2020)",
+   "https://community.myfitnesspal.com/en/discussion/10843493/unexpected-dexa-scan-bf/p2"
+  ],
+  [
+   "My first DEXA scan results and concerns about visceral adipose tissue: forum thread (TrainerRoad forum, 2019)",
+   "https://www.trainerroad.com/forum/t/my-first-dexa-scan-results-and-concerns-about-visceral-adipose-tissue-vat/24616"
+  ],
+  [
+   "Any experts on body composition and/or DEXA? Forum thread (Slowtwitch forum, 2015)",
+   "https://forum.slowtwitch.com/t/any-experts-on-body-composition-and-or-dexa/694771"
+  ]
+ ]
+}
