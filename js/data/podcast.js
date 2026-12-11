@@ -49,6 +49,7 @@ const PODCAST_FOLGEN = [
   { nr: 207, datum: '2026-12-18', ab: '2026-12-18T07:00:00Z', titel: 'Eloralintid – das Abnehmmittel, das absichtlich etwas weglässt', spotify: '4Bkuqt3cECQ37iyqd3itLB', ziel: { view: 'experimental', id: 'eloralintid' } },
   { nr: 173, datum: '2026-12-17', ab: '2026-12-17T07:00:00Z', titel: 'Low-Dose-Naltrexon – der New Yorker Arzt und seine AIDS-Patienten', spotify: '4JuyspSdNfrLgyci2ss1OD', ziel: { view: 'experimental', id: 'low-dose-naltrexon' } },
   { nr: 172, datum: '2026-12-16', ab: '2026-12-16T07:00:00Z', titel: 'CBD – das Mädchen, nach dem eine Hanfsorte benannt wurde', spotify: '6INWglmp0jRnKYYfQ2JxGe', ziel: { view: 'experimental', id: 'cbd' } },
+  { nr: 208, datum: '2026-12-15', ab: '2026-12-15T11:00:00Z', titel: 'Biohacking für Männer ab 40 – Paul über sein Buch', spotify: '1JkKvT293FwLf69VVeZMbc' },
   { nr: 171, datum: '2026-12-15', ab: '2026-12-15T07:00:00Z', titel: 'Rotschimmelreis – das natürliche Statin, das ein echtes ist', spotify: '260A0fm093quwvZn0JBEFr', ziel: { view: 'supplement', id: 'rotschimmelreis' } },
   { nr: 170, datum: '2026-12-14', ab: '2026-12-14T07:00:00Z', titel: 'Kratom und 7-OH – vom Teeblatt der Feldarbeiter zur Tankstellen-Pille', spotify: '46P9i76NK6svlLfee0fVYE', ziel: { view: 'experimental', id: 'kratom' } },
   { nr: 169, datum: '2026-12-13', ab: '2026-12-13T07:00:00Z', titel: 'Microdosing – das Experiment mit den eigenen Umschlägen', spotify: '4e9PUQMPd41ZoeqbYUAN5h', ziel: { view: 'experimental', id: 'lsd-microdosing' } },
