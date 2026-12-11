@@ -27,6 +27,7 @@ const PODCAST_APPLE_BASIS = 'https://podcasts.apple.com/de/podcast/biohacking-ko
 const PODCAST_AMAZON_BASIS = 'https://music.amazon.de/podcasts/63f68fc2-9797-4049-8b8e-b255810f029e/episodes/';
 
 const PODCAST_FOLGEN = [
+  { nr: 174, datum: '2027-01-18', ab: '2027-01-18T07:00:00Z', titel: 'Ketamin und Esketamin – vom Feldlazarett zum Nasenspray gegen Depression', spotify: '1dmljyugJ4VdXUZEl8Npod', ziel: { view: 'experimental', id: 'ketamin' } },
   { nr: 192, datum: '2027-01-05', ab: '2027-01-05T07:00:00Z', titel: 'Update: Tirzepatid – der unterschätzte Zwilling gewinnt das Duell', spotify: '4eyPHGk8BMOvNcUFUJ48oS', ziel: { view: 'experimental', id: 'tirzepatide' } },
   { nr: 191, datum: '2027-01-04', ab: '2027-01-04T07:00:00Z', titel: 'Update: Vitamin D – wer wirklich profitiert', spotify: '1ptvHuTun9L183zqZ8SY6d', ziel: { view: 'supplement', id: 'vitamin-d3' } },
   { nr: 190, datum: '2027-01-03', ab: '2027-01-03T07:00:00Z', titel: 'Update: Omega-3 – die Herzinfarkte, die niemand gezählt hat', spotify: '5RtEKn4mLbGlN5F5cCQj9D', ziel: { view: 'supplement', id: 'omega-3' } },
@@ -45,7 +46,7 @@ const PODCAST_FOLGEN = [
   { nr: 177, datum: '2026-12-21', ab: '2026-12-21T07:00:00Z', titel: 'NAD-Infusionen – vom Entzugsbett auf das Promi-Sofa', spotify: '4Bd3bntBPBuMwJMxozPEhg', ziel: { view: 'behandlungen', id: 'nad-infusion' } },
   { nr: 176, datum: '2026-12-20', ab: '2026-12-20T07:00:00Z', titel: 'Stammzelltherapie – die drei Frauen aus Florida, die danach blind waren', spotify: '0TKnT7Tm5zyVnbicseHSMk', ziel: { view: 'behandlungen', id: 'stammzelltherapie' } },
   { nr: 175, datum: '2026-12-19', ab: '2026-12-19T07:00:00Z', titel: 'DMSO – das Lösungsmittel aus der Papierfabrik, das nach Knoblauch schmeckt', spotify: '2nKFIs2pdXJ1a73eDHSKmr', ziel: { view: 'experimental', id: 'dmso' } },
-  { nr: 174, datum: '2026-12-18', ab: '2026-12-18T07:00:00Z', titel: 'Ketamin und Esketamin – vom Feldlazarett zum Nasenspray gegen Depression', spotify: '1dmljyugJ4VdXUZEl8Npod', ziel: { view: 'experimental', id: 'ketamin' } },
+  { nr: 207, datum: '2026-12-18', ab: '2026-12-18T07:00:00Z', titel: 'Eloralintid – das Abnehmmittel, das absichtlich etwas weglässt', spotify: '4Bkuqt3cECQ37iyqd3itLB', ziel: { view: 'experimental', id: 'eloralintid' } },
   { nr: 173, datum: '2026-12-17', ab: '2026-12-17T07:00:00Z', titel: 'Low-Dose-Naltrexon – der New Yorker Arzt und seine AIDS-Patienten', spotify: '4JuyspSdNfrLgyci2ss1OD', ziel: { view: 'experimental', id: 'low-dose-naltrexon' } },
   { nr: 172, datum: '2026-12-16', ab: '2026-12-16T07:00:00Z', titel: 'CBD – das Mädchen, nach dem eine Hanfsorte benannt wurde', spotify: '6INWglmp0jRnKYYfQ2JxGe', ziel: { view: 'experimental', id: 'cbd' } },
   { nr: 171, datum: '2026-12-15', ab: '2026-12-15T07:00:00Z', titel: 'Rotschimmelreis – das natürliche Statin, das ein echtes ist', spotify: '260A0fm093quwvZn0JBEFr', ziel: { view: 'supplement', id: 'rotschimmelreis' } },
