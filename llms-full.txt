@@ -19,7 +19,7 @@ medizinische Empfehlung. Drei Achsen werden regelmaessig missverstanden:
 Inhalte sind Information, kein medizinischer Rat.
 
 Diese Datei enthält die Kurzantworten aller Seiten. Zitierfähige Quelle ist jeweils die verlinkte Seite.
-Stand: 2026-12-08
+Stand: 2026-12-12
 
 # Fragen & Beschwerden
 
@@ -2243,7 +2243,7 @@ In einer randomisierten, placebokontrollierten Studie mit Männern zwischen 45 u
 ## SLU-PP-332
 https://biohackingkompakt.de/thema/slu-pp-332.html
 
-SLU-PP-332 aktiviert die Estrogen-Related Receptors ERRα, ERRβ und ERRγ, Hauptregler für Mitochondrien und Fettverbrennung. In Mausstudien liefen behandelte Tiere nach einer einzigen Gabe rund 70 Prozent länger und 45 Prozent weiter, übergewichtige Mäuse setzten kaum noch Fett an, obwohl sie gleich viel fraßen. Das ist saubere Grundlagenforschung, und der Wirkweg ist im Tier genetisch abgesichert. Der Haken: Es gibt keine Studie am Menschen, keine Sicherheitsdaten, und über den Mund ist die Substanz laut ihren Entwicklern nicht ausreichend verfügbar.
+SLU-PP-332 aktiviert die Estrogen-Related Receptors ERRα, ERRβ und ERRγ, Hauptregler für Mitochondrien und Fettverbrennung. In Mausstudien liefen behandelte Tiere nach einer Woche Behandlung und einer Gabe vor dem Lauf rund 70 Prozent länger und 45 Prozent weiter, übergewichtige Mäuse setzten kaum noch Fett an, obwohl sie gleich viel fraßen. Das ist saubere Grundlagenforschung, und der Wirkweg ist im Tier genetisch abgesichert. Der Haken: Es gibt keine Studie am Menschen, keine Sicherheitsdaten, und über den Mund ist die Substanz laut ihren Entwicklern nicht ausreichend verfügbar.
 
 ## SNAP-8 (Acetyl-Octapeptide-3)
 https://biohackingkompakt.de/thema/snap-8.html
