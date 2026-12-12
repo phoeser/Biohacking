@@ -27,6 +27,8 @@ const PODCAST_APPLE_BASIS = 'https://podcasts.apple.com/de/podcast/biohacking-ko
 const PODCAST_AMAZON_BASIS = 'https://music.amazon.de/podcasts/63f68fc2-9797-4049-8b8e-b255810f029e/episodes/';
 
 const PODCAST_FOLGEN = [
+  { nr: 206, datum: '2027-01-20', ab: '2027-01-20T07:00:00Z', titel: 'Krafttraining für Männer ab 40 – der Armeearzt, der Verletzte schwer heben ließ', spotify: '0ny74gKxArjqqYPvchmwlH', ziel: { view: 'tipps', id: 'nef-training' } },
+  { nr: 205, datum: '2027-01-19', ab: '2027-01-19T07:00:00Z', titel: 'Ostarin (Enobosarm) – der SARM, der an einer Treppe gescheitert ist', spotify: '2pxkel4fXqr78IzVHCvnQf', ziel: { view: 'experimental', id: 'ostarin' } },
   { nr: 174, datum: '2027-01-18', ab: '2027-01-18T07:00:00Z', titel: 'Ketamin und Esketamin – vom Feldlazarett zum Nasenspray gegen Depression', spotify: '1dmljyugJ4VdXUZEl8Npod', ziel: { view: 'experimental', id: 'ketamin' } },
   { nr: 192, datum: '2027-01-05', ab: '2027-01-05T07:00:00Z', titel: 'Update: Tirzepatid – der unterschätzte Zwilling gewinnt das Duell', spotify: '4eyPHGk8BMOvNcUFUJ48oS', ziel: { view: 'experimental', id: 'tirzepatide' } },
   { nr: 191, datum: '2027-01-04', ab: '2027-01-04T07:00:00Z', titel: 'Update: Vitamin D – wer wirklich profitiert', spotify: '1ptvHuTun9L183zqZ8SY6d', ziel: { view: 'supplement', id: 'vitamin-d3' } },
