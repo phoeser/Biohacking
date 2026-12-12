@@ -49,6 +49,7 @@ const PODCAST_FOLGEN = [
   { nr: 176, datum: '2026-12-20', ab: '2026-12-20T07:00:00Z', titel: 'Stammzelltherapie – die drei Frauen aus Florida, die danach blind waren', spotify: '0TKnT7Tm5zyVnbicseHSMk', ziel: { view: 'behandlungen', id: 'stammzelltherapie' } },
   { nr: 175, datum: '2026-12-19', ab: '2026-12-19T07:00:00Z', titel: 'DMSO – das Lösungsmittel aus der Papierfabrik, das nach Knoblauch schmeckt', spotify: '2nKFIs2pdXJ1a73eDHSKmr', ziel: { view: 'experimental', id: 'dmso' } },
   { nr: 170, datum: '2026-12-18', ab: '2026-12-18T07:00:00Z', titel: 'Kratom und 7-OH – vom Teeblatt der Feldarbeiter zur Tankstellen-Pille', spotify: '46P9i76NK6svlLfee0fVYE', ziel: { view: 'experimental', id: 'kratom' } },
+  { nr: 223, datum: '2026-12-17', ab: '2026-12-17T11:00:00Z', titel: 'Sonderfolge: Warum Frauen mehr abnehmen – und warum es Männern trotzdem genauso gut geht', spotify: '58PnoMfYPA6bNaP9Xxghbk' },
   { nr: 173, datum: '2026-12-17', ab: '2026-12-17T07:00:00Z', titel: 'Low-Dose-Naltrexon – der New Yorker Arzt und seine AIDS-Patienten', spotify: '4JuyspSdNfrLgyci2ss1OD', ziel: { view: 'experimental', id: 'low-dose-naltrexon' } },
   { nr: 172, datum: '2026-12-16', ab: '2026-12-16T07:00:00Z', titel: 'CBD – das Mädchen, nach dem eine Hanfsorte benannt wurde', spotify: '6INWglmp0jRnKYYfQ2JxGe', ziel: { view: 'experimental', id: 'cbd' } },
   { nr: 208, datum: '2026-12-15', ab: '2026-12-15T11:00:00Z', titel: 'Biohacking für Männer ab 40 – Paul über sein Buch', spotify: '1JkKvT293FwLf69VVeZMbc' },
