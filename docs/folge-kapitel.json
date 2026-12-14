@@ -4688,43 +4688,6 @@
    "en": "Purifiers in daily life, ozone warning, BK score"
   }
  ],
- "159": [
-  {
-   "t": 0,
-   "de": "Flüssiges liposomales Kreatin im Beutel",
-   "en": "Liquid liposomal creatine in a pouch"
-  },
-  {
-   "t": 65,
-   "de": "Kreatin-Geschichte: Aufnahme in den Muskel",
-   "en": "Creatine history: uptake into muscle"
-  },
-  {
-   "t": 130,
-   "de": "Liposomen: geniale Hülle, aber wofür hier?",
-   "en": "Liposomes: clever shell, but what for here?"
-  },
-  {
-   "t": 215,
-   "de": "Woher die Prozentzahlen auf dem Beutel stammen",
-   "en": "Where the percentages on the pouch come from"
-  },
-  {
-   "t": 280,
-   "de": "Keine Studien zum Produkt, kaum Formvergleiche",
-   "en": "No product studies, few form comparisons"
-  },
-  {
-   "t": 344,
-   "de": "Nutzerbefragung: Blähbauch und Portionsgröße",
-   "en": "User survey: bloating and portion size"
-  },
-  {
-   "t": 477,
-   "de": "Preis, Haltbarkeit und BK-Score",
-   "en": "Price, shelf life and BK score"
-  }
- ],
  "132": [
   {
    "t": 0,
@@ -4873,43 +4836,6 @@
    "en": "Fasting, ketoacidosis risk and BK score"
   }
  ],
- "161": [
-  {
-   "t": 0,
-   "de": "Zahnseide und der rote Faden Parodontitis",
-   "en": "Dental floss and the thread of gum disease"
-  },
-  {
-   "t": 43,
-   "de": "Parodontitis: still, verbreitet, offene Wunde",
-   "en": "Periodontitis: silent, common, an open wound"
-  },
-  {
-   "t": 109,
-   "de": "Zahnfleischkeim im Alzheimer-Gehirn",
-   "en": "A gum germ in Alzheimer's brains"
-  },
-  {
-   "t": 203,
-   "de": "GAIN-Studie: Ziel verfehlt, Signal bei Keimträgern",
-   "en": "GAIN trial: missed goal, signal in carriers"
-  },
-  {
-   "t": 317,
-   "de": "Herz und Gefäße: Behandlung und Blutdruck",
-   "en": "Heart and vessels: treatment and blood pressure"
-  },
-  {
-   "t": 429,
-   "de": "Betroffene erzählen: Schock, Scham, Befreiung",
-   "en": "Patients' stories: shock, shame, relief"
-  },
-  {
-   "t": 530,
-   "de": "Ölziehen, BK-Score und Fazit",
-   "en": "Oil pulling, BK score and takeaways"
-  }
- ],
  "137": [
   {
    "t": 0,
@@ -4945,43 +4871,6 @@
    "t": 511,
    "de": "Verträglichkeit, Tierbefunde und BK-Score",
    "en": "Tolerability, animal data and BK score"
-  }
- ],
- "162": [
-  {
-   "t": 0,
-   "de": "Myostatin: die Bremse im Muskel",
-   "en": "Myostatin: the brake in our muscles"
-  },
-  {
-   "t": 85,
-   "de": "Muskelkind, Knockout-Mäuse und Whippets",
-   "en": "Muscle boy, knockout mice and whippets"
-  },
-  {
-   "t": 173,
-   "de": "Drei Anläufe der Pharma: Blutungen, kein Nutzen",
-   "en": "Three pharma attempts: bleeding, no benefit"
-  },
-  {
-   "t": 302,
-   "de": "Antikörper bei spinaler Muskelatrophie",
-   "en": "An antibody for spinal muscular atrophy"
-  },
-  {
-   "t": 406,
-   "de": "Abnehmspritzen und gefälschtes Follistatin",
-   "en": "Weight-loss shots and counterfeit follistatin"
-  },
-  {
-   "t": 473,
-   "de": "Gentherapie im Ausland: große Versprechen, keine Daten",
-   "en": "Gene therapy abroad: big promises, no data"
-  },
-  {
-   "t": 538,
-   "de": "BK-Score, Urteil und was nachweislich wirkt",
-   "en": "BK score, verdict and what actually works"
   }
  ],
  "139": [
@@ -5206,43 +5095,6 @@
    "en": "Low blood sugar, rare risks and BK score"
   }
  ],
- "193": [
-  {
-   "t": 0,
-   "de": "Ein Drittel Muskel? Die Zahl und das Röntgenbild",
-   "en": "One third muscle? The number and the DXA scan"
-  },
-  {
-   "t": 64,
-   "de": "STEP 1 und Vergleiche: fettfreie Masse ist kein Muskel",
-   "en": "STEP 1 and comparisons: lean mass is not muscle"
-  },
-  {
-   "t": 156,
-   "de": "Kernspin und Griffkraft: Muskel eher sauberer",
-   "en": "MRI and grip strength: cleaner muscle"
-  },
-  {
-   "t": 262,
-   "de": "Anwender: Müdigkeit, ausgelassene Mahlzeiten, Sorgen",
-   "en": "Users: fatigue, skipped meals, worries"
-  },
-  {
-   "t": 347,
-   "de": "Krafttraining und Eiweiß als beste Antwort",
-   "en": "Strength training and protein as the best answer"
-  },
-  {
-   "t": 391,
-   "de": "Bimagrumab und Enobosarm: Muskelschutz per Medikament",
-   "en": "Bimagrumab and enobosarm: drugs to protect muscle"
-  },
-  {
-   "t": 522,
-   "de": "BK-Score und der Treppentest als Maßstab",
-   "en": "BK score and the stair test as a benchmark"
-  }
- ],
  "146": [
   {
    "t": 0,
@@ -5465,43 +5317,6 @@
    "en": "BK score: real biology, missing safety net"
   }
  ],
- "160": [
-  {
-   "t": 0,
-   "de": "Hexarelin: zwei Bierdeckel, ein Peptid",
-   "en": "Hexarelin: two beer mats, one peptide"
-  },
-  {
-   "t": 23,
-   "de": "Vom Schmerzmittelversuch zum Ghrelin-Rezeptor",
-   "en": "From painkiller research to the ghrelin receptor"
-  },
-  {
-   "t": 116,
-   "de": "Starke Hormonantwort und wachsende Kinder",
-   "en": "Strong hormone response and growing children"
-  },
-  {
-   "t": 200,
-   "de": "Das Herz: Wirkung über den Rezeptor CD36",
-   "en": "The heart: effects via the CD36 receptor"
-  },
-  {
-   "t": 286,
-   "de": "Gewöhnung: die Hormonantwort lässt nach",
-   "en": "Tolerance: the hormone response fades"
-  },
-  {
-   "t": 371,
-   "de": "Cortisol, Prolaktin und weniger Tiefschlaf",
-   "en": "Cortisol, prolactin and less deep sleep"
-  },
-  {
-   "t": 437,
-   "de": "BK-Score, Foren und rechtlicher Rahmen",
-   "en": "BK score, forums and legal status"
-  }
- ],
  "153": [
   {
    "t": 0,
@@ -5574,6 +5389,53 @@
    "t": 465,
    "de": "Fälschungen, Zahnpasta-Fall und das Herz",
    "en": "Counterfeits, the toothpaste case and the heart"
+  }
+ ],
+ "155": [
+  {
+   "t": 0,
+   "de": "Zwei KI-Gäste und die Spielregeln",
+   "en": "Two AI guests and the ground rules"
+  },
+  {
+   "t": 77,
+   "de": "Wirkt BPC-157 bei Sehnen? Tierdaten gegen Mensch",
+   "en": "Does BPC-157 work for tendons? Animal data versus humans"
+  },
+  {
+   "t": 161,
+   "de": "Erfahrungsberichte aus Sport- und Reha-Praxen",
+   "en": "Reports from sports and rehab practices"
+  },
+  {
+   "t": 225,
+   "de": "Die drei kleinen Studien am Menschen",
+   "en": "The three small human studies"
+  },
+  {
+   "t": 284,
+   "de": "Die FDA-Abstimmung vom Juli 2026",
+   "en": "The FDA vote of July 2026"
+  },
+  {
+   "t": 355,
+   "de": "Sicherheit und Rechtslage in Deutschland",
+   "en": "Safety and legal status in Germany"
+  },
+  {
+   "t": 390,
+   "de": "Wo sich ChatGPT und Grok widersprechen",
+   "en": "Where ChatGPT and Grok disagree"
+  },
+  {
+   "t": 491,
+   "de": "Die Dosis-Frage",
+   "en": "The dose question"
+  },
+  {
+   "t": 562,
+   "de": "Fazit der Gäste und der BK-Score",
+   "en": "The guests' verdict and the BK score"
   }
  ],
  "156": [
@@ -5727,51 +5589,2239 @@
    "en": "BK-Score and conclusion"
   }
  ],
- "155": [
+ "159": [
   {
    "t": 0,
-   "de": "Zwei KI-Gäste und die Spielregeln",
-   "en": "Two AI guests and the ground rules"
+   "de": "Flüssiges liposomales Kreatin im Beutel",
+   "en": "Liquid liposomal creatine in a pouch"
   },
   {
-   "t": 77,
-   "de": "Wirkt BPC-157 bei Sehnen? Tierdaten gegen Mensch",
-   "en": "Does BPC-157 work for tendons? Animal data versus humans"
+   "t": 65,
+   "de": "Kreatin-Geschichte: Aufnahme in den Muskel",
+   "en": "Creatine history: uptake into muscle"
   },
   {
-   "t": 161,
-   "de": "Erfahrungsberichte aus Sport- und Reha-Praxen",
-   "en": "Reports from sports and rehab practices"
+   "t": 130,
+   "de": "Liposomen: geniale Hülle, aber wofür hier?",
+   "en": "Liposomes: clever shell, but what for here?"
+  },
+  {
+   "t": 215,
+   "de": "Woher die Prozentzahlen auf dem Beutel stammen",
+   "en": "Where the percentages on the pouch come from"
+  },
+  {
+   "t": 280,
+   "de": "Keine Studien zum Produkt, kaum Formvergleiche",
+   "en": "No product studies, few form comparisons"
+  },
+  {
+   "t": 344,
+   "de": "Nutzerbefragung: Blähbauch und Portionsgröße",
+   "en": "User survey: bloating and portion size"
+  },
+  {
+   "t": 477,
+   "de": "Preis, Haltbarkeit und BK-Score",
+   "en": "Price, shelf life and BK score"
+  }
+ ],
+ "160": [
+  {
+   "t": 0,
+   "de": "Hexarelin: zwei Bierdeckel, ein Peptid",
+   "en": "Hexarelin: two beer mats, one peptide"
+  },
+  {
+   "t": 23,
+   "de": "Vom Schmerzmittelversuch zum Ghrelin-Rezeptor",
+   "en": "From painkiller research to the ghrelin receptor"
+  },
+  {
+   "t": 116,
+   "de": "Starke Hormonantwort und wachsende Kinder",
+   "en": "Strong hormone response and growing children"
+  },
+  {
+   "t": 200,
+   "de": "Das Herz: Wirkung über den Rezeptor CD36",
+   "en": "The heart: effects via the CD36 receptor"
+  },
+  {
+   "t": 286,
+   "de": "Gewöhnung: die Hormonantwort lässt nach",
+   "en": "Tolerance: the hormone response fades"
+  },
+  {
+   "t": 371,
+   "de": "Cortisol, Prolaktin und weniger Tiefschlaf",
+   "en": "Cortisol, prolactin and less deep sleep"
+  },
+  {
+   "t": 437,
+   "de": "BK-Score, Foren und rechtlicher Rahmen",
+   "en": "BK score, forums and legal status"
+  }
+ ],
+ "161": [
+  {
+   "t": 0,
+   "de": "Zahnseide und der rote Faden Parodontitis",
+   "en": "Dental floss and the thread of gum disease"
+  },
+  {
+   "t": 43,
+   "de": "Parodontitis: still, verbreitet, offene Wunde",
+   "en": "Periodontitis: silent, common, an open wound"
+  },
+  {
+   "t": 109,
+   "de": "Zahnfleischkeim im Alzheimer-Gehirn",
+   "en": "A gum germ in Alzheimer's brains"
+  },
+  {
+   "t": 203,
+   "de": "GAIN-Studie: Ziel verfehlt, Signal bei Keimträgern",
+   "en": "GAIN trial: missed goal, signal in carriers"
+  },
+  {
+   "t": 317,
+   "de": "Herz und Gefäße: Behandlung und Blutdruck",
+   "en": "Heart and vessels: treatment and blood pressure"
+  },
+  {
+   "t": 429,
+   "de": "Betroffene erzählen: Schock, Scham, Befreiung",
+   "en": "Patients' stories: shock, shame, relief"
+  },
+  {
+   "t": 530,
+   "de": "Ölziehen, BK-Score und Fazit",
+   "en": "Oil pulling, BK score and takeaways"
+  }
+ ],
+ "162": [
+  {
+   "t": 0,
+   "de": "Myostatin: die Bremse im Muskel",
+   "en": "Myostatin: the brake in our muscles"
+  },
+  {
+   "t": 85,
+   "de": "Muskelkind, Knockout-Mäuse und Whippets",
+   "en": "Muscle boy, knockout mice and whippets"
+  },
+  {
+   "t": 173,
+   "de": "Drei Anläufe der Pharma: Blutungen, kein Nutzen",
+   "en": "Three pharma attempts: bleeding, no benefit"
+  },
+  {
+   "t": 302,
+   "de": "Antikörper bei spinaler Muskelatrophie",
+   "en": "An antibody for spinal muscular atrophy"
+  },
+  {
+   "t": 406,
+   "de": "Abnehmspritzen und gefälschtes Follistatin",
+   "en": "Weight-loss shots and counterfeit follistatin"
+  },
+  {
+   "t": 473,
+   "de": "Gentherapie im Ausland: große Versprechen, keine Daten",
+   "en": "Gene therapy abroad: big promises, no data"
+  },
+  {
+   "t": 538,
+   "de": "BK-Score, Urteil und was nachweislich wirkt",
+   "en": "BK score, verdict and what actually works"
+  }
+ ],
+ "163": [
+  {
+   "t": 0,
+   "de": "Der blaugrüne Schimmel aus dem Reisladen in Kyoto",
+   "en": "The blue-green mould from the rice store in Kyoto"
+  },
+  {
+   "t": 38,
+   "de": "Wie Statine wirken: ein Enzym, weniger LDL im Blut",
+   "en": "How statins work: one enzyme, less LDL in the blood"
+  },
+  {
+   "t": 93,
+   "de": "Akira Endo: von Fleming zu den Krankenwagen in der Bronx",
+   "en": "Akira Endo: from Fleming to the ambulances in the Bronx"
+  },
+  {
+   "t": 124,
+   "de": "Compactin, der Rückschlag bei Ratten und die Legehennen",
+   "en": "Compactin, the setback in rats and the laying hens"
+  },
+  {
+   "t": 240,
+   "de": "Was belegt ist: 26 Studien, rund 170.000 Menschen",
+   "en": "What is established: 26 trials, around 170,000 people"
+  },
+  {
+   "t": 269,
+   "de": "SAMSON: zwölf Dosen, vier davon leer",
+   "en": "SAMSON: twelve containers, four of them empty"
+  },
+  {
+   "t": 368,
+   "de": "Nocebo heißt nicht eingebildet",
+   "en": "Nocebo does not mean imagined"
+  },
+  {
+   "t": 426,
+   "de": "Was Anwender berichten: Umfragen, Reddit, Dänemark",
+   "en": "What users report: surveys, Reddit, Denmark"
+  },
+  {
+   "t": 552,
+   "de": "Lipoprotein(a), die Longevity-Frage und das Fazit",
+   "en": "Lipoprotein(a), the longevity question and the verdict"
+  }
+ ],
+ "164": [
+  {
+   "t": 0,
+   "de": "Miami Beach 1990: ein Kardiologe fängt an, Kalk zu zählen",
+   "en": "Miami Beach 1990: a cardiologist starts counting calcium"
+  },
+  {
+   "t": 75,
+   "de": "Was im CT passiert: Fläche, Dichte, eine einzige Zahl",
+   "en": "Inside the CT: area, density, a single number"
+  },
+  {
+   "t": 120,
+   "de": "Agatston, sein Buch und acht Millionen Exemplare",
+   "en": "Agatston, his book and eight million copies"
+  },
+  {
+   "t": 154,
+   "de": "Die Null: MESA und die „Power of Zero“",
+   "en": "Zero: MESA and the power of zero"
+  },
+  {
+   "t": 194,
+   "de": "Was die Null nicht sieht: weiche Plaques",
+   "en": "What zero misses: soft plaque"
+  },
+  {
+   "t": 237,
+   "de": "Hohe Werte: Risiko ohne klassische Risikofaktoren",
+   "en": "High scores: risk without classic risk factors"
+  },
+  {
+   "t": 282,
+   "de": "Warum der Wert unter Statinen steigen kann",
+   "en": "Why the score can rise under statins"
+  },
+  {
+   "t": 309,
+   "de": "Was Anwender berichten: Reddit, Keto und das Verhalten danach",
+   "en": "What users report: Reddit, keto and behaviour afterwards"
+  },
+  {
+   "t": 425,
+   "de": "Dänemark: lebt man länger? Strahlung, Zufallsbefunde, Kosten",
+   "en": "Denmark: does it extend life? Radiation, incidental findings, cost"
+  },
+  {
+   "t": 544,
+   "de": "Für wen der Scan sinnvoll ist – und für wen nicht",
+   "en": "Who the scan makes sense for – and who it does not"
+  }
+ ],
+ "165": [
+  {
+   "t": 0,
+   "de": "Lastwagen zählen statt Ladung wiegen",
+   "en": "Counting the lorries instead of weighing the cargo"
+  },
+  {
+   "t": 54,
+   "de": "ApoB und LDL: die Zahl der Teilchen gegen ihre Fracht",
+   "en": "ApoB and LDL: particle number versus cargo"
+  },
+  {
+   "t": 106,
+   "de": "Warum die Zahl mehr zählt als die Ladung",
+   "en": "Why the number matters more than the cargo"
+  },
+  {
+   "t": 156,
+   "de": "Montreal 1980: Sniderman und die Hyperapo-B",
+   "en": "Montreal 1980: Sniderman and hyperapoB"
+  },
+  {
+   "t": 208,
+   "de": "Leitlinien: Europa seit 2019, USA im März 2026",
+   "en": "Guidelines: Europe since 2019, the USA in March 2026"
+  },
+  {
+   "t": 262,
+   "de": "Kopenhagen: wenn LDL niedrig und ApoB hoch ist",
+   "en": "Copenhagen: when LDL is low and ApoB is high"
+  },
+  {
+   "t": 300,
+   "de": "Die Gegenprobe: UK Biobank mit 350.000 Menschen",
+   "en": "The counter-check: UK Biobank with 350,000 people"
+  },
+  {
+   "t": 340,
+   "de": "Die Ausnahme: Lp(a) zählt mit, wiegt aber schwerer",
+   "en": "The exception: Lp(a) is counted but weighs more"
+  },
+  {
+   "t": 385,
+   "de": "Was Anwender berichten: Familienrisiko und die Keto-Szene",
+   "en": "What users report: family risk and the keto scene"
+  },
+  {
+   "t": 533,
+   "de": "Kosten, die offene Studienlücke und das Fazit",
+   "en": "Cost, the open evidence gap and the verdict"
+  }
+ ],
+ "166": [
+  {
+   "t": 0,
+   "de": "2013: eine Warnung, gerichtet an die Betrüger selbst",
+   "en": "2013: a warning addressed to the cheats themselves"
+  },
+  {
+   "t": 44,
+   "de": "Kein SARM: der Schalter PPAR-Delta",
+   "en": "Not a SARM: the PPAR-delta switch"
+  },
+  {
+   "t": 93,
+   "de": "Die Marathonmaus aus dem Salk-Institut",
+   "en": "The marathon mouse from the Salk Institute"
+  },
+  {
+   "t": 143,
+   "de": "Die Pille von 2008 – und was ohne Training passierte",
+   "en": "The 2008 pill – and what happened without training"
+  },
+  {
+   "t": 191,
+   "de": "Die 44 Prozent, die zu einem anderen Stoff gehören",
+   "en": "The 44 per cent that belong to a different compound"
   },
   {
    "t": 225,
-   "de": "Die drei kleinen Studien am Menschen",
-   "en": "The three small human studies"
+   "de": "Studien am Menschen: Blutfette statt Ausdauer",
+   "en": "Human trials: blood lipids, not endurance"
   },
   {
-   "t": 284,
-   "de": "Die FDA-Abstimmung vom Juli 2026",
-   "en": "The FDA vote of July 2026"
+   "t": 254,
+   "de": "Warum die Entwicklung gestoppt wurde",
+   "en": "Why development was stopped"
   },
   {
-   "t": 355,
-   "de": "Sicherheit und Rechtslage in Deutschland",
-   "en": "Safety and legal status in Germany"
+   "t": 302,
+   "de": "Doping: Radsport, Suriname und 54 Befunde",
+   "en": "Doping: cycling, Suriname and 54 positive tests"
+  },
+  {
+   "t": 393,
+   "de": "Was Anwender berichten: Fallberichte und verunreinigte Produkte",
+   "en": "What users report: case reports and contaminated products"
+  },
+  {
+   "t": 545,
+   "de": "PPAR-Delta heute: Seladelpar und das Fazit",
+   "en": "PPAR-delta today: seladelpar and the verdict"
+  }
+ ],
+ "167": [
+  {
+   "t": 0,
+   "de": "Oxford 1987: das Eiweiß in den Ablagerungen",
+   "en": "Oxford 1987: the protein in the deposits"
+  },
+  {
+   "t": 56,
+   "de": "Amylin im gesunden Körper: das zweite Signal nach dem Essen",
+   "en": "Amylin in a healthy body: the second signal after a meal"
+  },
+  {
+   "t": 100,
+   "de": "Pramlintid: ein Medikament mit Bausteinen von der Ratte",
+   "en": "Pramlintide: a drug with building blocks from the rat"
+  },
+  {
+   "t": 146,
+   "de": "Zulassung 2005 und die Fast-Food-Studie",
+   "en": "Approval in 2005 and the fast-food study"
+  },
+  {
+   "t": 174,
+   "de": "Früher satt oder weniger Hunger? Was die Daten sagen",
+   "en": "Full sooner or less hunger? What the data say"
+  },
+  {
+   "t": 214,
+   "de": "Warum es jetzt schnell geht: Wochenspritzen und fünf Milliarden",
+   "en": "Why it is moving fast now: weekly injections and five billion"
+  },
+  {
+   "t": 236,
+   "de": "Eloralintid: ein Rezeptor, zwanzig Prozent – und die Übelkeit",
+   "en": "Eloralintide: one receptor, twenty per cent – and the nausea"
+  },
+  {
+   "t": 301,
+   "de": "Petrelintid und die Kombination mit Tirzepatid",
+   "en": "Petrelintide and the combination with tirzepatide"
+  },
+  {
+   "t": 376,
+   "de": "Der Muskelmythos: was die CagriSema-Daten zeigen",
+   "en": "The muscle myth: what the CagriSema data show"
+  },
+  {
+   "t": 419,
+   "de": "Maridebart: kein Amylin, dafür einmal im Monat",
+   "en": "Maridebart: not an amylin, but once a month"
+  },
+  {
+   "t": 472,
+   "de": "Was Anwender berichten – und der Graumarkt",
+   "en": "What users report – and the grey market"
+  }
+ ],
+ "168": [
+  {
+   "t": 0,
+   "de": "Das Bakteriengift und der Freiwillige, der kaum etwas spürte",
+   "en": "The bacterial toxin and the volunteer who barely felt it"
+  },
+  {
+   "t": 49,
+   "de": "Wim Hof: achtzehn Rekorde, Eis und ein Wendepunkt",
+   "en": "Wim Hof: eighteen records, ice and a turning point"
+  },
+  {
+   "t": 110,
+   "de": "Was die Übung ist und warum es in den Händen kribbelt",
+   "en": "What the exercise is and why the hands tingle"
+  },
+  {
+   "t": 160,
+   "de": "Nijmegen 2012: der Einzelfall im Eisbad",
+   "en": "Nijmegen 2012: the single case in the ice bath"
+  },
+  {
+   "t": 200,
+   "de": "Polen: zwölf Trainierte, zwölf Untrainierte",
+   "en": "Poland: twelve trained, twelve untrained"
+  },
+  {
+   "t": 234,
+   "de": "56 Prozent weniger Beschwerden – und der Adrenalin-Mechanismus",
+   "en": "56 per cent fewer symptoms – and the adrenaline mechanism"
+  },
+  {
+   "t": 281,
+   "de": "Die Nachfolgestudie: die Atmung wirkt, nicht die Kälte",
+   "en": "The follow-up study: the breathing works, not the cold"
+  },
+  {
+   "t": 314,
+   "de": "Stress und Grübeln: was zwei Studien zeigen",
+   "en": "Stress and rumination: what two studies show"
+  },
+  {
+   "t": 368,
+   "de": "Was Anwender berichten: 192 Praktizierende",
+   "en": "What users report: 192 practitioners"
+  },
+  {
+   "t": 465,
+   "de": "Der Kritiker, das Wasser und die Todesfälle",
+   "en": "The critic, the water and the deaths"
+  },
+  {
+   "t": 540,
+   "de": "Wohin die Übung gehört – und wohin nicht",
+   "en": "Where the exercise belongs – and where it does not"
+  }
+ ],
+ "169": [
+  {
+   "t": 0,
+   "de": "Blickdichte Kapseln, Umschläge, QR-Codes",
+   "en": "Opaque capsules, envelopes, QR codes"
+  },
+  {
+   "t": 44,
+   "de": "Was Microdosing überhaupt ist",
+   "en": "What microdosing actually is"
+  },
+  {
+   "t": 65,
+   "de": "Basel 1938: Albert Hofmann und der Bicycle Day",
+   "en": "Basel 1938: Albert Hofmann and Bicycle Day"
+  },
+  {
+   "t": 106,
+   "de": "James Fadiman und das Protokoll von 2011",
+   "en": "James Fadiman and the 2011 protocol"
+  },
+  {
+   "t": 125,
+   "de": "Silicon Valley 2015: der Trip als Werkzeug",
+   "en": "Silicon Valley 2015: the trip as a tool"
+  },
+  {
+   "t": 168,
+   "de": "Imperial College: sich selbst verblinden",
+   "en": "Imperial College: blinding yourself"
+  },
+  {
+   "t": 206,
+   "de": "191 Teilnehmende – und was dabei herauskam",
+   "en": "191 participants – and what came out of it"
+  },
+  {
+   "t": 239,
+   "de": "Auckland: kreativer fühlen, im Test nicht kreativer",
+   "en": "Auckland: feeling more creative, not testing more creative"
+  },
+  {
+   "t": 294,
+   "de": "Basel 2025 bei ADHS – und Koffein als Placebo",
+   "en": "Basel 2025 in ADHD – and caffeine as placebo"
+  },
+  {
+   "t": 351,
+   "de": "Was Anwender berichten: 278 Erzählungen aus Toronto",
+   "en": "What users report: 278 accounts from Toronto"
+  },
+  {
+   "t": 417,
+   "de": "Die häufigste Schwierigkeit war das Gesetz",
+   "en": "The most common difficulty was the law"
+  },
+  {
+   "t": 456,
+   "de": "Erwartung, Ritual – und warum das Urteil verfrüht sein könnte",
+   "en": "Expectation, ritual – and why the verdict may be premature"
+  },
+  {
+   "t": 493,
+   "de": "Risiken: Angst, der Herzklappen-Rezeptor, acht Wochen",
+   "en": "Risks: anxiety, the heart-valve receptor, eight weeks"
+  },
+  {
+   "t": 539,
+   "de": "Rechtslage in Deutschland und das Fazit",
+   "en": "The legal situation in Germany and the verdict"
+  }
+ ],
+ "170": [
+  {
+   "t": 0,
+   "de": "Thailand 1943: ein Baum wird verboten",
+   "en": "Thailand 1943: a tree is banned"
+  },
+  {
+   "t": 56,
+   "de": "Das Blatt: Kaffeeverwandter, Tee, Arbeit, Opiumersatz",
+   "en": "The leaf: coffee relative, tea, work, opium substitute"
+  },
+  {
+   "t": 78,
+   "de": "Warum das Verbot kam: das Opium-Monopol",
+   "en": "Why the ban came: the opium monopoly"
+  },
+  {
+   "t": 108,
+   "de": "2021: Thailand streicht Kratom von der Liste",
+   "en": "2021: Thailand removes kratom from the list"
+  },
+  {
+   "t": 140,
+   "de": "Was im Körper passiert: Mitragynin am Opioidrezeptor",
+   "en": "What happens in the body: mitragynine at the opioid receptor"
+  },
+  {
+   "t": 173,
+   "de": "7-OH: zwei Prozent im Blatt, ein Schritt im Labor",
+   "en": "7-OH: two per cent in the leaf, one step in the lab"
+  },
+  {
+   "t": 201,
+   "de": "Die Tankstellenpille und die FDA",
+   "en": "The gas-station pill and the FDA"
+  },
+  {
+   "t": 226,
+   "de": "Laboranalyse: Natur auf dem Etikett, Labor in der Packung",
+   "en": "Lab analysis: nature on the label, laboratory in the packet"
+  },
+  {
+   "t": 253,
+   "de": "Ein Fallbericht aus Hawaii",
+   "en": "A case report from Hawaii"
+  },
+  {
+   "t": 290,
+   "de": "Was die Behörden jetzt tun",
+   "en": "What the authorities are doing now"
+  },
+  {
+   "t": 319,
+   "de": "Was Anwender berichten: zwei große Umfragen",
+   "en": "What users report: two large surveys"
+  },
+  {
+   "t": 364,
+   "de": "Die 41 Prozent, die von Opioiden loskommen wollten",
+   "en": "The 41 per cent who wanted to get off opioids"
+  },
+  {
+   "t": 405,
+   "de": "Alltag und Foren: zwei Methoden, ein Bild",
+   "en": "Daily life and forums: two methods, one picture"
+  },
+  {
+   "t": 444,
+   "de": "Kontrollierte Studien: Eiswasser und Leberwerte",
+   "en": "Controlled trials: ice water and liver values"
+  },
+  {
+   "t": 501,
+   "de": "Todesfälle und die Kombination mit anderen Stoffen",
+   "en": "Deaths and the combination with other substances"
+  },
+  {
+   "t": 530,
+   "de": "Rechtslage in Deutschland und der EU",
+   "en": "The legal situation in Germany and the EU"
+  }
+ ],
+ "171": [
+  {
+   "t": 0,
+   "de": "Frei verkäuflich und trotzdem ein Statin",
+   "en": "Sold over the counter, still a statin"
+  },
+  {
+   "t": 35,
+   "de": "Ein Lebensmittel aus der Tang-Dynastie",
+   "en": "A food from the Tang dynasty"
+  },
+  {
+   "t": 76,
+   "de": "Akira Endo findet Monacolin K",
+   "en": "Akira Endo discovers monacolin K"
+  },
+  {
+   "t": 115,
+   "de": "Citrinin: der erste Treffer war nierengiftig",
+   "en": "Citrinin: the first hit was nephrotoxic"
+  },
+  {
+   "t": 148,
+   "de": "Pharmanex, Cholestin und die FDA",
+   "en": "Pharmanex, Cholestin and the FDA"
+  },
+  {
+   "t": 180,
+   "de": "Der Rechtsstreit vor einem Bundesrichter in Utah",
+   "en": "The court fight before a Utah judge"
+  },
+  {
+   "t": 244,
+   "de": "Was die randomisierten Studien zum LDL zeigen",
+   "en": "What the randomized trials show for LDL"
+  },
+  {
+   "t": 277,
+   "de": "Die Herzinfarkt-Studie aus China",
+   "en": "The heart attack trial from China"
+  },
+  {
+   "t": 313,
+   "de": "Was in der Dose steckt: 28 Marken",
+   "en": "What is in the can: 28 brands tested"
+  },
+  {
+   "t": 335,
+   "de": "Was Anwender berichten: Cholesterin und Muskelschmerzen",
+   "en": "What users report: cholesterol and muscle pain"
   },
   {
    "t": 390,
-   "de": "Wo sich ChatGPT und Grok widersprechen",
-   "en": "Where ChatGPT and Grok disagree"
+   "de": "Meldungen aus Italien: Muskeln, Leber, Krankenhaus",
+   "en": "Reports from Italy: muscles, liver, hospital"
+  },
+  {
+   "t": 461,
+   "de": "Citrinin heute und der Fall Japan 2024",
+   "en": "Citrinin today and the 2024 Japan case"
+  },
+  {
+   "t": 542,
+   "de": "Das geplante EU-Verbot und die Abstimmung",
+   "en": "The planned EU ban and the vote"
+  },
+  {
+   "t": 600,
+   "de": "Fazit: behandeln wie ein Medikament",
+   "en": "Takeaway: treat it like a medication"
+  }
+ ],
+ "172": [
+  {
+   "t": 0,
+   "de": "Colorado 2012: 300 Anfälle in der Woche",
+   "en": "Colorado 2012: 300 seizures in a week"
+  },
+  {
+   "t": 36,
+   "de": "Was CBD ist: Cannabidiol ohne Rausch",
+   "en": "What CBD is: cannabidiol without the high"
+  },
+  {
+   "t": 76,
+   "de": "Charlotte Figi und das Dravet-Syndrom",
+   "en": "Charlotte Figi and Dravet syndrome"
+  },
+  {
+   "t": 135,
+   "de": "Die CNN-Doku und die Familien in Colorado",
+   "en": "The CNN documentary and the families in Colorado"
+  },
+  {
+   "t": 162,
+   "de": "Die Studie im New England Journal of Medicine",
+   "en": "The trial in the New England Journal of Medicine"
+  },
+  {
+   "t": 196,
+   "de": "Zulassung als Epidiolex in den USA und der EU",
+   "en": "Approval as Epidiolex in the US and EU"
+  },
+  {
+   "t": 242,
+   "de": "CBD als Wellnessöl: wofür es genommen wird",
+   "en": "CBD as a wellness oil: what it is taken for"
+  },
+  {
+   "t": 258,
+   "de": "Das Angst-Experiment aus Brasilien",
+   "en": "The anxiety experiment from Brazil"
+  },
+  {
+   "t": 307,
+   "de": "Der Haken zwischen Labor und Alltag",
+   "en": "The gap between lab and everyday use"
+  },
+  {
+   "t": 336,
+   "de": "Was Anwender berichten: Umfragen aus USA und Deutschland",
+   "en": "What users report: surveys from the US and Germany"
+  },
+  {
+   "t": 430,
+   "de": "Was in der Flasche ist: 84 Produkte nachgemessen",
+   "en": "What is in the bottle: 84 products measured"
+  },
+  {
+   "t": 484,
+   "de": "Sport, Novel Food und die EU-Rechtslage",
+   "en": "Sport, novel food and EU legal status"
+  },
+  {
+   "t": 540,
+   "de": "Die Leber: 201 Gesunde unter CBD",
+   "en": "The liver: 201 healthy adults on CBD"
+  },
+  {
+   "t": 602,
+   "de": "Fazit: kein Wundermittel und kein Schwindel",
+   "en": "Takeaway: no miracle cure and no scam"
+  }
+ ],
+ "173": [
+  {
+   "t": 0,
+   "de": "New York in den 80ern: ein Arzt und AIDS",
+   "en": "New York in the 1980s: a doctor and AIDS"
+  },
+  {
+   "t": 41,
+   "de": "Was Naltrexon ist: Gegenspieler der Opioide",
+   "en": "What naltrexone is: an opioid blocker"
+  },
+  {
+   "t": 68,
+   "de": "Biharis Idee von den eigenen Endorphinen",
+   "en": "Bihari's idea about the body's own endorphins"
+  },
+  {
+   "t": 110,
+   "de": "Die Studie von 1985 und der fehlende Beweis",
+   "en": "The 1985 study and the missing proof"
+  },
+  {
+   "t": 178,
+   "de": "Norwegen 2013: eine Fernsehdoku und ihre Folgen",
+   "en": "Norway 2013: a TV documentary and its aftermath"
+  },
+  {
+   "t": 224,
+   "de": "Jeder fünfte Arzt in Norwegen verordnete LDN",
+   "en": "One in five doctors in Norway prescribed LDN"
+  },
+  {
+   "t": 270,
+   "de": "Fibromyalgie: die Studie aus Stanford",
+   "en": "Fibromyalgia: the study from Stanford"
+  },
+  {
+   "t": 307,
+   "de": "Die größeren Studien aus Dänemark und Spanien",
+   "en": "The larger trials from Denmark and Spain"
+  },
+  {
+   "t": 352,
+   "de": "Long Covid: die Hoffnung der Betroffenen",
+   "en": "Long Covid: the hope among patients"
+  },
+  {
+   "t": 377,
+   "de": "Die kanadische Studie mit 160 Menschen",
+   "en": "The Canadian trial with 160 participants"
+  },
+  {
+   "t": 415,
+   "de": "Morbus Crohn: eine Studie, vorzeitig gestoppt",
+   "en": "Crohn's disease: a trial stopped early"
+  },
+  {
+   "t": 440,
+   "de": "Was Anwender berichten: knapp 4000 Menschen",
+   "en": "What users report: nearly 4,000 people"
+  },
+  {
+   "t": 530,
+   "de": "Risiken, Opioid-Blockade und Rechtslage",
+   "en": "Risks, opioid blockade and legal status"
+  },
+  {
+   "t": 584,
+   "de": "Fazit: Hoffnung, die schneller war als die Forschung",
+   "en": "Takeaway: hope that outran the research"
+  }
+ ],
+ "174": [
+  {
+   "t": 0,
+   "de": "Jackson 1964: eine Spritze mit CI-581",
+   "en": "Jackson 1964: an injection of CI-581"
+  },
+  {
+   "t": 46,
+   "de": "Calvin Stevens, Parke-Davis und der Nachfolger von PCP",
+   "en": "Calvin Stevens, Parke-Davis and the successor to PCP"
+  },
+  {
+   "t": 79,
+   "de": "Erprobt an 20 Freiwilligen im Gefängnis",
+   "en": "Tested on 20 volunteers in prison"
+  },
+  {
+   "t": 115,
+   "de": "Was dissoziativ heißt: der NMDA-Rezeptor",
+   "en": "What dissociative means: the NMDA receptor"
+  },
+  {
+   "t": 137,
+   "de": "Yale im Jahr 2000: sieben Menschen",
+   "en": "Yale in the year 2000: seven people"
+  },
+  {
+   "t": 168,
+   "de": "Nach 110 Minuten besser als Placebo",
+   "en": "Better than placebo after 110 minutes"
+  },
+  {
+   "t": 207,
+   "de": "Esketamin wird ein Nasenspray",
+   "en": "Esketamine becomes a nasal spray"
+  },
+  {
+   "t": 246,
+   "de": "Die Studie von 2023 und die Bewertung in Deutschland",
+   "en": "The 2023 trial and the German assessment"
+  },
+  {
+   "t": 314,
+   "de": "Ketamin-Kliniken und Telemedizin in den USA",
+   "en": "Ketamine clinics and telemedicine in the US"
+  },
+  {
+   "t": 352,
+   "de": "Der Tod von Matthew Perry",
+   "en": "The death of Matthew Perry"
+  },
+  {
+   "t": 389,
+   "de": "Was Anwender berichten: Abstand zum eigenen Leiden",
+   "en": "What users report: distance from their own suffering"
+  },
+  {
+   "t": 440,
+   "de": "13.000 Kommentare aus einem Online-Forum",
+   "en": "13,000 comments from an online forum"
+  },
+  {
+   "t": 514,
+   "de": "Die Kehrseite: die Blase, Toronto 2007",
+   "en": "The flip side: the bladder, Toronto 2007"
+  },
+  {
+   "t": 602,
+   "de": "Fazit: Nutzen und Risiko hängen an der Aufsicht",
+   "en": "Takeaway: benefit and risk hinge on supervision"
+  }
+ ],
+ "175": [
+  {
+   "t": 0,
+   "de": "Vom Geruchsproblem der Papierfabrik zur Titelseite",
+   "en": "From a paper mill odour problem to the headlines"
+  },
+  {
+   "t": 50,
+   "de": "Was DMSO ist: ein Lösungsmittel von 1866",
+   "en": "What DMSO is: a solvent from 1866"
+  },
+  {
+   "t": 74,
+   "de": "Stanley Jacob und der Chemiker von Crown Zellerbach",
+   "en": "Stanley Jacob and the Crown Zellerbach chemist"
+  },
+  {
+   "t": 108,
+   "de": "Knoblauchgeschmack auf der Zunge",
+   "en": "Garlic taste on the tongue"
+  },
+  {
+   "t": 148,
+   "de": "Der Patentvertrag und was man DMSO zutraute",
+   "en": "The patent deal and what DMSO promised"
+  },
+  {
+   "t": 179,
+   "de": "Der FDA-Stopp und die Zulassung von 1978",
+   "en": "The FDA halt and the 1978 approval"
+  },
+  {
+   "t": 216,
+   "de": "60 Minutes 1980 und 100.000 Anrufe",
+   "en": "60 Minutes in 1980 and 100,000 calls"
+  },
+  {
+   "t": 261,
+   "de": "Was belegt ist: Blase und ein Schmerzsyndrom",
+   "en": "What is supported: bladder and one pain syndrome"
+  },
+  {
+   "t": 314,
+   "de": "Knie-Arthrose: DMSO als Träger, nicht als Wirkstoff",
+   "en": "Knee osteoarthritis: DMSO as carrier, not drug"
+  },
+  {
+   "t": 346,
+   "de": "Was Anwender berichten: TikTok, X und ein Blog",
+   "en": "What users report: TikTok, X and a blog"
+  },
+  {
+   "t": 418,
+   "de": "Warum sich DMSO kaum verblinden lässt",
+   "en": "Why DMSO can hardly be blinded"
+  },
+  {
+   "t": 450,
+   "de": "Telegram, Chlordioxid und die Risiken",
+   "en": "Telegram, chlorine dioxide and the risks"
+  },
+  {
+   "t": 548,
+   "de": "Drei Rechtsgebiete in einer Flasche",
+   "en": "Three legal regimes in one bottle"
+  },
+  {
+   "t": 598,
+   "de": "Fazit: kein Getränk, aber ein echter Träger",
+   "en": "Takeaway: not a drink, but a real carrier"
+  }
+ ],
+ "176": [
+  {
+   "t": 0,
+   "de": "Drei Frauen in Florida verlieren ihr Augenlicht",
+   "en": "Three women in Florida lose their eyesight"
+  },
+  {
+   "t": 54,
+   "de": "Was eine Stammzelle ist und was nicht",
+   "en": "What a stem cell is and is not"
+  },
+  {
+   "t": 94,
+   "de": "1955: Knochenmark gegen Leukämie",
+   "en": "1955: bone marrow against leukaemia"
+  },
+  {
+   "t": 141,
+   "de": "Nobelpreis und eine Million Transplantationen",
+   "en": "Nobel Prize and one million transplants"
+  },
+  {
+   "t": 167,
+   "de": "Die erste zugelassene Stammzelltherapie fürs Auge",
+   "en": "The first approved stem cell therapy for the eye"
+  },
+  {
+   "t": 211,
+   "de": "Zwei Welten in einem Fachheft",
+   "en": "Two worlds in one journal issue"
+  },
+  {
+   "t": 241,
+   "de": "Studienregister und eine falsche Einwilligung",
+   "en": "Trial registry and a wrong consent form"
+  },
+  {
+   "t": 279,
+   "de": "Von 350 auf 1.480 Anbieter",
+   "en": "From 350 to 1,480 providers"
+  },
+  {
+   "t": 318,
+   "de": "Der Fall einer Privatklinik in Köln und Düsseldorf",
+   "en": "The case of a private clinic in Cologne"
+  },
+  {
+   "t": 353,
+   "de": "Krankenhausausnahme und der Stopp 2011",
+   "en": "Hospital exemption and the 2011 shutdown"
+  },
+  {
+   "t": 381,
+   "de": "Warum Menschen hinfliegen: eine Interviewstudie",
+   "en": "Why people fly there: an interview study"
+  },
+  {
+   "t": 444,
+   "de": "Was Anwender berichten: 159 YouTube-Videos",
+   "en": "What users report: 159 YouTube videos"
+  },
+  {
+   "t": 498,
+   "de": "Die Kniestudie und der Anteil des Kontexts",
+   "en": "The knee study and the role of context"
+  },
+  {
+   "t": 555,
+   "de": "Drei Fragen vor jedem Angebot",
+   "en": "Three questions before any offer"
+  }
+ ],
+ "177": [
+  {
+   "t": 0,
+   "de": "Zwei Tropfinfusionen auf einem Sofa in Miami",
+   "en": "Two IV drips on a sofa in Miami"
+  },
+  {
+   "t": 48,
+   "de": "Was NAD in der Zelle tut",
+   "en": "What NAD does inside the cell"
+  },
+  {
+   "t": 95,
+   "de": "Eine Entzugsklinik in Seattle",
+   "en": "An addiction clinic in Seattle"
+  },
+  {
+   "t": 111,
+   "de": "1961: zwei Berichte über Alkohol- und Drogensucht",
+   "en": "1961: two reports on alcohol and drug addiction"
+  },
+  {
+   "t": 145,
+   "de": "Die Nebenwirkungen standen schon im ersten Bericht",
+   "en": "The side effects were in the first report"
+  },
+  {
+   "t": 174,
+   "de": "Die Klinik in Springfield und ihr Programm",
+   "en": "The clinic in Springfield and its programme"
+  },
+  {
+   "t": 212,
+   "de": "Pilotstudie 2019: was im Blut ankommt",
+   "en": "2019 pilot study: what reaches the blood"
+  },
+  {
+   "t": 267,
+   "de": "Infusion gegen Vorstufe: 2 statt 20,7 Prozent",
+   "en": "Infusion versus precursor: 2 instead of 20.7 per cent"
+  },
+  {
+   "t": 343,
+   "de": "Abgrenzung zu NMN und Nicotinamid-Ribosid",
+   "en": "How this differs from NMN and nicotinamide riboside"
+  },
+  {
+   "t": 377,
+   "de": "Ein Selbstversuch in einer Londoner Privatklinik",
+   "en": "A self-experiment at a London private clinic"
+  },
+  {
+   "t": 443,
+   "de": "Was Anwender berichten: Druck auf der Brust",
+   "en": "What users report: pressure on the chest"
+  },
+  {
+   "t": 496,
+   "de": "180 Menschen mit Herzschwäche in China",
+   "en": "180 people with heart failure in China"
+  },
+  {
+   "t": 526,
+   "de": "Rechtslage in Deutschland und Antidoping-Regeln",
+   "en": "German legal status and anti-doping rules"
+  },
+  {
+   "t": 595,
+   "de": "Drei Dinge zum Mitnehmen",
+   "en": "Three things to take away"
+  }
+ ],
+ "178": [
+  {
+   "t": 0,
+   "de": "1979: eine Tablette und wachsende Haare",
+   "en": "1979: a tablet and growing hair"
+  },
+  {
+   "t": 56,
+   "de": "Ein Zufallsfund aus dem Chemikalienkatalog",
+   "en": "A chance find from a chemical catalogue"
+  },
+  {
+   "t": 107,
+   "de": "Guinter Kahn, Paul Grant und der Patentstreit",
+   "en": "Guinter Kahn, Paul Grant and the patent fight"
+  },
+  {
+   "t": 151,
+   "de": "Wie Minoxidil am Haar wirkt",
+   "en": "How minoxidil works on the hair"
+  },
+  {
+   "t": 176,
+   "de": "Erst fallen mehr Haare aus",
+   "en": "At first more hair falls out"
+  },
+  {
+   "t": 207,
+   "de": "Melbourne: wie die Tablette zurückkam",
+   "en": "Melbourne: how the tablet came back"
+  },
+  {
+   "t": 242,
+   "de": "Sicherheitsauswertung mit 1.404 Patienten",
+   "en": "Safety analysis of 1,404 patients"
+  },
+  {
+   "t": 272,
+   "de": "Ein Zeitungsartikel und 18 Prozent mehr Rezepte",
+   "en": "A newspaper article and 18 per cent more prescriptions"
+  },
+  {
+   "t": 302,
+   "de": "Tablette gegen Lösung: 90 Männer in Brasilien",
+   "en": "Tablet versus solution: 90 men in Brazil"
+  },
+  {
+   "t": 339,
+   "de": "Was über das Herz bekannt ist",
+   "en": "What is known about the heart"
+  },
+  {
+   "t": 394,
+   "de": "Vorher-Nachher-Bilder vom Bart auf TikTok",
+   "en": "Before-and-after beard photos on TikTok"
+  },
+  {
+   "t": 438,
+   "de": "Was Anwenderinnen berichten: 102 Frauen angerufen",
+   "en": "What users report: 102 women interviewed"
+  },
+  {
+   "t": 501,
+   "de": "Bauchbeschwerden in einer Sprechstunde in Portugal",
+   "en": "Abdominal complaints at a clinic in Portugal"
+  },
+  {
+   "t": 555,
+   "de": "Rezeptfrei, verschreibungspflichtig und außerhalb der Zulassung",
+   "en": "Over the counter, prescription only and off-label"
+  }
+ ],
+ "179": [
+  {
+   "t": 0,
+   "de": "Die Diagnose von Joe Tippens",
+   "en": "The diagnosis of Joe Tippens"
+  },
+  {
+   "t": 44,
+   "de": "Eine Vorbemerkung an Menschen in Krebsbehandlung",
+   "en": "A note for people in cancer treatment"
+  },
+  {
+   "t": 61,
+   "de": "Ein Wurmmittel aus dem Tierstall",
+   "en": "A deworming drug from the animal barn"
+  },
+  {
+   "t": 89,
+   "de": "Tubulin und das Schienennetz der Zelle",
+   "en": "Tubulin and the cell's rail network"
+  },
+  {
+   "t": 115,
+   "de": "2008: der Zufallsfund im Mäusefutter",
+   "en": "2008: the chance finding in mouse feed"
+  },
+  {
+   "t": 175,
+   "de": "Zellkulturen und Mäuse: widersprüchliche Befunde",
+   "en": "Cell cultures and mice: contradictory findings"
+  },
+  {
+   "t": 200,
+   "de": "Chemo, Bestrahlung und eine Immuntherapie-Studie",
+   "en": "Chemo, radiation and an immunotherapy trial"
+  },
+  {
+   "t": 259,
+   "de": "Wie oft die Immuntherapie anspricht",
+   "en": "How often the immunotherapy responds"
+  },
+  {
+   "t": 288,
+   "de": "Südkorea: ein Komiker erzählt öffentlich davon",
+   "en": "South Korea: a comedian goes public"
+  },
+  {
+   "t": 354,
+   "de": "Was Anwender berichten: 86 Krebspatienten befragt",
+   "en": "What users report: 86 cancer patients surveyed"
+  },
+  {
+   "t": 439,
+   "de": "Ein Podcast und verdoppelte Verordnungen",
+   "en": "A podcast and doubled prescriptions"
+  },
+  {
+   "t": 468,
+   "de": "Zurückgezogene Fallserie und erste Studien zu Mebendazol",
+   "en": "Retracted case series and first mebendazole studies"
+  },
+  {
+   "t": 498,
+   "de": "Fallberichte zur Leber aus Japan und Norwegen",
+   "en": "Liver case reports from Japan and Norway"
+  },
+  {
+   "t": 564,
+   "de": "Human-Evidenz 1 und eine Bitte",
+   "en": "Human evidence 1 and one request"
+  }
+ ],
+ "180": [
+  {
+   "t": 0,
+   "de": "Schwarzes Harz aus dem Himalaya auf TikTok",
+   "en": "Black resin from the Himalayas on TikTok"
+  },
+  {
+   "t": 72,
+   "de": "Woraus Shilajit besteht und wo es vorkommt",
+   "en": "What shilajit is made of and where it occurs"
+  },
+  {
+   "t": 97,
+   "de": "Fundstellen in Tibet, Schiefer und Pfeifhasen",
+   "en": "Deposits in Tibet, shale and pika droppings"
+  },
+  {
+   "t": 124,
+   "de": "Was der Name auf Sanskrit wirklich bedeutet",
+   "en": "What the Sanskrit name really means"
+  },
+  {
+   "t": 173,
+   "de": "Mumijo, Asphalt und die Verwechslung mit Mumien",
+   "en": "Mumijo, asphalt and the mix-up with mummies"
+  },
+  {
+   "t": 219,
+   "de": "Rasayana im Ayurveda und die indische Studie",
+   "en": "Rasayana in Ayurveda and the Indian study"
+  },
+  {
+   "t": 281,
+   "de": "Wer die Studie bezahlt hat",
+   "en": "Who paid for the study"
+  },
+  {
+   "t": 296,
+   "de": "Durchblutung und Gene in der Haut",
+   "en": "Blood flow and genes in the skin"
+  },
+  {
+   "t": 318,
+   "de": "Kraftverlust bei 63 jungen Männern",
+   "en": "Loss of strength in 63 young men"
+  },
+  {
+   "t": 354,
+   "de": "Was Anwender berichten: ein Selbstversuch über einen Monat",
+   "en": "What users report: a one-month self-experiment"
+  },
+  {
+   "t": 415,
+   "de": "Vorabdruck: 100 Männer mit Erektionsstörung",
+   "en": "Preprint: 100 men with erectile dysfunction"
+  },
+  {
+   "t": 480,
+   "de": "Schwermetalle: Blei, Quecksilber und Thallium",
+   "en": "Heavy metals: lead, mercury and thallium"
+  },
+  {
+   "t": 528,
+   "de": "Zwölf Proben aus Stuttgart und karamellisierter Zucker",
+   "en": "Twelve samples from Stuttgart and caramelised sugar"
+  },
+  {
+   "t": 581,
+   "de": "Rechtslage und was im Glas zählt",
+   "en": "Legal status and what counts in the jar"
+  }
+ ],
+ "181": [
+  {
+   "t": 0,
+   "de": "Ein Häutungshormon aus dem turkestanischen Günsel",
+   "en": "A moulting hormone from Turkestan bugleweed"
+  },
+  {
+   "t": 44,
+   "de": "Ecdysteroide als Fraßschutz, auch in Spinat",
+   "en": "Ecdysteroids as feeding deterrent, also in spinach"
+  },
+  {
+   "t": 80,
+   "de": "Steroidgerüst, aber nicht am Androgenrezeptor",
+   "en": "Steroid skeleton, but not the androgen receptor"
+  },
+  {
+   "t": 102,
+   "de": "1975: Struktur und erste Rattenversuche",
+   "en": "1975: structure and the first rat experiments"
+  },
+  {
+   "t": 135,
+   "de": "Das Gerücht vom russischen Geheimnis",
+   "en": "The rumour of a Russian secret"
+  },
+  {
+   "t": 169,
+   "de": "Ratten: Muskelfasern im Vergleich mit Anabolika",
+   "en": "Rats: muscle fibres compared with anabolic steroids"
+  },
+  {
+   "t": 185,
+   "de": "Die WADA-Studie mit 46 jungen Männern",
+   "en": "The WADA study with 46 young men"
+  },
+  {
+   "t": 219,
+   "de": "Die Spinatrechnung aus der Pressemitteilung",
+   "en": "The spinach calculation from the press release"
+  },
+  {
+   "t": 238,
+   "de": "Seit 2020 im Monitoringprogramm",
+   "en": "On the monitoring programme since 2020"
+  },
+  {
+   "t": 249,
+   "de": "Turkesteron am Menschen: zwei kleine Studien",
+   "en": "Turkesterone in humans: two small studies"
+  },
+  {
+   "t": 308,
+   "de": "Zwei erfundene Substanzen in einer Fachumfrage",
+   "en": "Two invented substances in a survey of experts"
+  },
+  {
+   "t": 373,
+   "de": "Was wirklich in den Dosen war",
+   "en": "What was actually in the containers"
+  },
+  {
+   "t": 447,
+   "de": "Was Anwender berichten: Foren und ein Porträt",
+   "en": "What users report: forums and one portrait"
+  },
+  {
+   "t": 544,
+   "de": "Rechtslage in der EU und Fazit",
+   "en": "Legal status in the EU and conclusion"
+  }
+ ],
+ "182": [
+  {
+   "t": 0,
+   "de": "Natto in Japan: Fäden und Vitamin K2",
+   "en": "Natto in Japan: threads and vitamin K2"
+  },
+  {
+   "t": 41,
+   "de": "Henrik Dam, die Küken und der Buchstabe K",
+   "en": "Henrik Dam, the chicks and the letter K"
+  },
+  {
+   "t": 111,
+   "de": "K1 und K2: wo sie jeweils stecken",
+   "en": "K1 and K2: where each one occurs"
+  },
+  {
+   "t": 156,
+   "de": "Die Natto-Legende aus dem Agrarministerium",
+   "en": "The natto legend from the agriculture ministry"
+  },
+  {
+   "t": 186,
+   "de": "Tokio und Hiroshima: K2-Spiegel und Hüftbrüche",
+   "en": "Tokyo and Hiroshima: K2 levels and hip fractures"
+  },
+  {
+   "t": 236,
+   "de": "Welche Eiweiße Vitamin K scharfschaltet",
+   "en": "Which proteins vitamin K switches on"
+  },
+  {
+   "t": 289,
+   "de": "Die Rotterdam-Studie von 2004",
+   "en": "The Rotterdam study from 2004"
+  },
+  {
+   "t": 334,
+   "de": "Knochendichte: Niederlande, Norwegen und MK-4",
+   "en": "Bone density: Netherlands, Norway and MK-4"
+  },
+  {
+   "t": 380,
+   "de": "Herzklappe und Herzkranzgefäße: zwei Studien",
+   "en": "Heart valve and coronary arteries: two trials"
+  },
+  {
+   "t": 458,
+   "de": "K2 im Doppelpack mit Vitamin D",
+   "en": "K2 bundled together with vitamin D"
   },
   {
    "t": 491,
-   "de": "Die Dosis-Frage",
-   "en": "The dose question"
+   "de": "Nächtliche Wadenkrämpfe und eine zurückgezogene Studie",
+   "en": "Nocturnal leg cramps and a retracted study"
   },
   {
-   "t": 562,
-   "de": "Fazit der Gäste und der BK-Score",
-   "en": "The guests' verdict and the BK score"
+   "t": 569,
+   "de": "Gerinnungshemmer: warum man vorher fragen sollte",
+   "en": "Blood thinners: why to ask first"
+  },
+  {
+   "t": 627,
+   "de": "Fazit: messbare Arbeit, offene Frage",
+   "en": "Conclusion: measurable work, open question"
+  }
+ ],
+ "183": [
+  {
+   "t": 0,
+   "de": "Roche sagt nein, Lilly greift zu",
+   "en": "Roche says no, Lilly takes the molecule"
+  },
+  {
+   "t": 44,
+   "de": "Beide Pillen am selben Schalter: GLP-1",
+   "en": "Both pills on the same switch: GLP-1"
+  },
+  {
+   "t": 64,
+   "de": "Warum der Magen ein Peptid verdaut",
+   "en": "Why the stomach digests a peptide"
+  },
+  {
+   "t": 85,
+   "de": "SNAC: der Türsteher in der Tablette",
+   "en": "SNAC: the doorman inside the tablet"
+  },
+  {
+   "t": 109,
+   "de": "Die Morgenregel: nüchtern und wenig Wasser",
+   "en": "The morning rule: fasting and little water"
+  },
+  {
+   "t": 135,
+   "de": "Nur ein bis zwei Prozent kommen an",
+   "en": "Only one to two per cent is absorbed"
+  },
+  {
+   "t": 178,
+   "de": "Orforglipron: ein kleines Molekül statt Peptid",
+   "en": "Orforglipron: a small molecule instead of a peptide"
+  },
+  {
+   "t": 230,
+   "de": "Zulassungen in den USA und der EU",
+   "en": "Approvals in the USA and the EU"
+  },
+  {
+   "t": 268,
+   "de": "Das Duell beim Gewicht: ATTAIN-1 und OASIS 4",
+   "en": "The weight duel: ATTAIN-1 and OASIS 4"
+  },
+  {
+   "t": 320,
+   "de": "ACHIEVE-3: beide Tabletten direkt gegeneinander",
+   "en": "ACHIEVE-3: both tablets head to head"
+  },
+  {
+   "t": 334,
+   "de": "Magen und Darm: wer häufiger abbricht",
+   "en": "Stomach and gut: who stops more often"
+  },
+  {
+   "t": 439,
+   "de": "Was Anwender wollen: lieber Tablette als Spritze",
+   "en": "What users want: tablet rather than injection"
+  },
+  {
+   "t": 511,
+   "de": "Berichte auf einem Bewertungsportal: 61 Einträge",
+   "en": "Reports on a review site: 61 entries"
+  },
+  {
+   "t": 594,
+   "de": "Fazit: welche Pille zu wem passt",
+   "en": "Conclusion: which pill fits whom"
+  }
+ ],
+ "184": [
+  {
+   "t": 0,
+   "de": "Epsom 1618: Henry Wicker und das Bitterwasser",
+   "en": "Epsom 1618: Henry Wicker and the bitter water"
+  },
+  {
+   "t": 68,
+   "de": "Epsom als Kurort und das Tagebuch von Samuel Pepys",
+   "en": "Epsom as a spa and the diary of Samuel Pepys"
+  },
+  {
+   "t": 114,
+   "de": "Was Magnesium im Körper überhaupt macht",
+   "en": "What magnesium actually does in the body"
+  },
+  {
+   "t": 141,
+   "de": "Oxid, Citrat, Bisglycinat: wie viel Magnesium drin ist",
+   "en": "Oxide, citrate, bisglycinate: how much magnesium is inside"
+  },
+  {
+   "t": 182,
+   "de": "Warum Oxid kaum aufgenommen wird",
+   "en": "Why oxide is barely absorbed"
+  },
+  {
+   "t": 225,
+   "de": "Die schwächste Form hilft bei Verstopfung",
+   "en": "The weakest form helps with constipation"
+  },
+  {
+   "t": 275,
+   "de": "Magnesiumsulfat bei Präeklampsie: die Magpie-Studie",
+   "en": "Magnesium sulfate in pre-eclampsia: the Magpie trial"
+  },
+  {
+   "t": 312,
+   "de": "Schlaf: Bisglycinat in einer verblindeten Studie",
+   "en": "Sleep: bisglycinate in a blinded trial"
+  },
+  {
+   "t": 340,
+   "de": "Threonat: bisher ein Befund aus Rattenversuchen",
+   "en": "Threonate: so far a finding in rats"
+  },
+  {
+   "t": 365,
+   "de": "Wadenkrämpfe: Cochrane und die Kompressionsstrümpfe",
+   "en": "Leg cramps: Cochrane and the compression stockings"
+  },
+  {
+   "t": 408,
+   "de": "Blutdruck: wo ein Effekt messbar ist",
+   "en": "Blood pressure: where an effect is measurable"
+  },
+  {
+   "t": 428,
+   "de": "Was Anwender berichten: TikTok, Foren, Umfragen",
+   "en": "What users report: TikTok, forums and surveys"
+  },
+  {
+   "t": 563,
+   "de": "Was davon Marketing ist",
+   "en": "Which part of this is marketing"
+  },
+  {
+   "t": 587,
+   "de": "Fazit: auf das reine Magnesium schauen",
+   "en": "Conclusion: look at the elemental magnesium"
+  }
+ ],
+ "185": [
+  {
+   "t": 0,
+   "de": "Eine Frau aus Dallas mit einem LDL von 14",
+   "en": "A woman from Dallas with an LDL of 14"
+  },
+  {
+   "t": 45,
+   "de": "Das Gen PCSK9 und die ersten Familien",
+   "en": "The PCSK9 gene and the first families"
+  },
+  {
+   "t": 88,
+   "de": "Wie die Leber LDL aus dem Blut fischt",
+   "en": "How the liver fishes LDL out of the blood"
+  },
+  {
+   "t": 121,
+   "de": "Die Mutation und 88 Prozent weniger Herzkrankheit",
+   "en": "The mutation and 88 per cent less heart disease"
+  },
+  {
+   "t": 155,
+   "de": "Wie die Forscher die Frau aus Dallas fanden",
+   "en": "How the researchers found the woman from Dallas"
+  },
+  {
+   "t": 204,
+   "de": "Die Rangliste nach LDL-Senkung",
+   "en": "The ranking by LDL reduction"
+  },
+  {
+   "t": 264,
+   "de": "Enlicitid: die erste PCSK9-Tablette",
+   "en": "Enlicitide: the first PCSK9 tablet"
+  },
+  {
+   "t": 292,
+   "de": "Die Endpunktstudien: wer hat Ereignisse verhindert",
+   "en": "The endpoint trials: who prevented events"
+  },
+  {
+   "t": 337,
+   "de": "Ist ein LDL von 30 sicher?",
+   "en": "Is an LDL of 30 safe?"
+  },
+  {
+   "t": 408,
+   "de": "Nebenwirkungen im Alltag: Muskeln, Gicht, Einstichstelle",
+   "en": "Everyday side effects: muscles, gout, injection site"
+  },
+  {
+   "t": 440,
+   "de": "Statinunverträglichkeit und die GAUSS-3-Studie",
+   "en": "Statin intolerance and the GAUSS-3 trial"
+  },
+  {
+   "t": 484,
+   "de": "Was Anwender berichten: Nadeln, Kosten, Form",
+   "en": "What users report: needles, cost and form"
+  },
+  {
+   "t": 553,
+   "de": "Leitlinie, Stufenplan und was die Kasse zahlt",
+   "en": "Guideline, step plan and what insurance pays"
+  },
+  {
+   "t": 622,
+   "de": "Fazit: kein Wettrennen, sondern ein Werkzeugkasten",
+   "en": "Conclusion: not a race but a toolbox"
+  }
+ ],
+ "186": [
+  {
+   "t": 0,
+   "de": "Die Molkenkur im Appenzellerland, 1749",
+   "en": "The whey cure in Appenzell, 1749"
+  },
+  {
+   "t": 61,
+   "de": "Vom Heiltrank zum Abfall: neun Liter je Kilo",
+   "en": "From healing drink to waste: nine litres per kilo"
+  },
+  {
+   "t": 126,
+   "de": "Pflanzenprotein aus Erbse, Soja und Reis",
+   "en": "Plant protein from pea, soy and rice"
+  },
+  {
+   "t": 144,
+   "de": "Leucin: der Startknopf für den Muskelaufbau",
+   "en": "Leucine: the start button for muscle building"
+  },
+  {
+   "t": 181,
+   "de": "Maisprotein hatte den höchsten Leucinwert",
+   "en": "Corn protein had the highest leucine value"
+  },
+  {
+   "t": 213,
+   "de": "Von PDCAAS zu DIAAS: gemessen am Schwein",
+   "en": "From PDCAAS to DIAAS: measured in pigs"
+  },
+  {
+   "t": 262,
+   "de": "Erbse gegen Whey: zwölf Wochen Armtraining",
+   "en": "Pea versus whey: twelve weeks of arm training"
+  },
+  {
+   "t": 300,
+   "de": "30 Studien ausgewertet: Soja hält mit",
+   "en": "Thirty studies reviewed: soy keeps up"
+  },
+  {
+   "t": 319,
+   "de": "Veganer und Mischköstler in São Paulo",
+   "en": "Vegans and omnivores in São Paulo"
+  },
+  {
+   "t": 350,
+   "de": "Der Bauch: Laktose, Blähungen und Anwenderberichte",
+   "en": "The gut: lactose, bloating and user reports"
+  },
+  {
+   "t": 408,
+   "de": "Akne nach Whey: fünf Fallberichte",
+   "en": "Acne after whey: five case reports"
+  },
+  {
+   "t": 475,
+   "de": "Blei in Proteinpulvern: ein Produkttest",
+   "en": "Lead in protein powders: a product test"
+  },
+  {
+   "t": 542,
+   "de": "Umwelt: Erbse, Milch und ein Nebenprodukt",
+   "en": "Environment: pea, milk and a by-product"
+  },
+  {
+   "t": 596,
+   "de": "Fazit: dem Muskel ist die Herkunft egal",
+   "en": "Conclusion: the muscle ignores the source"
+  }
+ ],
+ "187": [
+  {
+   "t": 0,
+   "de": "1917: durchsichtige Kaulquappen im Labor",
+   "en": "1917: transparent tadpoles in the lab"
+  },
+  {
+   "t": 42,
+   "de": "Ein Hautarzt in Yale und 250.000 Zirbeldrüsen",
+   "en": "A Yale dermatologist and 250,000 pineal glands"
+  },
+  {
+   "t": 92,
+   "de": "Kein Hautmittel, sondern das Signal der Nacht",
+   "en": "Not a skin remedy, but the signal of night"
+  },
+  {
+   "t": 120,
+   "de": "Magnesium und Glycin: Mineral und kleinste Aminosäure",
+   "en": "Magnesium and glycine: mineral and smallest amino acid"
+  },
+  {
+   "t": 152,
+   "de": "Das Placebo, das die Studie gewonnen hat",
+   "en": "The placebo that won the study"
+  },
+  {
+   "t": 177,
+   "de": "Melatonin bei Schlaflosigkeit: sieben Minuten",
+   "en": "Melatonin for insomnia: seven minutes"
+  },
+  {
+   "t": 204,
+   "de": "Stark bei Jetlag und verschobener Schlafphase",
+   "en": "Strong for jet lag and delayed sleep phase"
+  },
+  {
+   "t": 234,
+   "de": "Magnesium bei älteren Menschen: 17 Minuten",
+   "en": "Magnesium in older people: 17 minutes"
+  },
+  {
+   "t": 264,
+   "de": "Glycin: drei kleine Studien aus Japan",
+   "en": "Glycine: three small studies from Japan"
+  },
+  {
+   "t": 295,
+   "de": "Was Anwender berichten: Foren und Bewertungen",
+   "en": "What users report: forums and reviews"
+  },
+  {
+   "t": 409,
+   "de": "Fruchtgummis, Kinder und die Giftnotrufzentralen",
+   "en": "Gummies, children and the poison control centres"
+  },
+  {
+   "t": 466,
+   "de": "Rechtslage: Arzneimittel und Nahrungsergänzungsmittel",
+   "en": "Legal status: medicine and food supplement"
+  },
+  {
+   "t": 507,
+   "de": "Die Schlagzeile zu Melatonin und Herzschwäche",
+   "en": "The headline on melatonin and heart failure"
+  },
+  {
+   "t": 585,
+   "de": "Fazit: Uhrmacher, Auffüller und Zufallsfund",
+   "en": "Conclusion: clock-setter, filler and chance find"
+  }
+ ],
+ "188": [
+  {
+   "t": 0,
+   "de": "Piloten, Aufputschmittel und eine rote Beere",
+   "en": "Pilots, stimulants and a red berry"
+  },
+  {
+   "t": 43,
+   "de": "Woher das Wort Adaptogen kommt",
+   "en": "Where the word adaptogen comes from"
+  },
+  {
+   "t": 114,
+   "de": "Die Kosmonauten-Geschichte und ihr Absender",
+   "en": "The cosmonaut story and who told it"
+  },
+  {
+   "t": 164,
+   "de": "Die beruhigende und die anregende Wurzel",
+   "en": "The calming root and the stimulating root"
+  },
+  {
+   "t": 186,
+   "de": "L-Theanin aus dem Schattentee von Uji",
+   "en": "L-theanine from the shade tea of Uji"
+  },
+  {
+   "t": 214,
+   "de": "Ashwagandha und das Cortisol: 27,9 Prozent",
+   "en": "Ashwagandha and cortisol: 27.9 per cent"
+  },
+  {
+   "t": 257,
+   "de": "Rosenwurz: 161 Kadetten und ein Extrakt",
+   "en": "Rhodiola: 161 cadets and one extract"
+  },
+  {
+   "t": 295,
+   "de": "Theanin: 31 Studien, vor allem Aufmerksamkeit",
+   "en": "Theanine: 31 studies, mostly attention"
+  },
+  {
+   "t": 321,
+   "de": "Was Anwender berichten: Ruhe und weniger Grübeln",
+   "en": "What users report: calm and less rumination"
+  },
+  {
+   "t": 348,
+   "de": "Wenn die Gefühle flacher werden",
+   "en": "When feelings become flatter"
+  },
+  {
+   "t": 400,
+   "de": "Zehn Jahre überzeugt, dann selbst verblindet",
+   "en": "Ten years convinced, then self-blinded"
+  },
+  {
+   "t": 443,
+   "de": "Die Leber: Verbot in Dänemark und Warnungen",
+   "en": "The liver: a Danish ban and warnings"
+  },
+  {
+   "t": 533,
+   "de": "Rosenwurz: was ist überhaupt drin?",
+   "en": "Rhodiola: what is actually in it?"
+  },
+  {
+   "t": 582,
+   "de": "Fazit: Ruhe, Wachheit oder Fokus?",
+   "en": "Conclusion: calm, alertness or focus?"
+  }
+ ],
+ "189": [
+  {
+   "t": 0,
+   "de": "Paris 1832: ein Stoff aus dem Suppentopf",
+   "en": "Paris 1832: a substance from the soup pot"
+  },
+  {
+   "t": 52,
+   "de": "Wo Kreatin im Körper gespeichert wird",
+   "en": "Where creatine is stored in the body"
+  },
+  {
+   "t": 72,
+   "de": "Vom Rennpferd zum Selbstversuch",
+   "en": "From a racehorse to a self-experiment"
+  },
+  {
+   "t": 130,
+   "de": "Barcelona: über 100 britische Athleten",
+   "en": "Barcelona: over 100 British athletes"
+  },
+  {
+   "t": 152,
+   "de": "Nach 21 Stunden ohne Schlaf: milderer Einbruch",
+   "en": "After 21 hours awake: a milder dip"
+  },
+  {
+   "t": 193,
+   "de": "Alzheimer-Pilotstudie: 11 Prozent mehr im Gehirn",
+   "en": "Alzheimer pilot study: 11 per cent more in the brain"
+  },
+  {
+   "t": 242,
+   "de": "Über 8.000 Arbeiten und keine randomisierte Studie",
+   "en": "Over 8,000 papers and no randomised trial"
+  },
+  {
+   "t": 265,
+   "de": "Gesunde Ältere: sechs Studien, gemischte Qualität",
+   "en": "Healthy older people: six studies, mixed quality"
+  },
+  {
+   "t": 282,
+   "de": "Abnehmspritzen und die Frage nach dem Muskelschutz",
+   "en": "Weight-loss injections and the question of muscle"
+  },
+  {
+   "t": 321,
+   "de": "Ohne Training: ein Kilo mehr Magermasse",
+   "en": "Without training: one kilo more lean mass"
+  },
+  {
+   "t": 376,
+   "de": "51 Frauen in der Perimenopause",
+   "en": "51 women in perimenopause"
+  },
+  {
+   "t": 418,
+   "de": "Was gut 2.000 Nutzende berichten",
+   "en": "What a good 2,000 users report"
+  },
+  {
+   "t": 514,
+   "de": "Gummibärchen im Labor: vier von sechs durchgefallen",
+   "en": "Gummies in the lab: four of six failed"
+  },
+  {
+   "t": 609,
+   "de": "Fazit: auf dem Weg ins Gehirn",
+   "en": "Conclusion: on the way into the brain"
+  }
+ ],
+ "190": [
+  {
+   "t": 0,
+   "de": "Grönland 1970: Blutproben in Eiswasser",
+   "en": "Greenland 1970: blood samples in ice water"
+  },
+  {
+   "t": 52,
+   "de": "Für alle Neuen: EPA und DHA",
+   "en": "For newcomers: EPA and DHA"
+  },
+  {
+   "t": 70,
+   "de": "Was die beiden Ärzte wirklich gemessen haben",
+   "en": "What the two doctors actually measured"
+  },
+  {
+   "t": 93,
+   "de": "Nicht Fisch, sondern Robbe und Wal",
+   "en": "Not fish, but seal and whale"
+  },
+  {
+   "t": 111,
+   "de": "Wer hat die Herzinfarkte eigentlich gezählt?",
+   "en": "Who actually counted the heart attacks?"
+  },
+  {
+   "t": 166,
+   "de": "Vorhofflimmern: 35 Studien, 114.592 Menschen",
+   "en": "Atrial fibrillation: 35 studies, 114,592 people"
+  },
+  {
+   "t": 245,
+   "de": "Der Widerspruch: 12 Prozent bei niedrigeren Mengen",
+   "en": "The counterpoint: 12 per cent at lower amounts"
+  },
+  {
+   "t": 302,
+   "de": "Dialyse: 1.228 Patienten und ein starkes Signal",
+   "en": "Dialysis: 1,228 patients and a strong signal"
+  },
+  {
+   "t": 344,
+   "de": "Das Placebo aus Mineralöl",
+   "en": "The placebo made of mineral oil"
+  },
+  {
+   "t": 409,
+   "de": "Epigenetische Uhren und der Umstieg auf Algenöl",
+   "en": "Epigenetic clocks and the switch to algae oil"
+  },
+  {
+   "t": 456,
+   "de": "Was Anwender berichten: Fischaufstoßen",
+   "en": "What users report: fishy burps"
+  },
+  {
+   "t": 511,
+   "de": "Sorge ums Herzstolpern: eine Beobachtungsstudie",
+   "en": "Worry about palpitations: an observational study"
+  },
+  {
+   "t": 546,
+   "de": "Eine Umfrage unter 525 Dialysepatienten",
+   "en": "A survey of 525 dialysis patients"
+  },
+  {
+   "t": 588,
+   "de": "Fazit: echte Blutwerte, ungezählte Herzinfarkte",
+   "en": "Conclusion: real blood values, uncounted heart attacks"
+  }
+ ],
+ "191": [
+  {
+   "t": 0,
+   "de": "Madison 1924: Ratten unter der UV-Lampe",
+   "en": "Madison 1924: rats under a UV lamp"
+  },
+  {
+   "t": 39,
+   "de": "Ein Vitamin, das die Haut selbst bildet",
+   "en": "A vitamin the skin makes itself"
+  },
+  {
+   "t": 73,
+   "de": "Berlin: ein Arm bestrahlt, beide heilen",
+   "en": "Berlin: one arm irradiated, both heal"
+  },
+  {
+   "t": 112,
+   "de": "Das Patent, die Stiftung und 14 Millionen Dollar",
+   "en": "The patent, the foundation and 14 million dollars"
+  },
+  {
+   "t": 170,
+   "de": "Die große US-Studie und was nachgemeldet wurde",
+   "en": "The large US trial and the late reports"
+  },
+  {
+   "t": 219,
+   "de": "Telomere: 140 Basenpaare weniger Verlust",
+   "en": "Telomeres: 140 base pairs less loss"
+  },
+  {
+   "t": 261,
+   "de": "Knochenbrüche: 69 Studien, über 150.000 Menschen",
+   "en": "Fractures: 69 studies, over 150,000 people"
+  },
+  {
+   "t": 287,
+   "de": "Heidelberg spielt die Studien nach",
+   "en": "Heidelberg replays the trials"
+  },
+  {
+   "t": 304,
+   "de": "Nur im Mangel: ein Viertel weniger Sterberisiko",
+   "en": "Only in deficiency: a quarter lower mortality risk"
+  },
+  {
+   "t": 373,
+   "de": "Ein Drittel unter 30: die Lage in Deutschland",
+   "en": "A third below 30: the situation in Germany"
+  },
+  {
+   "t": 427,
+   "de": "Was die Leute längst tun: eine Umfrage",
+   "en": "What people already do: a survey"
+  },
+  {
+   "t": 464,
+   "de": "Winterberichte: die einen merken etwas, die anderen nichts",
+   "en": "Winter reports: some notice something, others nothing"
+  },
+  {
+   "t": 535,
+   "de": "Ein sieben Monate altes Baby auf der Intensivstation",
+   "en": "A seven-month-old baby in intensive care"
+  },
+  {
+   "t": 597,
+   "de": "Fazit: Vitamin D füllt ein Loch",
+   "en": "Conclusion: vitamin D fills a hole"
+  }
+ ],
+ "192": [
+  {
+   "t": 0,
+   "de": "Göttingen: das abgeschriebene Darmhormon",
+   "en": "Göttingen: the written-off gut hormone"
+  },
+  {
+   "t": 46,
+   "de": "Ein Molekül für zwei Hormonrezeptoren",
+   "en": "One molecule for two hormone receptors"
+  },
+  {
+   "t": 74,
+   "de": "Wie GIP als Verunreinigung auffiel",
+   "en": "How GIP turned up as a contaminant"
+  },
+  {
+   "t": 108,
+   "de": "Kyoto 2002: Mäuse ohne GIP-Rezeptor bleiben schlank",
+   "en": "Kyoto 2002: mice without the GIP receptor stay lean"
+  },
+  {
+   "t": 150,
+   "de": "Anschalten hilft, Abschalten auch",
+   "en": "Switching on helps, switching off too"
+  },
+  {
+   "t": 167,
+   "de": "Das Duell: minus 20,2 gegen 13,7 Prozent",
+   "en": "The duel: minus 20.2 versus 13.7 per cent"
+  },
+  {
+   "t": 230,
+   "de": "Zum Herzen: über 13.000 Menschen, knapp vier Jahre",
+   "en": "The heart: over 13,000 people, nearly four years"
+  },
+  {
+   "t": 289,
+   "de": "Schlafapnoe und Herzschwäche: dreimal dieselbe Antwort",
+   "en": "Sleep apnoea and heart failure: the same answer three times"
+  },
+  {
+   "t": 346,
+   "de": "Der Lifestyle-Paragraf: wer das Abnehmen zahlt",
+   "en": "The lifestyle clause: who pays for weight loss"
+  },
+  {
+   "t": 410,
+   "de": "Das Aufhören: 14 Prozent wieder zugenommen",
+   "en": "Stopping: 14 per cent regained"
+  },
+  {
+   "t": 442,
+   "de": "Die Muskeln: drei Viertel Fett, ein Viertel Magermasse",
+   "en": "Muscle: three quarters fat, one quarter lean mass"
+  },
+  {
+   "t": 478,
+   "de": "Was Anwender berichten: über 400.000 Beiträge",
+   "en": "What users report: over 400,000 posts"
+  },
+  {
+   "t": 550,
+   "de": "Interviewstudie: das Rauschen wird leiser",
+   "en": "Interview study: the noise gets quieter"
+  },
+  {
+   "t": 597,
+   "de": "Fazit: der unterschätzte Zwilling",
+   "en": "Conclusion: the underestimated twin"
+  }
+ ],
+ "193": [
+  {
+   "t": 0,
+   "de": "Ein Drittel Muskel? Die Zahl und das Röntgenbild",
+   "en": "One third muscle? The number and the DXA scan"
+  },
+  {
+   "t": 64,
+   "de": "STEP 1 und Vergleiche: fettfreie Masse ist kein Muskel",
+   "en": "STEP 1 and comparisons: lean mass is not muscle"
+  },
+  {
+   "t": 156,
+   "de": "Kernspin und Griffkraft: Muskel eher sauberer",
+   "en": "MRI and grip strength: cleaner muscle"
+  },
+  {
+   "t": 262,
+   "de": "Anwender: Müdigkeit, ausgelassene Mahlzeiten, Sorgen",
+   "en": "Users: fatigue, skipped meals, worries"
+  },
+  {
+   "t": 347,
+   "de": "Krafttraining und Eiweiß als beste Antwort",
+   "en": "Strength training and protein as the best answer"
+  },
+  {
+   "t": 391,
+   "de": "Bimagrumab und Enobosarm: Muskelschutz per Medikament",
+   "en": "Bimagrumab and enobosarm: drugs to protect muscle"
+  },
+  {
+   "t": 522,
+   "de": "BK-Score und der Treppentest als Maßstab",
+   "en": "BK score and the stair test as a benchmark"
   }
  ]
 }
