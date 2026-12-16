@@ -230,7 +230,7 @@ Das ist der Teil, bei dem Fehler teuer sind.
 
 | Partner | Status |
 |---|---|
-| Naturtreu | aktiv (UpPromote, 15 % neu / 8 % Bestand) |
+| Naturtreu | aktiv (UpPromote, NT15-KOMPAKT 15 % neu, NT10-KOMPAKT 10 % Bestand; ab 01.01.2027 NT15 fuer alle, NT10 laeuft am 31.03.2027 aus) |
 | MoleQlar | aktiv (10 % netto, Code biohackingkompakt10) |
 | Adon Health | aktiv (GoAffPro, Code PH, 20 € je Bestellung) |
 | NORSAN | aktiv (Code ES377) |

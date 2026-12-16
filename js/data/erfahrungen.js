@@ -692,12 +692,16 @@ const SHOPS = [
     // url und code werden eingetragen, sobald beides vom Anbieter bestaetigt ist.
     // Sobald aktiv: true, kennzeichnet die App automatisch als Anzeige.
     // Zwei zugeteilte Codes (26.08.2026), gleichwertig dargestellt.
+    // Umstellung durch den Anbieter (Mitteilung vom 16.12.2026): Ab dem
+    // 1. Januar 2027 gilt NT15-KOMPAKT mit 15 % fuer Neu- UND Bestandskunden.
+    // NT10-KOMPAKT bleibt mit 10 % bis einschliesslich 31. Maerz 2027 gueltig
+    // und wird danach hier entfernt.
     affiliate: {
       aktiv: true,
       url: 'https://naturtreu.de/?sca_ref=12145206.MbLQiZOVbP',
       codes: [
-        { code: 'NT15-KOMPAKT', prozent: '15 %', fuer: 'für Neukunden' },
-        { code: 'NT10-KOMPAKT', prozent: '10 %', fuer: 'für Bestandskunden' }
+        { code: 'NT15-KOMPAKT', prozent: '15 %', fuer: 'für Neukunden, ab 1. Januar 2027 für alle' },
+        { code: 'NT10-KOMPAKT', prozent: '10 %', fuer: 'für Bestandskunden, noch bis 31. März 2027' }
       ]
     }
   },
