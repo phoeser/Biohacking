@@ -1,0 +1,47 @@
+{
+ "nr": 199,
+ "datum": "2027-01-12",
+ "spotify": "5qNfDxNZvXg7WyLGtCbEWc",
+ "ziel": {
+  "art": "thema",
+  "id": "kvt-i"
+ },
+ "de": {
+  "titel": "KVT-I – vier Regeln, eine Ehefrau und die Therapie, die Schlaftabletten schlägt",
+  "beschr": "KVT-I ist die am besten belegte Behandlung bei Schlaflosigkeit: kaum mehr Schlafstunden, aber deutlich weniger Wachliegen, und harte erste Wochen.",
+  "lead": "Die kognitive Verhaltenstherapie bei Schlaflosigkeit ist die erste Empfehlung der Leitlinien. Die Folge zeigt, wie Stimuluskontrolle und Schlafrestriktion funktionieren, was sie messbar bringen und was Anwender über die harten ersten Wochen berichten.",
+  "worum": "KVT-I verbindet Regeln, die das Bett wieder an den Schlaf koppeln, mit der Schlafrestriktion: Die Bettzeit wird zuerst auf die tatsächliche Schlafzeit begrenzt und dann schrittweise verlängert. Die europäische Leitlinie von 2023 und die deutsche Leitlinie seit 2025 empfehlen sie als erste Behandlung, Schlafmittel erst danach. In 20 Studien mit knapp 1.200 Erwachsenen schliefen die Behandelten 19 Minuten schneller ein und lagen nachts 26 Minuten weniger wach; die Gesamtschlafzeit stieg nur um knapp 8 Minuten. Im Vergleich mit einem Schlafmittel schnitt die Therapie nach einem halben Jahr besser ab. Anwender beschreiben Erschöpfung und Müdigkeit in den ersten Wochen. In Deutschland gibt es die Therapie auch als App auf Rezept.",
+  "kern": [
+   "Anwenderbericht: In Glasgow nahmen 18 Patienten in der ersten Woche der Schlafrestriktion Audiotagebücher auf; Erschöpfung hatten alle, extreme Müdigkeit fast alle, Kopfschmerzen fast drei Viertel.",
+   "Je mehr Nebenwirkungen in dieser Phase auftraten, desto stärker besserte sich danach die Schlafqualität; im Schlaflabor schliefen Patienten in den ersten Wochen über eine Stunde weniger, nach 3 Monaten war das vorbei.",
+   "In einer deutschen Interviewstudie mit 23 Menschen nach einer Online-Therapie zogen 11 die Schlafrestriktion durch, 8 brachen ab; getragen hat die Durchhalter oft die Familie.",
+   "20 Studien mit knapp 1.200 Erwachsenen: 19 Minuten schneller eingeschlafen, 26 Minuten weniger wach gelegen, knapp 8 Minuten mehr Gesamtschlaf; der Anteil der Bettzeit mit Schlaf stieg um rund 10 Prozentpunkte.",
+   "In einer norwegischen Studie mit 46 älteren Menschen stieg der Anteil der Schlafzeit im Bett mit Therapie von 81 auf 90 Prozent, ein halbes Jahr später gemessen; mit dem Schlafmittel Zopiclon blieb er bei rund 82.",
+   "Von knapp 300 Menschen über 60 mit Schlafstörung, aber ohne Depression, wurden über bis zu 3 Jahre mit einer Schlafschulung knapp 26 Prozent depressiv, mit Therapie 12.",
+   "Pflegekräfte in 35 englischen Hausarztpraxen vermittelten 642 Menschen nur die Schlafrestriktion in 4 Terminen; nach einem halben Jahr hatten sie deutlich weniger Beschwerden als mit einer Broschüre zur Schlafhygiene."
+  ],
+  "grenzen": [
+   "Wer auf viele zusätzliche Schlafstunden hofft, wird eher enttäuscht; der Gewinn liegt im dichteren Schlaf. Nebenwirkungen werden kaum ordentlich erfasst, nur 7 von 99 Studien haben das vollständig getan. Die Wirkung wird mit der Zeit kleiner, ist ein Jahr nach dem Ende aber noch messbar. Neuere Studien zu digitalen Programmen fanden kleinere Effekte als frühere, und höchstens jeder zehnte Betroffene bekommt überhaupt eine solche Therapie.",
+   "In den ersten Wochen der Schlafrestriktion ist die Reaktion verlangsamt, beim Autofahren ist Vorsicht nötig. Wer laut schnarcht oder Atemaussetzer hat, gehört zuerst ins Schlaflabor. Die Seite ersetzt keine Therapie; wer seit Wochen schlecht schläft, spricht mit Hausärztin, Hausarzt oder Psychotherapeutin, und Schlafmittel setzt man nicht auf eigene Faust ab."
+  ]
+ },
+ "en": {
+  "titel": "CBT-I – four rules, a wife and the therapy that beats sleeping pills",
+  "beschr": "CBT-I is the best-supported treatment for insomnia: hardly any more hours of sleep, but far less time lying awake, and tough first weeks.",
+  "lead": "Cognitive behavioural therapy for insomnia is the first recommendation in the guidelines. The episode shows how stimulus control and sleep restriction work, what they measurably achieve, and what users report about the tough first weeks.",
+  "worum": "CBT-I combines rules that reconnect the bed with sleep and sleep restriction: time in bed is first limited to the time actually spent asleep and then gradually extended. The European guideline of 2023 and the German guideline since 2025 recommend it as the first treatment, with sleeping pills only afterwards. In 20 trials with just under 1,200 adults, those treated fell asleep 19 minutes faster and lay awake 26 minutes less at night; total sleep time rose by only just under 8 minutes. Compared with a sleeping pill, the therapy did better after six months. Users describe exhaustion and tiredness in the first weeks. In Germany the therapy is also available as a prescription app.",
+  "kern": [
+   "User reports: In Glasgow, 18 patients recorded audio diaries during the first week of sleep restriction; all had exhaustion, almost all extreme tiredness, and almost three quarters headaches.",
+   "The more side effects occurred in this phase, the more sleep quality improved afterwards; in the sleep laboratory, patients slept over an hour less in the first weeks, and after 3 months this had passed.",
+   "In a German interview study with 23 people after an online therapy, 11 followed sleep restriction through and 8 stopped; those who persevered were often carried by their family.",
+   "20 trials with just under 1,200 adults: falling asleep 19 minutes faster, lying awake 26 minutes less, just under 8 minutes more total sleep; the share of time in bed spent asleep rose by around 10 percentage points.",
+   "In a Norwegian trial with 46 older people, the share of time in bed spent asleep rose from 81 to 90 percent with therapy, measured six months later; with the sleeping pill zopiclone it stayed at around 82.",
+   "Of just under 300 people over 60 with a sleep disorder but no depression, just under 26 percent became depressed over up to 3 years with sleep education, and 12 with therapy.",
+   "Nurses in 35 English general practices taught 642 people sleep restriction alone in 4 sessions; after six months they had markedly fewer symptoms than with a leaflet on sleep hygiene."
+  ],
+  "grenzen": [
+   "Anyone hoping for many additional hours of sleep is likely to be disappointed; the gain lies in more consolidated sleep. Side effects are hardly ever recorded properly, with only 7 of 99 trials doing so completely. The effect diminishes over time but is still measurable a year after the end. Newer studies of digital programmes found smaller effects than earlier ones, and at most one in ten of those affected receives such therapy at all.",
+   "In the first weeks of sleep restriction, reactions are slowed and caution is needed when driving. Anyone who snores loudly or has pauses in breathing belongs in a sleep laboratory first. This page does not replace therapy; anyone who has been sleeping badly for weeks should talk to their GP or a psychotherapist, and sleeping pills should not be stopped on one's own."
+  ]
+ }
+}

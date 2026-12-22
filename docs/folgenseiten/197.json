@@ -1,0 +1,49 @@
+{
+ "nr": 197,
+ "datum": "2027-01-10",
+ "spotify": "3YbbyblBoy3Suk1TH88hc1",
+ "ziel": {
+  "art": "thema",
+  "id": "kakaoflavanole"
+ },
+ "de": {
+  "titel": "Kakaoflavanole – das Inselvolk ohne Bluthochdruck und warum Schokolade nicht dasselbe ist",
+  "beschr": "Kakaoflavanole haben einen belegten Gefäßeffekt und ein Herzsignal aus der COSMOS-Studie. Schokolade liefert sie in stark schwankender Menge.",
+  "lead": "Die Kuna vor Panama tranken täglich Kakao und bekamen im Alter keinen Bluthochdruck. Die Folge zeigt, was aus dieser Beobachtung wurde, was die große COSMOS-Studie fand und warum eine Tafel Schokolade etwas anderes ist als die Studienkapsel.",
+  "worum": "Flavanole sind Pflanzenstoffe, die Kakaobohne gilt als reichste Quelle. Auf den San-Blas-Inseln tranken die Kuna mehr als 5 Tassen kaum verarbeiteten Kakao am Tag; ihr Blutdruck blieb im Alter niedrig. 2006 zeigte ein Versuch an gesunden Männern den Wirkweg: Die Arterie weitete sich besser, im Blut stieg Stickstoffmonoxid. Seit 2013 darf in der EU auf der Packung stehen, dass Kakaoflavanole die Elastizität der Blutgefäße fördern. Die Studie COSMOS mit 21.442 älteren Amerikanern verfehlte ihr Hauptziel knapp, fand aber 27 Prozent weniger Todesfälle durch Herz und Kreislauf. Schokolade liefert Flavanole in schwankender Menge, und Tests fanden darin Blei und Cadmium.",
+  "kern": [
+   "Anwenderbericht: In einer Befragung von 118 Teilnehmern an Kakaozeremonien tranken fast 8 von 10 auch wegen der Gesundheit; beschrieben werden Wärme im Körper, ein schnellerer Herzschlag und mehr Ruhe, bei zu viel Kakao Kopfschmerzen.",
+   "Schokolade ist unter Migräne-Betroffenen der meistgenannte Auslöser aus dem Essen, in Befragungen nannte sie bis zu ein Drittel; in 3 Versuchen mit Schokolade gegen Placebo gab es keinen Unterschied bei den Attacken.",
+   "In Melbourne fühlten sich 72 Menschen nach 30 Tagen mit einem polyphenolreichen Kakaogetränk ruhiger und zufriedener als mit Placebo; das Gedächtnis blieb gleich.",
+   "Eine Cochrane-Auswertung von 35 Studien fand im Schnitt knapp 2 Millimeter Quecksilbersäule weniger Blutdruck, bei Bluthochdruck etwa 4.",
+   "COSMOS, gut dreieinhalb Jahre Kakaoextrakt oder Placebo: etwa 10 Prozent weniger Herz-Kreislauf-Ereignisse, knapp an der statistischen Sicherheit vorbei, und als Nebenziel 27 Prozent weniger Herz-Kreislauf-Todesfälle; die Kapseln spendete ein Süßwarenkonzern.",
+   "Wer mit einem oberen Blutdruckwert unter 120 startete, bekam in COSMOS 24 Prozent seltener neu Bluthochdruck; über alle Teilnehmenden gab es keinen Unterschied.",
+   "Naturbelassenes Kakaopulver hatte in einer Messreihe fast neunmal so viele Flavanole wie stark alkalisiertes; zwischen dunklen Schokoladen fand eine Analyse fast den siebenfachen Unterschied.",
+   "Von 28 getesteten dunklen Schokoladen hätten bei 23 schon knapp 30 Gramm am Tag einen Erwachsenen über einen möglicherweise schädlichen Wert für Blei oder Cadmium gebracht."
+  ],
+  "grenzen": [
+   "Die Beobachtung bei den Kuna beweist nichts, das schreiben die Autoren selbst. In COSMOS war der Vorteil bei den Todesfällen ein Nebenziel. Eine spätere Auswertung mit Urinmessungen fand einen größeren Effekt; 2 der Autoren arbeiten beim Spender der Kapseln, und ein Fachkommentar bezweifelt, dass die Marker so genau sortieren. Für das Gehirn fanden die großen Teilstudien insgesamt keinen Effekt, außer bei Älteren mit schlechter Ernährung.",
+   "Der Flavanolgehalt von Schokolade lässt sich am aufgedruckten Kakaoanteil nicht zuverlässig ablesen. Blei und Cadmium stammen meist aus Boden und Trocknung, nicht aus der Fabrik. Die Studien zur Stimmung sind klein. Bei Bluthochdruck oder Herzerkrankung ersetzt Kakao keine Behandlung; jede Änderung gehört in die Sprechstunde."
+  ]
+ },
+ "en": {
+  "titel": "Cocoa flavanols – the island people without high blood pressure and why chocolate is not the same",
+  "beschr": "Cocoa flavanols have an established effect on blood vessels and a heart signal from the COSMOS trial. Chocolate delivers them in widely varying amounts.",
+  "lead": "The Kuna off the coast of Panama drank cocoa every day and did not develop high blood pressure in old age. The episode shows what became of this observation, what the large COSMOS trial found, and why a bar of chocolate is not the same as the study capsule.",
+  "worum": "Flavanols are plant compounds, and the cocoa bean is considered the richest source. On the San Blas Islands, the Kuna drank more than 5 cups of barely processed cocoa a day; their blood pressure stayed low in old age. In 2006 an experiment in healthy men showed the pathway: the artery dilated better and nitric oxide rose in the blood. Since 2013, packaging in the EU may state that cocoa flavanols help maintain the elasticity of blood vessels. The COSMOS trial with 21,442 older Americans narrowly missed its primary endpoint but found 27 percent fewer deaths from cardiovascular causes. Chocolate delivers flavanols in varying amounts, and tests have found lead and cadmium in it.",
+  "kern": [
+   "User reports: In a survey of 118 participants in cacao ceremonies, almost 8 in 10 also drank it for health reasons; they describe warmth in the body, a faster heartbeat and more calm, and headaches after too much cacao.",
+   "Among people with migraine, chocolate is the most frequently named dietary trigger, cited by up to a third in surveys; in 3 experiments with chocolate versus placebo there was no difference in attacks.",
+   "In Melbourne, 72 people felt calmer and more content after 30 days with a polyphenol-rich cocoa drink than with placebo; memory remained the same.",
+   "A Cochrane review of 35 trials found blood pressure lower by just under 2 millimetres of mercury on average, and by about 4 in people with high blood pressure.",
+   "COSMOS, a good three and a half years of cocoa extract or placebo: about 10 percent fewer cardiovascular events, narrowly missing statistical significance, and as a secondary endpoint 27 percent fewer cardiovascular deaths; the capsules were donated by a confectionery company.",
+   "Those who started with a systolic blood pressure below 120 developed new high blood pressure 24 percent less often in COSMOS; across all participants there was no difference.",
+   "In one series of measurements, natural cocoa powder contained almost nine times as many flavanols as heavily alkalised powder; an analysis found an almost sevenfold difference between dark chocolates.",
+   "Of 28 dark chocolates tested, for 23 just under 30 grams a day would have put an adult above a potentially harmful level of lead or cadmium."
+  ],
+  "grenzen": [
+   "The observation among the Kuna proves nothing, as the authors themselves write. In COSMOS, the benefit in deaths was a secondary endpoint. A later analysis using urine measurements found a larger effect; 2 of its authors work for the company that donated the capsules, and an expert commentary doubts that the markers sort so precisely. For the brain, the large substudies found no overall effect, except in older people with a poor diet.",
+   "The flavanol content of chocolate cannot be reliably read from the cocoa percentage on the label. Lead and cadmium mostly come from the soil and from drying, not from the factory. The mood studies are small. In high blood pressure or heart disease, cocoa does not replace treatment; any change belongs in a consultation with a doctor."
+  ]
+ }
+}

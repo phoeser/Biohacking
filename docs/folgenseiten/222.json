@@ -1,0 +1,47 @@
+{
+ "nr": 222,
+ "datum": "2027-02-03",
+ "spotify": "3KRf1pnAyBLGjrG7MEr57n",
+ "ziel": {
+  "art": "thema",
+  "id": "slu-pp-332"
+ },
+ "de": {
+  "titel": "Update: SLU-PP-332 – erstmals in einem Menschen nachgewiesen, neu auf der Dopingliste",
+  "beschr": "SLU-PP-332 im Update: weiter keine Studie am Menschen, dafür ein Platz auf der WADA-Liste 2027, ein schluckbarer Nachfolger und ein erster Nachweis im Urin.",
+  "lead": "Das Trainings-Molekül SLU-PP-332 ist im letzten halben Jahr nicht besser belegt worden, aber es hat die Labore verlassen. Die Folge berichtet von der Dopingliste, einem Nachfolger als Tablette, dem ersten Nachweis in einem Menschen und davon, was Anwender erzählen.",
+  "worum": "SLU-PP-332 ist kein Peptid, sondern ein kleines Molekül, das drei Rezeptoren im Zellkern anschaltet, die ERRs. Sie steuern den Bau neuer Zellkraftwerke und die Fettverbrennung und springen auch bei Ausdauertraining an. Gedacht war der Stoff für Menschen, die nicht trainieren können. Alle Wirkdaten stammen von Mäusen und Zellen; am Menschen gibt es keine Studie. Die Welt-Anti-Doping-Agentur nennt den Stoff in ihrer Liste für 2027 erstmals beim Namen. Als Arzneimittel ist er nirgends zugelassen.",
+  "kern": [
+   "Anwenderbericht: Eine große Auswertung oder Umfrage gibt es nicht. Übereinstimmend berichtet wird ein schnell spürbarer Ausdauereffekt, einige messen ihn an eigenen Lauf- oder Radzeiten. Niemand hat gemessen, ob die Anwendungswege der Szene in die Nähe der Tierversuchsspiegel kommen, und aus der eigenen Stoppuhr lässt sich die Tagesform nicht herausrechnen.",
+   "Gehandelt werden auch Kapseln mit dem Original, obwohl die Entwickler selbst schreiben, dass es geschluckt nicht ausreichend aufgenommen wird. Wer dort etwas spürt, hat entweder eine Erwartung oder etwas anderes in der Kapsel; belastbare Analysen von Graumarktware fanden sich nicht.",
+   "Die Werbezahl stammt von untrainierten Mäusen: rund 70 Prozent länger und 45 Prozent weiter auf dem Laufband, bei 6 Tieren je Gruppe, nach einer Woche Behandlung plus einer Gabe vor dem Lauf. Übergewichtige Mäuse wogen nach 4 Wochen rund 12 Prozent weniger.",
+   "Die Gegenprobe: Mäuse, denen der wichtigste der drei Rezeptoren im Muskel fehlte, liefen nach 14 Tagen Behandlung wie unbehandelte Tiere.",
+   "Der Nachfolger SLU-PP-915 funktioniert auch als Tablette und verbessert bei Mäusen die Ausdauer; in einem Modell der Herzschwäche stiegen Auswurfleistung und Überleben. Am Menschen gibt es zu keinem der beiden Stoffe Daten.",
+   "Dopinglabore waren früh dran: Eine amerikanische Gruppe beschrieb 22 Abbauprodukte in menschlichen Leberpräparaten, das Kölner Institut für Biochemie 9 beim Original und 7 beim Nachfolger.",
+   "Anfang Dezember erschien eine Fallbeschreibung, in der das Molekül und seine Abbauprodukte erstmals im Urin eines Patienten dokumentiert sind."
+  ],
+  "grenzen": [
+   "Seit dem Sommer kam keine neue Wirkstudie dazu. Zur Sicherheit am Menschen gibt es keine Zeile; im Tier fand die Arbeitsgruppe nach 10 Tagen an wenigen Mäusen keine offensichtliche Giftigkeit. Weil die Rezeptoren den Stoffwechsel von Herz, Leber, Niere und Muskel breit umstellen, sind Langzeitfolgen schwer vorherzusagen; zu Wechselwirkungen und Vorerkrankungen gibt es keine Daten. Zum Patienten der Fallbeschreibung waren nur Titel und Autorenliste zugänglich.",
+   "Im BK-Score steht SLU-PP-332 bei 0 für die Datenlage am Menschen und 5 für den Mechanismus. Im Sport ist der Stoff jederzeit verboten, auch außerhalb des Wettkampfs. Die Seite nennt keine Mengen und keine Bezugsquellen; ein Stoff ohne Humanstudie gehört nicht in Eigenregie."
+  ]
+ },
+ "en": {
+  "titel": "Update: SLU-PP-332 – detected in a human for the first time, new on the doping list",
+  "beschr": "SLU-PP-332 update: still no human trial, but a place on the 2027 WADA list, an orally available successor and a first detection in urine.",
+  "lead": "The exercise molecule SLU-PP-332 has not become better documented in the past six months, but it has left the laboratories. The episode reports on the doping list, a successor in tablet form, the first detection in a human, and what users say.",
+  "worum": "SLU-PP-332 is not a peptide but a small molecule that switches on three receptors in the cell nucleus, the ERRs. They control the building of new cellular power plants and fat burning, and they are also activated by endurance training. The substance was intended for people who cannot exercise. All efficacy data come from mice and cells; there is no human trial. The World Anti-Doping Agency names the substance explicitly for the first time in its list for 2027. It is not approved as a medicine anywhere.",
+  "kern": [
+   "User reports: There is no large analysis or survey. Users consistently describe a quickly noticeable endurance effect, and some measure it against their own running or cycling times. Nobody has measured whether the routes used in the scene come anywhere near the levels in the animal experiments, and day-to-day form cannot be factored out of a personal stopwatch.",
+   "Capsules of the original are also traded, although the developers themselves write that it is not sufficiently absorbed when swallowed. Anyone who feels something there either has an expectation or something else in the capsule; no reliable analyses of grey-market product were found.",
+   "The advertised figure comes from untrained mice: around 70 percent longer and 45 percent further on the treadmill, with 6 animals per group, after a week of treatment plus one dose before the run. Obese mice weighed around 12 percent less after 4 weeks.",
+   "The cross-check: mice lacking the most important of the three receptors in muscle ran like untreated animals after 14 days of treatment.",
+   "The successor SLU-PP-915 also works as a tablet and improves endurance in mice; in a model of heart failure, ejection fraction and survival increased. There are no human data for either substance.",
+   "Doping laboratories were early: a US group described 22 metabolites in human liver preparations, and the Cologne Institute of Biochemistry 9 for the original and 7 for the successor.",
+   "In early December a case description appeared in which the molecule and its metabolites are documented for the first time in a patient's urine."
+  ],
+  "grenzen": [
+   "No new efficacy study has appeared since the summer. On human safety there is not a single line; in animals the research group found no obvious toxicity after 10 days in a few mice. Because the receptors broadly reprogramme the metabolism of heart, liver, kidney and muscle, long-term consequences are hard to predict; there are no data on interactions or pre-existing conditions. For the patient in the case description, only the title and author list were accessible.",
+   "In the BK-Score, SLU-PP-332 stands at 0 for human data and 5 for mechanism. In sport the substance is prohibited at all times, including out of competition. This page gives no amounts and no sources of supply; a substance without a human trial does not belong in self-directed use."
+  ]
+ }
+}

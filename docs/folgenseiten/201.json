@@ -1,0 +1,49 @@
+{
+ "nr": 201,
+ "datum": "2027-01-14",
+ "spotify": "7A2Q4CvkwxMwNyyv9IDYVu",
+ "ziel": {
+  "art": "tipp",
+  "id": "ketogene-ernaehrung"
+ },
+ "de": {
+  "titel": "Ketogene Ernährung – der Hollywood-Vater, die Oreo-Kekse und das Cholesterin-Rätsel",
+  "beschr": "Ketogene Ernährung ist eine belegte Epilepsietherapie und beim Abnehmen etwas stärker als andere Diäten. Das LDL-Cholesterin gehört dabei kontrolliert.",
+  "lead": "Die ketogene Ernährung ist seit 100 Jahren Epilepsietherapie und heute Abnehmdiät für Millionen. Die Folge zeigt, was sie belegt leistet, was Anwender über die ersten Wochen berichten und warum das LDL-Cholesterin dabei im Blick bleiben muss.",
+  "worum": "Bei sehr wenig Kohlenhydraten baut die Leber aus Fett Ketonkörper, die auch das Gehirn nutzen kann. 1921 entstand daraus an der Mayo Clinic eine Kost, die das Fasten nachahmt. Geprüft wurde sie 2008 in London an 145 Kindern mit schwer behandelbarer Epilepsie: Bei 38 Prozent gingen die Anfälle um mehr als die Hälfte zurück, ohne Diät bei 6 Prozent. Beim Abnehmen fand eine Stoffwechselstation keinen Stoffwechselvorteil, in randomisierten Studien nehmen Menschen mit Keto trotzdem etwas mehr ab. Anwender beschreiben eine harte erste Woche. Erste Studien bei psychischen Erkrankungen sind vielversprechend. Offen ist, wie riskant der starke LDL-Anstieg ist, den manche Schlanke unter Keto zeigen.",
+  "kern": [
+   "Anwenderbericht: Von gut 35.000 Keto-Beiträgen auf Reddit nannten 2.416 Abnahme und Dauer, im Mittel knapp 11 Kilo weniger; über ein Drittel war höchstens einen Monat dabei, keine 8 Prozent länger als ein Jahr.",
+   "Zur sogenannten Keto-Grippe werteten Forscher Beiträge von 300 Menschen in 43 Foren aus: Kopfschmerzen, Müdigkeit, Übelkeit und Schwindel, am häufigsten in der ersten Woche, nach 4 Wochen kaum noch Thema; geraten wird untereinander vor allem zu mehr Salz, geprüft ist das nicht.",
+   "Nach einer Keto-Studie in Schottland erzählten Menschen mit bipolarer Störung von stabilerer Stimmung und besserer Konzentration; die Forscher fassten es als herausfordernd, aber womöglich verwandelnd zusammen.",
+   "Auf einer Stoffwechselstation stieg bei 17 Männern unter Keto der Verbrauch um 57 Kilokalorien am Tag, der Fettabbau wurde langsamer; in einem zweiten Versuch aßen 20 Erwachsene mit fettarmer, kaum verarbeiteter Kost 689 Kilokalorien am Tag weniger als mit ketogener.",
+   "Eine Metaanalyse von 2026 fand gegenüber Mittelmeerkost gut dreieinhalb Kilo mehr Gewichtsverlust; über mindestens ein Jahr gegen fettarme Kost bleibt knapp ein Kilo Vorsprung.",
+   "Bei Typ-2-Diabetes sank in der Studie eines Anbieters mit 262 Teilnehmenden der Langzeitzucker in einem Jahr von 7,6 auf 6,3 Prozent; bei 94 Prozent derer, die Insulin spritzten, wurde es reduziert oder abgesetzt. Die Studie war nicht randomisiert.",
+   "In der ersten randomisierten Studie mit 58 Menschen mit Schizophrenie oder bipolarer Störung besserten sich Gewicht und Insulinresistenz, nach 4 Monaten auch Symptome und Denkleistung, als Ergänzung zur Behandlung und eng begleitet.",
+   "Das LDL stieg bei jungen, schlanken Frauen nach 4 Wochen strenger Keto-Kost bei jeder einzelnen. Bei 80 Menschen, seit fast 5 Jahren ketogen, fand sich 2024 im Herz-CT nicht mehr Plaque als bei Vergleichspersonen; die Ein-Jahres-Auswertung derselben Gruppe wurde im Mai 2026 wegen methodischer Fehler zurückgezogen."
+  ],
+  "grenzen": [
+   "Die Epilepsietherapie läuft in spezialisierten Zentren, nicht als Selbstversuch. Die Reddit-Auswertung zeigt vor allem die, die Erfolge vorzuzeigen haben. Die Diabetesdaten stammen vom Anbieter selbst; nach 5 Jahren galt jeder Fünfte der Verbliebenen als in Remission. Die Psychiatrie-Studien sind klein und liefen ergänzend zur Behandlung; niemand setzt dafür eigenmächtig Medikamente ab.",
+   "Ob ein sehr hohes LDL unter Keto bei Schlanken gefährlich ist, ist offen. 3 Fallberichte aus München zeigen, dass das LDL mit etwas mehr Kohlenhydraten ohne Medikamente deutlich fiel; die Autoren halten den Anstieg nicht für harmlos. Sinnvoll ist, die Blutfette vor dem Start und nach etwa 3 Monaten messen zu lassen. Wer Insulin oder Diabetestabletten nimmt, stellt nur ärztlich begleitet um, weil die Medikamente angepasst werden müssen."
+  ]
+ },
+ "en": {
+  "titel": "Ketogenic diet – the Hollywood father, the Oreo cookies and the cholesterol puzzle",
+  "beschr": "The ketogenic diet is an established epilepsy therapy and slightly more effective for weight loss than other diets. LDL cholesterol should be monitored.",
+  "lead": "The ketogenic diet has been an epilepsy therapy for 100 years and is now a weight-loss diet for millions. The episode shows what it is proven to achieve, what users report about the first weeks, and why LDL cholesterol has to be kept in view.",
+  "worum": "With very few carbohydrates, the liver builds ketone bodies from fat, which the brain can also use. In 1921 this led to a diet at the Mayo Clinic that mimics fasting. It was tested in London in 2008 in 145 children with hard-to-treat epilepsy: in 38 percent, seizures fell by more than half, versus 6 percent without the diet. For weight loss, a metabolic ward found no metabolic advantage, yet in randomised trials people on keto still lose somewhat more. Users describe a tough first week. Early studies in mental illness are promising. It remains open how risky the sharp rise in LDL is that some lean people show on keto.",
+  "kern": [
+   "User reports: Of a good 35,000 keto posts on Reddit, 2,416 stated weight loss and duration, on average just under 11 kilos less; more than a third had been on it for a month at most, and not even 8 percent for longer than a year.",
+   "For the so-called keto flu, researchers analysed posts from 300 people in 43 forums: headache, tiredness, nausea and dizziness, most common in the first week and hardly an issue after 4 weeks; the advice exchanged is mainly more salt, which has not been tested.",
+   "After a keto study in Scotland, people with bipolar disorder spoke of more stable mood and better concentration; the researchers summarised it as challenging but possibly transformative.",
+   "On a metabolic ward, energy expenditure in 17 men rose by 57 kilocalories a day on keto while fat loss slowed; in a second experiment, 20 adults ate 689 kilocalories a day less on a low-fat, minimally processed diet than on a ketogenic one.",
+   "A 2026 meta-analysis found a good three and a half kilos more weight loss compared with a Mediterranean diet; over at least a year against a low-fat diet, a lead of just under one kilo remains.",
+   "In type 2 diabetes, a provider's study with 262 participants saw long-term blood sugar (HbA1c) fall from 7.6 to 6.3 percent within a year; in 94 percent of those injecting insulin it was reduced or stopped. The study was not randomised.",
+   "In the first randomised trial with 58 people with schizophrenia or bipolar disorder, weight and insulin resistance improved, and after 4 months so did symptoms and cognitive performance, as an add-on to treatment and under close supervision.",
+   "LDL rose in every single one of a group of young, lean women after 4 weeks of strict keto. In 80 people who had been ketogenic for almost 5 years, a 2024 study found no more plaque on cardiac CT than in comparison subjects; the one-year analysis of the same group was retracted in May 2026 because of methodological errors."
+  ],
+  "grenzen": [
+   "The epilepsy therapy takes place in specialised centres, not as a self-experiment. The Reddit analysis mainly shows those who have successes to report. The diabetes data come from the provider itself; after 5 years, one in five of those remaining was considered in remission. The psychiatric studies are small and ran alongside treatment; nobody should stop medication on their own for this.",
+   "Whether a very high LDL on keto is dangerous in lean people remains open. 3 case reports from Munich show that LDL fell markedly with somewhat more carbohydrates and without medication; the authors do not consider the rise harmless. It makes sense to have blood lipids measured before starting and after about 3 months. Anyone taking insulin or diabetes tablets should change their diet only under medical supervision, because the medication has to be adjusted."
+  ]
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "nr": 221,
+ "datum": "2027-02-02",
+ "spotify": "33ynQZbCbNHLaaFeug4yf2",
+ "ziel": {
+  "art": "thema",
+  "id": "semaglutide"
+ },
+ "de": {
+  "titel": "Semaglutid-Generika – das Patent, das für 400 Dollar verfiel",
+  "beschr": "Semaglutid ist seit 2026 in Kanada, Indien, China und Brasilien patentfrei; Indiens Preise fielen um bis zu 90 Prozent. In der EU gilt der Schutz bis 2031.",
+  "lead": "2026 hat Semaglutid in mehreren Ländern sein Monopol verloren. Die Folge erklärt, was eine Kopie bei einem solchen Molekül ist, was mit den Preisen geschah, was Betroffene berichten und was das für Deutschland heißt.",
+  "worum": "Semaglutid, der Wirkstoff in Ozempic und Wegovy, ist ein Peptid mit angehängter Fettsäure, das erst nach 165 Stunden zur Hälfte abgebaut ist. In Kanada verfiel das Patent, weil eine Gebühr von rund 400 kanadischen Dollar nicht mehr bezahlt wurde; am 20. März 2026 lief es in Indien, China und Brasilien aus. Das Original entsteht gentechnisch in Hefezellen, viele Kopien werden chemisch synthetisiert und über Reinheit und Gleichwertigkeit zugelassen. In Europa schützt das Wirkstoffpatent laut Novo Nordisk bis 2031. In Deutschland bleibt Semaglutid zum Abnehmen eine Selbstzahlerleistung.",
+  "kern": [
+   "Anwenderbericht: Nachprüfbare persönliche Wechselberichte sind noch rar. Vor dem Start in Kanada erzählte eine Rentnerin in ihren Siebzigern, ihr Arzt wolle ihr das Mittel verschreiben, sie könne es aber nicht bezahlen; Ärzte berichteten von Menschen mit Diabetes, die in Lieferengpässen ganz absetzen mussten.",
+   "Nach dem Start im Mai kamen Apotheken in Quebec mit der Nachfrage nicht hinterher. Eine Marktauswertung bis September: Mehr als 9 von 10 Wechslern kamen von den Präparaten des Originalherstellers; später setzten mehr Menschen die Kopie wieder ab, als möglicher Grund werden leere Lager genannt.",
+   "Aus Indien berichten Ärzte von jungen Frauen, die vor der Hochzeit schnell schlank werden wollen; als Beschwerden sehen sie vor allem Übelkeit, Verstopfung und Müdigkeit. Das Gesundheitsministerium warnt vor ernsten Nebenwirkungen ohne ärztliche Aufsicht.",
+   "Preise: Das Markenpräparat kostete in Indien über 10.000 Rupien im Monat, manche Kopien liegen unter 2.000. Novo Nordisk senkte 11 Tage nach dem Patentende die eigenen Preise dort um bis zu 48 Prozent.",
+   "Für chemische Kopien gentechnisch hergestellter Peptide gelten in den USA eigene Regeln: Bekannte Verunreinigungen dürfen nicht höher liegen als im Original. Eine neue große Studie braucht die Kopie nicht.",
+   "Brasilien ließ im Mai die erste synthetische Semaglutid-Spritze zu und schrieb ausdrücklich dazu: kein Generikum, sondern ein neues Medikament.",
+   "Die WHO warnte 2024 vor gefälschtem Semaglutid: Manche Stifte können zu wenig Wirkstoff enthalten, andere etwas, das nicht draufsteht, etwa Insulin."
+  ],
+  "grenzen": [
+   "Die Erfahrungen stammen aus Presseberichten und einer Marktauswertung, nicht aus Studien; ob Kopien im Alltag gleich gut vertragen werden, lässt sich daraus nicht ablesen. Für Indien gibt es laut Wirtschaftspresse noch keinen klar definierten Weg, die Gleichwertigkeit von Peptid-Kopien nachzuweisen. Eine Generika-Zulassung in der EU fand sich nicht.",
+   "In Deutschland sind Abnehmmittel seit 2004 per Gesetz von der Kassenleistung ausgeschlossen; bei Typ-2-Diabetes zahlt die Kasse. Die AOK rechnete in einem Maximal-Szenario mit rund 45 Milliarden Euro im Jahr für alle Versicherten ab einem Body-Mass-Index von 30. Im BK-Score steht Semaglutid bei 10 von 10 für die Datenlage am Menschen; das gilt für das geprüfte Arzneimittel. Wer im Netz bestellt, bekommt hier kein zugelassenes Arzneimittel."
+  ]
+ },
+ "en": {
+  "titel": "Semaglutide generics – the patent that lapsed over 400 dollars",
+  "beschr": "Since 2026 semaglutide is off patent in Canada, India, China and Brazil; prices in India fell by up to 90 percent. In the EU protection runs to 2031.",
+  "lead": "In 2026 semaglutide lost its monopoly in several countries. The episode explains what a copy of such a molecule is, what happened to prices, what those affected report, and what this means for Germany.",
+  "worum": "Semaglutide, the active ingredient in Ozempic and Wegovy, is a peptide with an attached fatty acid that takes 165 hours to be half broken down. In Canada the patent lapsed because a fee of around 400 Canadian dollars was no longer paid; on 20 March 2026 it expired in India, China and Brazil. The original is made by genetic engineering in yeast cells, while many copies are chemically synthesised and approved on the basis of purity and equivalence. In Europe, according to Novo Nordisk, the compound patent protects it until 2031. In Germany, semaglutide for weight loss remains self-pay.",
+  "kern": [
+   "User reports: Verifiable personal accounts of switching are still rare. Before the launch in Canada, a pensioner in her seventies said her doctor wanted to prescribe the drug but she could not afford it; doctors reported people with diabetes who had to stop entirely during supply shortages.",
+   "After the launch in May, pharmacies in Quebec could not keep up with demand. A market analysis up to September: more than 9 in 10 switchers came from the originator's own products; later more people stopped the copy again, with empty stocks named as a possible reason.",
+   "From India, doctors report young women wanting to slim down quickly before their wedding; the complaints they see are mainly nausea, constipation and fatigue. The health ministry warns of serious side effects without medical supervision.",
+   "Prices: the branded product cost more than 10,000 rupees a month in India, and some copies are below 2,000. Novo Nordisk cut its own prices there by up to 48 percent 11 days after the patent expired.",
+   "Separate rules apply in the US to chemical copies of genetically engineered peptides: known impurities must not be higher than in the original. The copy does not need a new large trial.",
+   "In May Brazil approved the first synthetic semaglutide injection and stated explicitly: not a generic, but a new medicine.",
+   "In 2024 the WHO warned of falsified semaglutide: some pens may contain too little active ingredient, others something not on the label, such as insulin."
+  ],
+  "grenzen": [
+   "The experiences come from press reports and a market analysis, not from studies; whether copies are tolerated equally well in everyday use cannot be read from them. For India, according to the business press, there is not yet a clearly defined route for demonstrating the equivalence of peptide copies. No generic approval in the EU was found.",
+   "In Germany, weight-loss drugs have been excluded from statutory health insurance by law since 2004; for type 2 diabetes the insurer pays. In a maximum scenario, the AOK calculated around 45 billion euros a year for all insured people with a body mass index of 30 or more. In the BK-Score, semaglutide stands at 10 out of 10 for human data; that applies to the tested medicine. Anyone ordering online does not get an approved medicine here."
+  ]
+ }
+}

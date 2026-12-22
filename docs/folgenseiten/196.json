@@ -1,0 +1,47 @@
+{
+ "nr": 196,
+ "datum": "2027-01-09",
+ "spotify": "0oNZ40nJg5DJsPU3Ij1ZVA",
+ "ziel": {
+  "art": "thema",
+  "id": "mariendistel"
+ },
+ "de": {
+  "titel": "Mariendistel – das Gegengift aus der Distel und die Detox-Kapsel im Onlineshop",
+  "beschr": "Mariendistel: als Infusion ein zugelassenes Gegengift bei Knollenblätterpilz-Vergiftung, als Kapsel mit Hinweisen bei Fettleber, für „Detox“ ohne Daten.",
+  "lead": "Die Mariendistel ist Gegengift auf der Intensivstation und Kapsel im Detox-Regal zugleich. Die Folge zeigt, was für Silibinin bei Pilzvergiftung, Zirrhose und Fettleber belegt ist und was Anwender berichten.",
+  "worum": "Aus den Früchten der Mariendistel stammt das Wirkstoffgemisch Silymarin, das Münchner Chemiker 1968 beschrieben; wichtigster Bestandteil ist Silibinin. Als Infusion ist Silibinin in Deutschland als Gegengift bei Vergiftungen mit dem Knollenblätterpilz zugelassen. Eine Vergleichsstudie dazu kann es nicht geben, die Belege sind gesammelte Fälle: In 877 veröffentlichten Fällen aus 40 Jahren überlebten mit rein unterstützender Behandlung 59 Prozent, mit Silibinin 90 Prozent. Als Kapsel sind die Ergebnisse gemischt. Bei Leberzirrhose widersprechen sich zwei große Studien, bei Fettleber sinken die Leberwerte, und eine Studie mit Gewebeproben zeigt einen Hinweis auf weniger Vernarbung. Für eine „Entgiftung“ bei Gesunden fanden sich keine Studien.",
+  "kern": [
+   "Anwenderbericht: In einer großen amerikanischen Hepatitis-Studie nahm jeder sechste von über 1.000 Teilnehmenden aus eigenem Antrieb Silymarin; diese Anwender berichteten weniger Müdigkeit, weniger Übelkeit und eine bessere allgemeine Gesundheit, Leberwerte und Viruslast waren gleich.",
+   "In den Leberambulanzen in Halle und Homburg nahm jeder vierte Patient ergänzend etwas Pflanzliches, drei Viertel davon Mariendistel; nur gut die Hälfte hatte es dem Arzt erzählt.",
+   "Von den 20 meistverkauften Leberreinigungs-Präparaten beim größten Onlinehändler der USA enthielten 19 Mariendistel; im Schnitt bekamen sie 4,4 von 5 Sternen.",
+   "Anfang der 1980er-Jahre wurden in Wien 18 Vergiftete mit Silibinin-Infusionen behandelt; bis auf einen Fall mit besonders großer Pilzmenge überlebten alle.",
+   "Bei Leberzirrhose lebten in einer Wiener Doppelblindstudie mit 170 Menschen nach 4 Jahren unter Silymarin 58 Prozent, unter Placebo 39; eine Studie aus Barcelona mit 200 Menschen fand 9 Jahre später keinen Unterschied, der Cochrane-Überblick über 18 Studien keinen Effekt auf die Gesamtsterblichkeit.",
+   "Bei Fettleber zeigt eine Metaanalyse aus 26 Studien mit über 2.300 Menschen niedrigere Leberwerte und bessere Blutfette; in einer Studie aus Kuala Lumpur mit 99 Menschen ging die Vernarbung bei 22 Prozent zurück, unter Placebo bei 6, das Hauptziel wurde verfehlt.",
+   "Silymarin wird schlecht aufgenommen: Bei 9 Menschen mit Gallendrainage kamen mit einer an Phospholipide gebundenen Form 11 Prozent der Menge in der Galle an, mit normalem Silymarin 3."
+  ],
+  "grenzen": [
+   "Für das Gegengift gibt es nur gesammelte Fälle; bei den eindeutig gesicherten Vergiftungen reicht es laut der Auswertung aus Groningen nicht für einen statistisch sicheren Unterschied. Die Studien zur Kapsel sind oft klein und zeigen in beide Richtungen. Dass mehr Wirkstoff ankommt, ist ein besserer Messwert, noch kein besseres Ergebnis. Das bessere Befinden der Anwender ging nicht mit besseren Leberwerten einher.",
+   "Eine Entgiftung bei Gesunden ist nicht belegt; der europäische Kräuterausschuss erkennt die Anwendung erst an, wenn ein Arzt ernste Erkrankungen ausgeschlossen hat. Am häufigsten sind leichte Magen-Darm-Beschwerden, möglich sind Allergien, vor allem bei Allergie gegen Korbblütler. In Schwangerschaft, Stillzeit und unter 18 Jahren rät der Ausschuss ab, weil Daten fehlen. Präparate schwanken im Gehalt, manche waren mit Schimmelpilzgiften belastet. Erhöhte Leberwerte gehören in ärztliche Abklärung, eine Pilzvergiftung in die Notaufnahme."
+  ]
+ },
+ "en": {
+  "titel": "Milk thistle – the antidote from a thistle and the detox capsule in the online shop",
+  "beschr": "Milk thistle: as an infusion an approved antidote for death cap poisoning, as a capsule with signals in fatty liver, and no data for “detox”.",
+  "lead": "Milk thistle is both an antidote in intensive care and a capsule on the detox shelf. The episode shows what is established for silibinin in mushroom poisoning, cirrhosis and fatty liver, and what users report.",
+  "worum": "The fruits of milk thistle yield the active mixture silymarin, described by chemists in Munich in 1968; its main component is silibinin. As an infusion, silibinin is approved in Germany as an antidote for death cap mushroom poisoning. A comparative trial of this cannot exist, so the evidence consists of collected cases: in 877 published cases from 40 years, 59 percent survived with supportive treatment alone and 90 percent with silibinin. As a capsule, results are mixed. In liver cirrhosis two large trials contradict each other, in fatty liver the liver values fall, and one biopsy study shows a signal of less scarring. No studies were found showing a “detox” in healthy people.",
+  "kern": [
+   "User reports: In a large American hepatitis study, one in six of more than 1,000 participants was taking silymarin on their own initiative; these users reported less fatigue, less nausea and better general health, while liver values and viral load were the same.",
+   "In the liver outpatient clinics in Halle and Homburg, one in four patients took something herbal as well, three quarters of them milk thistle; only a good half had told their doctor.",
+   "Of the 20 best-selling liver cleanse products at the largest US online retailer, 19 contained milk thistle; on average they were rated 4.4 out of 5 stars.",
+   "In the early 1980s, 18 poisoned patients in Vienna were treated with silibinin infusions; all survived except one case involving a particularly large quantity of mushrooms.",
+   "In liver cirrhosis, a Viennese double-blind trial of 170 people found 58 percent alive after 4 years on silymarin versus 39 on placebo; a trial from Barcelona with 200 people found no difference 9 years later, and the Cochrane review of 18 trials found no effect on overall mortality.",
+   "In fatty liver, a meta-analysis of 26 trials with more than 2,300 people shows lower liver values and better blood lipids; in a study from Kuala Lumpur with 99 people, scarring regressed in 22 percent versus 6 on placebo, while the primary endpoint was missed.",
+   "Silymarin is poorly absorbed: in 9 people with a bile drain, 11 percent of the amount reached the bile with a phospholipid-bound form, compared with 3 with standard silymarin."
+  ],
+  "grenzen": [
+   "For the antidote there are only collected cases; among the definitely confirmed poisonings, according to the analysis from Groningen, the data do not suffice for a statistically reliable difference. The capsule studies are often small and point in both directions. More active substance arriving is a better measurement, not yet a better outcome. Users' improved wellbeing was not accompanied by better liver values.",
+   "A detox effect in healthy people is not established; the European herbal committee recognises the use only after a doctor has ruled out serious disease. Mild gastrointestinal complaints are most common, and allergies are possible, especially in people allergic to plants of the daisy family. The committee advises against use during pregnancy, breastfeeding and under the age of 18 because data are lacking. Products vary in content, and some were contaminated with mould toxins. Elevated liver values need medical assessment, and mushroom poisoning belongs in the emergency department."
+  ]
+ }
+}

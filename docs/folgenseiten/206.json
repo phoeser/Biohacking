@@ -1,0 +1,49 @@
+{
+ "nr": 206,
+ "datum": "2027-01-20",
+ "spotify": "0ny74gKxArjqqYPvchmwlH",
+ "ziel": {
+  "art": "tipp",
+  "id": "nef-training"
+ },
+ "de": {
+  "titel": "Krafttraining für Männer ab 40 – der Armeearzt, der Verletzte schwer heben ließ",
+  "beschr": "Krafttraining für Männer ab 40: geringere Sterblichkeit in Langzeitdaten, niedrigerer Blutdruck, stärkere Knochen. Das Testosteron bleibt unverändert.",
+  "lead": "Seit 1945 gilt für Krafttraining ein Prinzip: langsam schwerer werden. Die Folge zeigt, was Krafttraining Männern ab 40 messbar bringt, was Gewichtheber über ihren Sport berichten und worauf beim Einstieg zu achten ist.",
+  "worum": "Muskelanteil und vor allem Kraft gehen früh zurück: Männer um die 70 verloren in einer Kohorte jedes Jahr gut 3 Prozent Beinkraft. Zu spät ist es nie; in einem Pflegeheim steigerten 10 Bewohner im Alter von im Schnitt 90 Jahren ihre Kraft in 8 Wochen um 174 Prozent. In einer Auswertung mit 147.374 Menschen über bis zu 30 Jahre hing Krafttraining von 90 bis 120 Minuten pro Woche mit 13 Prozent weniger Todesfällen zusammen. Im Versuch gemessen sind ein niedrigerer Blutdruck und dichtere Knochen. Der Testosteronspiegel in Ruhe ändert sich nicht. Gewichtheber berichten vor allem von Gesundheit, weniger Stress und Gemeinschaft.",
+  "kern": [
+   "Anwenderbericht: In einer Umfrage unter 352 Gewichthebern zwischen 34 und 87 Jahren nannten fast alle Positives: stärker, beweglicher, weniger Stress und vor allem Gemeinschaft; Negatives nannten rund 6 Prozent, meist den Zeitaufwand.",
+   "Männer zwischen 45 und 59 nannten die körperliche Gesundheit gut doppelt so oft wie Jüngere; das Seelische erwähnte fast jeder dritte Mann.",
+   "In einer kanadischen Studie bekamen 59 ältere Menschen ohne Sport eine einzige Probeeinheit; wem sie leicht vorkam, der traute sich mehr zu und löste eher den Gutschein für eine Beratung ein.",
+   "Knapp 9.000 Männer, fast 19 Jahre beobachtet: Die Kräftigeren hatten rund ein Viertel weniger Todesfälle, auch nach Abgleich mit der Ausdauer.",
+   "270 randomisierte Studien: Klassisches Krafttraining senkte den oberen Blutdruckwert um rund viereinhalb Millimeter Quecksilbersäule, am stärksten wirkte statisches Halten.",
+   "93 Männer um die 67 mit niedriger Knochendichte, 8 Monate schweres Heben unter Aufsicht: plus 4 Prozent an der Lendenwirbelsäule, ohne Training knapp 1.",
+   "Eine Übersicht über 22 Studien an Männern ab 60 fand für Krafttraining keine Veränderung des Testosterons in Ruhe.",
+   "Untrainierte Männer um die 57 legten mit demselben Programm gut ein Kilo Magermasse zu, 22-Jährige gut zweieinhalb."
+  ],
+  "grenzen": [
+   "Die Zahlen zur Sterblichkeit stammen aus Beobachtungsstudien; wer Gewichte hebt, lebt oft auch sonst anders, und das lässt sich nur teilweise herausrechnen. Über 2 Stunden pro Woche zeigte sich kein weiterer Gewinn. An Umfragen unter Sportlern nehmen vor allem die teil, die dabeigeblieben sind. Bis zum Muskelversagen zu trainieren, machte in den ausgewerteten Daten keinen verlässlichen Unterschied.",
+   "Beim Pressen mit angehaltener Luft steigt der Blutdruck stark; in einer Messung an 5 Bodybuildern lag er an der Beinpresse im Schnitt bei 320 zu 250, deshalb beim Drücken ausatmen. Verletzungen betreffen vor allem Schulter, unteren Rücken und Knie, die Raten sind niedriger als in typischen Mannschaftssportarten. Schwindel, Brustdruck oder Herzstolpern beim Training heißen: aufhören und abklären. Mit Vorerkrankungen gehört der Einstieg in die Hausarztpraxis."
+  ]
+ },
+ "en": {
+  "titel": "Strength training for men over 40 – the army doctor who made the wounded lift heavy",
+  "beschr": "Strength training for men over 40: lower mortality in long-term data, lower blood pressure, stronger bones. Testosterone stays unchanged.",
+  "lead": "Since 1945, one principle has applied to strength training: get heavier slowly. The episode shows what strength training measurably does for men over 40, what weightlifters report about their sport, and what to watch when starting out.",
+  "worum": "Muscle share and above all strength decline early: in one cohort, men around 70 lost a good 3 percent of leg strength every year. It is never too late; in a nursing home, 10 residents aged 90 on average increased their strength by 174 percent in 8 weeks. In an analysis of 147,374 people over up to 30 years, 90 to 120 minutes of strength training per week was associated with 13 percent fewer deaths. Lower blood pressure and denser bones have been measured in trials. Resting testosterone does not change. Weightlifters mainly report health, less stress and community.",
+  "kern": [
+   "User reports: In a survey of 352 weightlifters aged 34 to 87, almost all named positives: stronger, more mobile, less stress and above all community; around 6 percent named negatives, mostly the time required.",
+   "Men between 45 and 59 named physical health a good twice as often as younger men; almost one in three men mentioned mental wellbeing.",
+   "In a Canadian study, 59 inactive older people were given a single trial session; those who found it easy felt more capable and were more likely to redeem the voucher for a consultation.",
+   "Just under 9,000 men followed for almost 19 years: the stronger ones had around a quarter fewer deaths, even after adjusting for endurance fitness.",
+   "270 randomised trials: conventional strength training lowered systolic blood pressure by around four and a half millimetres of mercury, with static holds having the strongest effect.",
+   "93 men around 67 with low bone density, 8 months of supervised heavy lifting: plus 4 percent at the lumbar spine, versus just under 1 without training.",
+   "A review of 22 studies in men aged 60 and over found no change in resting testosterone with strength training.",
+   "Untrained men around 57 gained a good one kilo of lean mass on the same programme, 22-year-olds a good two and a half."
+  ],
+  "grenzen": [
+   "The mortality figures come from observational studies; people who lift weights often live differently in other ways too, and this can only be partly adjusted for. Above 2 hours a week there was no further gain. Surveys of athletes mainly reach those who stuck with it. Training to muscular failure made no reliable difference in the data analysed.",
+   "Straining while holding the breath sends blood pressure up sharply; in a measurement on 5 bodybuilders it averaged 320 over 250 on the leg press, so breathe out while pushing. Injuries mainly affect the shoulder, lower back and knee, and the rates are lower than in typical team sports. Dizziness, chest pressure or palpitations during training mean: stop and get checked. With pre-existing conditions, starting out should be discussed with a GP."
+  ]
+ }
+}
