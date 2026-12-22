@@ -1,0 +1,47 @@
+{
+ "nr": 204,
+ "datum": "2027-01-17",
+ "spotify": "2wEf4Pejsdbta1yALWuyBr",
+ "ziel": {
+  "art": "thema",
+  "id": "methylene-blue"
+ },
+ "de": {
+  "titel": "Update: Methylenblau – das blaue Placebo und die Laborchemikalie im Wasserglas",
+  "beschr": "Methylenblau wird in der Klinik interessanter, etwa gegen Delir nach Operationen. Für die Selbstanwendung fehlen Studien, und die Risiken sind belegt.",
+  "lead": "Seit der ersten Folge zu Methylenblau hat ein Hype in sozialen Medien eingesetzt. Das Update zeigt, was neue Studien aus der Klinik ergeben, was Anwender berichten und warum die Warnung vor der Kombination mit Antidepressiva der Kern bleibt.",
+  "worum": "Methylenblau ist ein Farbstoff von 1876 und heute ein Notfallmittel, wenn das Blut nach Vergiftungen keinen Sauerstoff mehr trägt. Von 63 Produkten aus 8 EU-Ländern, die Lebensmittelkontrolleure auswerteten, nannten sich nur 5 selbst Nahrungsergänzung; der Rest wird als Laborchemikalie, Farbstoff oder Aquarienmittel verkauft. In der EU ist Methylenblau als Lebensmittel nicht zugelassen. Neue Studien kommen aus der Klinik: weniger Delir nach großen Operationen, gemischte Daten bei Sepsis. Studien sind schwer zu verblinden, weil das Mittel den Urin färbt. Anwender berichten teils von mehr Klarheit, teils von nichts. Belegt sind Risiken mit Antidepressiva und bei einem erblichen Enzymmangel.",
+  "kern": [
+   "Anwenderbericht: In öffentlichen Foren schreibt ein Anwender von einem klareren Kopf und besserer Konzentration ohne Nebenwirkungen; ein anderer nahm es 2 Monate täglich und bemerkte nichts außer blaugrünem Urin und vorübergehend blauen Zähnen.",
+   "In einer Sammlung von Erfahrungsberichten, auch aus Long-COVID-Gruppen, erzählen manche von weniger Kopfnebel, ein spürbarer Teil merkt nichts, einige fühlen sich schlechter; typisch sind Kopfschmerzen und bei später Einnahme Unruhe und schlechter Schlaf.",
+   "In einer chinesischen Studie mit 217 Älteren trat ein Delir nach der Operation bei gut 8 Prozent auf statt bei 20, wenn während der Narkose Methylenblau in die Vene gegeben wurde; Fieber kam gut doppelt so oft vor.",
+   "Bei Sepsis mit schwerem Kreislaufversagen zeigen 9 randomisierte Studien mit gut 500 Patienten, dass sich der Kreislauf teils schneller stabilisiert; ein klarer Überlebensvorteil fehlt bisher.",
+   "In einer Alzheimer-Studie mit knapp 600 Teilnehmenden bekam die Kontrollgruppe eine kleine Menge Methylenblau zum Färben; die Gruppen ließen sich im ersten Jahr nicht trennen, das Hauptziel wurde verfehlt.",
+   "Bei Gesunden sanken in einer Londoner Bildgebungsstudie nach Methylenblau in die Vene Durchblutung und Sauerstoffverbrauch des Gehirns; eine kleine Studie aus Texas fand eine Stunde nach einer Einzelgabe 7 Prozent mehr richtige Antworten beim Gedächtnisabruf.",
+   "Die US-Fachinformation warnt vor einem schweren, auch tödlichen Serotonin-Syndrom zusammen mit vielen Antidepressiva und Opioiden; bei G6PD-Mangel, der in den USA etwa jeden Fünfzigsten betrifft, können die roten Blutkörperchen zerfallen."
+  ],
+  "grenzen": [
+   "Die neuen klinischen Daten stammen aus Gaben in die Vene unter Überwachung, nicht aus der Selbstanwendung. Die Alzheimer-Auswertung kommt von der Herstellerfirma. Für Long COVID fand sich keine kontrollierte Studie. Erfahrungsberichte lassen sich nicht blind prüfen, weil jeder sieht, dass er das Mittel genommen hat. An isolierten Mitochondrien zeigte eine Laborstudie schon bei niedriger Konzentration mehr oxidativen Stress.",
+   "Wer Antidepressiva nimmt, für den kommt Methylenblau nicht in Frage. In der Schwangerschaft wird vor der Einnahme gewarnt, und vor einer Operation gehört es ins Gespräch, weil es die Sauerstoffmessung am Finger verfälschen kann. Bei den untersuchten Produkten reichte der Sicherheitsabstand zu den Langzeit-Tierdaten in keinem Szenario. Zugelassen ist Methylenblau in der EU seit 2011 nur als Spritze gegen Methämoglobinämie in der Klinik; als Arzneimittel ist es verschreibungspflichtig."
+  ]
+ },
+ "en": {
+  "titel": "Update: methylene blue – the blue placebo and the laboratory chemical in the water glass",
+  "beschr": "Methylene blue is becoming more interesting in hospital use, for example against delirium after surgery. For self-use, studies are lacking and risks are known.",
+  "lead": "Since the first episode on methylene blue, a hype has taken off on social media. The update shows what new studies from hospital medicine have found, what users report, and why the warning about combining it with antidepressants remains the core message.",
+  "worum": "Methylene blue is a dye dating from 1876 and today an emergency drug for when the blood can no longer carry oxygen after poisoning. Of 63 products from 8 EU countries analysed by food inspectors, only 5 called themselves a food supplement; the rest are sold as laboratory chemical, dye or aquarium treatment. In the EU, methylene blue is not approved as a food. New studies come from hospital medicine: less delirium after major surgery, mixed data in sepsis. Trials are hard to blind because the substance colours the urine. Some users report more clarity, others nothing. Risks are established with antidepressants and in people with a hereditary enzyme deficiency.",
+  "kern": [
+   "User reports: In public forums, one user writes of a clearer head and better concentration without side effects; another took it daily for 2 months and noticed nothing except blue-green urine and temporarily blue teeth.",
+   "In a collection of user accounts, including from long COVID groups, some describe less brain fog, a noticeable share notice nothing, and a few feel worse; headaches are typical, as are restlessness and poor sleep when it is taken later in the day.",
+   "In a Chinese trial with 217 older people, delirium after surgery occurred in a good 8 percent instead of 20 when methylene blue was given intravenously during anaesthesia; fever was a good twice as common.",
+   "In sepsis with severe circulatory failure, 9 randomised trials with a good 500 patients show that circulation sometimes stabilises faster; a clear survival benefit is lacking so far.",
+   "In an Alzheimer's trial with just under 600 participants, the control group received a small amount of methylene blue for colouring; the groups could not be separated in the first year, and the primary endpoint was missed.",
+   "In healthy people, a London imaging study found that blood flow and oxygen consumption in the brain fell after intravenous methylene blue; a small study from Texas found 7 percent more correct answers in memory retrieval one hour after a single dose.",
+   "The US prescribing information warns of a severe, even fatal serotonin syndrome in combination with many antidepressants and opioids; in G6PD deficiency, which affects about one in fifty people in the USA, red blood cells can break down."
+  ],
+  "grenzen": [
+   "The new clinical data come from intravenous administration under monitoring, not from self-use. The Alzheimer's analysis comes from the manufacturer. No controlled study was found for long COVID. User accounts cannot be checked blind, because everyone can see they have taken the substance. In isolated mitochondria, a laboratory study showed more oxidative stress even at low concentration.",
+   "For anyone taking antidepressants, methylene blue is out of the question. There are warnings against taking it during pregnancy, and it should be mentioned before surgery because it can distort the oxygen reading on the finger. For the products examined, the safety margin relative to long-term animal data was insufficient in every scenario. In the EU, methylene blue has been approved since 2011 only as an injection for methaemoglobinaemia in hospital; as a medicine it is prescription-only."
+  ]
+ }
+}

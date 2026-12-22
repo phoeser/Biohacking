@@ -1,0 +1,49 @@
+{
+ "nr": 200,
+ "datum": "2027-01-13",
+ "spotify": "4kG99phcwsmCJWoTcY9LtU",
+ "ziel": {
+  "art": "tipp",
+  "id": "mediterrane-ernaehrung"
+ },
+ "de": {
+  "titel": "Mediterrane Ernährung – das Essen, das in Öl schwamm, und die Studie, die zweimal erschien",
+  "beschr": "Die mediterrane Ernährung ist für Herz und Gefäße gut belegt. PREDIMED hielt auch nach der Rücknahme, und mit Rapsöl lässt sie sich bezahlbar umsetzen.",
+  "lead": "Die mediterrane Ernährung gehört zu den wenigen Ernährungsformen, die an Herzinfarkt und Schlaganfall gemessen wurden. Die Folge erzählt die Geschichte der zurückgezogenen PREDIMED-Studie und zeigt, was Menschen berichten, die es im Alltag versuchen.",
+  "worum": "Kennzeichen sind Olivenöl oder Nüsse als Hauptfett und sehr viel Pflanzliches, dazu Vollkorn, öfter Fisch und wenig Fleisch. In der spanischen Studie PREDIMED mit 7.447 Menschen mit hohem Herzrisiko gab es nach knapp 5 Jahren rund 30 Prozent weniger Herzinfarkte, Schlaganfälle und Herztode. 2018 wurde die Studie wegen Fehlern bei der Zuteilung zurückgezogen und neu veröffentlicht; das Ergebnis blieb fast gleich. In Lyon schützte nach einem ersten Herzinfarkt eine Kost mit Margarine aus Rapsöl. Für das Gehirn gibt es Hinweise, aber keinen klaren Beleg. In Befragungen nennen Menschen Kosten, Zeit und das Dabeibleiben als Hürden.",
+  "kern": [
+   "Anwenderbericht: In Gesprächsrunden mit 67 Erwachsenen mit hohem Herzrisiko in Nordeuropa wurden Kosten, Zeitaufwand, fehlende Kochkenntnisse und widersprüchliche Ratschläge als Hürden genannt, dazu das kalte Klima und die Angst, vom vielen Öl zuzunehmen.",
+   "In Spanien nannten 25 ältere Teilnehmende einer Mittelmeerstudie als Antrieb die Betreuung durch das Team, das bessere Befinden und das Abnehmen; es fehlte ihnen, die eigenen Messwerte zu sehen.",
+   "In einer Umfrage unter 606 Australiern sahen 3 von 4 einen Vorteil für die Gesundheit, knapp 4 von 10 nannten das Dabeibleiben als Nachteil.",
+   "PREDIMED: rund 30 Prozent weniger schwere Herz-Kreislauf-Ereignisse, auch ohne die 1.588 Teilnehmenden mit fraglicher Zuteilung; am deutlichsten bei Schlaganfällen, laut Cochrane 14 statt 24 je 1.000 Menschen. Die Gesamtsterblichkeit sank nicht messbar.",
+   "Lyon, 605 Menschen nach einem ersten Herzinfarkt: nach 27 Monaten 3 Herztode statt 16 und 5 weitere Infarkte statt 17, mit Margarine aus Rapsöl statt Olivenöl.",
+   "CORDIOPREV, 1.002 Menschen mit koronarer Herzkrankheit über 7 Jahre: 87 schwere Herzereignisse unter Mittelmeerkost gegen 111 unter fettarmer Kost; der Vorteil zeigte sich klar nur bei den Männern.",
+   "Bei Depression waren in einer australischen Studie mit 67 Menschen nach 12 Wochen Ernährungsberatung 10 von 31 in Remission, in der Vergleichsgruppe 2 von 25.",
+   "In PREDIMED nahm über 5 Jahre keine Mittelmeergruppe stärker zu als die fettarme Gruppe, ohne Kalorienzählen."
+  ],
+  "grenzen": [
+   "PREDIMED ist seit der Neuveröffentlichung keine reine Zufallsstudie mehr, sondern eine mit statistischer Nachkorrektur. Cochrane stuft die Evidenz aus Lyon als niedrig ein. Die Beobachtungsstudien, etwa mit gut 25.000 Frauen über fast 25 Jahre, zeigen Zusammenhänge, keine Ursachen. Beim Gehirn fand die MIND-Studie mit 604 Älteren keinen Unterschied, ein Teil von PREDIMED dagegen bessere Testergebnisse.",
+   "Der Wein ist nicht der Grund für den Nutzen: In den Rechnungen, die am wenigsten anfällig für Verzerrung sind, war ein Vorteil nicht gesichert. Die Studie zur Depression war klein. Wie schwer das Muster zu halten ist, zeigt Kreta selbst, wo 2005 von 502 untersuchten Bauern 43 Prozent Adipositas hatten. Wer Medikamente gegen Diabetes oder Bluthochdruck nimmt und die Ernährung stark umstellt, bespricht das in der Praxis."
+  ]
+ },
+ "en": {
+  "titel": "Mediterranean diet – the food that swam in oil and the study that was published twice",
+  "beschr": "The Mediterranean diet is well supported for the heart and blood vessels. PREDIMED held up after its retraction, and rapeseed oil makes it affordable.",
+  "lead": "The Mediterranean diet is one of the few dietary patterns that has been tested against heart attack and stroke. The episode tells the story of the retracted PREDIMED trial and shows what people report who try it in everyday life.",
+  "worum": "Its hallmarks are olive oil or nuts as the main fat and a great deal of plant food, along with whole grains, fish more often and little meat. In the Spanish PREDIMED trial with 7,447 people at high cardiovascular risk, there were around 30 percent fewer heart attacks, strokes and cardiac deaths after just under 5 years. In 2018 the trial was retracted because of errors in allocation and republished; the result remained almost the same. In Lyon, a diet with rapeseed oil margarine was protective after a first heart attack. For the brain there are signals but no clear evidence. In surveys, people name cost, time and sticking with it as hurdles.",
+  "kern": [
+   "User reports: In discussion groups with 67 adults at high cardiovascular risk in northern Europe, cost, time, lack of cooking skills and contradictory advice were named as hurdles, as were the cold climate and the fear of gaining weight from all the oil.",
+   "In Spain, 25 older participants in a Mediterranean diet study named the support from the team, feeling better and losing weight as motivation; what they missed was seeing their own measurements.",
+   "In a survey of 606 Australians, 3 in 4 saw a health benefit, and just under 4 in 10 named sticking with it as a drawback.",
+   "PREDIMED: around 30 percent fewer major cardiovascular events, even without the 1,588 participants with questionable allocation; clearest for strokes, according to Cochrane 14 instead of 24 per 1,000 people. Overall mortality did not fall measurably.",
+   "Lyon, 605 people after a first heart attack: after 27 months, 3 cardiac deaths instead of 16 and 5 further heart attacks instead of 17, with rapeseed oil margarine rather than olive oil.",
+   "CORDIOPREV, 1,002 people with coronary heart disease over 7 years: 87 major cardiac events on the Mediterranean diet versus 111 on a low-fat diet; the benefit was clear only in men.",
+   "In depression, an Australian trial with 67 people found 10 of 31 in remission after 12 weeks of dietary counselling, versus 2 of 25 in the comparison group.",
+   "In PREDIMED, neither Mediterranean group gained more weight over 5 years than the low-fat group, without calorie counting."
+  ],
+  "grenzen": [
+   "Since its republication, PREDIMED is no longer a purely randomised trial but one with statistical correction. Cochrane rates the evidence from Lyon as low. The observational studies, for example with a good 25,000 women over almost 25 years, show associations, not causes. For the brain, the MIND trial with 604 older people found no difference, whereas a substudy of PREDIMED found better test results.",
+   "Wine is not the reason for the benefit: in the calculations least prone to bias, an advantage was not confirmed. The depression trial was small. How hard the pattern is to maintain is shown by Crete itself, where in 2005, 43 percent of 502 farmers examined had obesity. Anyone taking medication for diabetes or high blood pressure who changes their diet substantially should discuss this with their doctor."
+  ]
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "nr": 202,
+ "datum": "2027-01-15",
+ "spotify": "0MaC5ViTaLll3OVJ3qR3Rq",
+ "ziel": {
+  "art": "thema",
+  "id": "botulinumtoxin"
+ },
+ "de": {
+  "titel": "Botulinumtoxin (Botox) gegen Falten – vom Wurstgift zur Stirnspritze",
+  "beschr": "Botulinumtoxin ist für mimische Falten eines der bestbelegten Mittel. Das größte Risiko liegt darin, wer spritzt und was in der Spritze ist.",
+  "lead": "Aus einer Wurstvergiftung im 19. Jahrhundert wurde eines der am besten untersuchten Mittel der Medizin. Die Folge zeigt, was Botulinumtoxin bei Falten, Migräne und Schwitzen belegt leistet, was Anwender berichten und wo die Risiken liegen.",
+  "worum": "Botulinumtoxin verhindert am Übergang vom Nerv zum Muskel, dass der Nerv seinen Botenstoff ausschüttet; der Muskel spannt für einige Monate nicht an, und die Haut darüber faltet sich nicht. Der Augenarzt Alan Scott entwickelte daraus ein Mittel gegen Schielen, 1987 fiel in Vancouver der Effekt auf Falten auf. In den Zulassungsstudien zur Zornesfalte galt die Behandlung nach 30 Tagen bei 80 Prozent als Erfolg, mit Placebo bei 3 Prozent; nach 4 Monaten war es noch ein Viertel. Zugelassen ist das Mittel auch zur Vorbeugung bei chronischer Migräne, belegt ist die Wirkung bei starkem Achselschweiß. Studien zu Depressionen zeigen einen Vorteil, eine Zulassung dafür gibt es nicht. In ärztlicher Hand sind die Risiken überschaubar.",
+  "kern": [
+   "Anwenderbericht: In einer britischen Umfrage unter 919 Menschen hatten Behandelte bei einer Kosmetikerin häufiger ein hängendes Lid, medizinische Einrichtungen schnitten am besten ab; wer nicht wusste, was gespritzt wurde, hatte die meisten Probleme.",
+   "In 65 placebokontrollierten Studien, in denen die Behandelten selbst urteilten, waren Zufriedenheit und gefühltes Alter klar besser als unter Placebo; über 80 Prozent sind zufrieden, viele schätzen sich nach einigen Wochen rund 4 Jahre jünger ein.",
+   "Von den Münchner Patienten mit starkem Achselschweiß würden 98 Prozent die Behandlung weiterempfehlen; bei 145 Menschen war die Schweißmenge auf der behandelten Seite nach 2 Wochen auf etwa ein Achtel gefallen.",
+   "Zornesfalte: Erfolg nach 30 Tagen bei 80 Prozent gegen 3 Prozent unter Placebo; nach 4 Monaten ist es noch ein Viertel.",
+   "Chronische Migräne: In 2 großen Studien mit fast 1.400 Erwachsenen sanken die Kopfschmerztage um gut 8 im Monat, mit Placebo um gut sechseinhalb.",
+   "Depression: In einer Studie mit 30 Patienten sanken die Werte nach 6 Wochen um 47 Prozent, mit Placebo um 9; eine Auswertung von 2026 fasst 8 randomisierte Studien zusammen und findet einen deutlichen Vorteil. Zugelassen ist das Mittel dafür nicht.",
+   "Häufigstes Problem bei der Zornesfalte war ein vorübergehend hängendes Oberlid bei 3 Prozent; in 33 Studien bildeten 0,5 Prozent Antikörper, die das Mittel ausbremsen.",
+   "In den USA zählte die Gesundheitsbehörde zwischen Ende 2023 und Frühjahr 2024 17 Erkrankungen nach Spritzen von Personen ohne Zulassung, vermutlich mit gefälschter Ware; 13 Betroffene kamen ins Krankenhaus."
+  ],
+  "grenzen": [
+   "Die Wirkung hält einige Monate, danach kommt die Falte zurück. Für große Versprechen wie mehr Selbstwert oder Lebensqualität sind die Daten dünner als für Zufriedenheit und gefühltes Alter. Die Studien zu Depressionen sind klein; dass in Meldedaten Depressionen auch nach Spritzen in Nacken, Arme oder Beine seltener auftauchen, ist eine Forschungsfrage, kein Beleg. Für das vorbeugende Spritzen in jungen Jahren gibt es nur die Beobachtung an einem Zwillingspaar.",
+   "Sehr selten breitet sich die Wirkung aus, mit Schluck- oder Atembeschwerden, vor allem bei hohen Mengen in der Neurologie. Die Umfrage zu Komplikationen beruht auf Selbstauskunft. Botulinumtoxin ist verschreibungspflichtig und gehört laut Sicherheitsinformation in erfahrene ärztliche Hände; nach Auffassung der Landesärztekammer Hessen dürfen weder Heilpraktiker noch Kosmetikstudios spritzen."
+  ]
+ },
+ "en": {
+  "titel": "Botulinum toxin (Botox) for wrinkles – from sausage poison to forehead injection",
+  "beschr": "Botulinum toxin is one of the best-supported treatments for expression lines. The greatest risk lies in who injects it and what is in the syringe.",
+  "lead": "A sausage poisoning in the 19th century gave rise to one of the best-studied agents in medicine. The episode shows what botulinum toxin is proven to do for wrinkles, migraine and sweating, what users report, and where the risks lie.",
+  "worum": "Botulinum toxin prevents the nerve from releasing its messenger at the junction between nerve and muscle; the muscle does not contract for a few months, and the skin above it does not crease. The ophthalmologist Alan Scott developed it into a treatment for squint, and in 1987 the effect on wrinkles was noticed in Vancouver. In the approval trials for frown lines, treatment was rated a success in 80 percent after 30 days, versus 3 percent with placebo; after 4 months it was still a quarter. The drug is also approved for prevention in chronic migraine, and its effect on severe underarm sweating is established. Studies in depression show a benefit, but there is no approval for this. In medical hands the risks are manageable.",
+  "kern": [
+   "User reports: In a British survey of 919 people, those treated by a beautician more often had a drooping eyelid, medical settings did best, and those who did not know what had been injected had the most problems.",
+   "In 65 placebo-controlled trials in which those treated gave their own verdict, satisfaction and perceived age were clearly better than with placebo; more than 80 percent are satisfied, and many judge themselves around 4 years younger after a few weeks.",
+   "Of the Munich patients with severe underarm sweating, 98 percent would recommend the treatment; in 145 people, the amount of sweat on the treated side had fallen to about an eighth after 2 weeks.",
+   "Frown lines: success after 30 days in 80 percent versus 3 percent with placebo; after 4 months it is still a quarter.",
+   "Chronic migraine: in 2 large trials with almost 1,400 adults, headache days fell by a good 8 per month, and by a good six and a half with placebo.",
+   "Depression: in a trial with 30 patients, scores fell by 47 percent after 6 weeks versus 9 with placebo; a 2026 analysis pools 8 randomised trials and finds a clear benefit. The drug is not approved for this.",
+   "The most common problem with frown lines was a temporarily drooping upper eyelid in 3 percent; across 33 studies, 0.5 percent developed antibodies that blunt the drug.",
+   "In the USA, the health authority counted 17 cases of illness between late 2023 and spring 2024 after injections by unlicensed people, presumably with counterfeit product; 13 of those affected were hospitalised."
+  ],
+  "grenzen": [
+   "The effect lasts a few months, after which the wrinkle returns. For big promises such as more self-esteem or quality of life, the data are thinner than for satisfaction and perceived age. The depression studies are small; that depression also appears less often in reporting data after injections into the neck, arms or legs is a research question, not proof. For preventive injections at a young age there is only the observation of one pair of twins.",
+   "Very rarely the effect spreads, with difficulty swallowing or breathing, mainly at high amounts in neurology. The survey on complications is based on self-report. Botulinum toxin is prescription-only and, according to the safety information, belongs in experienced medical hands; in the view of the Hesse State Medical Association, neither alternative practitioners nor beauty salons may inject it."
+  ]
+ }
+}

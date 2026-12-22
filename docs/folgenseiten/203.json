@@ -1,0 +1,49 @@
+{
+ "nr": 203,
+ "datum": "2027-01-16",
+ "spotify": "7BlBqcuJEEAJ9FGfaq76eZ",
+ "ziel": {
+  "art": "thema",
+  "id": "eisen"
+ },
+ "de": {
+  "titel": "Eisen – Popeyes Spinat und das Komma, das es nie gab",
+  "beschr": "Eisen wirkt bei echtem Mangel sehr gut. Vorher gehören Ferritin und ein Entzündungswert gemessen; die WHO-Grenze gilt vielen Fachleuten als zu niedrig.",
+  "lead": "Der Körper kann überschüssiges Eisen nicht ausscheiden und bewacht deshalb die Aufnahme. Die Folge zeigt, was Eisen bei Müdigkeit bringt, warum Fachleute über den Grenzwert für Ferritin streiten und was Anwender berichten.",
+  "worum": "Das Leberhormon Hepcidin regelt, wie viel Eisen der Darm hereinlässt; entdeckt wurde es im Jahr 2000 in Hannover. Nach einer Eisentablette bleibt Hepcidin etwa einen Tag erhöht, deshalb schont die Einnahme jeden zweiten Tag den Magen, ohne die Speicher schlechter zu füllen. Die WHO sieht einen Mangel erst unter einem Ferritin von 15; Auswertungen der US-Gesundheitsbehörde legen die Grenze bei Frauen auf etwa 25. In 12 Ländern hätte damit mehr als jede dritte Frau einen Eisenmangel statt jeder fünften. Bei 198 Frauen mit unerklärter Müdigkeit und normalem Blutbild sank die Müdigkeit mit Eisen stärker als mit Placebo. Zu viel Eisen ist ebenfalls ein Risiko, etwa bei der erblichen Hämochromatose.",
+  "kern": [
+   "Anwenderbericht: In einer Interviewstudie mit Schwangeren war Müdigkeit die Beschwerde, die am meisten zermürbt; dass sie spürbar nachließ, war der stärkste Grund, bei der Einnahme zu bleiben, der Bauch der stärkste Grund aufzuhören.",
+   "In einer japanischen Umfrage unter knapp 400 Menschen mit Eisenpräparaten hatte etwa jeder vierte Übelkeit oder Erbrechen; diese Gruppe berichtete eine schlechtere Lebensqualität.",
+   "Viele mit Eisenmangel berichten von der Lust, Eiswürfel zu kauen: Von 41 Männern mit Eisenmangelanämie kaute jeder dritte Eis, nach der Eisengabe war es vorbei.",
+   "In einer amerikanischen Umfrage unter Frauen mit starker Regelblutung vergingen im Schnitt knapp 3 Jahre von den ersten Beschwerden bis zur Diagnose; mitfinanziert hat die Umfrage ein Hersteller von Eiseninfusionen.",
+   "198 Frauen aus 44 französischen Hausarztpraxen, Ferritin unter 50, Blutbild normal: Mit Eisen sank die Müdigkeit um knapp 48 Prozent, mit Placebo um knapp 29.",
+   "150 Frauen mit niedrigem Ferritin, täglich oder jeden zweiten Tag bei gleicher Gesamtmenge: Das Ferritin lag am Ende praktisch gleichauf, Magen-Darm-Beschwerden waren bei täglicher Gabe gut eineinhalbmal so häufig.",
+   "Nach Infusionen mit Eisencarboxymaltose hatten in 2 randomisierten Studien 3 von 4 Behandelten zu wenig Phosphat im Blut, mit Eisenderisomaltose nicht einmal jeder zehnte; die FDA hat dazu einen Warnhinweis aufgenommen.",
+   "Die erbliche Hämochromatose traf in der britischen Biobank einen von 156; bei betroffenen Männern war eine Lebererkrankung gut viermal so häufig."
+  ],
+  "grenzen": [
+   "Ferritin steigt auch bei Entzündungen und Infekten; ohne einen Entzündungswert daneben ist die Zahl nur halb gelesen. Bei Müdigkeit ohne Blutarmut zeigen 18 Studien, dass die Erschöpfung besser wird, die gemessene Ausdauer aber nicht; ein Teil des Effekts ist Erwartung. Die Berichte von Anwendern sind Selbstauskünfte und nicht repräsentativ.",
+   "Eisen ist frei erhältlich, aber nicht harmlos. Das Bundesinstitut für Risikobewertung empfiehlt für Nahrungsergänzungsmittel den Hinweis, dass Männer, Frauen nach den Wechseljahren und Schwangere Eisen nur nach ärztlicher Rücksprache nehmen. Ein neuer Eisenmangel bei Männern ist eher eine Spur als eine Diagnose und gehört abgeklärt. Vor einer Einnahme gehören Ferritin, Entzündungswert und Blutbild geprüft; nach bestimmten Infusionen sollte das Phosphat kontrolliert werden."
+  ]
+ },
+ "en": {
+  "titel": "Iron – Popeye's spinach and the decimal point that never was",
+  "beschr": "Iron works very well in true deficiency. Ferritin and an inflammation marker should be measured first; many experts consider the WHO cut-off too low.",
+  "lead": "The body cannot excrete excess iron and therefore guards its absorption. The episode shows what iron does for fatigue, why experts argue about the cut-off for ferritin, and what users report.",
+  "worum": "The liver hormone hepcidin controls how much iron the gut lets in; it was discovered in Hanover in 2000. After an iron tablet, hepcidin stays elevated for about a day, which is why taking iron every other day is gentler on the stomach without filling the stores any less. The WHO sees deficiency only below a ferritin of 15; analyses by the US health agency CDC put the threshold for women at about 25. In 12 countries this would mean more than one in three women is iron deficient rather than one in five. In 198 women with unexplained fatigue and a normal blood count, fatigue fell more with iron than with placebo. Too much iron is also a risk, for example in hereditary haemochromatosis.",
+  "kern": [
+   "User reports: In an interview study with pregnant women, fatigue was the most wearing complaint; noticing it ease was the strongest reason to keep taking iron, and the stomach was the strongest reason to stop.",
+   "In a Japanese survey of just under 400 people taking iron products, about one in four had nausea or vomiting; this group reported a poorer quality of life.",
+   "Many people with iron deficiency report a craving to chew ice cubes: of 41 men with iron deficiency anaemia, one in three chewed ice, and after iron treatment it stopped.",
+   "In an American survey of women with heavy menstrual bleeding, it took just under 3 years on average from the first symptoms to diagnosis; the survey was co-funded by a manufacturer of iron infusions.",
+   "198 women from 44 French general practices, ferritin below 50, normal blood count: fatigue fell by just under 48 percent with iron and by just under 29 with placebo.",
+   "150 women with low ferritin, daily or alternate-day dosing with the same total amount: ferritin ended up practically level, while gastrointestinal complaints were a good one and a half times as common with daily dosing.",
+   "After infusions of ferric carboxymaltose, 3 in 4 of those treated in 2 randomised trials had too little phosphate in the blood, compared with fewer than one in ten with ferric derisomaltose; the FDA has added a warning.",
+   "Hereditary haemochromatosis affected one in 156 people in the UK Biobank; in affected men, liver disease was a good four times as common."
+  ],
+  "grenzen": [
+   "Ferritin also rises with inflammation and infection; without an inflammation marker alongside it, the figure is only half read. In fatigue without anaemia, 18 trials show that exhaustion improves but measured endurance does not; part of the effect is expectation. User reports are self-reported and not representative.",
+   "Iron is freely available but not harmless. Germany's Federal Institute for Risk Assessment recommends a notice on food supplements that men, postmenopausal women and pregnant women should take iron only after consulting a doctor. New iron deficiency in men is a lead rather than a diagnosis and needs investigation. Before taking iron, ferritin, an inflammation marker and a blood count should be checked; after certain infusions, phosphate should be monitored."
+  ]
+ }
+}
