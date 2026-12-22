@@ -175,6 +175,13 @@ verlinken seit 25.10.2026 im zweiten Absatz die Folgenseite (YouTube übernimmt 
 über den RSS-Sync – Beschreibungen nie in YouTube Studio bearbeiten, sonst endet der Sync).
 Jede Folgenseite hat „Die Kernaussagen“ und seit 26.10.2026 Kapitelmarken für alle
 151 Folgenseiten (`kapitel.py`, siehe Abschnitt 9a).
+Neue Folgenseiten baut seit 19.12.2026 `python3 folgenseite.py docs/folgenseiten/<nr>.json`
+(DE und EN aus einer Inhaltsdatei, Vorlage ist Seite 193; Aufbau der Datei steht im Kopf des
+Skripts). Vorher `python3 zahlcheck_folge.py <inhalt.json> <skript.md> <meta.md>`: Jede Zahl
+im deutschen Text muss im Folgenskript oder in der Folgenbeschreibung stehen. Danach
+`folgennav.py`, Eintrag in `js/data/podcast.js`, beide Adressen in `sitemap.xml`,
+`sitemap_teile.py`, `inhalte.py`, `pod_heute.py`, `buster.py`. `verwandt.py` dabei nicht
+blind über alle Themenseiten laufen lassen (ändert rund 300 Seiten ohne Bezug zur Folge).
 
 - Zwei Stimmen, **Paul und Paula**. Charakterzeichnung: *neugierig gegen streng* —
   Paul fasziniert vom Mechanismus, Paula streng bei der Frage, was das belegt.
