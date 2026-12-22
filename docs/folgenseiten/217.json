@@ -1,0 +1,47 @@
+{
+ "nr": 217,
+ "datum": "2027-01-29",
+ "spotify": "4L3m2E4FMchTq1vTS8KKff",
+ "ziel": {
+  "art": "thema",
+  "id": "grounding-earthing"
+ },
+ "de": {
+  "titel": "Erdung – der Kabelfernseh-Rentner, der sich über einen Pfosten vor dem Fenster erdete",
+  "beschr": "Erdung zeigt in kleinen, meist firmennahen Studien Signale bei Schlaf, Cortisol und Herzratenvariabilität. Große unabhängige Studien fehlen bis heute.",
+  "lead": "Barfuß auf feuchtem Rasen oder nachts auf einer leitenden Matte: Die Folge erzählt, wie Erdung entstand, was kleine Studien zu Schlaf, Blut und Herzschlag fanden und was Käufer von Erdungsprodukten berichten.",
+  "worum": "Erdung, englisch Grounding oder Earthing, meint den leitenden Kontakt des Körpers zum Boden: draußen barfuß, drinnen über Matten, Laken oder Armbänder, die am Schutzleiter der Steckdose hängen. Die Idee geht auf Clint Ober zurück, der Ende der Neunzigerjahre in seinem Schlafzimmer ein elektrisches Feld maß. Dass sich die Spannung am Körper beim Erden ändert, ist Physik. Dass daraus weniger Entzündung wird, ist eine Annahme. Am Menschen gibt es kleine Studien, viele davon bezahlt oder verfasst von Personen mit Verbindung zu einer Firma, die Erdungsforschung sponsert.",
+  "kern": [
+   "Anwenderbericht: Ein deutscher Anbieter von Erdungs-Bettwaren hat über 4.400 Kundenbewertungen, im Schnitt fast 5 Sterne. Beschrieben werden tieferer Schlaf und ausgeruhteres Aufwachen, mehrere berichten ein Kribbeln an Händen oder Füßen; manche haben noch nichts gemerkt.",
+   "Bei einem internationalen Anbieter ist das Bild gemischter: knapp 40 Prozent geben 5 Sterne, fast 30 Prozent einen. Die Kritik betrifft meist Lieferzeiten und Kundendienst; ein Teil merkt keinen Unterschied.",
+   "Die Pilotstudie von 2004: 12 Menschen schliefen 8 Wochen auf einer leitenden Matratzenauflage. Das Cortisol im Speichel lag nachts niedriger, 11 von 12 schliefen schneller ein. Eine Vergleichsgruppe gab es nicht.",
+   "Blut: Bei 10 Personen stieg die Ladung auf den roten Blutkörperchen in zwei Stunden im Schnitt auf das 2,7-Fache. Gemessen wurde die Ladung, nicht die Zähigkeit des Blutes, und ohne Scheingruppe.",
+   "Herzratenvariabilität: Bei 27 Personen stieg der mit Erholung verbundene Anteil in 40 Minuten Erdung um 63 Prozent, zum Schein um 33.",
+   "Muskelkater: 32 junge Männer nach 200 halben Kniebeugen; der Muskelschadenswert im Blut stieg nur in der Scheingruppe deutlich, beim empfundenen Muskelkater gab es keinen Unterschied.",
+   "16 Massagetherapeuten, 4 Wochen bei der Arbeit und nachts geerdet, doppelt verblindet: weniger Schmerz und Müdigkeit, mehr Energie. In Taiwan besserte sich bei Menschen mit leichter Alzheimer-Demenz der Schlaf, Angst und Depression nicht; 15 hielten durch."
+  ],
+  "grenzen": [
+   "Die Studien sind klein, oft ohne Vergleichsgruppe, und fast immer stehen dieselben Namen darüber; die Blut- und die Muskelkaterstudie hat eine Firma bezahlt, an der Autoren Anteile halten. Große unabhängige Studien und harte Endpunkte fehlen. Bewertungen sind nicht repräsentativ, und wer morgens barfuß durchs Gras geht, bekommt Tageslicht und Bewegung dazu. Das Landgericht Kempten untersagte 2023 in erster Instanz die Werbung, eine Erdungsauflage senke das Cortisol und lindere Entzündungen.",
+   "Systematische Sicherheitsdaten fanden sich nicht. Die britische Produktsicherheitsbehörde stoppte im März 2025 ein Erdungslaken wegen hohen Stromschlagrisikos am Stecker; also nur geprüfte Ware und bei Zweifeln an der Hauselektrik eine Elektrofachkraft fragen. Wer wegen Diabetes wenig Gefühl in den Füßen hat, bespricht das Barfußgehen vorher. Im BK-Score steht Erdung bei 4 von 10 für die Datenlage am Menschen."
+  ]
+ },
+ "en": {
+  "titel": "Grounding – the cable TV retiree who earthed himself via a rod outside his window",
+  "beschr": "Grounding shows signals for sleep, cortisol and heart rate variability in small, mostly industry-linked studies. Large independent trials are still lacking.",
+  "lead": "Barefoot on damp grass or on a conductive mat at night: the episode tells how grounding came about, what small studies found on sleep, blood and heartbeat, and what buyers of grounding products report.",
+  "worum": "Grounding, also called earthing, means conductive contact between the body and the ground: barefoot outdoors, or indoors via mats, sheets or wristbands connected to the earth pin of a socket. The idea goes back to Clint Ober, who measured an electric field in his bedroom in the late 1990s. That the voltage on the body changes with grounding is physics. That this leads to less inflammation is an assumption. In humans there are small studies, many of them paid for or written by people linked to a company that sponsors grounding research.",
+  "kern": [
+   "User reports: A German supplier of grounding bedding has more than 4,400 customer reviews, averaging almost 5 stars. They describe deeper sleep and waking more rested, several report tingling in hands or feet; some have not noticed anything yet.",
+   "With an international supplier the picture is more mixed: just under 40 percent give 5 stars, almost 30 percent one. Criticism mostly concerns delivery times and customer service; some notice no difference.",
+   "The 2004 pilot study: 12 people slept on a conductive mattress pad for 8 weeks. Salivary cortisol was lower at night, and 11 of 12 fell asleep faster. There was no comparison group.",
+   "Blood: in 10 people, the charge on red blood cells rose on average to 2.7 times the starting value in two hours. The charge was measured, not the viscosity of the blood, and without a sham group.",
+   "Heart rate variability: in 27 people, the component associated with recovery rose by 63 percent in 40 minutes of grounding, versus 33 with sham.",
+   "Muscle soreness: 32 young men after 200 half squats; the blood marker of muscle damage rose clearly only in the sham group, while perceived soreness showed no difference.",
+   "16 massage therapists, grounded at work and at night for 4 weeks, double-blind: less pain and fatigue, more energy. In Taiwan, sleep improved in people with mild Alzheimer's dementia, anxiety and depression did not; 15 completed the study."
+  ],
+  "grenzen": [
+   "The studies are small, often without a comparison group, and almost always carry the same names; the blood and muscle soreness studies were paid for by a company in which authors hold shares. Large independent trials and hard endpoints are lacking. Reviews are not representative, and anyone walking barefoot through grass in the morning also gets daylight and movement. In 2023 the Kempten Regional Court prohibited, at first instance, advertising that a grounding pad lowers cortisol and relieves inflammation.",
+   "No systematic safety data were found. In March 2025 the UK product safety authority stopped a grounding sheet because of a high risk of electric shock at the plug; so use only tested products and ask an electrician if in doubt about the house wiring. Anyone with reduced sensation in the feet due to diabetes should discuss walking barefoot beforehand. In the BK-Score, grounding stands at 4 out of 10 for human data."
+  ]
+ }
+}

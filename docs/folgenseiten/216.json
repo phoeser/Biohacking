@@ -1,0 +1,47 @@
+{
+ "nr": 216,
+ "datum": "2027-01-28",
+ "spotify": "2rPtSSp6Eso8amxeudk2pX",
+ "ziel": {
+  "art": "thema",
+  "id": "mots-c"
+ },
+ "de": {
+  "titel": "Update: MOTS-c – die Firma des Entdeckers ist weg, die erste Humanstudie kommt",
+  "beschr": "MOTS-c im Update: elegante Biologie, bisher keine Studie am Menschen mit dem Peptid selbst. Die erste placebokontrollierte Studie läuft seit Februar 2026.",
+  "lead": "MOTS-c gilt in der Szene als Sport in Molekülform. Die Folge erzählt, woran der einzige Abkömmling scheiterte, der je in Menschen war, was die US-Behörde zusammengetragen hat und wie unterschiedlich Anwender berichten.",
+  "worum": "MOTS-c ist ein Eiweiß aus 16 Bausteinen, dessen Bauplan im Erbgut der Mitochondrien liegt; entdeckt wurde es 2015. Es aktiviert den Energiesensor AMPK, denselben Schalter wie Bewegung und Fasten. Der Körper bildet es beim Training selbst: Bei 10 untrainierten jungen Männern lag es nach harten Intervallen im Muskel 11,9-fach höher. Ein stabilerer Verwandter wurde an Menschen geprüft und 2023 aufgegeben. Für MOTS-c selbst fand die US-Arzneimittelbehörde keine einzige klinische Studie. In Deutschland und der EU ist es kein zugelassenes Arzneimittel, im Sport ist es jederzeit verboten.",
+  "kern": [
+   "Anwenderbericht: In einem Forum für Menschen mit chronischer Erschöpfung probierte es einer wochenlang an sich selbst aus und fand nach einem Monat kein Mehr an Energie; eine Frau mit demselben Krankheitsbild schreibt dasselbe. Im selben Faden steht ein weitergegebener Bericht über 20 Tage mit besserem Durchhalten im Training, dazu Juckreiz, Quaddeln und blaue Flecken, bei mehreren gleichzeitig genommenen Mitteln.",
+   "Was in allen Berichten vorkommt, ist die Einstichstelle: Sie juckt, rötet sich und schwillt leicht. Das deckt sich mit dem einzigen Menschenversuch, in dem das die einzige Nebenwirkung über 10 Prozent war.",
+   "Eine Befragung von 507 amerikanischen Ärztinnen und Ärzten: Fast die Hälfte hatte Patienten, die von nicht zugelassenen Peptiden erzählten. 84 Prozent der Patienten hatten ihr Wissen aus sozialen Medien, von Influencern, aus Podcasts oder Foren.",
+   "Der Abkömmling CB4211: Bei 20 Menschen mit Übergewicht und Fettleber fiel ein Leberwert in 4 Wochen um 21 Prozent, im Scheinarm stieg er um 4. Das Leberfett ging um 5,0 Prozentpunkte zurück, im Scheinarm um 4,9, also praktisch gleich.",
+   "Gescheitert ist das Programm an der Rezeptur der Spritze, nicht an der Biologie; die Firma hielt sie für nicht weiterentwickelbar.",
+   "Eine Genvariante, die in MOTS-c einen Baustein austauscht, wurde bei 27.500 Menschen in Japan mit Typ-2-Diabetes verknüpft, nur bei Männern: Unter den am wenigsten Aktiven hatten 18,5 Prozent mit Variante Diabetes, ohne 11,2. Bei den Aktiven war der Unterschied verschwunden.",
+   "Seit Februar läuft die erste Studie mit dem Peptid selbst: 120 Erwachsene mit Vorstufen von Diabetes und Übergewicht, 12 Wochen, gegen Scheinspritze. Der erste Auswertungstermin steht auf Februar 2027."
+  ],
+  "grenzen": [
+   "Zu MOTS-c selbst gibt es bisher keine klinische Studie und keine veröffentlichte Giftigkeitsprüfung in einer Tierart. Dass in der US-Nebenwirkungsdatenbank keine Meldungen stehen, bedeutet wenig, weil Rezepturapotheken dort praktisch nie melden. Auch die Messung im Blut ist unsicher: Ein Kölner Dopinglabor konnte die Werte eines Antikörper-Tests bei 20 Spendern mit Massenspektrometrie nicht bestätigen. Bei Hundertjährigen trugen 7,7 Prozent die Variante, bei den Kontrollen 7,5; ein Einfluss auf die Lebenserwartung gilt als unwahrscheinlich.",
+   "Die US-Duldung für Rezepturapotheken ist keine Zulassung und gilt nicht in Deutschland. In Foren schreiben auch Personen mit, die mit Anbietern zu tun haben. Im BK-Score steht MOTS-c bei 0 für die Datenlage am Menschen und 4 für den Mechanismus. Die Seite nennt keine Mengen und keine Bezugsquellen."
+  ]
+ },
+ "en": {
+  "titel": "Update: MOTS-c – the discoverer's company is gone, the first human trial is coming",
+  "beschr": "MOTS-c update: elegant biology, so far no human trial of the peptide itself. The first placebo-controlled trial has been running since February 2026.",
+  "lead": "MOTS-c is known in the scene as exercise in molecular form. The episode tells why the only derivative ever given to humans failed, what the US regulator has compiled, and how differently users report.",
+  "worum": "MOTS-c is a protein of 16 building blocks whose blueprint lies in the mitochondrial genome; it was discovered in 2015. It activates the energy sensor AMPK, the same switch as exercise and fasting. The body makes it during training: in 10 untrained young men it was 11.9 times higher in muscle after hard intervals. A more stable relative was tested in humans and abandoned in 2023. For MOTS-c itself, the US drug regulator found not a single clinical trial. In Germany and the EU it is not an approved medicine, and in sport it is prohibited at all times.",
+  "kern": [
+   "User reports: In a forum for people with chronic fatigue, one person tried it on himself for weeks and found no extra energy after a month; a woman with the same condition writes the same. The same thread contains a passed-on report over 20 days describing better staying power in training, along with itching, hives and bruising, with several substances taken at once.",
+   "What appears in all reports is the injection site: it itches, reddens and swells slightly. That matches the only human trial, where this was the only side effect above 10 percent.",
+   "A survey of 507 US physicians: almost half had patients who mentioned unapproved peptides. 84 percent of patients got their knowledge from social media, influencers, podcasts or forums.",
+   "The derivative CB4211: in 20 people with overweight and fatty liver, one liver value fell by 21 percent in 4 weeks, while it rose by 4 in the sham arm. Liver fat fell by 5.0 percentage points, versus 4.9 in the sham arm, so practically the same.",
+   "The programme failed because of the formulation of the injection, not the biology; the company considered it not viable for further development.",
+   "A gene variant that swaps one building block in MOTS-c was linked to type 2 diabetes in 27,500 people in Japan, only in men: among the least active, 18.5 percent with the variant had diabetes, versus 11.2 without. Among the active, the difference had disappeared.",
+   "Since February the first trial of the peptide itself has been running: 120 adults with prediabetes and overweight, 12 weeks, versus sham injection. The first readout date is set for February 2027."
+  ],
+  "grenzen": [
+   "For MOTS-c itself there is so far no clinical trial and no published toxicity study in any animal species. The absence of reports in the US adverse event database means little, because compounding pharmacies practically never report there. Measurement in blood is also uncertain: a Cologne doping laboratory could not confirm the values of an antibody test in 20 donors by mass spectrometry. Among centenarians, 7.7 percent carried the variant, versus 7.5 among controls; an influence on life expectancy is considered unlikely.",
+   "The US tolerance for compounding pharmacies is not an approval and does not apply in Germany. Forums also include people connected to vendors. In the BK-Score, MOTS-c stands at 0 for human data and 4 for mechanism. This page gives no amounts and no sources of supply."
+  ]
+ }
+}

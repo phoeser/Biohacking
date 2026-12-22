@@ -1,0 +1,47 @@
+{
+ "nr": 219,
+ "datum": "2027-01-31",
+ "spotify": "3cKnWfagGuuP9TZyYfOPfp",
+ "ziel": {
+  "art": "thema",
+  "id": "vip"
+ },
+ "de": {
+  "titel": "VIP – das Lungenpeptid aus dem Schweinedarm und die innere Uhr",
+  "beschr": "VIP ist ein Botenstoff mit klarem Mechanismus und einer Zulassung in einer Nische. Für das Nasenspray der Szene gibt es eine unkontrollierte Studie.",
+  "lead": "Das vasoaktive intestinale Peptid wird in der Szene als Mittel gegen Erschöpfung gehandelt. Die Folge erzählt seine lange medizinische Geschichte: Lunge, Sarkoidose, Covid, eine wenig bekannte Zulassung und das Nasenspray aus einem umstrittenen Protokoll.",
+  "worum": "VIP ist ein Botenstoff aus 28 Aminosäuren, 1970 in Stockholm im Dünndarm vom Schwein gefunden. Es weitet Gefäße, wirkt in Darm, Atemwegen und Gehirn und synchronisiert die Nervenzellen der inneren Uhr: Mäuse ohne VIP oder seinen Empfänger verloren in etwa der Hälfte dieser Zellen den Rhythmus. Dass es am Menschen wirkt, zeigen seltene Tumoren, die VIP ausschütten und wässrigen Durchfall auslösen. Zugelassen ist VIP nur in Kombination mit einem zweiten Wirkstoff als Spritze bei Erektionsstörungen. Das Nasenspray stammt aus einem Behandlungsprotokoll für eine chronische Entzündungsreaktion, kurz CIRS, und läuft über ärztliche Rezepturen.",
+  "kern": [
+   "Anwenderbericht: In Foren zu Erschöpfungskrankheiten, Lyme und Long Covid taucht VIP kaum auf; gefunden wurden 3 Berichte. Einer beschreibt erst drei Tage Hochgefühl, dann eine Phase wie eine Grippe und nach etwa 10 Tagen mehr Energie; ein zweiter vermutet Kopfschmerzen durch das Spray. Ein Muster lässt sich daraus nicht ableiten.",
+   "Nasenspray bei CIRS: eine einzige Studie mit 20 Patienten über mindestens 18 Monate, ohne Kontrollgruppe und veröffentlicht von der Gruppe, die das Protokoll entwickelt hat. Laut den Autoren besserten sich die Beschwerden bei allen.",
+   "1983 bekamen 5 Gesunde VIP über die Vene; alle 5 bekamen wässrigen Durchfall. Das Molekül wirkt, und es ist kein Wellness-Stoff.",
+   "Lungenhochdruck: 8 Patienten gingen nach 12 Wochen Einatmen in sechs Minuten im Schnitt 113 Meter weiter. Bei 20 weiteren Patienten nannten die Autoren die Wirkung bescheiden und kurzlebig; die kontrollierte Studie wurde vorzeitig beendet.",
+   "Covid: In einer Studie mit 196 Patienten wurde das Hauptziel verfehlt, Durchfall hatte fast ein Drittel. Die große staatlich finanzierte Studie mit 461 Patienten wurde wegen Aussichtslosigkeit abgebrochen: 38 Prozent gestorben gegen 36 unter Placebo.",
+   "Eine Studie von 2025 mit 80 Patienten und VIP zum Einatmen fand eine Entlassung nach knapp 8 statt 10 Tagen; eine Zusammenfassung mit insgesamt 665 Patienten fand keinen Überlebensvorteil.",
+   "Die zugelassene Anwendung: Bei 308 Männern, bei denen die bisherige Standardspritze nicht wirkte oder schmerzte, half die Kombination bei 59 Prozent; Gesichtsröte hatten gut 22 Prozent."
+  ],
+  "grenzen": [
+   "Die Studien zu Lunge und Sarkoidose sind klein und ohne Kontrollgruppe; bei 20 Patienten mit Sarkoidose wurden Immunmarker gemessen, nicht Lungenfunktion oder Beschwerden. Zur CIRS-Behandlung stützt sich eine Übersicht von 2024 bei 13 Artikeln auf 11, die dasselbe Protokoll beschreiben; von außen nachgeprüft hat es niemand. Ob über die Nase genug im Gehirn ankommt, ist offen.",
+   "Im BK-Score steht VIP bei 4 von 10 für die Datenlage am Menschen. Zugelassen ist nur die eine Form, verschreibungspflichtig; alles andere ist Rezeptur oder Graumarkt. Die Seite nennt keine Mengen und keine Bezugsquellen. Bei anhaltender Erschöpfung gehört die Abklärung in ärztliche Hände."
+  ]
+ },
+ "en": {
+  "titel": "VIP – the lung peptide from pig intestine and the body clock",
+  "beschr": "VIP is a messenger with a clear mechanism and an approval in a niche. For the nasal spray the scene talks about, there is one uncontrolled study.",
+  "lead": "Vasoactive intestinal peptide is traded in the scene as a remedy for exhaustion. The episode tells its long medical history: lungs, sarcoidosis, Covid, a little-known approval and the nasal spray from a contested protocol.",
+  "worum": "VIP is a messenger of 28 amino acids, found in pig small intestine in Stockholm in 1970. It widens blood vessels, acts in the gut, the airways and the brain, and synchronises the nerve cells of the body clock: mice without VIP or its receptor lost rhythm in about half of these cells. That it acts in humans is shown by rare tumours that secrete VIP and cause watery diarrhoea. VIP is approved only in combination with a second active ingredient as an injection for erectile dysfunction. The nasal spray comes from a treatment protocol for a chronic inflammatory response, CIRS for short, and is supplied through compounded prescriptions.",
+  "kern": [
+   "User reports: In forums on fatigue illnesses, Lyme and long Covid, VIP hardly appears; 3 reports were found. One describes three days of elation, then a flu-like phase and more energy after about 10 days; a second suspects headaches from the spray. No pattern can be derived from this.",
+   "Nasal spray in CIRS: a single study with 20 patients over at least 18 months, without a control group and published by the group that developed the protocol. According to the authors, symptoms improved in all of them.",
+   "In 1983, 5 healthy volunteers received VIP intravenously; all 5 developed watery diarrhoea. The molecule acts, and it is not a wellness substance.",
+   "Pulmonary hypertension: 8 patients walked on average 113 metres further in six minutes after 12 weeks of inhalation. In 20 further patients the authors called the effect modest and short-lived; the controlled trial was terminated early.",
+   "Covid: in a trial with 196 patients the primary endpoint was missed, and almost a third had diarrhoea. The large publicly funded trial with 461 patients was stopped for futility: 38 percent died versus 36 on placebo.",
+   "A 2025 study with 80 patients and inhaled VIP found discharge after just under 8 instead of 10 days; a pooled analysis with 665 patients in total found no survival benefit.",
+   "The approved use: in 308 men for whom the previous standard injection did not work or was painful, the combination helped 59 percent; a good 22 percent had facial flushing."
+  ],
+  "grenzen": [
+   "The studies in lung disease and sarcoidosis are small and uncontrolled; in 20 patients with sarcoidosis, immune markers were measured, not lung function or symptoms. On CIRS treatment, a 2024 review relies for 13 articles on 11 that describe the same protocol; nobody from outside has verified it. Whether enough reaches the brain via the nose is open.",
+   "In the BK-Score, VIP stands at 4 out of 10 for human data. Only the one form is approved, on prescription; everything else is compounded or grey market. This page gives no amounts and no sources of supply. Persistent exhaustion should be assessed by a doctor."
+  ]
+ }
+}
