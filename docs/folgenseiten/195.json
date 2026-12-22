@@ -1,0 +1,49 @@
+{
+ "nr": 195,
+ "datum": "2027-01-08",
+ "spotify": "1QiTWOHOgeYZQqiT0r5Zto",
+ "ziel": {
+  "art": "thema",
+  "id": "flohsamenschalen"
+ },
+ "de": {
+  "titel": "Flohsamenschalen – das Müsli, auf das Krankenschwestern allergisch reagierten",
+  "beschr": "Flohsamenschalen sind für Darm und LDL-Cholesterin gut belegt und machen spürbar satt. Ein „natürliches Ozempic“ sind sie nach den Daten nicht.",
+  "lead": "Flohsamenschalen gelten im Netz als Ozempic des armen Mannes. Die Folge zeigt, wofür das Gel aus der Wegerich-Schale gut belegt ist, was Anwender berichten und warum genug Wasser dabei keine Nebensache ist.",
+  "worum": "Die Schale des Wegerichs Plantago ovata bindet das 40-Fache ihres Gewichts an Wasser und besteht laut europäischer Arzneimittelbehörde zu etwa 85 Prozent aus löslichen Ballaststoffen; rund 80 Prozent der Weltmarktware kommen aus Indien. Das Gel bleibt im Darm bis zum Ende erhalten, im Kernspin ist das sichtbar. In 28 Studien mit gut 1.900 Menschen sank das LDL-Cholesterin, bei Verstopfung und Reizdarm schnitten Flohsamen besser ab als die Vergleichsgruppen. Für den Ruf als Abnehmmittel fehlt die Grundlage: Ein einheitlicher Effekt auf das Hormon GLP-1 zeigte sich nicht. Anwender berichten vor allem vom Sattsein und von Blähungen am Anfang. Das wichtigste Risiko ist mechanisch, wenn zu wenig getrunken wird.",
+  "kern": [
+   "Anwenderbericht: In einer amerikanischen Studie notierten 189 Menschen mit Stuhlinkontinenz täglich ihre Beschwerden; in der Flohsamen-Gruppe gab es genau einen Unterschied zu Placebo, ein stärkeres Völlegefühl.",
+   "In einer kleinen türkischen Studie hatten 25 Erwachsene nach Frikadellen mit Flohsamen 4 bis 5 Stunden später weniger Hunger als nach Frikadellen ohne.",
+   "Am Anfang bläht es: Laut Arzneimittelbehörde vergeht das meist im Lauf der Anwendung; wer sich stark aufgebläht fühlte, hörte in der amerikanischen Studie aber früher auf.",
+   "28 Studien mit gut 1.900 Menschen zeigen ein um etwa ein Drittel Millimol pro Liter niedrigeres LDL-Cholesterin; die Arzneimittelbehörde beziffert das bei leicht erhöhten Werten auf rund 7 Prozent.",
+   "Bei chronischer Verstopfung sprachen 66 Prozent auf Ballaststoffe an, unter Kontrolle 41; in 30 Studien zum Reizdarm lag die Chance auf Besserung mit Flohsamen um gut die Hälfte höher als unter Placebo.",
+   "Zum Gewicht widersprechen sich zwei Auswertungen: 6 Studien, zusammengestellt von Mitarbeitern eines Herstellers, fanden gut 2 Kilo weniger, eine Auswertung von 27 Studien fand keine Abnahme.",
+   "In einer finnischen Studie mit 16 jungen Erwachsenen stieg das GLP-1 nach einer Mahlzeit mit viel Flohsamen und Eiweiß nicht an; eine Sichtung von 52 Ballaststoff-Studien fand keinen einheitlichen Effekt auf GLP-1 und Sättigung.",
+   "Von 20 Frauen mit schweren allergischen Reaktionen auf ein Müsli mit Flohsamenschalen waren 14 Krankenschwestern, die im Dienst Flohsamenpulver angerührt hatten; seit 1998 gilt der Herz-Hinweis in den USA nur für Schalen mit mindestens 95 Prozent Reinheit."
+  ],
+  "grenzen": [
+   "Die Belege für Darm und LDL sind solide, die für das Abnehmen nicht. Viele Sättigungsstudien liefen mit rund 19 Personen und einem einzigen Testtag. In Cholesterinstudien sollte das Gewicht absichtlich gleich bleiben; wer sie mitzählt, findet deshalb keine Abnahme. Die Berichte aus sozialen Netzwerken beschreiben Sattsein, keinen gemessenen Hormoneffekt.",
+   "Mit zu wenig Flüssigkeit kann das Gel in Speiseröhre oder Darm stecken bleiben; ein Fallbericht von 2025 beschreibt einen Darmverschluss nach einer Verwechslung zweier Pulver. Das Gel kann die Aufnahme anderer Arzneimittel bremsen, deshalb gehört ein zeitlicher Abstand dazu, bei Schilddrüsenhormonen und Diabetesmitteln ärztliche Begleitung. Bei Schluckbeschwerden sind Flohsamenschalen ungeeignet. Hält eine Verstopfung länger als 3 Tage an, gehört sie in Apotheke oder Praxis."
+  ]
+ },
+ "en": {
+  "titel": "Psyllium husk – the breakfast cereal that nurses turned out to be allergic to",
+  "beschr": "Psyllium husk is well supported for bowel function and LDL cholesterol and makes people feel full. On the data, it is not a “natural Ozempic”.",
+  "lead": "Online, psyllium husk is called the poor man's Ozempic. The episode shows what the gel from this plantain husk is well supported for, what users report, and why drinking enough water with it is not a side issue.",
+  "worum": "The husk of the plantain Plantago ovata binds 40 times its weight in water and, according to the European Medicines Agency, consists of about 85 percent soluble fibre; around 80 percent of the world market supply comes from India. The gel stays intact all the way through the gut, which is visible on MRI. In 28 trials with a good 1,900 people, LDL cholesterol fell, and for constipation and irritable bowel syndrome psyllium did better than the comparison groups. The reputation as a weight-loss agent lacks a basis: no consistent effect on the hormone GLP-1 was found. Users mainly report feeling full and bloating at the start. The most important risk is mechanical, when too little fluid is taken.",
+  "kern": [
+   "User reports: In an American trial, 189 people with faecal incontinence recorded their symptoms daily; in the psyllium group there was exactly one difference from placebo, a stronger feeling of fullness.",
+   "In a small Turkish study, 25 adults were less hungry 4 to 5 hours after meatballs containing psyllium than after meatballs without.",
+   "It causes bloating at first: according to the medicines agency this usually passes with continued use; in the American trial, however, those who felt very bloated stopped earlier.",
+   "28 trials with a good 1,900 people show LDL cholesterol lower by about a third of a millimole per litre; the medicines agency puts this at around 7 percent for mildly elevated levels.",
+   "In chronic constipation, 66 percent responded to fibre versus 41 in the control groups; across 30 trials in irritable bowel syndrome, the chance of improvement with psyllium was a good half higher than with placebo.",
+   "On weight, two analyses contradict each other: 6 trials compiled by employees of a manufacturer found a good 2 kilos less, while an analysis of 27 trials found no loss.",
+   "In a Finnish study of 16 young adults, GLP-1 did not rise after a meal with plenty of psyllium and protein; a review of 52 fibre studies found no consistent effect on GLP-1 and satiety.",
+   "Of 20 women with severe allergic reactions to a cereal containing psyllium husk, 14 were nurses who had mixed psyllium powder at work; since 1998 the US heart health claim has applied only to husk of at least 95 percent purity."
+  ],
+  "grenzen": [
+   "The evidence for bowel function and LDL is solid, the evidence for weight loss is not. Many satiety studies ran with around 19 people and a single test day. In cholesterol trials, weight was deliberately kept stable; counting them therefore shows no loss. The reports from social networks describe feeling full, not a measured hormonal effect.",
+   "With too little fluid, the gel can get stuck in the oesophagus or bowel; a 2025 case report describes a bowel obstruction after two powders were mixed up. The gel can slow the absorption of other medicines, so a time gap is needed, and medical supervision with thyroid hormones and diabetes drugs. Psyllium husk is unsuitable for people with swallowing difficulties. Constipation that lasts longer than 3 days belongs in a pharmacy or doctor's practice."
+  ]
+ }
+}

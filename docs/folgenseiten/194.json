@@ -1,0 +1,47 @@
+{
+ "nr": 194,
+ "datum": "2027-01-07",
+ "spotify": "7u62HO5lKv68omEfo4gXFW",
+ "ziel": {
+  "art": "thema",
+  "id": "tirzepatide"
+ },
+ "de": {
+  "titel": "Tirzepatid und Frauen – Zyklus, Pille, Kinderwunsch und Stillzeit",
+  "beschr": "Was das zugelassene Abnehmmittel Tirzepatid für Frauen bedeutet: stärkere Abnahme, Pille, Zyklus, Kinderwunsch und die Datenlage zur Stillzeit.",
+  "lead": "Frauen nehmen unter Tirzepatid offenbar stärker ab als Männer. Die Folge zeigt, was das zugelassene Abnehmmittel für Pille, Zyklus, Kinderwunsch und Stillzeit bedeutet und wo Behörden dieselben Messwerte verschieden lesen.",
+  "worum": "Tirzepatid ist in der EU bei Typ-2-Diabetes und zum Abnehmen zugelassen und ahmt die Darmhormone GLP-1 und GIP nach. In Behandlungsdaten der Mayo Clinic mit gut 1.000 Menschen verloren Frauen nach 15 Monaten 15 Prozent ihres Gewichts, Männer knapp 11. Weil das Mittel den Magen langsamer leeren lässt, sinken die Spiegel einer geschluckten Pille; die US-Behörde rät deshalb zeitweise zu zusätzlicher Verhütung, die europäische hält die Absenkung für nicht klinisch relevant. Anwenderinnen melden Zwischenblutungen, andere berichten von einem Zyklus, der nach Jahren wieder regelmäßig kommt. Bei Kinderwunsch soll das Mittel laut europäischer Fachinformation mindestens einen Monat vorher abgesetzt werden. Zur Stillzeit gibt es Messwerte aus der Muttermilch von 11 Frauen.",
+  "kern": [
+   "Anwenderbericht: Im US-Meldesystem der FDA gibt es für Tirzepatid auffällig viele Meldungen über Zwischenblutungen, fast alle von den Anwenderinnen selbst; wie häufig das ist und ob das Mittel die Ursache ist, zeigen Meldungen nicht.",
+   "In einem Vorabdruck mit Forenbeiträgen von 67.000 Menschen unter Semaglutid oder Tirzepatid tauchten Zyklusunregelmäßigkeiten und Hitzewallungen als Beschwerden auf, die in den Studien kaum erfasst wurden.",
+   "Der Spitzenspiegel einer Kombinationspille sank in der Messung des Herstellers um gut die Hälfte, die Gesamtmenge im Blut um rund ein Fünftel; die FDA rät 4 Wochen nach dem Start und nach jeder Dosissteigerung zu zusätzlicher Verhütung, die EMA sieht keinen Anpassungsbedarf.",
+   "In einer chinesischen Studie mit 60 Frauen mit PMOS brachten 16 Wochen Tirzepatid plus Metformin etwa 10 Kilo weniger Gewicht statt knapp 2 unter Metformin allein, dazu öfter einen wiederhergestellten Zyklus und mehr Schwangerschaften.",
+   "Bei PMOS war die Chance auf eine spontane Schwangerschaft unter solchen Mitteln in einer Auswertung von 3 Studien etwa dreimal so hoch; für Frauen ohne PMOS gibt es dazu kaum Daten.",
+   "Nach einer einzigen Spritze war bei 11 stillenden Frauen in 164 von 171 Muttermilchproben kein Tirzepatid nachweisbar; laut europäischer Fachinformation kann das Mittel in der Stillzeit in Betracht gezogen werden, die FDA ist zurückhaltender.",
+   "In einer brasilianischen Spezialklinik dokumentierten 49 Frauen mit Lipödem unter Tirzepatid ihre Beschwerden; bei allen wurden sie spürbar weniger, unabhängig vom Ausmaß der Gewichtsabnahme, allerdings ohne Vergleichsgruppe."
+  ],
+  "grenzen": [
+   "Warum Frauen stärker ansprechen, ist nicht geklärt; gemessen ist bisher nur der Abstand. Die Berichte über Zyklusveränderungen stammen aus einem Meldesystem und aus Foren und sagen nichts über Häufigkeit oder Ursache. Die Studie bei PMOS war klein, die Beobachtung beim Lipödem hat keine Vergleichsgruppe.",
+   "Zur Schwangerschaft reichen die Daten am Menschen nicht für ein Urteil. Eine Auswertung von 14 Datenquellen fand bei Exposition in den ersten Wochen kein erkennbar höheres Risiko für schwere Fehlbildungen; die Autoren betonen, dass die Sicherheit damit nicht belegt ist. Zur Stillzeit fehlen Daten zur Wirkung auf das Kind und auf die Milchmenge. Tirzepatid ist verschreibungspflichtig; Verhütung, Kinderwunsch und Stillen gehören in die ärztliche Sprechstunde."
+  ]
+ },
+ "en": {
+  "titel": "Tirzepatide and women – cycle, the pill, trying to conceive and breastfeeding",
+  "beschr": "What the approved weight-loss drug tirzepatide means for women: greater weight loss, the pill, the cycle, trying to conceive and the data on breastfeeding.",
+  "lead": "Women appear to lose more weight on tirzepatide than men. The episode shows what the approved weight-loss drug means for the pill, the menstrual cycle, trying to conceive and breastfeeding, and where regulators read the same measurements differently.",
+  "worum": "Tirzepatide is approved in the EU for type 2 diabetes and for weight loss and mimics the gut hormones GLP-1 and GIP. In treatment data from the Mayo Clinic covering a good 1,000 people, women lost 15 percent of their weight after 15 months, men just under 11. Because the drug slows stomach emptying, blood levels of an oral contraceptive pill drop; the US regulator therefore advises additional contraception for limited periods, while the European regulator considers the reduction not clinically relevant. Some users report spotting between periods, others report a cycle that became regular again after years. For women planning a pregnancy, the European product information says the drug should be stopped at least one month beforehand. For breastfeeding, there are measurements from the breast milk of 11 women.",
+  "kern": [
+   "User reports: The FDA's US adverse event reporting system contains a conspicuously high number of reports of spotting between periods for tirzepatide, almost all submitted by the women themselves; such reports show neither how common this is nor whether the drug is the cause.",
+   "In a preprint analysing forum posts from 67,000 people on semaglutide or tirzepatide, menstrual irregularities and hot flushes appeared as complaints that were barely recorded in the trials.",
+   "In the manufacturer's measurement, the peak level of a combined pill fell by a good half and total exposure by around a fifth; the FDA advises additional contraception for 4 weeks after starting and after each dose increase, while the EMA sees no need for adjustment.",
+   "In a Chinese study of 60 women with PMOS (formerly PCOS), 16 weeks of tirzepatide plus metformin led to about 10 kilos less weight instead of just under 2 on metformin alone, with a restored cycle more often and more pregnancies.",
+   "In PMOS, the chance of a spontaneous pregnancy on such drugs was about three times as high in an analysis of 3 studies; for women without PMOS there are hardly any data.",
+   "After a single injection, tirzepatide was undetectable in 164 of 171 breast milk samples from 11 breastfeeding women; according to the European product information the drug can be considered during breastfeeding, while the FDA is more cautious.",
+   "In a Brazilian specialist clinic, 49 women with lipoedema documented their symptoms on tirzepatide; symptoms eased noticeably in all of them, regardless of how much weight they lost, though there was no comparison group."
+  ],
+  "grenzen": [
+   "Why women respond more strongly has not been explained; so far only the gap has been measured. The reports of cycle changes come from a reporting system and from forums and say nothing about frequency or cause. The PMOS study was small, and the lipoedema observation has no comparison group.",
+   "For pregnancy, the human data are not sufficient for a verdict. An analysis of 14 data sources found no discernibly higher risk of major malformations after exposure in the first weeks; the authors stress that this does not establish safety. For breastfeeding, there are no data on effects on the child or on milk volume. Tirzepatide is prescription-only; contraception, planning a pregnancy and breastfeeding belong in a consultation with a physician."
+  ]
+ }
+}
