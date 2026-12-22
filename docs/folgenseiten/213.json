@@ -1,0 +1,47 @@
+{
+ "nr": 213,
+ "datum": "2027-01-25",
+ "spotify": "1AUof43ytGR3K9Y1IDc9su",
+ "ziel": {
+  "art": "thema",
+  "id": "wasserstoffwasser"
+ },
+ "de": {
+  "titel": "Wasserstoffwasser – das Gas, das aus der Flasche entwischt",
+  "beschr": "Molekularer Wasserstoff zeigt in kleinen Studien kleine Effekte bei Sport und Stoffwechsel. Im gekauften Wasser kommt oft weniger Gas an als versprochen.",
+  "lead": "Wasser mit gelöstem Wasserstoff hat vor allem in Japan viele Anhänger. Die Folge zeigt, was kleine Studien zu Sport, Stoffwechsel und Intensivmedizin fanden, was Käufer berichten und warum das Gas oft schon weg ist, bevor man trinkt.",
+  "worum": "Gemeint ist das Gas H2, das kleinste Molekül, gelöst in Wasser, als Tablette, aus Geräten oder zum Einatmen. Die Idee stammt von 2007: In Zellkulturen fing Wasserstoff gezielt das aggressivste Sauerstoffradikal ab. Am Menschen gibt es viele kleine Studien mit kleinen Effekten auf Ermüdung beim Sport, Blutfette und Entzündungsmarker und einen auffälligen Befund nach Herzstillstand. Weil das Molekül so klein ist, wandert es durch Glas und Plastik: Die japanische Verbraucherzentrale fand 2016 bei 2 von 19 Produkten gar keinen gelösten Wasserstoff.",
+  "kern": [
+   "Anwenderbericht: Bei sprudelnden Wasserstofftabletten eines großen Versandhändlers schreiben von 21 Bewertungen etwa 6 von mehr Energie und 2 von einem klareren Kopf; rund 4 merken nichts oder sind unsicher, 2 bekamen einen leicht verstimmten Magen, 2 störte der metallische Geschmack, 3 der Preis.",
+   "Bei einem Wasserstoffgerät zeigt eine Plattform 9 Bewertungen, sichtbar nur 5 Sterne: Energie, besserer Schlaf, mehr Wohlbefinden. Die Plattform sagt selbst, dass sie das nicht überprüfen kann.",
+   "26 Erwachsene, je 4 Wochen Wasserstoffwasser und Wasser ohne Gas, verblindet: Bei Stimmung und Anspannung schnitt Wasserstoff besser ab; bei Müdigkeit und Schlaf wurde es ebenfalls besser, aber ohne sicheren Unterschied zur Attrappe.",
+   "Sport: Bei 10 jungen Fußballern sackte die Spitzenkraft mit normalem Wasser um ein Fünftel bis ein Viertel ab, mit Wasserstoff nicht deutlich. Eine Auswertung von 27 Veröffentlichungen mit fast 600 Gesunden fand unveränderte Ausdauer und Kraft, aber etwas mehr Sprungkraft, weniger Laktat und geringere empfundene Anstrengung.",
+   "Stoffwechsel: 60 Erwachsene mit metabolischem Syndrom, ein halbes Jahr; Cholesterin, Triglyzeride, Blutzucker und Entzündungsmarker sanken. Mitfinanziert hat der Tablettenhersteller.",
+   "Herzstillstand, 15 Kliniken in Japan, 73 statt der geplanten 360 Patienten: Nach drei Monaten hatten 85 gegen 61 Prozent überlebt, ganz ohne Beschwerden waren 46 gegen 21 Prozent. Das Hauptziel lag bei 56 gegen 39 Prozent und war statistisch nicht sicher.",
+   "Haltbarkeit: In wieder verschlossenen Flaschen waren nach 5 Stunden noch 30 bis 60 Prozent des Gases da, nach einem Tag rund ein Zehntel. Ein Beutel aus Aluminium blieb über 120 Tage stabil, die Plastikflasche lag unter der Nachweisgrenze."
+  ],
+  "grenzen": [
+   "Die Studien sind klein und kurz, jedes Produkt hat eine andere Konzentration, und viele wurden von Herstellern bezahlt. Der Antioxidans-Mechanismus ist am Menschen nicht gezeigt: In 6 Sportstudien mit 76 Teilnehmern stieg das antioxidative Potenzial etwas, der Marker für oxidativen Stress bewegte sich nicht. Für Anti-Aging oder Entgiftung fehlt jede Studie mit harten Endpunkten. Wer begeistert ist, schreibt eher eine Bewertung, und wer mehr Wasser trinkt, fühlt sich womöglich schon deshalb frischer.",
+   "Nebenwirkungen werden kaum berichtet. Beim Einatmen gilt: Ab etwa 4 Prozent in der Luft wird Wasserstoff explosionsfähig, solche Geräte gehören weit weg von offenem Feuer. Wer erhöhte Blutfette oder Diabetes hat, ersetzt damit keine Behandlung. Im BK-Score steht molekularer Wasserstoff bei 5 von 10 für die Datenlage am Menschen, Richtung gemischt."
+  ]
+ },
+ "en": {
+  "titel": "Hydrogen water – the gas that escapes from the bottle",
+  "beschr": "Molecular hydrogen shows small effects on exercise and metabolism in small studies. Bought water often contains less gas than promised.",
+  "lead": "Water with dissolved hydrogen has many followers, above all in Japan. The episode shows what small studies found on exercise, metabolism and intensive care, what buyers report, and why the gas has often gone before you drink.",
+  "worum": "This is about the gas H2, the smallest molecule, dissolved in water, as a tablet, from devices or for inhalation. The idea dates from 2007: in cell cultures, hydrogen selectively scavenged the most aggressive oxygen radical. In humans there are many small studies with small effects on exercise fatigue, blood lipids and inflammation markers, and a striking finding after cardiac arrest. Because the molecule is so small, it migrates through glass and plastic: in 2016 Japan's consumer agency found no dissolved hydrogen at all in 2 of 19 products.",
+  "kern": [
+   "User reports: For effervescent hydrogen tablets from a large online retailer, about 6 of 21 reviews mention more energy and 2 a clearer head; around 4 notice nothing or are unsure, 2 had a slightly upset stomach, 2 disliked the metallic taste and 3 the price.",
+   "For a hydrogen device, one platform shows 9 reviews, visibly only 5 stars: energy, better sleep, more wellbeing. The platform itself says it cannot verify this.",
+   "26 adults, 4 weeks each of hydrogen water and water without gas, blinded: hydrogen did better on mood and tension; fatigue and sleep also improved, but with no reliable difference from the sham.",
+   "Exercise: in 10 young footballers, peak force dropped by a fifth to a quarter with normal water, and not clearly with hydrogen. An analysis of 27 publications with almost 600 healthy people found unchanged endurance and strength, but slightly more jump power, less lactate and lower perceived exertion.",
+   "Metabolism: 60 adults with metabolic syndrome, half a year; cholesterol, triglycerides, blood sugar and inflammation markers fell. The tablet manufacturer co-funded the study.",
+   "Cardiac arrest, 15 hospitals in Japan, 73 instead of the planned 360 patients: after three months, 85 versus 61 percent had survived and 46 versus 21 percent were entirely free of symptoms. The primary endpoint was 56 versus 39 percent and not statistically reliable.",
+   "Shelf life: in resealed bottles, 30 to 60 percent of the gas was still there after 5 hours and around a tenth after a day. An aluminium pouch stayed stable for 120 days, while the plastic bottle was below the detection limit."
+  ],
+  "grenzen": [
+   "The studies are small and short, each product has a different concentration, and many were paid for by manufacturers. The antioxidant mechanism has not been shown in humans: in 6 exercise studies with 76 participants, antioxidant potential rose slightly while the marker of oxidative stress did not move. For anti-ageing or detox there is no study with hard endpoints. Enthusiasts are more likely to write a review, and anyone drinking more water may feel fresher for that reason alone.",
+   "Side effects are hardly reported. For inhalation: from about 4 percent in air, hydrogen becomes explosive, so such devices belong well away from open flames. Anyone with raised blood lipids or diabetes should not replace treatment with it. In the BK-Score, molecular hydrogen stands at 5 out of 10 for human data, direction mixed."
+  ]
+ }
+}

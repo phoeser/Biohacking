@@ -1,0 +1,47 @@
+{
+ "nr": 207,
+ "datum": "2026-12-14",
+ "spotify": "4Bkuqt3cECQ37iyqd3itLB",
+ "ziel": {
+  "art": "thema",
+  "id": "eloralintid"
+ },
+ "de": {
+  "titel": "Eloralintid – das Abnehmmittel, das absichtlich etwas weglässt",
+  "beschr": "Eloralintid ist ein nachgebautes Amylin in klinischer Prüfung: bis gut 20 Prozent weniger Gewicht in Phase 2, nirgends zugelassen, Knochenfrage offen.",
+  "lead": "Eloralintid ist ein Prüfpräparat, das vom Sättigungshormon Amylin nur einen Teil der Wirkung nutzen soll. Die Folge zeigt, was die bisherigen Studien ergeben, was Teilnehmende berichten und welche Fragen offen sind.",
+  "worum": "Eloralintid ist ein nachgebautes Amylin, das einmal pro Woche gespritzt wird. Anders als ältere Kandidaten aktiviert es im Labor den Amylin-1-Rezeptor 12-mal stärker als den Calcitonin-Rezeptor; das soll Übelkeit vermeiden. In der Phase-2-Studie mit 263 Erwachsenen sank das Gewicht nach 48 Wochen je nach Stufe um neuneinhalb bis gut 20 Prozent, unter Placebo um 0,4. Bei der Übelkeit entschied vor allem das Tempo der Steigerung. Studienteilnehmende berichten von weniger Heißhunger. Das Mittel ist nirgends zugelassen und nur in klinischen Studien erhältlich; ob der ausgesparte Rezeptor den Knochen fehlt, ist offen.",
+  "kern": [
+   "Anwenderbericht: Nach 48 Wochen berichteten laut einer Befragung des Herstellers 74 Prozent der Studienteilnehmenden weniger Heißhunger, 52 Prozent weniger ständiges Kreisen der Gedanken ums Essen, und 41 Prozent derer, die Alkohol trinken, tranken weniger. Wie viele geantwortet haben, ist nicht angegeben.",
+   "Belastbare Berichte von außerhalb der Studien gibt es nicht; was im Netz unter dem Namen angeboten wird, ist nicht das Studienpräparat, und die Verbraucherzentrale warnt vor solchen Käufen.",
+   "48 gesunde Freiwillige, eine einzige Spritze: 4 Wochen später wog die Gruppe mit der höchsten Stufe 4,4 Prozent weniger, die Placebogruppe hatte leicht zugenommen.",
+   "Phase 2, 263 Erwachsene, 48 Wochen: neuneinhalb bis gut 20 Prozent weniger Gewicht, unter Placebo 0,4; rechnet man alle mit, die vorzeitig aufhörten, sind es gut 7 bis siebzehneinhalb Prozent.",
+   "Übelkeit hatten 64 Prozent in der Gruppe, die ohne Einschleichen auf der zweithöchsten Stufe begann, und 25 Prozent in der Gruppe, die in 3 Schritten zur höchsten Stufe geführt wurde.",
+   "In einer Gruppe gaben 46 Prozent Erschöpfung an, unter Placebo 12; eine Erklärung dafür gibt es bisher nicht.",
+   "Mit Tirzepatid kombiniert sank das Gewicht bei 367 Menschen mit Typ-2-Diabetes laut Hersteller in der höchsten Stufe um 23,3 Prozent, mit Tirzepatid allein um 14,8; ein Fachartikel steht aus."
+  ],
+  "grenzen": [
+   "Es liegen 3 kontrollierte Studien am Menschen vor, lange Daten fehlen. Die Befragung der Teilnehmenden stammt vom Hersteller und beruht auf Selbstauskünften. Zum Anteil der fettfreien Masse am Gewichtsverlust gibt es bisher nur eine mündliche Angabe von einem Kongress. Die Kombinationsdaten sind Firmenangaben; je nach Stufe hörten dort knapp 11 bis 27 Prozent wegen Nebenwirkungen auf.",
+   "Knochendaten am Menschen gibt es zu Eloralintid nicht; ob das Aussparen des Calcitonin-Rezeptors ein Vorteil oder eine Lücke ist, bleibt offen. Das Phase-3-Programm umfasst 6 Studien, die Hauptstudie soll laut Register im März 2028 abgeschlossen sein. Einen direkten Vergleich mit Semaglutid oder Tirzepatid enthält keine davon. Eloralintid ist ein Prüfpräparat, nirgends zugelassen und nur in klinischen Studien erhältlich."
+  ]
+ },
+ "en": {
+  "titel": "Eloralintide – the weight-loss drug that deliberately leaves something out",
+  "beschr": "Eloralintide is an amylin analogue in clinical trials: up to a good 20 percent weight loss in phase 2, approved nowhere, bone question open.",
+  "lead": "Eloralintide is an investigational drug designed to use only part of the action of the satiety hormone amylin. The episode shows what the studies so far have found, what participants report, and which questions remain open.",
+  "worum": "Eloralintide is an amylin analogue injected once a week. Unlike older candidates, in the laboratory it activates the amylin 1 receptor 12 times more strongly than the calcitonin receptor, which is intended to avoid nausea. In the phase 2 trial with 263 adults, weight fell by nine and a half to a good 20 percent after 48 weeks depending on the dose level, versus 0.4 with placebo. For nausea, the pace of dose escalation mattered most. Trial participants report less craving. The drug is not approved anywhere and is available only in clinical trials; whether the omitted receptor will be missed by the bones remains open.",
+  "kern": [
+   "User reports: After 48 weeks, according to a survey by the manufacturer, 74 percent of trial participants reported less craving, 52 percent less constant preoccupation with food, and 41 percent of those who drink alcohol drank less. How many responded is not stated.",
+   "There are no reliable reports from outside the trials; what is offered online under the name is not the trial product, and Germany's consumer advice centre warns against such purchases.",
+   "48 healthy volunteers, a single injection: 4 weeks later the group on the highest level weighed 4.4 percent less, while the placebo group had gained slightly.",
+   "Phase 2, 263 adults, 48 weeks: nine and a half to a good 20 percent less weight, versus 0.4 with placebo; counting everyone who stopped early, it is a good 7 to seventeen and a half percent.",
+   "Nausea affected 64 percent in the group that started on the second-highest level without titration, and 25 percent in the group brought to the highest level in 3 steps.",
+   "In one group, 46 percent reported fatigue versus 12 with placebo; there is no explanation for this so far.",
+   "Combined with tirzepatide, weight fell by 23.3 percent at the highest level in 367 people with type 2 diabetes according to the manufacturer, versus 14.8 with tirzepatide alone; a journal article is pending."
+  ],
+  "grenzen": [
+   "There are 3 controlled trials in humans, and long-term data are lacking. The participant survey comes from the manufacturer and is based on self-report. On the share of lean mass in the weight lost, there is so far only an oral statement from a conference. The combination data are company figures; depending on the level, just under 11 to 27 percent stopped there because of side effects.",
+   "There are no human bone data for eloralintide; whether sparing the calcitonin receptor is an advantage or a gap remains open. The phase 3 programme comprises 6 trials, and according to the registry the main trial is due to finish in March 2028. None of them includes a direct comparison with semaglutide or tirzepatide. Eloralintide is an investigational drug, approved nowhere and available only in clinical trials."
+  ]
+ }
+}
