@@ -1,7 +1,7 @@
 {
  "hinweis": "BK-Score. Jede Achse bewertet den Wissensstand (0-10), nicht die Substanz. Regeln: https://biohackingkompakt.de/#score",
  "disclaimer": "Subjektive Einschaetzung von Biohacking Kompakt auf Basis offengelegter Vergaberegeln. Keine wissenschaftliche Bewertung, kein Fachgesellschafts-Konsens, keine medizinische Empfehlung.",
- "stand": "2026-12-01",
+ "stand": "2026-12-26",
  "achsen": {
   "evidenz": "Human-Evidenz: wie viel und wie gute Daten am Menschen",
   "mechanismus": "Wie gut die Wirkkette verstanden ist",
@@ -1988,7 +1988,7 @@
    "anwendung": 4,
    "richtung": "positiv",
    "label": "Gut belegt, stark überhöht beworben",
-   "beleg": "Die Phase-III-Studie ATTAIN-1 (NEJM 2025) randomisierte 3127 Teilnehmer über 72 Wochen: 11,2 Prozent Gewichtsreduktion in der höchsten Dosis gegenüber 2,1 Prozent unter Placebo; der Hersteller nennt 12,4 Prozent für Teilnehmer, die die Behandlung fortführten. Weitere Phase-III-Studien zeigen eine deutliche HbA1c-Senkung und eine Überlegenheit gegenüber oralem Semaglutid beim Blutzucker. Als erster oral verfügbarer nicht-peptidischer GLP-1-Rezeptoragonist ist die Wirkkette am Menschen über Studienendpunkte bestätigt. Zur Herz-Kreislauf-Sicherheit gibt es inzwischen eine Endpunktstudie: In ACHIEVE-4 mit 2.749 Menschen mit Typ-2-Diabetes und hohem Risiko war Orforglipron über rund 2 Jahre Insulin glargin nicht unterlegen (MACE-4 4,2 gegen 5,0 Prozent, Lancet 2026); ein Überlegenheitsnachweis gegenüber Placebo steht aus. Sicherheit 8, weil damit eine ereignisgesteuerte Herz-Kreislauf-Sicherheitsstudie mit Hochrisiko-Patienten über rund 2 Jahre vorliegt, die auch die Nebenwirkungen erfasst (Magen-Darm-Beschwerden 62,1 gegen 14,2 Prozent, schwere Unterzuckerung 6,8 gegen 19,2 Prozent unter Insulin glargin); Daten über 2 Jahre hinaus und aus der Marktüberwachung fehlen noch. Die Abbruchrate wegen Nebenwirkungen liegt dosisabhängig bei 5,3 bis 10,3 Prozent. Seit 1. April 2026 in den USA zugelassen, in der EU vom CHMP empfohlen, Entscheidung der EU-Kommission ausstehend."
+   "beleg": "Die Phase-III-Studie ATTAIN-1 (NEJM 2025) randomisierte 3127 Teilnehmer über 72 Wochen: 11,2 Prozent Gewichtsreduktion in der höchsten Dosis gegenüber 2,1 Prozent unter Placebo; der Hersteller nennt 12,4 Prozent für Teilnehmer, die die Behandlung fortführten. Weitere Phase-III-Studien zeigen eine deutliche HbA1c-Senkung und eine Überlegenheit gegenüber oralem Semaglutid beim Blutzucker. Als erster oral verfügbarer nicht-peptidischer GLP-1-Rezeptoragonist ist die Wirkkette am Menschen über Studienendpunkte bestätigt. Zur Herz-Kreislauf-Sicherheit gibt es inzwischen eine Endpunktstudie: In ACHIEVE-4 mit 2.749 Menschen mit Typ-2-Diabetes und hohem Risiko war Orforglipron über rund 2 Jahre Insulin glargin nicht unterlegen (MACE-4 4,2 gegen 5,0 Prozent, Lancet 2026); ein Überlegenheitsnachweis gegenüber Placebo steht aus. Sicherheit 8, weil damit eine ereignisgesteuerte Herz-Kreislauf-Sicherheitsstudie mit Hochrisiko-Patienten über rund 2 Jahre vorliegt, die auch die Nebenwirkungen erfasst (Magen-Darm-Beschwerden 62,1 gegen 14,2 Prozent, schwere Unterzuckerung 6,8 gegen 19,2 Prozent unter Insulin glargin); Daten über 2 Jahre hinaus und aus der Marktüberwachung fehlen noch. Die Abbruchrate wegen Nebenwirkungen liegt dosisabhängig bei 5,3 bis 10,3 Prozent. Seit 1. April 2026 in den USA zugelassen, seit 14. Dezember 2026 auch in der EU."
   },
   {
    "id": "cagrilintide",

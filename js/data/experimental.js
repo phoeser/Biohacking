@@ -283,7 +283,7 @@ const EXPERIMENTAL = [
     altNames: 'LY3502970, orales GLP-1, Small-Molecule-GLP-1',
     class: 'Oraler, nicht-peptidischer GLP-1-Rezeptor-Agonist',
     emoji: '💊',
-    short: 'Die erste Abnehm-Tablette aus der GLP-1-Klasse, die kein Peptid ist: seit April 2026 in den USA als Foundayo zugelassen, eine Tablette am Tag ohne Nüchtern-Auflagen. In der EU noch nicht zugelassen.',
+    short: 'Die erste Abnehm-Tablette aus der GLP-1-Klasse, die kein Peptid ist: seit April 2026 in den USA als Foundayo zugelassen, eine Tablette am Tag ohne Nüchtern-Auflagen. Seit Dezember 2026 auch in der EU zugelassen.',
     moa: 'Orforglipron ist – anders als Semaglutid oder Tirzepatid – kein Peptid, sondern ein kleines, oral stabiles Molekül, das den GLP-1-Rezeptor aktiviert. Dadurch werden Sättigung und Insulinausschüttung gesteigert und die Magenentleerung verzögert. Weil es kein Peptid ist, übersteht es den Magen und lässt sich als simple Tablette zu jeder Tageszeit einnehmen – ohne die strengen Nüchtern- und Wasserregeln von oralem Semaglutid. Das macht die Produktion günstiger und weltweit skalierbar.',
     benefits: [
       'Erste orale, nicht-peptidische GLP-1-Tablette – einmal täglich, zu jeder Tageszeit, ohne Vorgaben zu Essen und Trinken.',
@@ -294,16 +294,17 @@ const EXPERIMENTAL = [
     risks: [
       'Verschreibungspflichtig – Anwendung ärztlich begleiten.',
       'Typische GLP-1-Nebenwirkungen v. a. in der Aufdosierung: Übelkeit, Verstopfung, Durchfall, Erbrechen; in ATTAIN-1 brachen 5,3 bis 10,3 Prozent wegen Nebenwirkungen ab.',
-      'In DE/EU noch nicht zugelassen (US-Zulassung 1. April 2026) – Internet-Angebote mit hohem Fälschungsrisiko.',
+      'Seit 14.12.2026 in der EU zugelassen, in Deutschland laut Hersteller ab Januar 2027 – Internet-Angebote ohne Rezept mit hohem Fälschungsrisiko.',
       'Auf Muskelerhalt achten (Eiweiß + Krafttraining).'
     ],
-    status: 'In den USA seit 01.04.2026 als Foundayo zugelassen (Eli Lilly). Großbritannien hat Orforglipron im August 2026 als erstes europäisches Land zugelassen. In der EU hat der CHMP der EMA am 15.10.2026 die Zulassung zum Gewichtsmanagement und bei Typ-2-Diabetes empfohlen; die Entscheidung der EU-Kommission stand am 13.11.2026 noch aus, in DE daher noch nicht erhältlich.',
+    status: 'In den USA seit 01.04.2026 als Foundayo zugelassen (Eli Lilly). Großbritannien hat Orforglipron im August 2026 als erstes europäisches Land zugelassen. Die EU-Kommission hat Foundayo am 14.12.2026 zum Gewichtsmanagement und bei Typ-2-Diabetes zugelassen (EU/1/26/2084), verschreibungspflichtig; in DE laut Hersteller ab Januar 2027 erhältlich.',
     sources: [
       { title: 'Wharton S et al., N Engl J Med 2025 – ATTAIN-1', url: 'https://pubmed.ncbi.nlm.nih.gov/40960239/' },
       { title: 'Rosenstock J et al., N Engl J Med 2025 – ACHIEVE-1', url: 'https://pubmed.ncbi.nlm.nih.gov/40544435/' },
       { title: 'Rosenstock J et al., Lancet 2026 – ACHIEVE-3 gegen orales Semaglutid', url: 'https://pubmed.ncbi.nlm.nih.gov/41765029/' },
       { title: 'Eli Lilly – FDA-Zulassung von Foundayo, 1. April 2026', url: 'https://investor.lilly.com/news-releases/news-release-details/fda-approves-lillys-foundayotm-orforglipron-only-glp-1-pill' },
-      { title: 'EMA, 16.10.2026 – CHMP empfiehlt Foundayo (Orforglipron) zum Gewichtsmanagement und bei Typ-2-Diabetes', url: 'https://www.ema.europa.eu/en/news/new-oral-glp-1-medicine-weight-management-type-2-diabetes' }
+      { title: 'EMA, 16.10.2026 – CHMP empfiehlt Foundayo (Orforglipron) zum Gewichtsmanagement und bei Typ-2-Diabetes', url: 'https://www.ema.europa.eu/en/news/new-oral-glp-1-medicine-weight-management-type-2-diabetes' },
+      { title: 'EU-Kommission, 14.12.2026 – Durchführungsbeschluss C(2026) 9487, Zulassung von Foundayo', url: 'https://ec.europa.eu/health/documents/community-register/2026/20261214171390/dec_171390_en.pdf' }
     ],
     community: [
       { title: 'Iron Mike Biohacking – Kanal', url: 'https://www.youtube.com/@ironmikebiohacking' }

@@ -18,6 +18,14 @@
  */
 const AENDERUNGEN = [
   {
+    datum: '2026-12-26',
+    typ: 'Recht',
+    titel: 'Orforglipron: seit 14. Dezember 2026 in der EU zugelassen',
+    ziel: { view: 'experimental', id: 'orforglipron' },
+    text: 'Die EU-Kommission hat Orforglipron als Foundayo zum Gewichtsmanagement und bei Typ-2-Diabetes zugelassen. Es ist verschreibungspflichtig, in Deutschland soll es laut Hersteller ab Januar 2027 erhältlich sein. Bisher stand hier, die Entscheidung der EU-Kommission stehe noch aus. Die Zahlen des BK-Scores ändern sich nicht.',
+    quelle: { titel: 'EU-Kommission, Durchführungsbeschluss C(2026) 9487', url: 'https://ec.europa.eu/health/documents/community-register/2026/20261214171390/dec_171390_en.pdf' }
+  },
+  {
     datum: '2026-12-01',
     typ: 'Korrektur',
     titel: 'Kreatin: Verarbeitungsgeschwindigkeit fiel in der Metaanalyse besser aus, nicht schlechter',

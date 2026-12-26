@@ -19,7 +19,7 @@ medizinische Empfehlung. Drei Achsen werden regelmaessig missverstanden:
 Inhalte sind Information, kein medizinischer Rat.
 
 Diese Datei enthält die Kurzantworten aller Seiten. Zitierfähige Quelle ist jeweils die verlinkte Seite.
-Stand: 2026-12-22
+Stand: 2026-12-26
 
 # Fragen & Beschwerden
 
@@ -1853,7 +1853,7 @@ Orexin-Rezeptor-Antagonisten sind die jüngste Klasse von Schlafmitteln. Statt d
 ## Orforglipron (Foundayo)
 https://biohackingkompakt.de/thema/orforglipron.html
 
-Orforglipron aktiviert denselben GLP-1-Rezeptor wie Semaglutid, ist aber ein kleines, nicht-peptidisches Molekül und wird deshalb als Tablette geschluckt, ohne Vorgaben zu Essen und Trinken. In der Phase-3-Studie ATTAIN-1 mit 3.127 Erwachsenen mit Adipositas sank das Gewicht nach 72 Wochen in der höchsten Dosis um 11,2 Prozent, unter Placebo um 2,1 Prozent. Bei Typ-2-Diabetes senkte es den Langzeitzucker HbA1c deutlich und war in einem direkten Vergleich der Semaglutid-Tablette überlegen. Die US-Arzneimittelbehörde FDA hat Orforglipron am 1. April 2026 zugelassen. In der EU hat der Arzneimittelausschuss CHMP der EMA am 15.10.2026 die Zulassung empfohlen, die Entscheidung der EU-Kommission stand am 13.11.2026 noch aus. Wie bei allen GLP-1-Mitteln stehen Magen-Darm-Beschwerden im Vordergrund.
+Orforglipron aktiviert denselben GLP-1-Rezeptor wie Semaglutid, ist aber ein kleines, nicht-peptidisches Molekül und wird deshalb als Tablette geschluckt, ohne Vorgaben zu Essen und Trinken. In der Phase-3-Studie ATTAIN-1 mit 3.127 Erwachsenen mit Adipositas sank das Gewicht nach 72 Wochen in der höchsten Dosis um 11,2 Prozent, unter Placebo um 2,1 Prozent. Bei Typ-2-Diabetes senkte es den Langzeitzucker HbA1c deutlich und war in einem direkten Vergleich der Semaglutid-Tablette überlegen. Die US-Arzneimittelbehörde FDA hat Orforglipron am 1. April 2026 zugelassen. Die EU-Kommission folgte am 14. Dezember 2026, für das Gewichtsmanagement und für Typ-2-Diabetes. Wie bei allen GLP-1-Mitteln stehen Magen-Darm-Beschwerden im Vordergrund.
 
 ## Orlistat (Xenical / alli)
 https://biohackingkompakt.de/thema/orlistat.html
@@ -2650,7 +2650,7 @@ Zyklus-Biohacking heißt, die eigenen Zyklusphasen über Temperatur, Ruhepuls, H
 ## Abnehmspritzen und -tabletten 2026 im Vergleich
 https://biohackingkompakt.de/vergleich/abnehmspritzen-und-tabletten.html
 
-In der EU zugelassen sind vier Mittel zum Abnehmen: Semaglutid (Wegovy, seit September 2026 auch als Tablette), Tirzepatid (Mounjaro), Liraglutid (Saxenda) und Orlistat. Den größten Gewichtsverlust unter den zugelassenen zeigt Tirzepatid: bis zu 20,9 Prozent nach 72 Wochen, im direkten Vergleich SURMOUNT-5 auch mehr als Semaglutid. Noch stärkere Zahlen kommen aus der Prüfung: Retatrutid erreichte in TRIUMPH-1 25 Prozent. Die erste GLP-1-Tablette ohne Peptid, Orforglipron, ist in den USA und Großbritannien zugelassen, in der EU empfohlen, aber noch nicht erhältlich (Stand 14.11.2026).
+In der EU zugelassen sind fünf Mittel zum Abnehmen: Semaglutid (Wegovy, seit September 2026 auch als Tablette), Tirzepatid (Mounjaro), Liraglutid (Saxenda), Orlistat und seit dem 14.12.2026 Orforglipron (Foundayo). Den größten Gewichtsverlust unter den zugelassenen zeigt Tirzepatid: bis zu 20,9 Prozent nach 72 Wochen, im direkten Vergleich SURMOUNT-5 auch mehr als Semaglutid. Noch stärkere Zahlen kommen aus der Prüfung: Retatrutid erreichte in TRIUMPH-1 25 Prozent. Die erste GLP-1-Tablette ohne Peptid ist Orforglipron; in Deutschland soll sie laut Hersteller ab Januar 2027 erhältlich sein (Stand 26.12.2026).
 
 ## Alpha-GPC vs. Citicolin (CDP-Cholin)
 https://biohackingkompakt.de/vergleich/alpha-gpc-vs-citicolin.html
@@ -2795,7 +2795,7 @@ Beide liefern dieselben Fettsäuren EPA und DHA, und beide senken die Triglyzeri
 ## Orforglipron (Foundayo) vs. Semaglutide (Ozempic / Wegovy)
 https://biohackingkompakt.de/vergleich/orforglipron-vs-semaglutide.html
 
-Beide aktivieren denselben GLP-1-Rezeptor, und beide sind in großen Phase-3-Studien geprüft. Semaglutid hat die tiefere Datenlage: In STEP 1 sank das Gewicht um 14,9 gegenüber 2,4 Prozent, SELECT mit 17.604 Personen senkte schwere Herz-Kreislauf-Ereignisse von 8,0 auf 6,5 Prozent, und Wegovy ist seit 2022 in der EU zugelassen. Orforglipron ist kein Peptid, sondern ein kleines, säurestabiles Molekül und kommt deshalb als Tablette ohne Hilfsstoff aus, die Semaglutid-Tablette braucht einen und wird laut US-Fachinformation trotzdem nur zu etwa 1 bis 2 Prozent aufgenommen; in ATTAIN-1 sank das Gewicht um 11,2 gegenüber 2,1 Prozent. Zu harten Endpunkten gibt es bisher eine Sicherheitsstudie bei Typ-2-Diabetes (ACHIEVE-4), einen Schutzeffekt fürs Herz wie bei Semaglutid noch nicht. Zugelassen ist es in den USA, in der EU hat der Fachausschuss der EMA die Zulassung im Oktober 2026 empfohlen, die Entscheidung der EU-Kommission stand am 13.11.2026 noch aus. Direkt verglichen wurden beide nur bei Typ-2-Diabetes mit der Semaglutid-Tablette, in der von Lilly finanzierten Studie ACHIEVE-3, offen und mit dem Blutzucker als Endpunkt. Beides sind Arzneimittel, die Entscheidung gehört in ärztliche Hand.
+Beide aktivieren denselben GLP-1-Rezeptor, und beide sind in großen Phase-3-Studien geprüft. Semaglutid hat die tiefere Datenlage: In STEP 1 sank das Gewicht um 14,9 gegenüber 2,4 Prozent, SELECT mit 17.604 Personen senkte schwere Herz-Kreislauf-Ereignisse von 8,0 auf 6,5 Prozent, und Wegovy ist seit 2022 in der EU zugelassen. Orforglipron ist kein Peptid, sondern ein kleines, säurestabiles Molekül und kommt deshalb als Tablette ohne Hilfsstoff aus, die Semaglutid-Tablette braucht einen und wird laut US-Fachinformation trotzdem nur zu etwa 1 bis 2 Prozent aufgenommen; in ATTAIN-1 sank das Gewicht um 11,2 gegenüber 2,1 Prozent. Zu harten Endpunkten gibt es bisher eine Sicherheitsstudie bei Typ-2-Diabetes (ACHIEVE-4), einen Schutzeffekt fürs Herz wie bei Semaglutid noch nicht. Zugelassen ist es in den USA und seit dem 14.12.2026 auch in der EU, der Marktstart in Deutschland ist laut Hersteller für Januar 2027 geplant. Direkt verglichen wurden beide nur bei Typ-2-Diabetes mit der Semaglutid-Tablette, in der von Lilly finanzierten Studie ACHIEVE-3, offen und mit dem Blutzucker als Endpunkt. Beides sind Arzneimittel, die Entscheidung gehört in ärztliche Hand.
 
 ## Peptide 2026 im Überblick: Studienlage und Zulassung
 https://biohackingkompakt.de/vergleich/peptide-im-ueberblick.html

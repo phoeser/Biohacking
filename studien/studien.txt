@@ -1,6 +1,6 @@
 # Studien-Datenbank von Biohacking Kompakt
 
-Stand: 01.12.2026. Alle Studien und Behördenquellen, auf die sich die Seiten von biohackingkompakt.de stützen, geordnet nach Thema. Der Studientyp kommt aus PubMed bzw. Europe PMC und ist eine Orientierung, keine Qualitätsnote: Eine Tierstudie sagt nichts über den Menschen. Die Bewertung eines Themas steht auf der jeweiligen Themenseite (BK-Score). Durchsuchbar unter https://biohackingkompakt.de/studien/
+Stand: 26.12.2026. Alle Studien und Behördenquellen, auf die sich die Seiten von biohackingkompakt.de stützen, geordnet nach Thema. Der Studientyp kommt aus PubMed bzw. Europe PMC und ist eine Orientierung, keine Qualitätsnote: Eine Tierstudie sagt nichts über den Menschen. Die Bewertung eines Themas steht auf der jeweiligen Themenseite (BK-Score). Durchsuchbar unter https://biohackingkompakt.de/studien/
 
 ## Thema: 17α-Estradiol (Alfatradiol) (https://biohackingkompakt.de/thema/17-alpha-estradiol.html)
 9 Studien: 6 Tier- oder Laborstudie, 2 Randomisierte Studie, 1 Übersichtsartikel.
@@ -1598,8 +1598,12 @@ Stand: 01.12.2026. Alle Studien und Behördenquellen, auf die sich die Seiten vo
 - Übersichtsartikel, 2026: The evolving therapeutic landscape of gut-pancreatic peptide signalling in metabolic disorders: from mono- to multi-agonist therapies (Patil M et al., Biosci Rep). https://pubmed.ncbi.nlm.nih.gov/42307179/
 - Studienregister: ClinicalTrials.gov – ENLIGHTEN-1 (NCT07321886), Phase 3 bei Adipositas. https://clinicaltrials.gov/study/NCT07321886
 - Sonstige Studie, 2026: Cardiometabolic Risk Reduction Through Selective Amylin Receptor Agonism: Emerging Cardiovascular Implications of Eloralintide (Sigalov A et al., Cardiol Rev). https://pubmed.ncbi.nlm.nih.gov/42745233/
+- Behörde/Recht (Weitere Quellen): BioSpace, Bericht zu EloraTZP und zum Zeitplan der Phase 3, 30.09.2026. https://www.biospace.com/drug-development/superior-weight-loss-blood-sugar-control-propel-lillys-amylin-gip-glp-1-combo-into-phase-3
+- Behörde/Recht (Weitere Quellen): Eli Lilly, Studienregister – ENLIGHTEN-10 (NCT07900633), Phase 3 bei Typ-2-Diabetes mit Herz- oder Nierenerkrankung. https://trials.lilly.com/en-US/trial/750675
 - Behörde/Recht (Weitere Quellen): Eli Lilly, Unternehmensmitteilung zu EloraTZP (Eloralintid plus Tirzepatid), Phase 2b, 30.09.2026. https://www.prnewswire.com/news-releases/lillys-eloratzp-combination-of-eloralintide-and-tirzepatide-delivered-greater-weight-loss-and-a1c-reduction-vs-tirzepatide-15-mg-in-adults-with-obesity-and-type-2-diabetes-302894480.html
+- Behörde/Recht (Weitere Quellen): Eli Lilly, Unternehmensmitteilung zur ObesityWeek 2026: Befragung der Phase-2-Teilnehmer, EloraTZP, 14.11.2026. https://investor.lilly.com/node/55306
 - Behörde/Recht (Weitere Quellen): Eli Lilly, Unternehmensmitteilung zur Phase 2, 06.11.2025. https://www.prnewswire.com/news-releases/lillys-selective-amylin-agonist-eloralintide-demonstrated-meaningful-weight-loss-and-favorable-tolerability-in-a-phase-2-study-of-adults-with-obesity-or-overweight-302607061.html
+- Behörde/Recht (Weitere Quellen): Healio, Bericht zur Vorstellung der Phase-2-Studie: zweite Auswertung, Anteil mit 20 Prozent Abnahme, Körperzusammensetzung, November 2025. https://www.healio.com/news/endocrinology/20251210/novel-amylin-receptor-agonist-induces-clinically-meaningful-weight-loss
 
 ## Thema: EMS (https://biohackingkompakt.de/thema/ems.html)
 8 Studien: 4 Meta-Analyse / Übersicht, 2 Sonstige Studie, 1 Randomisierte Studie, 1 Fallbericht.
@@ -4423,10 +4427,12 @@ Stand: 01.12.2026. Alle Studien und Behördenquellen, auf die sich die Seiten vo
 - Klinische Studie, 2026: Hepatic Safety of Orforglipron in Adults With Obesity or Overweight and/or Type 2 Diabetes: A Pooled Analysis of the Orforglipron Phase 3 Clinical Trials (Wharton S et al., Diabetes Obes Metab). https://pubmed.ncbi.nlm.nih.gov/42338042/
 - Übersichtsartikel, 2026: Oral small-molecule GLP-1 receptor agonists: a new Frontier in cardiometabolic medicine (Guo J et al., Front Pharmacol). https://pubmed.ncbi.nlm.nih.gov/42729683/
 - Sonstige Studie, 2026: Oral Semaglutide 25 mg Versus Orforglipron 36 mg in Obesity: A Population-Adjusted Indirect Treatment Comparison (Michalak W et al., Diabetes Obes Metab). https://pubmed.ncbi.nlm.nih.gov/42225305/
+- Behörde/Recht (EU-Kommission): Europäische Kommission, Durchführungsbeschluss C(2026) 9487 vom 14. Dezember 2026 — Zulassung von Foundayo (EU/1/26/2084). https://ec.europa.eu/health/documents/community-register/2026/20261214171390/dec_171390_en.pdf
 - Behörde/Recht (Europäische Arzneimittel-Agentur (EMA)): EU (16.10.2026). https://www.ema.europa.eu/de/node/288002
 - Behörde/Recht (Europäische Arzneimittel-Agentur (EMA)): Europäische Arzneimittel-Agentur, CHMP-Zusammenfassung der positiven Stellungnahme zu Foundayo vom 15. Oktober 2026. https://www.ema.europa.eu/en/documents/smop-initial/chmp-summary-positive-opinion-foundayo_en.pdf
 - Behörde/Recht (Europäische Arzneimittel-Agentur (EMA)): Europäische Arzneimittel-Agentur, Mitteilung vom 16. Oktober 2026 — CHMP empfiehlt Foundayo zum Gewichtsmanagement und bei Typ-2-Diabetes. https://www.ema.europa.eu/en/news/new-oral-glp-1-medicine-weight-management-type-2-diabetes
 - Behörde/Recht (US-Arzneimittelbehörde (FDA)): FDA, US-Fachinformation der Wegovy-Tablette (NDA 218316), Abschnitt 12.3 — Bioverfügbarkeit von oralem Semaglutid. https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/218316Orig1s000Lbl.pdf
+- Behörde/Recht (Weitere Quellen): Biermann Medizin, 16. Dezember 2026 — EU-Zulassung und Marktstart in Deutschland laut Hersteller. https://biermann-medizin.de/orforglipron-erhaelt-eu-zulassung-fuer-adipositas-und-typ-2-diabetes/
 - Behörde/Recht (Weitere Quellen): Eli Lilly, Pressemitteilung vom 1. April 2026 — FDA-Zulassung von Foundayo. https://investor.lilly.com/news-releases/news-release-details/fda-approves-lillys-foundayotm-orforglipron-only-glp-1-pill
 - Behörde/Recht (Weitere Quellen): MHRA, Mitteilung vom 10. August 2026 — Zulassung von Orforglipron in Großbritannien. https://www.gov.uk/government/news/uk-first-in-europe-to-authorise-orforglipron-for-weight-management-and-type-2-diabetes
 
