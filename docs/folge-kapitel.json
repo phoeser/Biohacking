@@ -7823,5 +7823,416 @@
    "de": "BK-Score und der Treppentest als Maßstab",
    "en": "BK score and the stair test as a benchmark"
   }
+ ],
+ "224": [
+  {
+   "t": 0,
+   "de": "Acht Wochen Kapseln ohne Wirkstoff",
+   "en": "Eight weeks of capsules with no active ingredient"
+  },
+  {
+   "t": 46,
+   "de": "Was die Placebo-Gruppe misst und wie der Fragebogen zählt",
+   "en": "What the placebo group measures and how the questionnaire scores"
+  },
+  {
+   "t": 98,
+   "de": "25 Studien: im Schnitt 1,1 Punkte besser",
+   "en": "25 studies: 1.1 points better on average"
+  },
+  {
+   "t": 159,
+   "de": "Tiefpunkt, Mitmachen, Erwartung: mögliche Gründe",
+   "en": "Low point, taking part, expectation: possible reasons"
+  },
+  {
+   "t": 240,
+   "de": "Gefühlt 13 Minuten schneller, gemessen kaum",
+   "en": "13 minutes faster by feel, barely any by measurement"
+  },
+  {
+   "t": 286,
+   "de": "Erfundener Traumschlaf: was Rückmeldung auslöst",
+   "en": "Invented dream sleep: what feedback can do"
+  },
+  {
+   "t": 329,
+   "de": "Sieben Placebo-Gruppen wurden schlechter",
+   "en": "Seven placebo groups got worse"
+  },
+  {
+   "t": 425,
+   "de": "Was Anwender über Melatonin und Schlafmittel berichten",
+   "en": "What users report about melatonin and sleep aids"
+  },
+  {
+   "t": 519,
+   "de": "Praktisch: Zahlen richtig lesen, Startwert aufschreiben",
+   "en": "In practice: read the numbers, note your baseline"
+  },
+  {
+   "t": 558,
+   "de": "Grenzen der Auswertung und Fazit",
+   "en": "Limits of the analysis and conclusion"
+  }
+ ],
+ "225": [
+  {
+   "t": 0,
+   "de": "Zwei Fallberichte, zwei Richtungen",
+   "en": "Two case reports, two directions"
+  },
+  {
+   "t": 62,
+   "de": "Tirzepatid: Blutdruck runter, Puls rauf",
+   "en": "Tirzepatide: blood pressure down, pulse up"
+  },
+  {
+   "t": 183,
+   "de": "Vorhofflimmern: 148 Fälle bei 30.000 Menschen",
+   "en": "Atrial fibrillation: 148 cases in 30,000 people"
+  },
+  {
+   "t": 267,
+   "de": "Die zweite Auswertung: beide Male 1,2 Prozent",
+   "en": "The second analysis: 1.2 per cent both times"
+  },
+  {
+   "t": 363,
+   "de": "Wer schon Vorhofflimmern hat: Daten aus Krankenakten",
+   "en": "People who already have atrial fibrillation: health record data"
+  },
+  {
+   "t": 405,
+   "de": "Meldungen und Foren: was Anwender am Herzen spüren",
+   "en": "Reports and forums: what users feel in their heart"
+  },
+  {
+   "t": 535,
+   "de": "Höherer Ruhepuls auf der Uhr: was tun?",
+   "en": "Higher resting pulse on your watch: what to do?"
+  },
+  {
+   "t": 578,
+   "de": "Fazit: die Studie, die noch fehlt",
+   "en": "Conclusion: the study that is still missing"
+  }
+ ],
+ "226": [
+  {
+   "t": 0,
+   "de": "178 Tage Zyklus und ein vorsichtiges Fazit",
+   "en": "A 178-day cycle and a cautious conclusion"
+  },
+  {
+   "t": 43,
+   "de": "Was Myo-Inositol ist und was PCOS bedeutet",
+   "en": "What myo-inositol is and what PCOS means"
+  },
+  {
+   "t": 122,
+   "de": "Zyklus: Vergleich mit Placebo und Metformin",
+   "en": "Cycle: compared with placebo and metformin"
+  },
+  {
+   "t": 169,
+   "de": "Leitlinie: begrenzte, nicht schlüssige Belege",
+   "en": "Guideline: limited, inconclusive evidence"
+  },
+  {
+   "t": 273,
+   "de": "Kinderwunsch: die wichtigste Frage steht auf 84 Frauen",
+   "en": "Trying to conceive: the key question rests on 84 women"
+  },
+  {
+   "t": 349,
+   "de": "Schwangerschaftsdiabetes: etwa halb so oft",
+   "en": "Gestational diabetes: about half as often"
+  },
+  {
+   "t": 407,
+   "de": "Angst und Panik: zwei kleine Studien",
+   "en": "Anxiety and panic: two small studies"
+  },
+  {
+   "t": 468,
+   "de": "Was Anwenderinnen berichten",
+   "en": "What users report"
+  },
+  {
+   "t": 555,
+   "de": "BK-Score und Fazit",
+   "en": "BK score and conclusion"
+  }
+ ],
+ "227": [
+  {
+   "t": 0,
+   "de": "Ein Pflanzenmittel im Missbrauchstest",
+   "en": "A herbal remedy in an abuse-potential test"
+  },
+  {
+   "t": 51,
+   "de": "Lavendelöl zum Schlucken: ein zugelassenes Arzneimittel",
+   "en": "Oral lavender oil: an approved medicine"
+  },
+  {
+   "t": 84,
+   "de": "Das erste Duell: gegen Lorazepam",
+   "en": "The first duel: against lorazepam"
+  },
+  {
+   "t": 123,
+   "de": "Das größere Duell: 539 Menschen, auch gegen Placebo",
+   "en": "The larger duel: 539 people, also against placebo"
+  },
+  {
+   "t": 226,
+   "de": "Im Vergleich mit anderen Angstmitteln",
+   "en": "Compared with other anxiety medicines"
+  },
+  {
+   "t": 253,
+   "de": "Hersteller als Mitautor: acht von elf Arbeiten",
+   "en": "Manufacturer as co-author: eight of eleven papers"
+  },
+  {
+   "t": 284,
+   "de": "Sicherheit: Fahrsimulator und Absetzen",
+   "en": "Safety: driving simulator and stopping"
+  },
+  {
+   "t": 321,
+   "de": "Was im Gehirn passiert",
+   "en": "What happens in the brain"
+  },
+  {
+   "t": 354,
+   "de": "Kein Schlafmittel: weniger Angst, besserer Schlaf",
+   "en": "Not a sleeping pill: less anxiety, better sleep"
+  },
+  {
+   "t": 393,
+   "de": "Was Anwender berichten: Wirkung und Aufstoßen",
+   "en": "What users report: effects and burping"
+  },
+  {
+   "t": 487,
+   "de": "Neue Studie bei Depression, BK-Score und Fazit",
+   "en": "New study in depression, BK score and conclusion"
+  }
+ ],
+ "228": [
+  {
+   "t": 0,
+   "de": "Der Stuhltest: fünfmal aufstehen",
+   "en": "The chair test: five stand-ups"
+  },
+  {
+   "t": 52,
+   "de": "Was Kreatin ist und warum es im Alter zählt",
+   "en": "What creatine is and why it matters with age"
+  },
+  {
+   "t": 93,
+   "de": "Kraft: elf Studien mit Menschen über 60",
+   "en": "Strength: eleven studies in people over 60"
+  },
+  {
+   "t": 123,
+   "de": "Aufstehen vom Stuhl: ein messbarer Vorteil",
+   "en": "Getting up from a chair: a measurable benefit"
+  },
+  {
+   "t": 202,
+   "de": "Gehen, Gleichgewicht, Stürze: was offen bleibt",
+   "en": "Walking, balance, falls: what remains open"
+  },
+  {
+   "t": 219,
+   "de": "Zwei Jahre Kreatin: kein Unterschied bei der Knochendichte",
+   "en": "Two years of creatine: no difference in bone density"
+  },
+  {
+   "t": 339,
+   "de": "Ohne Training kein messbarer Effekt",
+   "en": "No measurable effect without training"
+  },
+  {
+   "t": 380,
+   "de": "Kniearthrose und die Lücke bei Hochbetagten",
+   "en": "Knee osteoarthritis and the gap among the very old"
+  },
+  {
+   "t": 447,
+   "de": "Was Ältere über Kreatin berichten",
+   "en": "What older users report about creatine"
+  },
+  {
+   "t": 522,
+   "de": "BK-Score und Fazit",
+   "en": "BK score and conclusion"
+  }
+ ],
+ "229": [
+  {
+   "t": 0,
+   "de": "Hiroshima 1945: der Baum, der wieder austrieb",
+   "en": "Hiroshima 1945: the tree that sprouted again"
+  },
+  {
+   "t": 47,
+   "de": "Alte Bäume und der Extrakt aus der Apotheke",
+   "en": "Old trees and the extract from the pharmacy"
+  },
+  {
+   "t": 117,
+   "de": "Gesunde Menschen: kein Effekt aufs Gedächtnis",
+   "en": "Healthy people: no effect on memory"
+  },
+  {
+   "t": 155,
+   "de": "Demenz vorbeugen: zwei große Studien ohne gesicherten Vorteil",
+   "en": "Preventing dementia: two large trials with no confirmed benefit"
+  },
+  {
+   "t": 226,
+   "de": "Bei Demenz: möglicherweise ein kleiner Vorteil",
+   "en": "In dementia: possibly a small benefit"
+  },
+  {
+   "t": 305,
+   "de": "Was die deutsche Leitlinie sagt",
+   "en": "What the German guideline says"
+  },
+  {
+   "t": 362,
+   "de": "Tinnitus: Studien und eine Umfrage mit 559 Stimmen",
+   "en": "Tinnitus: studies and a poll with 559 votes"
+  },
+  {
+   "t": 431,
+   "de": "Was Anwender berichten",
+   "en": "What users report"
+  },
+  {
+   "t": 479,
+   "de": "Blutungen, Vergesslichkeit und wann zum Arzt",
+   "en": "Bleeding, forgetfulness and when to see a doctor"
+  },
+  {
+   "t": 525,
+   "de": "BK-Score und Fazit",
+   "en": "BK score and conclusion"
+  }
+ ],
+ "230": [
+  {
+   "t": 0,
+   "de": "Der Haferrausch der Achtziger und sein Ende",
+   "en": "The oat craze of the eighties and how it ended"
+  },
+  {
+   "t": 54,
+   "de": "Was Beta-Glucan ist: der Schleim im Haferbrei",
+   "en": "What beta-glucan is: the slime in porridge"
+  },
+  {
+   "t": 85,
+   "de": "Wie Hafer das Cholesterin senkt",
+   "en": "How oats lower cholesterol"
+  },
+  {
+   "t": 137,
+   "de": "58 Studien: etwa fünf Prozent weniger LDL",
+   "en": "58 studies: about five per cent less LDL"
+  },
+  {
+   "t": 209,
+   "de": "Warum die Kettenlänge zählt",
+   "en": "Why chain length matters"
+  },
+  {
+   "t": 243,
+   "de": "Blutzucker und Hafertage",
+   "en": "Blood sugar and oat days"
+  },
+  {
+   "t": 326,
+   "de": "Bonn 2026: zwei Tage Haferbrei",
+   "en": "Bonn 2026: two days of porridge"
+  },
+  {
+   "t": 402,
+   "de": "Weniger Herzinfarkte? Dafür fehlen Studien",
+   "en": "Fewer heart attacks? The studies are missing"
+  },
+  {
+   "t": 418,
+   "de": "Beta-Glucan aus Hefe und Erkältungen",
+   "en": "Yeast beta-glucan and colds"
+  },
+  {
+   "t": 480,
+   "de": "Was Anwender berichten",
+   "en": "What users report"
+  },
+  {
+   "t": 536,
+   "de": "BK-Score und Fazit",
+   "en": "BK score and conclusion"
+  }
+ ],
+ "231": [
+  {
+   "t": 0,
+   "de": "Der Blogger, der sein Testosteron verdoppelte",
+   "en": "The blogger who doubled his testosterone"
+  },
+  {
+   "t": 54,
+   "de": "Was Testosteron ist und wo die Geschichte hinkt",
+   "en": "What testosterone is and where the story falls short"
+  },
+  {
+   "t": 88,
+   "de": "Erektion: Mittelmeerküche liegt vorn",
+   "en": "Erections: the Mediterranean diet comes out ahead"
+  },
+  {
+   "t": 139,
+   "de": "Die Studien aus Neapel",
+   "en": "The studies from Naples"
+  },
+  {
+   "t": 211,
+   "de": "Durchblutung: ein mögliches Frühzeichen",
+   "en": "Blood flow: a possible early sign"
+  },
+  {
+   "t": 237,
+   "de": "Abnehmen hebt das Testosteron",
+   "en": "Losing weight raises testosterone"
+  },
+  {
+   "t": 292,
+   "de": "Eine Woche mit fünf Stunden Schlaf",
+   "en": "One week on five hours of sleep"
+  },
+  {
+   "t": 354,
+   "de": "Gegenprobe: Testosterongel und Bauchfett",
+   "en": "The reverse test: testosterone gel and belly fat"
+  },
+  {
+   "t": 448,
+   "de": "Was Männer in Foren schreiben",
+   "en": "What men write in forums"
+  },
+  {
+   "t": 515,
+   "de": "BK-Score und Fazit",
+   "en": "BK score and conclusion"
+  }
  ]
 }
