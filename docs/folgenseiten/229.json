@@ -1,0 +1,45 @@
+{
+ "nr": 229,
+ "datum": "2027-02-09",
+ "spotify": "09arvw3ej2CbxQlbU73Vzd",
+ "ziel": {
+  "art": "thema",
+  "id": "ginkgo"
+ },
+ "de": {
+  "titel": "Ginkgo – was der zähe Baum für unser Gedächtnis tut und was nicht",
+  "beschr": "Ginkgo ist hervorragend untersucht: gesunden Köpfen hilft es nicht, zur Vorbeugung auch nicht. Bei bestehender Demenz ist ein kleiner Vorteil möglich.",
+  "lead": "In Hiroshima steht ein Ginkgo, der 1945 verbrannte und wieder austrieb. Die Folge fragt, ob die Blätter dieses zähen Baums unserem Gedächtnis helfen, und kommt zu drei verschiedenen Antworten: für Gesunde, zur Vorbeugung und bei Demenz.",
+  "worum": "In der Apotheke steht kein Ginkgoblatt, sondern ein Extrakt aus Blättern, der auf bestimmte Inhaltsstoffe eingestellt ist. In Deutschland ist er als Arzneimittel erhältlich, unter anderem zur Behandlung bei Demenz. Für Tees und beliebige Kapseln gilt das nicht. Die Hoffnung dahinter sind eine bessere Durchblutung und Schutz für Nervenzellen. Das ist biologisch plausibel, entscheidend ist, was davon beim Menschen ankommt.",
+  "kern": [
+   "Bei bestehender Demenz ist ein Nutzen möglich: Die Cochrane-Übersicht vom Februar 2026 umfasst 82 Studien mit gut 10.000 Teilnehmern. In 13 davon mit knapp 3.300 Patienten zeigte sich nach sechs Monaten möglicherweise ein kleiner bis mittlerer Vorteil beim Denken und im Alltag.",
+   "Die deutsche Demenz-Leitlinie spricht für einen bestimmten Extrakt eine schwache Empfehlung aus, und zwar bei leichter bis mittelschwerer Demenz mit seelischen Beschwerden oder Verhaltensänderungen. 2026 wurde das noch einmal geprüft und beibehalten.",
+   "Bei Gesunden: In 13 Vergleichen mit gut 1.100 Teilnehmern lag der Effekt auf das Gedächtnis praktisch bei null. Alter und Einnahmedauer spielten keine Rolle.",
+   "Zur Vorbeugung: In den USA nahmen gut 3.000 Menschen ab 75 im Mittel sechs Jahre lang Ginkgo oder Placebo. 277 bekamen mit Ginkgo eine Demenz, 246 mit Placebo. Eine französische Studie mit knapp 3.000 Menschen fand ebenfalls keinen gesicherten Unterschied.",
+   "Tinnitus: Für die Frage, wie sehr das Ohrgeräusch belastet, blieben in einer Cochrane-Übersicht zwei Studien mit 85 Menschen. Ein Unterschied zu Placebo war nicht zu erkennen.",
+   "Anwenderberichte: In einem Tinnitus-Forum stimmten 559 Menschen ab. Jeder Zweite bemerkte keine Besserung, 61 schreiben, es sei besser geworden, 57, es sei lauter geworden. Auf WebMD vergeben 77 Menschen im Schnitt 3,6 von 5 Sternen."
+  ],
+  "grenzen": [
+   "Die Studien bei Demenz kamen zu sehr unterschiedlichen Ergebnissen, viele hatten methodische Schwächen, und kaum jemand wurde länger als ein halbes Jahr beobachtet. Bei leichten Gedächtnisstörungen ohne Demenz ist wahrscheinlich kein oder kaum ein Nutzen da. Gerinnungswerte veränderten sich in 18 Studien nicht in bedeutsamem Maß; gemessen wurden dabei Laborwerte, nicht Blutungen. Wer Gerinnungshemmer nimmt oder vor einer Operation steht, sagt in der Praxis Bescheid.",
+   "Im BK-Score steht Ginkgo bei 9 für die Datenlage am Menschen. Das heißt hervorragend untersucht, nicht wirksam für Gesunde. Wer sich wegen des eigenen Vergessens sorgt, lässt das ärztlich abklären; dahinter kann vieles stecken, was sich behandeln lässt."
+  ]
+ },
+ "en": {
+  "titel": "Ginkgo – what the tough tree does for our memory and what it does not",
+  "beschr": "Ginkgo is extremely well studied: it does not help healthy minds, nor does it prevent dementia. In existing dementia a small benefit is possible.",
+  "lead": "In Hiroshima there is a ginkgo that burned in 1945 and sprouted again. The episode asks whether the leaves of this tough tree help our memory, and arrives at three different answers: for healthy people, for prevention and in dementia.",
+  "worum": "What pharmacies sell is not a ginkgo leaf but an extract of leaves, adjusted to certain constituents. In Germany it is available as a medicine, among other things for treatment in dementia. That does not apply to teas and arbitrary capsules. The hope behind it is better blood flow and protection for nerve cells. This is biologically plausible; what matters is how much of it reaches people.",
+  "kern": [
+   "In existing dementia a benefit is possible: the Cochrane review of February 2026 covers 82 trials with just over 10,000 participants. In 13 of them, with just under 3,300 patients, there was possibly a small to moderate advantage in thinking and everyday life after six months.",
+   "The German dementia guideline gives a weak recommendation for one specific extract, in mild to moderate dementia with psychological symptoms or behavioural changes. In 2026 this was reviewed again and kept.",
+   "In healthy people: in 13 comparisons with just over 1,100 participants, the effect on memory was practically zero. Age and duration of use made no difference.",
+   "For prevention: in the US, just over 3,000 people aged 75 and older took ginkgo or placebo for a mean of six years. 277 developed dementia on ginkgo, 246 on placebo. A French trial with just under 3,000 people also found no reliable difference.",
+   "Tinnitus: on how burdensome the ringing is, a Cochrane review was left with two trials and 85 people. No difference from placebo could be seen.",
+   "User reports: 559 people voted in a tinnitus forum. Every second person noticed no improvement, 61 write that it got better, 57 that it got louder. On WebMD, 77 people give an average of 3.6 out of 5 stars."
+  ],
+  "grenzen": [
+   "The dementia trials came to very different results, many had methodological weaknesses, and hardly anyone was followed for longer than half a year. In mild memory impairment without dementia there is probably little or no benefit. Clotting values did not change to a meaningful extent in 18 trials; these were laboratory values, not bleeding events. Anyone taking anticoagulants or facing surgery should tell their doctor.",
+   "In the BK-Score, ginkgo stands at 9 for human data. That means extremely well studied, not effective for healthy people. Anyone worried about their own forgetfulness should have it checked by a doctor; many treatable causes can be behind it."
+  ]
+ }
+}

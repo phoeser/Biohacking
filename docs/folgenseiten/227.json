@@ -1,0 +1,45 @@
+{
+ "nr": 227,
+ "datum": "2027-02-07",
+ "spotify": "3ftMO9qd99Lkmq8Wz0Uhox",
+ "ziel": {
+  "art": "thema",
+  "id": "lavendeloel"
+ },
+ "de": {
+  "titel": "Lavendelöl zum Schlucken – das Pflanzenmittel, das gegen die Großen antreten durfte",
+  "beschr": "Lavendelöl in der Kapsel wurde gegen ein Beruhigungsmittel und ein Antidepressivum getestet. Bei Angst hielt es mit, beim Schlaf wirkt es über Umwege.",
+  "lead": "Die meisten Pflanzenmittel haben ein paar kleine Studien gegen Placebo. Das Lavendelöl Silexan musste sich mit Medikamenten messen, die Ärzte bei Angst verschreiben. Die Folge erzählt, wie das ausging und wer an den Studien mitgeschrieben hat.",
+  "worum": "Silexan ist ein bestimmtes ätherisches Öl aus den Blüten des Echten Lavendels, in Kapseln zum Schlucken. In Deutschland ist es kein Supplement, sondern ein zugelassenes Arzneimittel gegen Unruhezustände bei ängstlicher Verstimmung. Mit dem Fläschchen für die Duftlampe hat es wenig zu tun, die Ergebnisse gelten nur für dieses Öl in der Kapsel.",
+  "kern": [
+   "Gegen das Beruhigungsmittel Lorazepam lag Lavendelöl nach sechs Wochen praktisch gleichauf: Auf der Angstskala ging es um 11,3 Punkte nach unten, unter Lorazepam um 11,6.",
+   "In der größten Studie mit 539 Menschen sank der Wert unter der höheren Stärke um 14,1 Punkte, unter Placebo um 9,5. Halbiert hat sich die Angst bei 60 Prozent der Behandelten und bei 38 Prozent unter Placebo.",
+   "Eine Zusammenfassung aller fünf Placebo-Studien mit gut 1.200 Patienten bestätigt den Vorteil; Nebenwirkungen und Abbrüche waren nicht häufiger. In einem Vergleich von 100 Studien zu Angstmedikamenten war es 2026 das einzige Pflanzenmittel und lag bei der Wirkung weit vorn.",
+   "Kein Hinweis auf Rausch oder Entzug: 40 Menschen, die in ihrer Freizeit Beruhigungsmittel nehmen, bewerteten das Öl wie die leere Kapsel. Im Fahrsimulator fuhren die Teilnehmer wie unter Placebo, und nach dem abrupten Absetzen fanden sich keine Entzugserscheinungen.",
+   "Beim Schlaf wirkt es über einen Umweg: In einer Auswertung mit gut 200 Patienten ging die Besserung zu 98 Prozent auf die geringere Angst zurück. Ein Schlafmittel ist es nicht.",
+   "Anwenderberichte: Auf einem deutschen Patientenportal vergeben 239 Menschen im Schnitt 6,2 von 10 Punkten, bei Angststörungen 7,1, bei Schlafstörungen 5,8. Gut jeder vierte Bericht erwähnt Aufstoßen, oft mit Lavendelgeschmack. In den Studien steht es ebenfalls oben auf der Liste."
+  ],
+  "grenzen": [
+   "Bei 8 von 11 näher angesehenen Arbeiten ist der Hersteller als Mitautor beteiligt. Die Studien sind doppelblind angelegt, eine große Studie ganz ohne Herstellerbeteiligung fand sich aber nicht. Eine Hirnaufnahme bei 17 Männern zeigt einen Unterschied an einer Andockstelle für Serotonin; ob genau das die Angst löst, belegt sie nicht. Zur Depression gibt es bisher eine einzelne Studie mit kleinem Abstand zum Placebo.",
+   "Im BK-Score steht das Lavendelöl bei 7 für die Datenlage am Menschen und bei 7 für die Sicherheit. Eine Angststörung oder Depression gehört in ärztliche oder therapeutische Hände, und verordnete Medikamente setzt niemand auf eigene Faust ab."
+  ]
+ },
+ "en": {
+  "titel": "Swallowing lavender oil – the plant remedy that was allowed to take on the big names",
+  "beschr": "Lavender oil capsules were tested against a sedative and an antidepressant. They held up in anxiety; for sleep they work by a detour.",
+  "lead": "Most plant remedies have a few small trials against placebo. The lavender oil Silexan had to compete with drugs that doctors prescribe for anxiety. The episode tells how that turned out and who co-wrote the trials.",
+  "worum": "Silexan is a specific essential oil from the flowers of true lavender, in capsules for swallowing. In Germany it is not a supplement but an approved medicine for restlessness with anxious mood. It has little to do with the bottle for the aroma lamp; the results apply only to this oil in the capsule.",
+  "kern": [
+   "Against the sedative lorazepam, lavender oil was practically level after six weeks: scores on the anxiety scale fell by 11.3 points, on lorazepam by 11.6.",
+   "In the largest trial, with 539 people, the score fell by 14.1 points at the higher strength and by 9.5 on placebo. Anxiety was halved in 60 percent of those treated and in 38 percent on placebo.",
+   "A summary of all five placebo-controlled trials with just over 1,200 patients confirms the advantage; side effects and dropouts were no more frequent. In a comparison of 100 trials of anxiety drugs in 2026 it was the only plant remedy and ranked near the top for efficacy.",
+   "No sign of a high or of withdrawal: 40 people who take sedatives recreationally rated the oil like the empty capsule. In the driving simulator participants drove as on placebo, and no withdrawal symptoms were found after abrupt discontinuation.",
+   "For sleep it works by a detour: in an analysis of just over 200 patients, 98 percent of the improvement was explained by reduced anxiety. It is not a sleeping pill.",
+   "User reports: on a German patient portal, 239 people give an average of 6.2 out of 10 points, 7.1 for anxiety disorders and 5.8 for sleep problems. Just over one in four reports mentions burping, often with a lavender taste. It is also at the top of the list in the trials."
+  ],
+  "grenzen": [
+   "In 8 of 11 papers examined more closely, the manufacturer is involved as a co-author. The trials are double-blind, but no large trial without any manufacturer involvement was found. A brain scan study in 17 men shows a difference at a docking site for serotonin; whether this is what relieves anxiety is not proven. For depression there is so far a single trial with a small margin over placebo.",
+   "In the BK-Score, lavender oil stands at 7 for human data and 7 for safety. An anxiety disorder or depression belongs in medical or therapeutic hands, and nobody should stop prescribed medication on their own."
+  ]
+ }
+}

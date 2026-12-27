@@ -1,0 +1,47 @@
+{
+ "nr": 230,
+ "datum": "2027-02-10",
+ "spotify": "31O5dLMhzsnNgRMpgLJM9G",
+ "ziel": {
+  "art": "thema",
+  "id": "beta-glucan"
+ },
+ "de": {
+  "titel": "Beta-Glucan – was am Haferbrei wirklich dran ist",
+  "beschr": "Beta-Glucan aus Hafer senkt das LDL-Cholesterin um etwa 5 Prozent und bremst den Zuckeranstieg nach dem Essen. Bei Hefe-Glucan sind die Belege dünner.",
+  "lead": "Ende der Achtziger war Haferkleie in den USA ein Massenphänomen, bis eine kleine Studie den Rausch beendete. Die Folge erzählt, warum der Stoff dahinter trotzdem recht bekam und warum es darauf ankommt, wie stark der Hafer verarbeitet ist.",
+  "worum": "Beta-Glucan ist ein löslicher Ballaststoff aus Hafer und Gerste und das, was Haferbrei schleimig macht. Im Darm hält dieser Schleim einen Teil der Gallensäuren fest. Die Leber muss neue bauen und verbraucht dafür Cholesterin. Unter demselben Namen wird ein Stoff aus Hefe verkauft, dessen Bausteine anders verknüpft sind und der das Immunsystem anregen soll. Die Ergebnisse lassen sich nicht vom einen auf den anderen übertragen.",
+  "kern": [
+   "Cholesterin: In einer Zusammenfassung von 58 Studien mit knapp 4.000 Menschen sinkt das LDL, die Größenordnung liegt bei etwa 5 Prozent. In den USA und in Europa darf damit geworben werden.",
+   "Die Kettenlänge entscheidet: In einer Studie mit gut 360 Menschen senkten lange und mittlere Haferketten das LDL. Bei den kürzesten blieb rund die Hälfte des Effekts, und der war nicht mehr gesichert. Auf der Packung steht dazu nichts.",
+   "Blutzucker: Gut 100 Vergleiche zeigen, dass der Zucker nach einer Mahlzeit mit Beta-Glucan gut ein Fünftel flacher ansteigt, mit und ohne Diabetes.",
+   "Hafertage: In Bonn aßen Menschen mit metabolischem Syndrom zwei Tage lang fast nur Haferbrei. Ihr LDL fiel um etwa 10 Prozent. Verglichen wurden 17 mit 15 Teilnehmern; bei einer normalen Portion am Tag über sechs Wochen tat sich kaum etwas.",
+   "In einer Klinik in Mannheim kamen 15 Menschen mit schlecht eingestelltem Diabetes nach zwei Hafertagen mit gut einem Drittel weniger Insulin aus.",
+   "Hefe-Glucan: Eine Auswertung von 13 Studien sieht weniger Erkältungen, die Studien sind aber klein und uneinheitlich. In einer größeren Studie aus Deutschland mit knapp 300 Menschen wurden 71 mit Glucan krank und 70 mit Placebo.",
+   "Anwenderberichte: Auf WebMD stehen zu Hafer und Beta-Glucan 33 Bewertungen, fast alle gut. Eine Person berichtet von einem stark gefallenen LDL, bei einer anderen stieg das Cholesterin trotz täglichem Haferbrei leicht. Häufig genannt werden Blähungen."
+  ],
+  "grenzen": [
+   "Belegt ist der bessere Blutwert. Ob dadurch weniger Herzinfarkte auftreten, ist offen: Eine einzige Studie hat danach geschaut und keinen Unterschied gefunden. Die Haferforschung aus Bonn hat neben öffentlichen Stellen auch ein Verband der Getreidemühlen mitbezahlt.",
+   "Wer Insulin spritzt oder Tabletten nimmt, die unterzuckern können, macht Hafertage nur mit ärztlicher Begleitung; sinkt der Bedarf plötzlich und die Menge bleibt gleich, wird es gefährlich. Haferbrei ersetzt kein Medikament, wenn man eines braucht. Im BK-Score steht Beta-Glucan bei 7 für die Datenlage am Menschen und bei 7 für die Sicherheit."
+  ]
+ },
+ "en": {
+  "titel": "Beta-glucan – what porridge can really do",
+  "beschr": "Beta-glucan from oats lowers LDL cholesterol by about 5 percent and slows the rise in blood sugar. For yeast glucan the evidence is thinner.",
+  "lead": "In the late eighties oat bran was a mass phenomenon in the US until a small study ended the craze. The episode tells why the substance behind it was vindicated after all, and why it matters how heavily the oats are processed.",
+  "worum": "Beta-glucan is a soluble fibre from oats and barley and the reason porridge turns slimy. In the gut this slime holds on to some of the bile acids. The liver has to make new ones and uses up cholesterol to do so. A substance from yeast is sold under the same name; its building blocks are linked differently, and it is meant to stimulate the immune system. Results cannot be transferred from one to the other.",
+  "kern": [
+   "Cholesterol: in a summary of 58 trials with just under 4,000 people, LDL falls, by about 5 percent. Claims to this effect are permitted in the US and in Europe.",
+   "Chain length decides: in a trial with just over 360 people, long and medium oat chains lowered LDL. With the shortest, about half of the effect remained, and it was no longer statistically secure. Packaging says nothing about this.",
+   "Blood sugar: just over 100 comparisons show that sugar rises by a good fifth less after a meal with beta-glucan, with and without diabetes.",
+   "Oat days: in Bonn, people with metabolic syndrome ate almost nothing but porridge for two days. Their LDL fell by about 10 percent. The comparison was 17 against 15 participants; with one normal portion a day for six weeks, hardly anything changed.",
+   "In a hospital in Mannheim, 15 people with poorly controlled diabetes needed just over a third less insulin after two oat days.",
+   "Yeast glucan: an analysis of 13 trials sees fewer colds, but the trials are small and inconsistent. In a larger German trial with just under 300 people, 71 fell ill on glucan and 70 on placebo.",
+   "User reports: WebMD lists 33 reviews on oats and beta-glucan, almost all good. One person reports a sharp fall in LDL; in another, cholesterol rose slightly despite daily porridge. Bloating is mentioned often."
+  ],
+  "grenzen": [
+   "What is proven is the better blood value. Whether this leads to fewer heart attacks is open: a single trial looked at it and found no difference. The oat research from Bonn was partly funded by an association of grain mills alongside public bodies.",
+   "Anyone injecting insulin or taking tablets that can cause low blood sugar should only do oat days under medical supervision; if the need drops suddenly and the amount stays the same, it becomes dangerous. Porridge does not replace medication where it is needed. In the BK-Score, beta-glucan stands at 7 for human data and 7 for safety."
+  ]
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "nr": 228,
+ "datum": "2027-02-08",
+ "spotify": "1Zr0NxuGAKywaMCybUMNeD",
+ "ziel": {
+  "art": "thema",
+  "id": "kreatin"
+ },
+ "de": {
+  "titel": "Update: Kreatin ab sechzig – hilft es beim Aufstehen?",
+  "beschr": "Kreatin ab sechzig: mit Krafttraining etwas mehr Kraft und wahrscheinlich leichteres Aufstehen. Bei der Knochendichte nach zwei Jahren kein Unterschied.",
+  "lead": "Fünfmal vom Stuhl aufstehen, so schnell es geht: Der unscheinbare Test sagt im Alter viel über Selbstständigkeit. Die Folge fragt, ob Kreatin Menschen ab sechzig dabei hilft, und trennt, was beim Muskel trägt und beim Knochen nicht.",
+  "worum": "Kreatin bildet der Körper selbst, dazu kommt etwas aus Fleisch und Fisch. Im Muskel dient es als schnelle Energiereserve für kurze, kräftige Belastungen, also genau für die Art Kraft, die man zum Aufstehen aus einem tiefen Sessel braucht. Mit den Jahren gehen Kraft, Muskelmasse und Alltagsfunktion gemeinsam zurück, Fachleute sprechen von Sarkopenie. Deshalb prüfen Altersforscher das Pulver aus dem Fitnessstudio.",
+  "kern": [
+   "Kraft: Eine Auswertung von 11 randomisierten Studien mit Menschen über 60 fand mit Krafttraining plus Kreatin einen größeren Kraftzuwachs als mit Training und Scheinpulver. Der Vorteil ist klein, aber ordentlich gesichert.",
+   "Aufstehen: In einer zweiten Auswertung von 2026 schnitten die Teilnehmer mit Kreatin im Aufsteh-Test messbar besser ab. Dahinter stehen 5 Studien, die Spanne reicht von winzig bis groß. Die erste Auswertung fand einen ähnlich großen Vorteil, der dort aber nicht gesichert war.",
+   "Knochen: In der längsten Studie trainierten 237 Frauen nach den Wechseljahren zwei Jahre lang. Bei der Knochendichte gab es mit Kreatin keinen Unterschied, weder am Oberschenkelhals noch an der Hüfte noch an der Wirbelsäule.",
+   "Gehen: In derselben Studie wurden die Frauen mit Kreatin auf 80 Metern anderthalb Sekunden schneller, die Placebo-Gruppe eine Zehntelsekunde. Das ist wenig und ein Nebenergebnis, betrifft aber den Alltag.",
+   "Ohne Training passiert wenig: Sieben Studien mit gut 600 Frauen nach den Wechseljahren zeigen mit Krafttraining einen kleinen Gewinn an Muskelmasse und mehr Kraft. In den Studien ohne Training und mit kleiner Menge gab es keinen messbaren Effekt. Nierenwerte blieben unverändert.",
+   "Anwenderberichte: Auf WebMD stehen 62 Bewertungen, im Schnitt 3,9 von 5 Sternen. Ein 70-jähriger Kraftsportler und ein Paar in den Siebzigern sind zufrieden, und alle drei bewegen sich viel. Ein anderer hörte nach einem Monat wegen starker Nebenwirkungen auf."
+  ],
+  "grenzen": [
+   "Zu Stürzen fehlen belastbare Daten, beim Gehen und beim Gleichgewicht sind sie begrenzt und uneinheitlich. Die Ergebnisse gelten für rüstige Ältere, nicht für gebrechliche Menschen. Über 75-Jährige sind kaum untersucht; eine spanische Studie nur mit dieser Gruppe läuft, Ergebnisse gibt es noch nicht. Die Studie bei Kniearthrose hatte 40 Teilnehmer und dauerte vier Wochen.",
+   "Im BK-Score steht Kreatin bei 9 für die Datenlage am Menschen und bei 9 für die Sicherheit, daran ändert das Update nichts. Wer eine Nierenerkrankung hat oder Medikamente nimmt, bespricht die Einnahme vorher in der Praxis."
+  ]
+ },
+ "en": {
+  "titel": "Update: Creatine after sixty – does it help with standing up?",
+  "beschr": "Creatine after sixty: with strength training, slightly more strength and probably easier standing up. No difference in bone density after two years.",
+  "lead": "Standing up from a chair five times as fast as possible: this modest test says a lot about independence in old age. The episode asks whether creatine helps people over sixty with it, and separates what holds for muscle from what does not for bone.",
+  "worum": "The body makes creatine itself, and some comes from meat and fish. In muscle it serves as a quick energy reserve for short, powerful efforts, exactly the kind of strength needed to get out of a deep armchair. Over the years strength, muscle mass and everyday function decline together; specialists call this sarcopenia. That is why ageing researchers are testing the powder from the gym.",
+  "kern": [
+   "Strength: an analysis of 11 randomised trials in people over 60 found greater strength gains with strength training plus creatine than with training and dummy powder. The advantage is small but reasonably well supported.",
+   "Standing up: in a second analysis from 2026, participants on creatine did measurably better in the chair-stand test. Behind it are 5 trials, and the range runs from tiny to large. The first analysis found an advantage of similar size, but there it was not statistically secure.",
+   "Bone: in the longest trial, 237 postmenopausal women trained for two years. Creatine made no difference to bone density, neither at the femoral neck nor at the hip nor at the spine.",
+   "Walking: in the same trial, women on creatine became one and a half seconds faster over 80 metres, the placebo group a tenth of a second. That is little and a secondary result, but it concerns everyday life.",
+   "Little happens without training: seven trials with just over 600 postmenopausal women show a small gain in muscle mass and more strength with strength training. In the trials without training and with a small amount there was no measurable effect. Kidney values remained unchanged.",
+   "User reports: WebMD lists 62 reviews, averaging 3.9 out of 5 stars. A 70-year-old strength athlete and a couple in their seventies are satisfied, and all three are very active. Another user stopped after a month because of severe side effects."
+  ],
+  "grenzen": [
+   "Reliable data on falls are missing; for walking and balance they are limited and inconsistent. The results apply to fit older people, not to frail ones. People over 75 have hardly been studied; a Spanish trial with only this group is under way, with no results yet. The trial in knee osteoarthritis had 40 participants and lasted four weeks.",
+   "In the BK-Score, creatine stands at 9 for human data and 9 for safety, and the update does not change that. Anyone with kidney disease or taking medication should discuss it with their doctor first."
+  ]
+ }
+}

@@ -13,6 +13,7 @@ von folgennav.py neu geschrieben.
 
 Inhaltsdatei (JSON):
   nr, datum (ISO), spotify (Folgen-ID), ziel {art: thema|tipp, id} oder null,
+  link {href, de [grund, name], en [grund, name]} (nur ohne ziel, z. B. ein Evidenzreport),
   de {titel, beschr (110-155 Zeichen), lead, worum, kern [..], grenzen [..]}, en {dieselben Felder}
 
 Das Skript bricht ab, wenn Reste der Vorlage uebrig bleiben.
@@ -171,6 +172,9 @@ def bauen(inh, en):
 
     # Kasten „Das Thema in der Datenbank"
     kasten = themenkasten(inh.get('ziel'), en)
+    link = inh.get('link')      # statt eines Themas, z. B. ein Evidenzreport
+    if not kasten and link:
+        kasten = tuple(link['en' if en else 'de']) + (link['href'],)
     mv = re.search(r'\n    <section class="vw">\s*<h2>(?:Das Thema in der Datenbank|The topic in the database)</h2>.*?</section>\n',
                    s, re.S)
     if not mv:
@@ -178,6 +182,8 @@ def bauen(inh, en):
     if kasten:
         grund, name, href = kasten
         ueb = 'The topic in the database' if en else 'Das Thema in der Datenbank'
+        if not inh.get('ziel'):
+            ueb = 'Read more' if en else 'Zum Nachlesen'
         neu = ('\n    <section class="vw">\n      <h2>%s</h2>\n      <ul>\n'
                '        <li><span class="vw-grund">%s</span><a href="%s">%s</a></li>\n'
                '      </ul>\n    </section>\n') % (ueb, e(grund), href, e(name))

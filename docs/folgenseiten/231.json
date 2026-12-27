@@ -1,0 +1,45 @@
+{
+ "nr": 231,
+ "datum": "2027-02-11",
+ "spotify": "7al0spxyC7R2kysEAwzHMy",
+ "ziel": {
+  "art": "thema",
+  "id": "testosteron"
+ },
+ "de": {
+  "titel": "Update: Testosteron – was Essen, Schlaf und Abnehmen ausrichten",
+  "beschr": "Abnehmen hebt das Testosteron, umgekehrt half das Hormon in einer kleinen Studie nicht beim Abnehmen. Dazu Mittelmeerküche, Schlaf und Erektion.",
+  "lead": "Ein Blogger verdoppelt in 90 Tagen seinen Testosteronwert ohne Spritze. Die Folge prüft, was Essen, Schlaf und Abnehmen laut Studien ausrichten, und macht die Gegenprobe: Hilft das Hormon umgekehrt beim Abnehmen?",
+  "worum": "Testosteron ist das wichtigste männliche Sexualhormon und wirkt auf Lust, Muskeln, Knochen und Blutbildung. Bei einem ärztlich festgestellten Mangel lässt es sich ersetzen, dann ist es ein verschreibungspflichtiges Medikament. Übergewicht, schlechter Schlaf und Erektionsprobleme treten oft zusammen auf. Die Folge schaut deshalb, was passiert, wenn man am Lebensstil dreht, und was, wenn man nur das Hormon gibt.",
+  "kern": [
+   "Abnehmen hebt den Wert: Nach mindestens einem halben Jahr mit weniger Kalorien lag das Testosteron um knapp 3 Nanomol pro Liter höher als in der Vergleichsgruppe. Dahinter stehen 83 Männer; eine ältere Zusammenfassung mit zwei Dutzend Studien kommt fast auf dieselbe Zahl.",
+   "Mittelmeerküche: In einer Auswertung von 11 randomisierten Studien brachte sie bei Erektionsproblemen knapp 3 Punkte mehr als übliche Kost, auf einem Fragebogen mit höchstens 25 Punkten. Der direkte Vergleich stammt aus einer einzigen Studie mit 65 Männern aus Neapel.",
+   "In dieser Studie hatten nach zwei Jahren 13 von 35 Männern mit Mittelmeerkost wieder normale Werte, in der Vergleichsgruppe 2 von 30.",
+   "Schlaf: Zehn gesunde junge Männer durften eine Woche lang nur fünf Stunden pro Nacht ins Bett. Ihr Testosteron lag danach am Tag 10 bis 15 Prozent niedriger. Wer unausgeschlafen zum Bluttest geht, misst das womöglich mit.",
+   "Die Gegenprobe: In Groningen bekamen 31 Männer mit Übergewicht und niedrigem Testosteron nach Hodenkrebs 20 Wochen lang Testosterongel oder Placebo. Das Gewicht blieb praktisch gleich, ein Unterschied bei der Fettmasse war nicht gesichert. Mangelbeschwerden gingen mit dem Hormon aber stärker zurück.",
+   "Anwenderberichte: Eine Computerauswertung von knapp 200.000 Beiträgen einer Testosteron-Gruppe auf Reddit zeigt, worüber Männer schreiben: Beschwerden, Laborwerte, Behandlung und auch Lebensstil und Abnehmen. In rund jedem vierten Startbeitrag kommt der Arzt vor."
+  ],
+  "grenzen": [
+   "Viele dieser Studien sind klein, und die Arbeiten zu Ernährung und Erektion kommen vor allem von einem Team aus Neapel. Ob die Mittelmeerküche besser ist als schlichtes Kaloriensparen, lässt sich nicht sicher sagen. Der Selbstversuch des Bloggers ist ein Einzelfall, in dem vieles gleichzeitig verändert wurde. In Groningen waren 20 Wochen womöglich zu kurz, und die Ergebnisse gelten für eine besondere Gruppe.",
+   "Erektionsprobleme können ein früher Hinweis auf Gefäßprobleme sein; Blutdruck, Zucker und Blutfette gehören dann mit angeschaut. Testosteron von außen kann die Spermienbildung drücken und ist verschreibungspflichtig, Diagnose und Behandlung gehören in ärztliche Hand. Im BK-Score steht Testosteron bei 9 für die Datenlage am Menschen und bei 3 für den Abstand zum Hype."
+  ]
+ },
+ "en": {
+  "titel": "Update: Testosterone – what food, sleep and weight loss can do",
+  "beschr": "Weight loss raises testosterone; the reverse, the hormone aiding weight loss, failed in a small trial. Plus Mediterranean food, sleep and erections.",
+  "lead": "A blogger doubles his testosterone level in 90 days without an injection. The episode checks what food, sleep and weight loss achieve according to the studies, and runs the cross-check: does the hormone in turn help with losing weight?",
+  "worum": "Testosterone is the most important male sex hormone and acts on libido, muscle, bone and blood formation. If a doctor has diagnosed a deficiency it can be replaced, and it is then a prescription medicine. Excess weight, poor sleep and erection problems often occur together. The episode therefore looks at what happens when lifestyle changes, and what happens when only the hormone is given.",
+  "kern": [
+   "Weight loss raises the level: after at least half a year on fewer calories, testosterone was just under 3 nanomoles per litre higher than in the comparison group. Behind this are 83 men; an older summary of two dozen studies arrives at almost the same figure.",
+   "Mediterranean food: in an analysis of 11 randomised trials it brought just under 3 points more than the usual diet in men with erection problems, on a questionnaire with a maximum of 25 points. The direct comparison comes from a single trial with 65 men from Naples.",
+   "In that trial, 13 of 35 men on the Mediterranean diet had normal scores again after two years, against 2 of 30 in the comparison group.",
+   "Sleep: ten healthy young men were allowed only five hours in bed per night for a week. Their daytime testosterone was then 10 to 15 percent lower. Anyone who goes for a blood test short of sleep may be measuring that too.",
+   "The cross-check: in Groningen, 31 men with excess weight and low testosterone after testicular cancer received testosterone gel or placebo for 20 weeks. Weight stayed practically the same, and a difference in fat mass was not statistically secure. Deficiency symptoms, however, improved more on the hormone.",
+   "User reports: a computer analysis of just under 200,000 posts from a testosterone group on Reddit shows what men write about: symptoms, laboratory values, treatment, and also lifestyle and weight loss. Around one in four opening posts mentions the doctor."
+  ],
+  "grenzen": [
+   "Many of these studies are small, and the work on diet and erections comes mainly from one team in Naples. Whether Mediterranean food is better than simply saving calories cannot be said with certainty. The blogger's self-experiment is a single case in which many things were changed at once. In Groningen 20 weeks may have been too short, and the results apply to a particular group.",
+   "Erection problems can be an early sign of vascular problems; blood pressure, sugar and blood lipids should then be checked as well. Testosterone from outside can suppress sperm production and is a prescription drug; diagnosis and treatment belong in medical hands. In the BK-Score, testosterone stands at 9 for human data and 3 for distance from hype."
+  ]
+ }
+}

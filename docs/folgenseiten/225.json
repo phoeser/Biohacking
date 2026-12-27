@@ -1,0 +1,45 @@
+{
+ "nr": 225,
+ "datum": "2027-02-05",
+ "spotify": "0b1ZFA9SOvHdW7RTCBN5vL",
+ "ziel": {
+  "art": "thema",
+  "id": "tirzepatide"
+ },
+ "de": {
+  "titel": "Update: Tirzepatid – Blutdruck runter, Puls rauf, und was ist mit dem Rhythmus?",
+  "beschr": "Tirzepatid senkt den Blutdruck und hebt den Puls. Ob es den Herzrhythmus stört, können 148 Fälle unter gut 30.000 Teilnehmern nicht klären.",
+  "lead": "Eine Frau bekommt kurz nach dem Start mit Tirzepatid Vorhofflimmern, bei einem Mann hören die Episoden unter einer verwandten Abnehmspritze auf. Die Folge geht der Frage nach, was die Studien zu Blutdruck, Puls und Herzrhythmus tatsächlich hergeben.",
+  "worum": "Tirzepatid ist der Wirkstoff in Mounjaro. Er ahmt die beiden Darmhormone GIP und GLP-1 nach, die nach dem Essen Sättigung melden und den Blutzucker senken, und wird bei Typ-2-Diabetes und zum Abnehmen eingesetzt. Für den Herzrhythmus gibt es zwei Überlegungen in entgegengesetzte Richtungen: Übergewicht gilt selbst als Treiber von Vorhofflimmern, Abnehmen könnte also helfen. Zugleich steigt unter dem Mittel der Puls.",
+  "kern": [
+   "Der Blutdruck sinkt deutlich: In einer Studie mit 600 Menschen und 24-Stunden-Messung lag der obere Wert nach 36 Wochen je nach Dosisstufe 7 bis 11 Punkte niedriger als unter Placebo, am Tag und in der Nacht.",
+   "Der Puls steigt: gemittelt über 24 Stunden um gut 2 Schläge pro Minute in den beiden niedrigeren Stufen und um 5,4 in der höchsten.",
+   "Eine Auswertung vom November 2026 fasst 21 randomisierte Studien mit gut 30.000 Teilnehmern zusammen. Vorhofflimmern trat 148-mal auf. Rechnerisch waren es unter Tirzepatid 14 Prozent mehr, die Spanne reicht von 17 Prozent weniger bis 58 Prozent mehr. Ein Unterschied ist damit nicht belegt, ein Anstieg aber auch nicht ausgeschlossen.",
+   "Eine zweite Auswertung vom September meldet für Rhythmusstörungen insgesamt ein um 84 Prozent höheres Risiko, obwohl die Rohzahlen in beiden Gruppen bei 1,2 Prozent liegen. Die Autoren mahnen selbst zur Vorsicht, weil die Ereignisse selten sind.",
+   "Bei Menschen, die schon Vorhofflimmern und Diabetes haben, zeigte ein Vergleich von 14.000 Paaren aus Krankenakten unter Tirzepatid weniger Schlaganfälle und Todesfälle als unter anderen Mitteln der Klasse. Es sind Beobachtungsdaten, ausgelost wurde nicht.",
+   "Anwenderberichte: Bei der US-Arzneibehörde gingen bis Herbst 2025 gut 100.000 Meldungen zu Tirzepatid ein, 92 Prozent von Anwendern selbst. In den Meldungen von Ärzten und Apothekern taucht Herzrasen nicht häufiger auf als bei anderen Mitteln. Unter 25 gelesenen Berichten auf Drugs.com erwähnen 5 einen normalisierten Blutdruck oder weniger Blutdruckmittel, eine Person einen Besuch in der Notaufnahme."
+  ],
+  "grenzen": [
+   "Keine der Studien war dafür gebaut, Rhythmusstörungen zu finden. Vorhofflimmern wurde nur notiert, wenn es auffiel und gemeldet wurde; stilles Flimmern bleibt so unentdeckt. 85 Prozent des Gewichts der großen Auswertung stammen aus einer einzigen Studie, in der Tirzepatid gegen ein verwandtes Mittel lief. Gegen Placebo allein ist die Datenlage dünn.",
+   "Ein paar Schläge mehr sind in den Studien der Normalfall. Herzstolpern, Herzrasen in Ruhe oder Schwindel bis zur Ohnmacht gehören bald ärztlich abgeklärt. Wer Blutdruckmittel nimmt, misst mit und bringt die Werte in die Praxis; wer schon Vorhofflimmern hat, bespricht das vor dem Start. Niemand setzt das Mittel auf eigene Faust ab oder um."
+  ]
+ },
+ "en": {
+  "titel": "Update: Tirzepatide – blood pressure down, pulse up, and what about the rhythm?",
+  "beschr": "Tirzepatide lowers blood pressure and raises the pulse. Whether it disturbs heart rhythm cannot be settled by 148 cases among some 30,000 people.",
+  "lead": "One woman develops atrial fibrillation shortly after starting tirzepatide; in one man the episodes stop on a related weight-loss injection. The episode asks what the trials actually show about blood pressure, pulse and heart rhythm.",
+  "worum": "Tirzepatide is the active ingredient in Mounjaro. It mimics the two gut hormones GIP and GLP-1, which signal fullness after eating and lower blood sugar, and is used in type 2 diabetes and for weight loss. For heart rhythm there are two lines of thought pointing in opposite directions: excess weight itself is considered a driver of atrial fibrillation, so losing weight could help. At the same time, the pulse rises on the drug.",
+  "kern": [
+   "Blood pressure falls clearly: in a trial of 600 people with 24-hour monitoring, the upper value after 36 weeks was 7 to 11 points lower than on placebo depending on the dose level, by day and by night.",
+   "The pulse rises: averaged over 24 hours, by just over 2 beats per minute at the two lower levels and by 5.4 at the highest.",
+   "An analysis from November 2026 pools 21 randomised trials with just over 30,000 participants. Atrial fibrillation occurred 148 times. The estimate was 14 percent more on tirzepatide, with a range from 17 percent fewer to 58 percent more. A difference is therefore not proven, but an increase is not ruled out either.",
+   "A second analysis from September reports an 84 percent higher risk of arrhythmias overall, although the raw figures are 1.2 percent in both groups. The authors themselves urge caution because the events are rare.",
+   "In people who already have atrial fibrillation and diabetes, a comparison of 14,000 pairs from medical records showed fewer strokes and deaths on tirzepatide than on other drugs of the class. These are observational data; there was no randomisation.",
+   "User reports: by autumn 2025 the US drug regulator had received just over 100,000 reports on tirzepatide, 92 percent from users themselves. In reports from doctors and pharmacists, a racing heart is no more frequent than with other drugs. Among 25 reviews read on Drugs.com, 5 mention normalised blood pressure or less blood pressure medication, and one person a visit to the emergency department."
+  ],
+  "grenzen": [
+   "None of the trials was designed to find rhythm disorders. Atrial fibrillation was only recorded if it was noticed and reported; silent fibrillation goes undetected this way. 85 percent of the weight in the large analysis comes from a single trial in which tirzepatide was compared with a related drug. Against placebo alone, the data are thin.",
+   "A few extra beats are normal in the trials. A stumbling heartbeat, a racing heart at rest or dizziness to the point of fainting should be checked by a doctor soon. Anyone taking blood pressure medication should measure and bring the values to the practice; anyone who already has atrial fibrillation should discuss it before starting. Nobody should stop or switch the drug on their own."
+  ]
+ }
+}

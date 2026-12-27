@@ -1,0 +1,55 @@
+{
+ "nr": 224,
+ "datum": "2027-02-04",
+ "spotify": "4bEK6Ch5KdeiUs1sQTKTWo",
+ "ziel": null,
+ "link": {
+  "href": "/report/evidenzreport-placebo-schlaf.html",
+  "de": [
+   "Alle ausgewerteten Studien, die Rechnung und die Daten zum Herunterladen.",
+   "Evidenzreport: Placebo beim Schlaf"
+  ],
+  "en": [
+   "All analysed trials, the calculation and the data for download (in German).",
+   "Evidence report: placebo and sleep"
+  ]
+ },
+ "de": {
+  "titel": "Placebo beim Schlaf – was passiert, wenn in der Kapsel nichts drin ist",
+  "beschr": "25 Schlafstudien, 959 Menschen in den Placebo-Gruppen: In 18 Studien schlief die Gruppe mit der leeren Kapsel am Ende besser. Was dahintersteckt.",
+  "lead": "Wer in einer Schlafstudie wochenlang eine leere Kapsel schluckt, schläft am Ende oft besser als vorher. Die Folge stellt eine eigene Auswertung von 25 Studien vor und erklärt, warum die Vergleichsgruppe das Wichtigste an jeder Studie ist.",
+  "worum": "In randomisierten Studien bekommt eine Gruppe das Mittel und die andere eine Kapsel, die genauso aussieht und nichts enthält. Meist wird über die erste Gruppe gesprochen. Die Auswertung schaut auf die zweite: Was passiert mit Menschen, die Pflanzenextrakte, Probiotika oder Melatonin nur scheinbar nehmen? Gemessen wurde in allen Studien mit demselben Fragebogen, dem Pittsburgh Sleep Quality Index mit Werten von 0 bis 21. Je niedriger die Zahl, desto besser der Schlaf.",
+  "kern": [
+   "Im Mittel besserte sich der Schlaf in den Placebo-Gruppen um 1,1 Punkte. In 18 von 25 Studien ging es nach oben, in 7 wurde der Schlaf schlechter.",
+   "Wer schlechter startet, gewinnt mehr: In Studien mit einem Startwert ab 8 Punkten lag die Besserung bei 1,9 Punkten, in den übrigen bei 0,4 – so wenig, dass es auch null sein könnte.",
+   "Drei Erklärungen passen dazu: Man meldet sich am Tiefpunkt an, und von dort geht es im Schnitt von allein wieder aufwärts. Das Mitmachen verändert das Verhalten. Und die Erwartung wirkt mit. Trennen lassen sich die drei in diesen Daten nicht.",
+   "Gefühlter und gemessener Schlaf gehen auseinander: In einer älteren Auswertung mit 213 Menschen in Placebo-Gruppen schliefen sie nach eigener Angabe 13,1 Minuten schneller ein. Im Schlaflabor waren es 2,5 Minuten, statistisch nicht von null zu unterscheiden.",
+   "In zwei Versuchen mit 164 Teilnehmern bekamen Menschen erfundene Werte zu ihrem Traumschlaf genannt. In zwei von vier Denktests schlug das durch, die eigene Einschätzung der Nacht dagegen nicht.",
+   "Anwenderberichte: Zu Melatonin stehen auf Drugs.com 251 Bewertungen, im Schnitt 5,8 von 10 Punkten, und sie klaffen weit auseinander. Ein Anwender beschreibt die Tablette als Selbstverpflichtung: Wer sie nimmt, geht dann auch wirklich schlafen.",
+   "Für die Praxis: Bei jeder Erfolgszahl nach der Vergleichsgruppe fragen. Und vor einem eigenen Versuch zwei Wochen lang aufschreiben, wie der Schlaf ist, damit es einen ehrlichen Startwert gibt."
+  ],
+  "grenzen": [
+   "Ausgewertet wurden nur Studien mit frei zugänglichem Volltext: Geeignet waren 106, frei lesbar 45, in die Hauptrechnung kamen 25. Die Ergebnisse liegen weit auseinander, der Mittelwert ist deshalb eine grobe Hausnummer. Keine der Studien hatte eine dritte Gruppe, die gar nichts bekam; wie viel davon ein echter Placebo-Effekt ist, bleibt offen.",
+   "Die Auswertung zeigt nicht, dass Schlafmittel aus dem Supplementregal wirkungslos sind. Sie zeigt, wie viel Schlaf sich ohne Wirkstoff bewegt. Wer über Wochen schlecht schläft, sollte das ärztlich abklären lassen."
+  ]
+ },
+ "en": {
+  "titel": "Placebo and sleep – what happens when there is nothing in the capsule",
+  "beschr": "25 sleep trials, 959 people in the placebo groups: in 18 trials the group on empty capsules slept better at the end. What is behind it.",
+  "lead": "People who swallow an empty capsule for weeks in a sleep trial often sleep better at the end than before. The episode presents an in-house analysis of 25 trials and explains why the comparison group is the most important part of any study.",
+  "worum": "In randomised trials one group receives the product and the other a capsule that looks the same and contains nothing. Usually the first group gets the attention. This analysis looks at the second: what happens to people who only seem to be taking plant extracts, probiotics or melatonin? All trials used the same questionnaire, the Pittsburgh Sleep Quality Index, with scores from 0 to 21. The lower the number, the better the sleep.",
+  "kern": [
+   "On average, sleep in the placebo groups improved by 1.1 points. It got better in 18 of 25 trials and worse in 7.",
+   "Those who start worse gain more: in trials with a baseline of 8 points or higher the improvement was 1.9 points, in the others 0.4 – so little that it could also be zero.",
+   "Three explanations fit: people sign up at their low point, and from there things on average improve by themselves. Taking part changes behaviour. And expectation plays a role. The three cannot be separated in these data.",
+   "Perceived and measured sleep diverge: in an older analysis of 213 people in placebo groups, they reported falling asleep 13.1 minutes faster. In the sleep laboratory it was 2.5 minutes, statistically indistinguishable from zero.",
+   "In two experiments with 164 participants, people were told invented figures about their dream sleep. This showed up in two of four cognitive tests, while their own rating of the night did not.",
+   "User reports: melatonin has 251 reviews on Drugs.com, averaging 5.8 out of 10, and they differ widely. One user describes the tablet as a commitment to oneself: whoever takes it then really does go to bed.",
+   "In practice: with every success figure, ask about the comparison group. And before trying something yourself, write down for two weeks how you sleep, so that there is an honest baseline."
+  ],
+  "grenzen": [
+   "Only trials with freely accessible full text were analysed: 106 were eligible, 45 were free to read, and 25 entered the main calculation. The results are widely scattered, so the average is a rough figure. None of the trials had a third group that received nothing at all; how much of this is a true placebo effect remains open.",
+   "The analysis does not show that over-the-counter sleep supplements are ineffective. It shows how much sleep changes without an active ingredient. Anyone who sleeps badly for weeks should have it checked by a doctor."
+  ]
+ }
+}

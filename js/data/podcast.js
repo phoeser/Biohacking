@@ -27,6 +27,14 @@ const PODCAST_APPLE_BASIS = 'https://podcasts.apple.com/de/podcast/biohacking-ko
 const PODCAST_AMAZON_BASIS = 'https://music.amazon.de/podcasts/63f68fc2-9797-4049-8b8e-b255810f029e/episodes/';
 
 const PODCAST_FOLGEN = [
+  { nr: 231, datum: '2027-02-11', ab: '2027-02-11T07:00:00Z', titel: 'Update: Testosteron – was Essen, Schlaf und Abnehmen ausrichten', spotify: '7al0spxyC7R2kysEAwzHMy', ziel: { view: 'experimental', id: 'testosteron' } },
+  { nr: 230, datum: '2027-02-10', ab: '2027-02-10T07:00:00Z', titel: 'Beta-Glucan – was am Haferbrei wirklich dran ist', spotify: '31O5dLMhzsnNgRMpgLJM9G', ziel: { view: 'supplement', id: 'beta-glucan' } },
+  { nr: 229, datum: '2027-02-09', ab: '2027-02-09T07:00:00Z', titel: 'Ginkgo – was der zähe Baum für unser Gedächtnis tut und was nicht', spotify: '09arvw3ej2CbxQlbU73Vzd', ziel: { view: 'supplement', id: 'ginkgo' } },
+  { nr: 228, datum: '2027-02-08', ab: '2027-02-08T07:00:00Z', titel: 'Update: Kreatin ab sechzig – hilft es beim Aufstehen?', spotify: '1Zr0NxuGAKywaMCybUMNeD', ziel: { view: 'supplement', id: 'kreatin' } },
+  { nr: 227, datum: '2027-02-07', ab: '2027-02-07T07:00:00Z', titel: 'Lavendelöl zum Schlucken – das Pflanzenmittel, das gegen die Großen antreten durfte', spotify: '3ftMO9qd99Lkmq8Wz0Uhox', ziel: { view: 'supplement', id: 'lavendeloel' } },
+  { nr: 226, datum: '2027-02-06', ab: '2027-02-06T07:00:00Z', titel: 'Myo-Inositol – das Supplement, das Frauen einander empfehlen', spotify: '46r5AsBet8VFq1PMbvZccj', ziel: { view: 'supplement', id: 'inositol' } },
+  { nr: 225, datum: '2027-02-05', ab: '2027-02-05T07:00:00Z', titel: 'Update: Tirzepatid – Blutdruck runter, Puls rauf, und was ist mit dem Rhythmus?', spotify: '0b1ZFA9SOvHdW7RTCBN5vL', ziel: { view: 'experimental', id: 'tirzepatide' } },
+  { nr: 224, datum: '2027-02-04', ab: '2027-02-04T07:00:00Z', titel: 'Placebo beim Schlaf – was passiert, wenn in der Kapsel nichts drin ist', spotify: '4bEK6Ch5KdeiUs1sQTKTWo' },
   { nr: 222, datum: '2027-02-03', ab: '2027-02-03T07:00:00Z', titel: 'Update: SLU-PP-332 – erstmals in einem Menschen nachgewiesen, neu auf der Dopingliste', spotify: '3KRf1pnAyBLGjrG7MEr57n', ziel: { view: 'experimental', id: 'slu-pp-332' } },
   { nr: 221, datum: '2027-02-02', ab: '2027-02-02T07:00:00Z', titel: 'Semaglutid-Generika – das Patent, das für 400 Dollar verfiel', spotify: '33ynQZbCbNHLaaFeug4yf2', ziel: { view: 'experimental', id: 'semaglutide' } },
   { nr: 220, datum: '2027-02-01', ab: '2027-02-01T07:00:00Z', titel: 'Update: Selank – der Zwilling kommt durch, das Peptid mit den Studien nicht', spotify: '3lCcj3GRZxb7I7MzRFjhHy', ziel: { view: 'experimental', id: 'selank' } },
