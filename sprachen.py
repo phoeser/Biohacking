@@ -21,7 +21,7 @@ STIL = 'margin-left:.6rem;white-space:nowrap'
 
 def url_pfad(pfad):
     """thema/index.html -> thema/ (Übersichtsseiten haben die Ordner-URL als canonical)."""
-    return pfad[:-len("index.html")] if pfad.endswith("index.html") else pfad
+    return pfad[:-len("index.html")] if os.path.basename(pfad) == "index.html" else pfad
 
 
 def hreflang(pfad):
