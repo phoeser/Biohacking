@@ -1,0 +1,53 @@
+{
+ "nr": 223,
+ "datum": "2026-12-17",
+ "spotify": "58PnoMfYPA6bNaP9Xxghbk",
+ "ziel": null,
+ "link": {
+  "href": "/report/evidenzreport-geschlecht-abnehmmittel.html",
+  "de": [
+   "Alle ausgewerteten Studien, die Zahlen im Einzelnen und die Lücken.",
+   "Evidenzreport: Männer und Frauen unter Abnehmmitteln"
+  ],
+  "en": [
+   "All analysed studies, the figures in detail and the gaps (in German).",
+   "Evidence report: men and women on weight-loss drugs"
+  ]
+ },
+ "de": {
+  "titel": "Sonderfolge: Warum Frauen mehr abnehmen – und warum es Männern trotzdem genauso gut geht",
+  "beschr": "20 Studien zu Abnehmmitteln, getrennt nach Geschlecht: Frauen verlieren mehr Gewicht, die Beschwerden bessern sich bei Männern genauso stark.",
+  "lead": "Frauen verlieren unter Abnehmmitteln im Schnitt mehr Gewicht als Männer. In der am besten geplanten Auswertung ging es den Männern am Ende trotzdem genauso viel besser. Die Folge geht 20 Studien darauf durch, was sie getrennt berichten.",
+  "worum": "Die Sonderfolge fasst den Evidenzreport zu Männern und Frauen unter Abnehmmitteln zusammen. Es geht um das Gewicht, die Beschwerden, die Muskeln und die Nebenwirkungen – und darum, was die Hersteller und Forscher gar nicht veröffentlichen. Der Unterschied zeigt sich über mehrere Wirkstoffe und Länder hinweg. Warum es ihn gibt, ist nicht geklärt: Diskutiert werden Verteilungsvolumen, Körperzusammensetzung und Nebenwirkungen, belegt ist nichts davon.",
+  "kern": [
+   "Die größte Auswertung schloss 64 randomisierte Studien ein, sechs davon waren nach Geschlecht auswertbar. Frauen verloren 10,9 Prozent ihres Gewichts, Männer 6,8 Prozent.",
+   "In einem Studienprogramm mit 1.145 Menschen mit Adipositas und Herzschwäche war der Vergleich vorab geplant: Frauen nahmen 9,6 Prozent ab, Männer 7,2 Prozent. Die Beschwerden besserten sich bei beiden fast gleich, um 7,6 und 7,5 Punkte im Fragebogen.",
+   "Der Unterschied wächst mit der Wirkung. Bei Menschen mit Typ-2-Diabetes, die zwei bis vier Kilo abnahmen, lag er unter einem Kilogramm. Bei Menschen mit Adipositas, die 16 bis 20 Kilo abnahmen, lag er bei gut vier.",
+   "Muskeln: In einer Teilstudie mit 160 Teilnehmern waren rund drei Viertel des verlorenen Gewichts Fett und ein Viertel Magermasse. In der Placebogruppe war es genauso, und zwischen Männern und Frauen war kein Unterschied erkennbar.",
+   "Nebenwirkungen: In zusammengeführten Patientendaten aus vier Studien berichteten in jeder Behandlungsgruppe mehr Frauen als Männer Magen-Darm-Beschwerden.",
+   "Für die einzelne Person sagt das Geschlecht fast nichts vorher. In der großen SELECT-Studie lag die Hälfte der Frauen zwischen 11 und 23 Prozent Abnahme, die Hälfte der Männer zwischen 8 und 17 Prozent."
+  ],
+  "grenzen": [
+   "Für sechs von elf angesehenen Wirkstoffen gibt es öffentlich keine Zahlen nach Geschlecht, und nur rund 20 Prozent der Studien in der größten Übersicht berichteten überhaupt getrennt. Die gut vier Kilogramm bei Adipositas stammen aus einer einzigen Studie. In der Muskel-Teilstudie waren nur 43 Männer, das reicht nicht für einen sicheren Ausschluss.",
+   "Eine kleine Untersuchung mit 47 Behandelten fand das Gegenteil: Dort nahmen die Männer stärker ab. Dass Übelkeit die stärkere Abnahme der Frauen erklärt, liegt nahe, ist aber nicht belegt. Aus alldem folgt nicht, dass jemand anders dosieren sollte; das hat keine Studie geprüft. Die zugelassenen Mittel sind verschreibungspflichtig, die Entscheidung gehört in ärztliche Hände."
+  ]
+ },
+ "en": {
+  "titel": "Special episode: Why women lose more weight – and why men feel just as much better",
+  "beschr": "20 studies on weight-loss drugs, split by sex: women lose more weight, while symptoms improve just as much in men. What is known and what is missing.",
+  "lead": "On weight-loss drugs, women lose more weight than men on average. In the best-planned analysis, men still ended up feeling just as much better. The episode goes through 20 studies for what they report separately by sex.",
+  "worum": "This special episode sums up the evidence report on men and women taking weight-loss drugs. It covers weight, symptoms, muscle and side effects, and what manufacturers and researchers do not publish at all. The difference appears across several drugs and countries. Why it exists is not settled: volume of distribution, body composition and side effects are under discussion, but none of them is proven.",
+  "kern": [
+   "The largest analysis included 64 randomised trials, six of which could be analysed by sex. Women lost 10.9 percent of their body weight, men 6.8 percent.",
+   "In a trial programme with 1,145 people with obesity and heart failure, the comparison was planned in advance: women lost 9.6 percent, men 7.2 percent. Symptoms improved almost equally in both, by 7.6 and 7.5 points on the questionnaire.",
+   "The difference grows with the effect. In people with type 2 diabetes who lost two to four kilos, it was below one kilogram. In people with obesity who lost 16 to 20 kilos, it was a good four.",
+   "Muscle: in a substudy with 160 participants, around three quarters of the weight lost was fat and one quarter lean mass. It was the same in the placebo group, and no difference between men and women was apparent.",
+   "Side effects: in pooled patient data from four trials, more women than men reported gastrointestinal complaints in every treatment group.",
+   "For an individual, sex predicts almost nothing. In the large SELECT trial, half of the women lost between 11 and 23 percent, half of the men between 8 and 17 percent."
+  ],
+  "grenzen": [
+   "For six of the eleven drugs examined, no figures by sex are publicly available, and only around 20 percent of the trials in the largest review reported them separately at all. The good four kilograms in obesity come from a single trial. The muscle substudy included only 43 men, which is not enough to rule out a difference with confidence.",
+   "One small study with 47 patients found the opposite: there, men lost more. That nausea explains the greater weight loss in women is an obvious idea, but it is not proven. None of this means that anyone should dose differently; no trial has tested that. The approved drugs are prescription medicines, and the decision belongs in a doctor's hands."
+  ]
+ }
+}
