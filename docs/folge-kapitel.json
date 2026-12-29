@@ -7824,6 +7824,545 @@
    "en": "BK score and the stair test as a benchmark"
   }
  ],
+ "194": [
+  {
+   "t": 0,
+   "de": "171 Milchproben: worum es heute geht",
+   "en": "171 milk samples: what this episode is about"
+  },
+  {
+   "t": 79,
+   "de": "Wie das Hormon GIP zu seinem Namen kam",
+   "en": "How the hormone GIP got its name"
+  },
+  {
+   "t": 159,
+   "de": "Die Pille: zwei Behörden, zwei Ratschläge",
+   "en": "The pill: two agencies, two pieces of advice"
+  },
+  {
+   "t": 233,
+   "de": "Zyklus: was Anwenderinnen melden",
+   "en": "Menstrual cycle: what users report"
+  },
+  {
+   "t": 296,
+   "de": "PCOS heißt jetzt PMOS",
+   "en": "PCOS is now called PMOS"
+  },
+  {
+   "t": 340,
+   "de": "Eisprung, Kinderwunsch und Verhütung",
+   "en": "Ovulation, trying to conceive and contraception"
+  },
+  {
+   "t": 454,
+   "de": "Stillzeit: was die Milchproben zeigen",
+   "en": "Breastfeeding: what the milk samples show"
+  },
+  {
+   "t": 506,
+   "de": "Wechseljahre, Umfrage aus Kuwait und Lipödem",
+   "en": "Menopause, a survey from Kuwait and lipoedema"
+  },
+  {
+   "t": 611,
+   "de": "Fazit",
+   "en": "Conclusion"
+  }
+ ],
+ "195": [
+  {
+   "t": 0,
+   "de": "Vom Löffel Pulver zum Gel",
+   "en": "From a spoonful of powder to a gel"
+  },
+  {
+   "t": 49,
+   "de": "Herkunft und Bilder aus dem Kernspin",
+   "en": "Origins and images from the MRI scanner"
+  },
+  {
+   "t": 141,
+   "de": "Heartwise: ein Müsli und ein Allergieskandal",
+   "en": "Heartwise: a cereal and an allergy scandal"
+  },
+  {
+   "t": 199,
+   "de": "Cholesterin und Verstopfung: was belegt ist",
+   "en": "Cholesterol and constipation: what is proven"
+  },
+  {
+   "t": 272,
+   "de": "Ozempic des armen Mannes? GLP-1 und Gewicht",
+   "en": "Poor man's Ozempic? GLP-1 and weight"
+  },
+  {
+   "t": 361,
+   "de": "Was Anwender berichten",
+   "en": "What users report"
+  },
+  {
+   "t": 480,
+   "de": "Genug Wasser und Abstand zu Medikamenten",
+   "en": "Enough water and spacing from medicines"
+  },
+  {
+   "t": 548,
+   "de": "Fazit",
+   "en": "Conclusion"
+  }
+ ],
+ "196": [
+  {
+   "t": 0,
+   "de": "Pilzvergiftung in Iowa: Distel oder Kleeblatt?",
+   "en": "Mushroom poisoning in Iowa: thistle or clover?"
+  },
+  {
+   "t": 51,
+   "de": "Legende und Geschichte einer Leberpflanze",
+   "en": "Legend and history of a liver plant"
+  },
+  {
+   "t": 113,
+   "de": "Silibinin gegen das Gift des Knollenblätterpilzes",
+   "en": "Silibinin against death cap toxin"
+  },
+  {
+   "t": 254,
+   "de": "Leberzirrhose: Wien und Barcelona",
+   "en": "Liver cirrhosis: Vienna and Barcelona"
+  },
+  {
+   "t": 300,
+   "de": "Fettleber: Werte, Gewebe und offene Fragen",
+   "en": "Fatty liver: blood values, tissue and open questions"
+  },
+  {
+   "t": 372,
+   "de": "Warum die Aufnahme im Körper so schwankt",
+   "en": "Why absorption varies so much"
+  },
+  {
+   "t": 420,
+   "de": "Wer Mariendistel nimmt und der Detox-Markt",
+   "en": "Who takes milk thistle, and the detox market"
+  },
+  {
+   "t": 553,
+   "de": "Verträglichkeit, BK-Score und Fazit",
+   "en": "Tolerability, BK score and conclusion"
+  }
+ ],
+ "197": [
+  {
+   "t": 0,
+   "de": "Die Kuna und ihr niedriger Blutdruck",
+   "en": "The Kuna and their low blood pressure"
+  },
+  {
+   "t": 51,
+   "de": "Was Flavanole in den Gefäßen tun",
+   "en": "What flavanols do in blood vessels"
+  },
+  {
+   "t": 134,
+   "de": "Ein Satz aus Brüssel und der Blutdruck",
+   "en": "A sentence from Brussels, and blood pressure"
+  },
+  {
+   "t": 198,
+   "de": "COSMOS: 21.442 Menschen und ein Herzsignal",
+   "en": "COSMOS: 21,442 people and a heart signal"
+  },
+  {
+   "t": 345,
+   "de": "Gehirn und Alterungsuhren",
+   "en": "Brain and ageing clocks"
+  },
+  {
+   "t": 374,
+   "de": "Dunkle Schokolade, Blei und Cadmium",
+   "en": "Dark chocolate, lead and cadmium"
+  },
+  {
+   "t": 463,
+   "de": "Heißhunger, Migräne, Stimmung und Kakaozeremonien",
+   "en": "Cravings, migraine, mood and cacao ceremonies"
+  },
+  {
+   "t": 581,
+   "de": "BK-Score und Fazit",
+   "en": "BK score and conclusion"
+  }
+ ],
+ "198": [
+  {
+   "t": 0,
+   "de": "Von den Skythen bis zur Struktur von THC",
+   "en": "From the Scythians to the structure of THC"
+  },
+  {
+   "t": 47,
+   "de": "Mechoulam und das Haschisch im Bus",
+   "en": "Mechoulam and the hashish on the bus"
+  },
+  {
+   "t": 91,
+   "de": "Das Endocannabinoid-System als Dimmer",
+   "en": "The endocannabinoid system as a dimmer"
+  },
+  {
+   "t": 161,
+   "de": "Rechtslage und Medizinalcannabis in Deutschland",
+   "en": "The law and medical cannabis in Germany"
+  },
+  {
+   "t": 230,
+   "de": "Übelkeit, Spastik und Schmerz",
+   "en": "Nausea, spasticity and pain"
+  },
+  {
+   "t": 341,
+   "de": "Schlaf: zwei Übersichten, zwei Schlagzeilen",
+   "en": "Sleep: two reviews, two headlines"
+  },
+  {
+   "t": 399,
+   "de": "Was Anwender berichten",
+   "en": "What users report"
+  },
+  {
+   "t": 505,
+   "de": "Psyche, Abhängigkeit und Autofahren",
+   "en": "Mental health, dependence and driving"
+  },
+  {
+   "t": 603,
+   "de": "BK-Score und Fazit",
+   "en": "BK score and conclusion"
+  }
+ ],
+ "199": [
+  {
+   "t": 0,
+   "de": "Der Mann, der nachts nicht schlafen konnte",
+   "en": "The man who could not sleep at night"
+  },
+  {
+   "t": 59,
+   "de": "Bootzins Regeln: das Bett als Signal",
+   "en": "Bootzin's rules: the bed as a signal"
+  },
+  {
+   "t": 150,
+   "de": "Schlafrestriktion: weniger Zeit im Bett",
+   "en": "Sleep restriction: less time in bed"
+  },
+  {
+   "t": 223,
+   "de": "Was die Therapie messbar bringt",
+   "en": "What the therapy measurably achieves"
+  },
+  {
+   "t": 260,
+   "de": "Im Vergleich mit Schlafmitteln",
+   "en": "Compared with sleeping pills"
+  },
+  {
+   "t": 307,
+   "de": "Schutz vor Depression",
+   "en": "Protection against depression"
+  },
+  {
+   "t": 353,
+   "de": "Die ersten Wochen: was Anwender berichten",
+   "en": "The first weeks: what users report"
+  },
+  {
+   "t": 471,
+   "de": "Apps auf Rezept und Hilfe in der Praxis",
+   "en": "Apps on prescription and help in primary care"
+  },
+  {
+   "t": 552,
+   "de": "BK-Score und Fazit",
+   "en": "BK score and conclusion"
+  }
+ ],
+ "200": [
+  {
+   "t": 0,
+   "de": "Kreta 1948: die Insel, von der alles ausging",
+   "en": "Crete 1948: the island where it all began"
+  },
+  {
+   "t": 53,
+   "de": "Was mediterran heißt und wer es berühmt machte",
+   "en": "What Mediterranean means and who made it famous"
+  },
+  {
+   "t": 121,
+   "de": "PREDIMED: zurückgezogen und neu veröffentlicht",
+   "en": "PREDIMED: retracted and republished"
+  },
+  {
+   "t": 243,
+   "de": "Lyon, CORDIOPREV und die Frauen",
+   "en": "Lyon, CORDIOPREV and women"
+  },
+  {
+   "t": 354,
+   "de": "Denken und Depression",
+   "en": "Thinking and depression"
+  },
+  {
+   "t": 416,
+   "de": "Der Wein",
+   "en": "The wine"
+  },
+  {
+   "t": 451,
+   "de": "Was Anwender berichten",
+   "en": "What users report"
+  },
+  {
+   "t": 571,
+   "de": "Kreta heute, BK-Score und Fazit",
+   "en": "Crete today, BK score and conclusion"
+  }
+ ],
+ "201": [
+  {
+   "t": 0,
+   "de": "Charlie Abrahams und eine alte Diät",
+   "en": "Charlie Abrahams and an old diet"
+  },
+  {
+   "t": 52,
+   "de": "Vom Fasten zur Epilepsietherapie",
+   "en": "From fasting to epilepsy therapy"
+  },
+  {
+   "t": 154,
+   "de": "Abnehmen: kein Stoffwechselturbo",
+   "en": "Weight loss: no metabolic turbo"
+  },
+  {
+   "t": 255,
+   "de": "Typ-2-Diabetes",
+   "en": "Type 2 diabetes"
+  },
+  {
+   "t": 318,
+   "de": "Reddit, Foren und die Keto-Grippe",
+   "en": "Reddit, forums and the keto flu"
+  },
+  {
+   "t": 395,
+   "de": "Bipolare Störung und Schizophrenie",
+   "en": "Bipolar disorder and schizophrenia"
+  },
+  {
+   "t": 465,
+   "de": "Cholesterin, Kekse und eine zurückgezogene Studie",
+   "en": "Cholesterol, cookies and a retracted study"
+  },
+  {
+   "t": 582,
+   "de": "Praktischer Tipp, BK-Score und Fazit",
+   "en": "A practical tip, BK score and conclusion"
+  }
+ ],
+ "202": [
+  {
+   "t": 0,
+   "de": "Blutwurst und Kerner: das Gift aus Württemberg",
+   "en": "Blood sausage and Kerner: the poison from Württemberg"
+  },
+  {
+   "t": 52,
+   "de": "Wie das Mittel Muskeln stilllegt",
+   "en": "How the drug silences muscles"
+  },
+  {
+   "t": 105,
+   "de": "Alan Scott und die erste Zulassung",
+   "en": "Alan Scott and the first approval"
+  },
+  {
+   "t": 185,
+   "de": "Vancouver: wie die Falten ins Spiel kamen",
+   "en": "Vancouver: how wrinkles came into play"
+  },
+  {
+   "t": 255,
+   "de": "Migräne, Schwitzen und Stimmung",
+   "en": "Migraine, sweating and mood"
+  },
+  {
+   "t": 376,
+   "de": "Was Anwender berichten",
+   "en": "What users report"
+  },
+  {
+   "t": 474,
+   "de": "Risiken, Fälschungen und Antikörper",
+   "en": "Risks, counterfeits and antibodies"
+  },
+  {
+   "t": 541,
+   "de": "Wer spritzen darf und der Trend zum Vorbeugen",
+   "en": "Who may inject, and the trend towards prevention"
+  },
+  {
+   "t": 609,
+   "de": "Fazit",
+   "en": "Conclusion"
+  }
+ ],
+ "203": [
+  {
+   "t": 0,
+   "de": "Spinat, Popeye und der Mythos vom Komma",
+   "en": "Spinach, Popeye and the decimal point myth"
+  },
+  {
+   "t": 87,
+   "de": "Hepcidin: der Türsteher fürs Eisen",
+   "en": "Hepcidin: the gatekeeper for iron"
+  },
+  {
+   "t": 155,
+   "de": "Eisen nur jeden zweiten Tag?",
+   "en": "Iron only every other day?"
+  },
+  {
+   "t": 218,
+   "de": "Ferritin: ab wann ist es zu niedrig?",
+   "en": "Ferritin: when is it too low?"
+  },
+  {
+   "t": 289,
+   "de": "Müdigkeit, Blutspende und Sport",
+   "en": "Fatigue, blood donation and sport"
+  },
+  {
+   "t": 388,
+   "de": "Was Anwender berichten",
+   "en": "What users report"
+  },
+  {
+   "t": 502,
+   "de": "Infusion und Phosphat",
+   "en": "Infusions and phosphate"
+  },
+  {
+   "t": 556,
+   "de": "Zu viel Eisen: Hämochromatose",
+   "en": "Too much iron: haemochromatosis"
+  },
+  {
+   "t": 620,
+   "de": "BK-Score und Fazit",
+   "en": "BK score and conclusion"
+  }
+ ],
+ "204": [
+  {
+   "t": 0,
+   "de": "63 Produkte im Test der Karlsruher Kontrolleure",
+   "en": "63 products examined by inspectors in Karlsruhe"
+  },
+  {
+   "t": 45,
+   "de": "Kurz erklärt: vom Farbstoff zum Hype",
+   "en": "In brief: from dye to hype"
+  },
+  {
+   "t": 133,
+   "de": "Wenn das Placebo selbst wirkt",
+   "en": "When the placebo itself has an effect"
+  },
+  {
+   "t": 228,
+   "de": "Delir und Sepsis: Daten aus der Klinik",
+   "en": "Delirium and sepsis: data from the hospital"
+  },
+  {
+   "t": 300,
+   "de": "Long COVID und Durchblutung im Gehirn",
+   "en": "Long COVID and blood flow in the brain"
+  },
+  {
+   "t": 355,
+   "de": "Was Anwender berichten",
+   "en": "What users report"
+  },
+  {
+   "t": 465,
+   "de": "Sicherheit: Antidepressiva und G6PD-Mangel",
+   "en": "Safety: antidepressants and G6PD deficiency"
+  },
+  {
+   "t": 536,
+   "de": "Qualität und Zulassung",
+   "en": "Quality and approval"
+  },
+  {
+   "t": 588,
+   "de": "BK-Score und Fazit",
+   "en": "BK score and conclusion"
+  }
+ ],
+ "207": [
+  {
+   "t": 0,
+   "de": "Zwei Konzerne, zwei Wetten auf einen Rezeptor",
+   "en": "Two companies, two bets on one receptor"
+  },
+  {
+   "t": 48,
+   "de": "Amylin: was weggelassen wurde",
+   "en": "Amylin: what was left out"
+  },
+  {
+   "t": 123,
+   "de": "Eine einzige Spritze: der erste Versuch am Menschen",
+   "en": "A single injection: the first human trial"
+  },
+  {
+   "t": 153,
+   "de": "Phase 2: Gewicht, Übelkeit und Tempo",
+   "en": "Phase 2: weight, nausea and pace"
+  },
+  {
+   "t": 256,
+   "de": "Müdigkeit und Muskeln",
+   "en": "Fatigue and muscle"
+  },
+  {
+   "t": 297,
+   "de": "Was Studienteilnehmende berichten",
+   "en": "What trial participants report"
+  },
+  {
+   "t": 409,
+   "de": "Kombination mit Tirzepatid",
+   "en": "Combination with tirzepatide"
+  },
+  {
+   "t": 467,
+   "de": "Phase 3 und die Frage nach den Knochen",
+   "en": "Phase 3 and the question of bones"
+  },
+  {
+   "t": 537,
+   "de": "BK-Score und Fazit",
+   "en": "BK score and conclusion"
+  }
+ ],
  "224": [
   {
    "t": 0,
