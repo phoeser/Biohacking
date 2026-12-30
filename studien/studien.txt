@@ -1,6 +1,6 @@
 # Studien-Datenbank von Biohacking Kompakt
 
-Stand: 26.12.2026. Alle Studien und Behördenquellen, auf die sich die Seiten von biohackingkompakt.de stützen, geordnet nach Thema. Der Studientyp kommt aus PubMed bzw. Europe PMC und ist eine Orientierung, keine Qualitätsnote: Eine Tierstudie sagt nichts über den Menschen. Die Bewertung eines Themas steht auf der jeweiligen Themenseite (BK-Score). Durchsuchbar unter https://biohackingkompakt.de/studien/
+Stand: 30.12.2026. Alle Studien und Behördenquellen, auf die sich die Seiten von biohackingkompakt.de stützen, geordnet nach Thema. Der Studientyp kommt aus PubMed bzw. Europe PMC und ist eine Orientierung, keine Qualitätsnote: Eine Tierstudie sagt nichts über den Menschen. Die Bewertung eines Themas steht auf der jeweiligen Themenseite (BK-Score). Durchsuchbar unter https://biohackingkompakt.de/studien/
 
 ## Thema: 17α-Estradiol (Alfatradiol) (https://biohackingkompakt.de/thema/17-alpha-estradiol.html)
 9 Studien: 6 Tier- oder Laborstudie, 2 Randomisierte Studie, 1 Übersichtsartikel.
@@ -5133,6 +5133,7 @@ Stand: 26.12.2026. Alle Studien und Behördenquellen, auf die sich die Seiten vo
 - Behörde/Recht (Weitere Quellen): Eli Lilly, Herstellermitteilung zu TRIUMPH-1, 21.05.2026. https://investor.lilly.com/news-releases/news-release-details/lillys-triple-agonist-retatrutide-delivered-powerful-weight-loss
 - Behörde/Recht (Weitere Quellen): Eli Lilly, Herstellermitteilung zu TRIUMPH-2 und TRIUMPH-3, 23.07.2026. https://investor.lilly.com/news-releases/news-release-details/lillys-triple-agonist-retatrutide-successful-two-additional
 - Behörde/Recht (Weitere Quellen): Eli Lilly, Herstellermitteilung zu TRIUMPH-4, 11.12.2025. https://investor.lilly.com/news-releases/news-release-details/lillys-triple-agonist-retatrutide-delivered-weight-loss-average
+- Behörde/Recht (Weitere Quellen): Eli Lilly, Herstellermitteilung zu TRIUMPH-5 (direkter Vergleich mit Tirzepatid), 07.12.2026. https://investor.lilly.com/news-releases/news-release-details/lillys-retatrutide-first-therapy-deliver-superior-weight-loss-vs
 
 ## Thema: Rhodiola Rosea (https://biohackingkompakt.de/thema/rhodiola.html)
 12 Studien: 6 Randomisierte Studie, 4 Meta-Analyse / Übersicht, 2 Sonstige Studie.

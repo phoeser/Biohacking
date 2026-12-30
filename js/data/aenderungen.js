@@ -18,6 +18,14 @@
  */
 const AENDERUNGEN = [
   {
+    datum: '2026-12-30',
+    typ: 'Evidenz',
+    titel: 'Retatrutid: erster direkter Vergleich mit Tirzepatid ergänzt',
+    ziel: { view: 'experimental', id: 'retatrutide' },
+    text: 'Bisher stand hier, ein direkter Vergleich mit Tirzepatid fehle. Seit dem 7. Dezember 2026 gibt es ihn: In TRIUMPH-5 verloren 863 Erwachsene mit starkem Übergewicht nach 80 Wochen unter Retatrutid 25,7 Prozent ihres Gewichts, unter Tirzepatid 20,3 Prozent. Die Zahlen gelten für alle, die wie geplant weiterbehandelt wurden, stammen aus einer Mitteilung des Herstellers und sind noch nicht begutachtet. Die Zahlen des BK-Scores ändern sich nicht.',
+    quelle: { titel: 'Eli Lilly, Mitteilung vom 07.12.2026', url: 'https://investor.lilly.com/news-releases/news-release-details/lillys-retatrutide-first-therapy-deliver-superior-weight-loss-vs' }
+  },
+  {
     datum: '2026-12-26',
     typ: 'Recht',
     titel: 'Orforglipron: seit 14. Dezember 2026 in der EU zugelassen',

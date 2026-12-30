@@ -19,7 +19,7 @@ medizinische Empfehlung. Drei Achsen werden regelmaessig missverstanden:
 Inhalte sind Information, kein medizinischer Rat.
 
 Diese Datei enthält die Kurzantworten aller Seiten. Zitierfähige Quelle ist jeweils die verlinkte Seite.
-Stand: 2026-12-26
+Stand: 2026-12-30
 
 # Fragen & Beschwerden
 
@@ -2810,7 +2810,7 @@ Beide sind Stilbene, und für beide stammt die Sirtuin-Erzählung aus Zell- und 
 ## Retatrutide vs. Tirzepatide (Mounjaro / Zepbound)
 https://biohackingkompakt.de/vergleich/retatrutide-vs-tirzepatide.html
 
-Tirzepatid ist als Mounjaro seit 2022 in der EU für Typ-2-Diabetes und Gewichtsmanagement zugelassen. In SURMOUNT-1 verloren Menschen ohne Diabetes nach 72 Wochen bis zu 20,9 Prozent Gewicht, und SURPASS-CVOT zeigte bei Herz-Kreislauf-Ereignissen Nichtunterlegenheit gegenüber Dulaglutid, verfehlte aber die Überlegenheit. Retatrutid setzt zusätzlich am Glukagon-Rezeptor an und kam in der Phase-3-Studie TRIUMPH-1 nach 80 Wochen auf 25,0 Prozent gegenüber 3,9 Prozent unter Placebo. Einen direkten Vergleich beider gibt es nicht; dass Retatrutid stärker wirkt, beruht auf nebeneinandergelegten Studien. Retatrutid ist nirgends zugelassen, Langzeitdaten fehlen, und Graumarktware ist nicht der Studienwirkstoff. Beide sind Arzneistoffe, die Entscheidung gehört in ärztliche Hand.
+Tirzepatid ist als Mounjaro seit 2022 in der EU für Typ-2-Diabetes und Gewichtsmanagement zugelassen. In SURMOUNT-1 verloren Menschen ohne Diabetes nach 72 Wochen bis zu 20,9 Prozent Gewicht, und SURPASS-CVOT zeigte bei Herz-Kreislauf-Ereignissen Nichtunterlegenheit gegenüber Dulaglutid, verfehlte aber die Überlegenheit. Retatrutid setzt zusätzlich am Glukagon-Rezeptor an und kam in der Phase-3-Studie TRIUMPH-1 nach 80 Wochen auf 25,0 Prozent gegenüber 3,9 Prozent unter Placebo. Im ersten direkten Vergleich, TRIUMPH-5, verloren die Teilnehmenden nach 80 Wochen unter Retatrutid 25,7 Prozent ihres Gewichts, unter Tirzepatid 20,3 Prozent; die Zahlen stammen aus einer Herstellermitteilung vom Dezember 2026 und sind noch nicht begutachtet. Retatrutid ist nirgends zugelassen, Langzeitdaten fehlen, und Graumarktware ist nicht der Studienwirkstoff. Beide sind Arzneistoffe, die Entscheidung gehört in ärztliche Hand.
 
 ## Semaglutide (Ozempic / Wegovy) vs. Tirzepatide (Mounjaro / Zepbound)
 https://biohackingkompakt.de/vergleich/semaglutide-vs-tirzepatide.html
