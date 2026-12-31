@@ -27,6 +27,11 @@ const PODCAST_APPLE_BASIS = 'https://podcasts.apple.com/de/podcast/biohacking-ko
 const PODCAST_AMAZON_BASIS = 'https://music.amazon.de/podcasts/63f68fc2-9797-4049-8b8e-b255810f029e/episodes/';
 
 const PODCAST_FOLGEN = [
+  { nr: 236, datum: '2027-02-16', ab: '2027-02-16T07:00:00Z', titel: 'Update: TB-500 – der Baustein hinter Wolverine und KLOW', spotify: '06B0S4IsNw33on6L2hVeff', ziel: { view: 'experimental', id: 'tb-500' } },
+  { nr: 235, datum: '2027-02-15', ab: '2027-02-15T07:00:00Z', titel: 'Update: CJC-1295 mit Ipamorelin – die vergessene Studie', spotify: '6ZDbmLhoie7zJp0itrDFHA', ziel: { view: 'experimental', id: 'cjc-ipamorelin' } },
+  { nr: 234, datum: '2027-02-14', ab: '2027-02-14T07:00:00Z', titel: 'Viagra gegen Cialis – welche Pille gewinnt?', spotify: '7krGN2hlsCrtkTjnkA3ove', ziel: { view: 'experimental', id: 'sildenafil' } },
+  { nr: 233, datum: '2027-02-13', ab: '2027-02-13T07:00:00Z', titel: 'Haarausfall unter der Abnehmspritze – was dahintersteckt', spotify: '5GQkotZIWjRHYhxTFmTWVn', ziel: { view: 'experimental', id: 'semaglutide' } },
+  { nr: 232, datum: '2027-02-12', ab: '2027-02-12T07:00:00Z', titel: 'Update: Retatrutid – das Duell mit Tirzepatid', spotify: '0zYAKyjoLwNPmRaWOdf298', ziel: { view: 'experimental', id: 'retatrutide' } },
   { nr: 231, datum: '2027-02-11', ab: '2027-02-11T07:00:00Z', titel: 'Update: Testosteron – was Essen, Schlaf und Abnehmen ausrichten', spotify: '7al0spxyC7R2kysEAwzHMy', ziel: { view: 'experimental', id: 'testosteron' } },
   { nr: 230, datum: '2027-02-10', ab: '2027-02-10T07:00:00Z', titel: 'Beta-Glucan – was am Haferbrei wirklich dran ist', spotify: '31O5dLMhzsnNgRMpgLJM9G', ziel: { view: 'supplement', id: 'beta-glucan' } },
   { nr: 229, datum: '2027-02-09', ab: '2027-02-09T07:00:00Z', titel: 'Ginkgo – was der zähe Baum für unser Gedächtnis tut und was nicht', spotify: '09arvw3ej2CbxQlbU73Vzd', ziel: { view: 'supplement', id: 'ginkgo' } },

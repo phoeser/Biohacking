@@ -1,0 +1,45 @@
+{
+ "nr": 233,
+ "datum": "2027-02-13",
+ "spotify": "5GQkotZIWjRHYhxTFmTWVn",
+ "ziel": {
+  "art": "thema",
+  "id": "semaglutide"
+ },
+ "de": {
+  "titel": "Haarausfall unter der Abnehmspritze – was dahintersteckt",
+  "beschr": "Haarausfall unter Wegovy und Mounjaro: wie oft er vorkommt, warum Frauen viel häufiger betroffen sind und wann man ihn abklären lassen sollte.",
+  "lead": "1976 verloren neun Menschen nach einer strengen Diät büschelweise Haare, ganz ohne Spritze. Die Folge erklärt, warum Haare auf schnelles Abnehmen reagieren und was davon auf das Mittel selbst zurückgehen könnte.",
+  "worum": "Ein Haar wächst jahrelang, ruht dann einige Monate und fällt aus. Bekommt der Körper plötzlich zu wenig Energie, gehen viele Haare gleichzeitig in diese Pause. Fachleute nennen das telogenes Effluvium. Weil zwischen Auslöser und Ausfall Monate liegen, sucht man die Ursache leicht an der falschen Stelle. Die Folge schaut auf Semaglutid und Tirzepatid.",
+  "kern": [
+   "Wie häufig: In den Zulassungsstudien von Wegovy berichteten gut drei Prozent von Haarausfall, mit Placebo ein Prozent. Auf der höchsten Stufe waren es knapp sechs Prozent.",
+   "Frauen trifft es viel öfter: auf dieser höchsten Stufe 8,4 Prozent der Frauen und 0,2 Prozent der Männer. Bei Tirzepatid waren es gut sieben gegen ein halbes Prozent.",
+   "Je mehr Gewicht weg ist, desto häufiger: In einer Befragung mit 1.226 Menschen berichteten 17 Prozent von Haarausfall, wenn sie weniger als 10 Prozent abgenommen hatten. Zwischen 10 und 20 Prozent Abnahme waren es 30 Prozent, darüber mehr als die Hälfte. Nicht alle Befragten nahmen eine Spritze.",
+   "Trägt das Mittel selbst bei? In einer Studie im BMJ mit über 10.000 Menschen mit Diabetes je Gruppe war Haarausfall mit der Spritze um gut ein Drittel häufiger als mit einer Vergleichstablette, bei niedrigem Ausgangsrisiko. In strengeren Nachprüfungen wurde der Unterschied kleiner.",
+   "Meist geht es vorbei: Bei den neun Menschen von damals wuchs das Haar nach einigen Monaten nach, und Übersichten beschreiben den Haarausfall unter den Spritzen als überwiegend vorübergehend.",
+   "Anwenderberichte: Drei Bewertungen zu Wegovy fallen sehr verschieden aus. Eine Person hörte nach rund zwei Monaten auf, zwei blieben trotz Haarausfall dabei und gaben zehn von zehn Punkten."
+  ],
+  "grenzen": [
+   "Es fehlt eine Studie, die Menschen von Anfang an begleitet und die Haare regelmäßig zählt. Ein eigener Beitrag des Mittels ist möglich, aber nicht bewiesen. Fachleute raten, auf Eiweiß zu achten und bei starkem Ausfall Eisen und andere Werte prüfen zu lassen. Ob das oder langsameres Abnehmen den Haarausfall verhindert, ist nicht sauber getestet.",
+   "Kahle Stellen, eine entzündete Kopfhaut oder Ausfall, der nach einem halben Jahr nicht besser wird, gehören ärztlich abgeklärt. Abnehmspritzen sind verschreibungspflichtig, Änderungen an der Behandlung gehören in die Praxis. Im BK-Score steht Semaglutid bei 10 für die Datenlage am Menschen und bei 9 für die Sicherheits-Datenlage; für das Haar allein wäre die Note deutlich niedriger."
+  ]
+ },
+ "en": {
+  "titel": "Hair loss on weight-loss injections – what is behind it",
+  "beschr": "Hair loss on Wegovy and Mounjaro: how often it happens, why women are affected far more often and when to have it checked by a doctor.",
+  "lead": "In 1976, nine people lost clumps of hair after a strict diet, with no injection involved. The episode explains why hair reacts to rapid weight loss and how much of it could be due to the drug itself.",
+  "worum": "A hair grows for years, then rests for a few months and falls out. If the body suddenly gets too little energy, many hairs enter this pause at the same time. Specialists call this telogen effluvium. Because months pass between trigger and shedding, it is easy to look for the cause in the wrong place. The episode looks at semaglutide and tirzepatide.",
+  "kern": [
+   "How common: in the approval trials of Wegovy, a good three percent reported hair loss, against one percent on placebo. At the highest dose level it was just under six percent.",
+   "Women are affected far more often: at this highest level, 8.4 percent of women and 0.2 percent of men. With tirzepatide it was a good seven percent against half a percent.",
+   "The more weight is lost, the more common it is: in a survey of 1,226 people, 17 percent reported hair loss if they had lost less than 10 percent of their weight. With a loss of 10 to 20 percent it was 30 percent, and above that more than half. Not all respondents used an injection.",
+   "Does the drug itself contribute? In a study in the BMJ with over 10,000 people with diabetes per group, hair loss was a good third more common with the injection than with a comparison tablet, from a low baseline risk. In stricter checks the difference became smaller.",
+   "It usually passes: in the nine people from back then the hair grew back after a few months, and reviews describe hair loss on the injections as predominantly temporary.",
+   "User reports: three reviews of Wegovy differ greatly. One person stopped after around two months; two stayed with it despite hair loss and gave ten out of ten points."
+  ],
+  "grenzen": [
+   "What is missing is a study that follows people from the start and counts their hair regularly. A contribution of the drug itself is possible but not proven. Specialists advise paying attention to protein and having iron and other values checked if shedding is heavy. Whether that, or losing weight more slowly, prevents hair loss has not been properly tested.",
+   "Bald patches, an inflamed scalp or shedding that does not improve after half a year should be checked by a doctor. Weight-loss injections are prescription medicines, and changes to treatment belong in medical hands. In the BK-Score, semaglutide stands at 10 for human data and 9 for safety data; for hair alone the score would be clearly lower."
+  ]
+ }
+}
