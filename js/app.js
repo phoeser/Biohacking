@@ -665,6 +665,7 @@
   function partnerPool() {
     const shops = (typeof SHOPS !== 'undefined') ? SHOPS : [];
     const aktiv = shops.filter(s => !s.warnung && s.affiliate && s.affiliate.aktiv &&
+                                    s.affiliate.provision !== false &&
                                     (s.affiliate.url || affCodes(s.affiliate).length));
     const mitCode = aktiv.filter(s => affCodes(s.affiliate).length);
     if (mitCode.length >= PARTNER_SLOTS) return mitCode;

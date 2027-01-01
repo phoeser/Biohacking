@@ -241,6 +241,7 @@ Das ist der Teil, bei dem Fehler teuer sind.
 | MoleQlar | aktiv (10 % netto, Code biohackingkompakt10) |
 | Adon Health | aktiv (GoAffPro, Code PH, 20 € je Bestellung) |
 | NORSAN | aktiv (Code ES377) |
+| Wellness Anarchy | nur Leserrabatt, **keine** Provision (Code BIOHACKING10, 10 %, einmal pro Kunde, seit 01.01.2027; `provision: false`, daher nicht im Partnerkasten der Startseite) |
 | Awin | Bewerbungen HAWLIK, Shop Apotheke DE |
 | Webgains | Anmeldung 13.09. eingereicht, Ziel Polar |
 | LaVita | bewusst **kein** Partnerlink |

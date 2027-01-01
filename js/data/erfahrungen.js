@@ -32,6 +32,8 @@
 //             Mehrere Eintraege werden gleichwertig untereinander angezeigt
 //             (z.B. Neukunden- und Bestandskunden-Code).
 //             Leere Liste = Rabatt laeuft allein ueber den Link.
+//   provision – false = nur Leserrabatt, keine Provision; erscheint dann nicht
+//             im Partnerkasten der Startseite. hinweis ist in dem Fall Pflicht.
 const ERFAHRUNGEN = [
   {
     id: 'naturtreu-paul-2026-08',
@@ -828,6 +830,38 @@ const SHOPS = [
       prozent: '5 %',
       rabatt: 'auf das vollständige Testpaket, wird beim Bezahlen automatisch abgezogen',
       hinweis: 'Anzeige: Affiliate-Link. Bestellst du darüber, sparst du 5 % und ich erhalte eine Provision – dein Rabatt wird dadurch nicht kleiner.'
+    }
+  },
+  {
+    // Wellness Anarchy (Dominic Robinson, Augsburg): Vitalpilz-Extrakte.
+    // Lesercode per Mail vom 01.01.2027, 10 % auf alle Produkte, einmal pro
+    // Kunde. KEINE Provision (Anbieter hat noch kein Partnerprogramm) – deshalb
+    // eigener hinweis und provision: false: Der Kasten auf der Startseite sagt
+    // „erhalte ich eine Provision" und darf diesen Eintrag nicht zeigen.
+    // Kommt ein Provisionsprogramm dazu: hinweis und provision entfernen.
+    // Analysenberichte PhytoLab vom 04.11.2026 (Chargen WA-LM-2608-001,
+    // WA-CO-2608-001, WA-RE-2608-001) gelesen am 01.01.2027. Keine eigene
+    // Erfahrung, daher bewertung: null (keine Sterne).
+    id: 'wellness-anarchy',
+    name: 'Wellness Anarchy',
+    demo: false,
+    url: 'https://wellness-anarchy.de/',
+    land: 'DE',
+    kategorien: ['Supplements', 'Vitalpilze'],
+    bewertung: null,
+    versand: 'Nur innerhalb Deutschlands, laut Anbieterprofil (Stand Oktober 2026).',
+    qualitaet: 'Mir liegen die Analysenberichte eines externen Labors (PhytoLab, November 2026) zu je einer Charge Löwenmähne, Cordyceps CS-4 und Reishi vor: Blei und Cadmium weit unter den EU-Höchstgehalten für Nahrungsergänzungsmittel, Arsen höchstens in Spuren, kein Quecksilber und keine Pestizide oberhalb der Bestimmungsgrenze, keine Salmonellen und keine E. coli. Pilzart und Pilzteil gibt der Anbieter an: Löwenmähne und Reishi aus dem Fruchtkörper, Cordyceps CS-4 aus Myzel. Einschränkung: Schimmelpilzgifte und der Gehalt an Beta-Glucanen stehen nicht in diesen Berichten. Die Beta-Glucane deklariert der Anbieter als Mindestwert, Alpha-Glucane, also Stärke, weist er nach eigener Auskunft noch nicht getrennt aus.',
+    preis: 'Laut Anbieterprofil 39,95 Euro für 60 Kapseln (Stand Oktober 2026).',
+    zoll: 'Kein Thema, Versand innerhalb Deutschlands.',
+    erfahrung: 'Noch keine eigene Erfahrung – Angaben laut Anbieter und Laborberichten, Stand 01.01.2027. Kleine Marke aus Augsburg, die nach eigenen Angaben auf Wirkversprechen verzichtet. Was zu den Pilzen belegt ist und was nicht, steht auf den Themenseiten zu Löwenmähne, Cordyceps und Reishi.',
+    affiliate: {
+      aktiv: true,
+      provision: false,
+      url: 'https://wellness-anarchy.de/',
+      codes: [
+        { code: 'BIOHACKING10', prozent: '10 %', fuer: 'auf alle Produkte, einmal pro Kunde' }
+      ],
+      hinweis: 'Anzeige: Rabattcode des Anbieters für Leserinnen und Leser. Du sparst 10 %, ich erhalte dafür keine Provision.'
     }
   },
   // ---------------------------------------------------------------------------
