@@ -19,7 +19,7 @@ medizinische Empfehlung. Drei Achsen werden regelmaessig missverstanden:
 Inhalte sind Information, kein medizinischer Rat.
 
 Diese Datei enthält die Kurzantworten aller Seiten. Zitierfähige Quelle ist jeweils die verlinkte Seite.
-Stand: 2026-12-30
+Stand: 2027-01-01
 
 # Fragen & Beschwerden
 
@@ -2785,7 +2785,7 @@ Beide sollen den NAD+-Spiegel anheben, und für NMN ist das am Menschen gezeigt:
 ## NMN vs. Nicotinamid-Ribosid (NR)
 https://biohackingkompakt.de/vergleich/nmn-vs-nicotinamid-ribosid.html
 
-Keiner von beiden hat am Menschen einen klinischen Nutzen gezeigt. Beide heben zuverlässig den NAD+-Spiegel im Blut – das ist ein Surrogatmarker, kein Ergebnis. Für Nicotinamid-Ribosid liegen mehr placebokontrollierte Studien vor, darunter seit 2026 eine große einjährige Parkinson-Studie, in der Placebo besser abschnitt (NOPARK), und eine kritische Übersicht in Science Advances 2023 fasst zusammen, dass die meisten klinischen Endpunkte unbeeinflusst blieben; für Entzündungsmarker gibt es Hinweise, aber keinen einheitlichen Befund. Beim Status gibt es Bewegung: Die US-Behörde FDA hatte NMN 2022 aus der Gruppe der Nahrungsergänzungsmittel genommen, die Entscheidung im September 2025 aber zurückgenommen; in den USA ist NMN damit wieder als Supplement erlaubt. In der EU hat die EFSA beta-NMN 2026 bis 300 mg pro Tag als sicher bewertet, die Zulassung durch die EU-Kommission steht noch aus. Wer sich zwischen beiden entscheidet, entscheidet zwischen zwei Substanzen, deren Nutzen offen ist.
+Keiner von beiden hat am Menschen einen klinischen Nutzen gezeigt. Beide heben zuverlässig den NAD+-Spiegel im Blut – das ist ein Surrogatmarker, kein Ergebnis. Für Nicotinamid-Ribosid liegen mehr placebokontrollierte Studien vor, darunter seit 2026 eine große einjährige Parkinson-Studie, in der Placebo besser abschnitt (NOPARK), und eine kritische Übersicht in Science Advances 2023 fasst zusammen, dass die meisten klinischen Endpunkte unbeeinflusst blieben; für Entzündungsmarker gibt es Hinweise, aber keinen einheitlichen Befund. Beim Status gibt es Bewegung: Die US-Behörde FDA hatte NMN 2022 aus der Gruppe der Nahrungsergänzungsmittel genommen, die Entscheidung im September 2025 aber zurückgenommen; in den USA ist NMN damit wieder als Supplement erlaubt. In der EU hat die EFSA beta-NMN 2026 bis 300 mg pro Tag als sicher bewertet, die EU-Kommission hat es am 14. Dezember 2026 zugelassen, gültig ab 4. Januar 2027 und vorerst nur für einen Hersteller. Wer sich zwischen beiden entscheidet, entscheidet zwischen zwei Substanzen, deren Nutzen offen ist.
 
 ## Omega-3 (EPA/DHA) vs. Krillöl
 https://biohackingkompakt.de/vergleich/omega-3-vs-krilloel.html

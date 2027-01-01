@@ -1,6 +1,6 @@
 # Studien-Datenbank von Biohacking Kompakt
 
-Stand: 30.12.2026. Alle Studien und Behördenquellen, auf die sich die Seiten von biohackingkompakt.de stützen, geordnet nach Thema. Der Studientyp kommt aus PubMed bzw. Europe PMC und ist eine Orientierung, keine Qualitätsnote: Eine Tierstudie sagt nichts über den Menschen. Die Bewertung eines Themas steht auf der jeweiligen Themenseite (BK-Score). Durchsuchbar unter https://biohackingkompakt.de/studien/
+Stand: 01.01.2027. Alle Studien und Behördenquellen, auf die sich die Seiten von biohackingkompakt.de stützen, geordnet nach Thema. Der Studientyp kommt aus PubMed bzw. Europe PMC und ist eine Orientierung, keine Qualitätsnote: Eine Tierstudie sagt nichts über den Menschen. Die Bewertung eines Themas steht auf der jeweiligen Themenseite (BK-Score). Durchsuchbar unter https://biohackingkompakt.de/studien/
 
 ## Thema: 17α-Estradiol (Alfatradiol) (https://biohackingkompakt.de/thema/17-alpha-estradiol.html)
 9 Studien: 6 Tier- oder Laborstudie, 2 Randomisierte Studie, 1 Übersichtsartikel.
@@ -4265,6 +4265,7 @@ Stand: 30.12.2026. Alle Studien und Behördenquellen, auf die sich die Seiten vo
 - Klinische Studie, 2026: Low-dose oral nicotinamide mononucleotide for immune thrombocytopenia: a phase 1/2 trial (Li H et al., Nat Med). https://pubmed.ncbi.nlm.nih.gov/42056497/
 - Sonstige Studie, 2026: Safety of beta-nicotinamide mononucleotide (β-NMN) pursuant the regulation (EU) 2015/2283 and the bioavailability of nicotinamide from this source in the context of Directive 2002/46/EC (EFSA Panel on Nutrition et al., EFSA J). https://europepmc.org/article/MED/42125559
 - Behörde/Recht (Weitere Quellen): EFSA-Gutachten vom 13.05.2026 (bereits auf der Seite zitiert) (13.05.2026). https://www.nutraingredients.com/Article/2026/05/13/efsa-gives-positive-safety-opinion-on-nmn/
+- Behörde/Recht (Weitere Quellen): EU-Kommission, Durchführungsverordnung (EU) 2026/2732 vom 14.12.2026 – Zulassung von beta-NMN als neuartiges Lebensmittel (Amtsblatt, spanische Fassung). https://www.boe.es/doue/2026/2732/L00001-00005.pdf
 
 ## Thema: NMNH (reduziertes NMN) (https://biohackingkompakt.de/thema/nmnh.html)
 7 Studien: 4 Tier- oder Laborstudie, 1 Randomisierte Studie, 1 Sonstige Studie, 1 Studienregister.

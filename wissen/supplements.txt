@@ -1,6 +1,6 @@
 # Supplements – Biohacking Kompakt
 
-Stand: 26.12.2026. 164 Einträge. Nahrungsergänzungsmittel, in Deutschland verkehrsfähig. Der BK-Score bewertet den Wissensstand, nicht die Substanz: „gut untersucht" heißt nicht „harmlos". Reine Information, keine medizinische Beratung.
+Stand: 01.01.2027. 164 Einträge. Nahrungsergänzungsmittel, in Deutschland verkehrsfähig. Der BK-Score bewertet den Wissensstand, nicht die Substanz: „gut untersucht" heißt nicht „harmlos". Reine Information, keine medizinische Beratung.
 
 
 ## 5-HTP
@@ -1642,8 +1642,8 @@ Kategorie: Longevity
 Kurz: NAD+-Vorstufe. Zentrales Longevity-Supplement laut David Sinclair.
 Beschreibung: NAD+-Spiegel sinken mit dem Alter drastisch. NMN wird zu NAD+ umgewandelt, das für Mitochondrienfunktion und DNA-Reparatur kritisch ist.
 Was dafür spricht: Steigert NAD+ im Blut – der Anstieg im Gewebe ist schwach belegt; Soll die Mitochondrienfunktion verbessern – Tierdaten, am Menschen nur Surrogatmarker; Potenziell Anti-Aging-Effekte; Mehr Energie; Unterstützt DNA-Reparatur
-Risiken: Forschung noch in Entwicklung; Hohe Kosten; EU: als neuartiges Lebensmittel eingestuft, EFSA-Gutachten 2026 liegt vor, die Zulassung steht aus
-Dosierung laut Studien und Referenzwerten: Keine Dosierungsangabe: NMN ist in der EU als neuartiges Lebensmittel eingestuft und noch nicht zugelassen.
+Risiken: Forschung noch in Entwicklung; Hohe Kosten; EU: als neuartiges Lebensmittel eingestuft, für Nahrungsergänzungsmittel ab 4. Januar 2027 zugelassen, vorerst nur für einen Hersteller; das belegt Sicherheit, keine Wirkung
+Dosierung laut Studien und Referenzwerten: Keine Dosierungsempfehlung: In der EU gilt ab 4. Januar 2027 eine zugelassene Höchstmenge von 300 mg pro Tag, nur für Erwachsene, nicht für Schwangere und Stillende.
 Einnahme: Morgens auf leeren Magen. Sublingual oder liposomal für Bioverfügbarkeit.
 Passt zu: resveratrol; tmg
 Evidenz: niedrig

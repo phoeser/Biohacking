@@ -4048,7 +4048,7 @@ const EXPERIMENTAL = [
       'In Zellen bremst NMNH Glykolyse, Citratzyklus und Zellwachstum und stellt den Stoffwechsel breiter um als NMN und NR; bei der verwandten Vorstufe NRH zeigten höhere Dosen bei Mäusen Toxizitätszeichen (Liu 2021; Vinten 2026; Rumpler 2026).',
       'Keine Langzeitdaten, keine Daten zu Schwangerschaft, Kindern, Krebs-, Leber- oder Nierenkranken, keine Wechselwirkungsstudien.'
     ],
-    status: 'In der EU weder zugelassenes Arzneimittel noch zugelassenes neuartiges Lebensmittel; schon für NMN ist der Novel-Food-Status bestätigt, das positive EFSA-Gutachten von 2026 betrifft nur β-NMN. Zu NMNH ließ sich weder ein EFSA-Gutachten noch eine Zulassung finden – als Nahrungsergänzung in DE nicht verkehrsfähig. USA: vom Hersteller selbst erklärter GRAS-Status (2024), keine FDA-Prüfung belegt. Nicht auf der WADA-Liste.',
+    status: 'In der EU weder zugelassenes Arzneimittel noch zugelassenes neuartiges Lebensmittel; schon für NMN ist der Novel-Food-Status bestätigt, das positive EFSA-Gutachten von 2026 und die EU-Zulassung ab 4. Januar 2027 betreffen nur β-NMN. Zu NMNH ließ sich weder ein EFSA-Gutachten noch eine Zulassung finden – als Nahrungsergänzung in DE nicht verkehrsfähig. USA: vom Hersteller selbst erklärter GRAS-Status (2024), keine FDA-Prüfung belegt. Nicht auf der WADA-Liste.',
     sources: [
       { title: 'Li et al., medRxiv 2026 (Preprint) – Phase-I-RCT mit NMNH-Ca, 80 Gesunde, 90 Tage, NAD+ dosisabhängig', url: 'https://doi.org/10.64898/2026.08.11.26360226' },
       { title: 'Zapata-Pérez et al., FASEB J 2021 – NMNH als neue, starke NAD+-Vorstufe in Zellen und Mäusen', url: 'https://pubmed.ncbi.nlm.nih.gov/33724555/' },

@@ -18,6 +18,14 @@
  */
 const AENDERUNGEN = [
   {
+    datum: '2027-01-01',
+    typ: 'Recht',
+    titel: 'NMN: ab 4. Januar 2027 in der EU als neuartiges Lebensmittel zugelassen',
+    ziel: { view: 'supplement', id: 'nmn' },
+    text: 'Die EU-Kommission hat beta-NMN am 14. Dezember 2026 für Nahrungsergänzungsmittel zugelassen: höchstens 300 mg pro Tag, nur für Erwachsene, nicht für Schwangere und Stillende, und fünf Jahre lang nur für den Antragsteller EffePharm. Bisher stand hier, die Entscheidung stehe noch aus. Die Zulassung bestätigt die Sicherheit in dieser Menge, keine Wirkung. Die Zahlen des BK-Scores ändern sich nicht.',
+    quelle: { titel: 'Durchführungsverordnung (EU) 2026/2732 (Amtsblatt, spanische Fassung)', url: 'https://www.boe.es/doue/2026/2732/L00001-00005.pdf' }
+  },
+  {
     datum: '2026-12-30',
     typ: 'Evidenz',
     titel: 'Retatrutid: erster direkter Vergleich mit Tirzepatid ergänzt',

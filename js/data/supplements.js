@@ -977,9 +977,9 @@ const SUPPLEMENTS = [
     risks: [
       'Forschung noch in Entwicklung',
       'Hohe Kosten',
-      'EU: als neuartiges Lebensmittel eingestuft, EFSA-Gutachten 2026 liegt vor, die Zulassung steht aus'
+      'EU: als neuartiges Lebensmittel eingestuft, für Nahrungsergänzungsmittel ab 4. Januar 2027 zugelassen, vorerst nur für einen Hersteller; das belegt Sicherheit, keine Wirkung'
     ],
-    dosage: 'Keine Dosierungsangabe: NMN ist in der EU als neuartiges Lebensmittel eingestuft und noch nicht zugelassen.',
+    dosage: 'Keine Dosierungsempfehlung: In der EU gilt ab 4. Januar 2027 eine zugelassene Höchstmenge von 300 mg pro Tag, nur für Erwachsene, nicht für Schwangere und Stillende.',
     intake: 'Morgens auf leeren Magen. Sublingual oder liposomal für Bioverfügbarkeit.',
     synergies: ['resveratrol', 'tmg'],
     avoid: [],
